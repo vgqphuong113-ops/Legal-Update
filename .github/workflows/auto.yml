@@ -4,6 +4,8 @@ name: Bản tin dự phòng (Gemini miễn phí)
 on:
   schedule:
     - cron: "0 3 * * *"
+  push:
+    paths: [".github/chay-thu.txt"]
   workflow_dispatch:
     inputs:
       section:
@@ -40,6 +42,7 @@ jobs:
         run: |
           ARGS="--section ${{ inputs.section || 'auto' }}"
           if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          if [ "${{ github.event_name }}" = "push" ]; then ARGS="$(head -1 .github/chay-thu.txt)"; fi
           node scripts/auto.mjs $ARGS
       - name: Lưu vào kho
         run: |
