@@ -45,7 +45,7 @@ button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{ou
 </style>
 <header id="top" class="band"><div class="wrap">
   <div id="brand">Bản tin pháp lý<span>.</span></div>
-  <nav id="chs" aria-label="Chuyên mục"><a href="#d-" data-c="d">Văn bản pháp lý</a><a href="#a-" data-c="a">Án lệ tuần</a><a href="#m-" data-c="m">Thương vụ M&amp;A</a><a href="#l-" data-c="l">LS Group và E1</a></nav>
+  <nav id="chs" aria-label="Chuyên mục"><a href="#d-" data-c="d">Văn Bản Pháp Lý</a><a href="#a-" data-c="a">Án lệ tuần</a><a href="#m-" data-c="m">Thương vụ M&amp;A</a><a href="#l-" data-c="l">LS Group và E1</a></nav>
   <div id="tools">
     <label for="pick" class="sr" style="position:absolute;left:-9999px">Chọn ngày</label>
     <select id="pick" aria-label="Chọn ngày"></select>
@@ -226,7 +226,7 @@ async function initSB(){try{const C=window.JOURNAL_CONFIG;if(!window.supabase||!
 const months=['tháng 1','tháng 2','tháng 3','tháng 4','tháng 5','tháng 6','tháng 7','tháng 8','tháng 9','tháng 10','tháng 11','tháng 12'];
 const vn=d=>{const [y,m,dd]=String(d).slice(0,10).split('-');return `${dd}/${m}/${y}`};
 const srcLine=a=>(a||[]).filter(Boolean).length?`<small>Nguồn: ${a.filter(Boolean).map(x=>`<a href="${url(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>`).join(' · ')}</small>`:'';
-const CH={d:{p:'data/',n:'Văn bản pháp lý',rk:'lb-read',pk:'lb-pos-',empty:'Chưa có bảng so sánh nào.'},a:{p:'data/anle/',n:'Án lệ tuần',rk:'rd-a',pk:'pos-a-',empty:'Chưa có bản án lệ nào.'},m:{p:'data/ma/',n:'Thương vụ M&A',rk:'rd-m',pk:'pos-m-',empty:'Bản tin thương vụ đầu tiên sẽ có vào sáng thứ Tư, 16/12/2026.'},l:{p:'data/ls/',n:'LS Group và E1',rk:'rd-l',pk:'pos-l-',empty:'Chưa có bản tin nào.'}};
+const CH={d:{p:'data/',n:'Văn Bản Pháp Lý',rk:'lb-read',pk:'lb-pos-',empty:'Chưa có bảng so sánh nào.'},a:{p:'data/anle/',n:'Án lệ tuần',rk:'rd-a',pk:'pos-a-',empty:'Chưa có bản án lệ nào.'},m:{p:'data/ma/',n:'Thương vụ M&A',rk:'rd-m',pk:'pos-m-',empty:'Bản tin thương vụ đầu tiên sẽ có vào sáng thứ Tư, 16/12/2026.'},l:{p:'data/ls/',n:'LS Group và E1',rk:'rd-l',pk:'pos-l-',empty:'Chưa có bản tin nào.'}};
 const idxs={};let ch='d',cur=null,curId=null,obs=null;
 const key=e=>e.id||e.date;
 const readSet=c=>stGet('R:'+c);
