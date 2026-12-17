@@ -1,0 +1,732 @@
+{
+ "id": "2026-12-15-dt2020",
+ "date": "2026-12-15",
+ "labels": [
+  "Luật Đầu tư 2020",
+  "Luật Đầu tư 2025"
+ ],
+ "headline": "Từ cấp phép trước sang kiểm tra sau: Luật Đầu tư 2025 thu hẹp chấp thuận chủ trương và cho nhà đầu tư nước ngoài lập công ty trước",
+ "summary": "Luật Đầu tư số 143/2025/QH15 thay thế Luật Đầu tư số 61/2020/QH14 từ 01/3/2026: liệt kê rõ 20 nhóm dự án phải chấp thuận chủ trương, phân cấp mạnh cho Chủ tịch Ủy ban nhân dân tỉnh, cho nhà đầu tư nước ngoài thành lập doanh nghiệp trước khi có Giấy chứng nhận đăng ký đầu tư, bỏ chấp thuận chủ trương đầu tư ra nước ngoài và giảm danh mục ngành, nghề có điều kiện còn 198.",
+ "law": {
+  "name": "Luật Đầu tư (đang có hiệu lực)",
+  "number": "143/2025/QH15",
+  "amends": "Luật Đầu tư số 61/2020/QH14 (thay thế toàn bộ)",
+  "passed": "11/12/2025 – Kỳ họp thứ 10, Quốc hội khóa XV (425/436 đại biểu tán thành)",
+  "effective": "01/3/2026; Điều 7 và Phụ lục IV từ 01/7/2026",
+  "status": "Đang có hiệu lực; đã được sửa đổi bởi Luật số 24/2026/QH16 và Luật số 34/2026/QH16",
+  "text_note": "Bảng này so sánh Luật Đầu tư số 143/2025/QH15 (đang có hiệu lực) với Luật Đầu tư số 61/2020/QH14. Văn bản gốc của cả hai luật dẫn từ Cổng Thông tin điện tử Chính phủ và Cơ sở dữ liệu quốc gia về văn bản pháp luật; số điều, số nhóm dự án được đối chiếu thêm với bài của Báo Đầu tư, Báo Chính phủ. Ý kiến đại biểu Quốc hội được nêu khi thảo luận dự thảo (tháng 11–12/2025). Mỗi “Nhận xét của bản tin” dẫn kèm căn cứ. Các sửa đổi năm 2026 xem bảng ngày 15/12/2026 về Luật số 34/2026/QH16."
+ },
+ "context": {
+  "text": "Luật Đầu tư 2025 được xây dựng theo trình tự rút gọn, thay thế toàn bộ Luật Đầu tư 2020 (vốn đã được sửa đổi nhiều lần). Chính phủ trình nhằm thể chế hóa các nghị quyết của Đảng, tháo gỡ điểm nghẽn thể chế, cắt giảm và đơn giản hóa thủ tục đầu tư kinh doanh, đẩy mạnh phân cấp; Bộ Chính trị tại Kết luận số 194 ngày 20/9/2025 chỉ đạo thu hẹp diện dự án phải chấp thuận chủ trương. Luật có 7 chương, 52 điều.",
+  "src": [
+   {
+    "t": "Tháo gỡ khó khăn, cắt giảm và đơn giản hóa thủ tục trong đầu tư, kinh doanh (Tờ trình và Báo cáo thẩm tra, 11/11/2025) – Báo Điện tử Chính phủ",
+    "u": "https://baochinhphu.vn/thao-go-kho-khan-cat-giam-va-don-gian-hoa-thu-tuc-trong-dau-tu-kinh-doanh-102251111094347329.htm"
+   },
+   {
+    "t": "Đề xuất cắt giảm 25 ngành, nghề đầu tư kinh doanh có điều kiện (Tờ trình của Chính phủ) – Cổng Thông tin điện tử Chính phủ",
+    "u": "https://xaydungchinhsach.chinhphu.vn/de-xuat-cat-giam-25-nganh-nghe-dau-tu-kinh-doanh-co-dieu-kien-119251111103957111.htm"
+   },
+   {
+    "t": "Công bố Lệnh của Chủ tịch nước về 12 luật lĩnh vực kinh tế – Báo Điện tử Chính phủ",
+    "u": "https://baochinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-12-luat-lien-quan-linh-vuc-kinh-te-voi-nhieu-diem-moi-102260106100306978.htm"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "20",
+   "l": "nhóm dự án phải chấp thuận chủ trương đầu tư (Điều 24)"
+  },
+  {
+   "v": "13",
+   "l": "nhóm dự án do Chủ tịch Ủy ban nhân dân tỉnh quyết định chủ trương"
+  },
+  {
+   "v": "198",
+   "l": "ngành, nghề kinh doanh có điều kiện (từ 227)"
+  },
+  {
+   "v": "5",
+   "l": "trường hợp còn phải điều chỉnh chủ trương đầu tư"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "17/6/2020",
+   "l": "Quốc hội ban hành Luật Đầu tư số 61/2020/QH14"
+  },
+  {
+   "d": "01/01/2021",
+   "l": "Luật Đầu tư 2020 có hiệu lực"
+  },
+  {
+   "d": "11/11/2025",
+   "l": "Chính phủ trình dự án Luật Đầu tư (sửa đổi)"
+  },
+  {
+   "d": "11/12/2025",
+   "l": "Quốc hội thông qua Luật Đầu tư số 143/2025/QH15"
+  },
+  {
+   "d": "01/3/2026",
+   "l": "Ngày hiệu lực chung của Luật Đầu tư 2025"
+  },
+  {
+   "d": "01/7/2026",
+   "l": "Điều 7 và Phụ lục IV (ngành, nghề có điều kiện) có hiệu lực"
+  },
+  {
+   "d": "24/8/2026 và 20/11/2026",
+   "l": "Sửa đổi lần lượt bởi Luật số 24/2026/QH16 và Luật số 34/2026/QH16"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Thu hẹp và liệt kê rõ dự án phải chấp thuận chủ trương đầu tư",
+   "article": "Điều 24 (Luật 2025) – Điều 30, 31, 32 (Luật 2020)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2026",
+   "verdict": "Khen",
+   "old": "Luật không có điều liệt kê chung các dự án phải chấp thuận chủ trương đầu tư; phạm vi được xác định gián tiếp qua thẩm quyền của từng cơ quan (Quốc hội, Thủ tướng Chính phủ, Ủy ban nhân dân cấp tỉnh) tại Điều 30, 31, 32.",
+   "new": "Điều 24 liệt kê trực tiếp 20 nhóm dự án phải chấp thuận chủ trương đầu tư, tập trung vào lĩnh vực quan trọng, nhạy cảm (cảng biển, sân bay, viễn thông, xuất bản, báo chí...) hoặc dự án tại khu vực ảnh hưởng đến quốc phòng, an ninh. Hồ sơ, trình tự, thủ tục không còn quy định trong luật mà giao Chính phủ.",
+   "reason": {
+    "text": "Thực hiện Kết luận số 194 ngày 20/9/2025 của Bộ Chính trị: tiếp tục quy định thủ tục chấp thuận chủ trương đầu tư theo hướng thu hẹp các dự án phải thực hiện, giảm tiền kiểm.",
+    "src": [
+     {
+      "t": "Đề xuất cắt giảm 25 ngành, nghề đầu tư kinh doanh có điều kiện (Tờ trình của Chính phủ) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/de-xuat-cat-giam-25-nganh-nghe-dau-tu-kinh-doanh-co-dieu-kien-119251111103957111.htm"
+     },
+     {
+      "t": "Quốc hội thông qua Luật Đầu tư (sửa đổi) với tỷ lệ tán thành 89,85% – VnEconomy",
+      "u": "https://vneconomy.vn/quoc-hoi-thong-qua-luat-dau-tu-sua-doi-voi-ty-le-tan-thanh-8985.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Tài chính Nguyễn Văn Thắng (giải trình trước khi thông qua, 11/12/2025)",
+     "text": "Chỉ dự án thuộc lĩnh vực quan trọng, nhạy cảm hoặc ở khu vực ảnh hưởng quốc phòng, an ninh mới phải chấp thuận chủ trương, nhằm giảm sàng lọc trước.",
+     "src": {
+      "t": "Quốc hội thông qua Luật Đầu tư (sửa đổi) với tỷ lệ tán thành 89,85% – VnEconomy",
+      "u": "https://vneconomy.vn/quoc-hoi-thong-qua-luat-dau-tu-sua-doi-voi-ty-le-tan-thanh-8985.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Chủ nhiệm Ủy ban Kinh tế và Tài chính Phan Văn Mãi (Báo cáo thẩm tra, 11/11/2025)",
+     "text": "Chỉ áp dụng chấp thuận chủ trương ở những trường hợp thật cần thiết, giới hạn ở định hướng lớn và xác định rõ nội dung Nhà nước cần quản lý qua công cụ này.",
+     "src": {
+      "t": "Tháo gỡ khó khăn, cắt giảm và đơn giản hóa thủ tục trong đầu tư, kinh doanh (Tờ trình và Báo cáo thẩm tra, 11/11/2025) – Báo Điện tử Chính phủ",
+      "u": "https://baochinhphu.vn/thao-go-kho-khan-cat-giam-va-don-gian-hoa-thu-tuc-trong-dau-tu-kinh-doanh-102251111094347329.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Trần Việt Anh, Ủy viên chuyên trách Ủy ban Quốc phòng, An ninh và Đối ngoại (thảo luận tổ, 11/11/2025)",
+     "text": "Thủ tục chấp thuận chủ trương đầu tư vẫn rất cần thiết; thu hút đầu tư nước ngoài phải chú trọng chất lượng, tránh biến Việt Nam thành “vùng trũng”.",
+     "src": {
+      "t": "Chính sách thu hút đầu tư cần tránh biến Việt Nam thành “vùng trũng” (thảo luận tổ, 11/11/2025) – Báo Đầu tư",
+      "u": "https://baodautu.vn/chinh-sach-thu-hut-dau-tu-can-tranh-bien-viet-nam-thanh-vung-trung-d432401.html"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát các dự án dự kiến của doanh nghiệp xem có thuộc 20 nhóm tại Điều 24 hay không trước khi lập kế hoạch thủ tục."
+   ],
+   "sources": [
+    {
+     "t": "Luật Đầu tư số 61/2020/QH14 – Cơ sở dữ liệu quốc gia về văn bản pháp luật",
+     "u": "https://vbpl.vn/TW/Pages/vbpq-van-ban-goc.aspx?ItemID=142867"
+    },
+    {
+     "t": "Luật Đầu tư số 143/2025/QH15 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+     "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Phân cấp thẩm quyền chấp thuận chủ trương đầu tư",
+   "article": "Điều 25 (Luật 2025) – Điều 30, 31, 32 (Luật 2020)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2026",
+   "verdict": "Lưu ý",
+   "old": "Quốc hội, Thủ tướng Chính phủ và Ủy ban nhân dân cấp tỉnh (tập thể) cùng có thẩm quyền chấp thuận chủ trương theo nhóm dự án; Ủy ban nhân dân cấp tỉnh có 7 nhóm dự án.",
+   "new": "Quốc hội chỉ chấp thuận dự án cần áp dụng cơ chế, chính sách đặc biệt khác với luật, nghị quyết của Quốc hội. Thủ tướng Chính phủ quyết định 8 nhóm. Chủ tịch Ủy ban nhân dân cấp tỉnh (cá nhân, thay cho Ủy ban nhân dân tập thể) quyết định 13 nhóm.",
+   "reason": {
+    "text": "Đẩy mạnh phân cấp, phân quyền giữa trung ương và địa phương, rút ngắn thời gian thủ tục.",
+    "src": [
+     {
+      "t": "Tháo gỡ khó khăn, cắt giảm và đơn giản hóa thủ tục trong đầu tư, kinh doanh (Tờ trình và Báo cáo thẩm tra, 11/11/2025) – Báo Điện tử Chính phủ",
+      "u": "https://baochinhphu.vn/thao-go-kho-khan-cat-giam-va-don-gian-hoa-thu-tuc-trong-dau-tu-kinh-doanh-102251111094347329.htm"
+     },
+     {
+      "t": "Đề xuất cắt giảm 25 ngành, nghề đầu tư kinh doanh có điều kiện (Tờ trình của Chính phủ) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/de-xuat-cat-giam-25-nganh-nghe-dau-tu-kinh-doanh-co-dieu-kien-119251111103957111.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Trần Việt Anh (thảo luận tổ, 11/11/2025)",
+     "text": "Chuyển thẩm quyền từ Ủy ban nhân dân tỉnh (tập thể) sang Chủ tịch (cá nhân) có nguy cơ lạm quyền; cần cơ chế kiểm soát, bảo đảm minh bạch.",
+     "src": {
+      "t": "Chính sách thu hút đầu tư cần tránh biến Việt Nam thành “vùng trũng” (thảo luận tổ, 11/11/2025) – Báo Đầu tư",
+      "u": "https://baodautu.vn/chinh-sach-thu-hut-dau-tu-can-tranh-bien-viet-nam-thanh-vung-trung-d432401.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Chủ nhiệm Ủy ban Kinh tế và Tài chính Phan Văn Mãi (Báo cáo thẩm tra)",
+     "text": "Đề nghị cân nhắc kỹ việc bỏ toàn bộ thẩm quyền chấp thuận chủ trương của Quốc hội, bảo đảm nguyên tắc phân cấp.",
+     "src": {
+      "t": "Tháo gỡ khó khăn, cắt giảm và đơn giản hóa thủ tục trong đầu tư, kinh doanh (Tờ trình và Báo cáo thẩm tra, 11/11/2025) – Báo Điện tử Chính phủ",
+      "u": "https://baochinhphu.vn/thao-go-kho-khan-cat-giam-va-don-gian-hoa-thu-tuc-trong-dau-tu-kinh-doanh-102251111094347329.htm"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Với giao dịch M&A có kèm dự án đất đai ở địa phương, đầu mối quyết định nay là Chủ tịch Ủy ban nhân dân tỉnh, giúp rút ngắn thời gian chờ, nhưng cần lưu ý trách nhiệm cá nhân khiến cơ quan địa phương có thể thận trọng hơn.",
+     "src": {
+      "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+      "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+     }
+    }
+   ],
+   "todo": [],
+   "sources": [
+    {
+     "t": "Luật Đầu tư số 61/2020/QH14 – Cơ sở dữ liệu quốc gia về văn bản pháp luật",
+     "u": "https://vbpl.vn/TW/Pages/vbpq-van-ban-goc.aspx?ItemID=142867"
+    },
+    {
+     "t": "Luật Đầu tư số 143/2025/QH15 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+     "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+    },
+    {
+     "t": "Luật Đầu tư 2025 có hiệu lực từ 01/03/2026 – Bản tin pháp lý Bizconsult",
+     "u": "https://www.bizconsult.vn/ban-tin-phap-ly-thang-2-2026-luat-dau-tu-2025-co-hieu-luc-tu-01-03-2026-voi-mot-so-thay-doi-quan-trong-nha-dau-tu-va-doanh-nghiep-can-luu-y/"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Nhà đầu tư nước ngoài được thành lập doanh nghiệp trước khi có Giấy chứng nhận đăng ký đầu tư",
+   "article": "Khoản 2 Điều 19 (Luật 2025) – khoản 1 Điều 22 (Luật 2020)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2026",
+   "verdict": "Khen",
+   "old": "Nhà đầu tư nước ngoài phải có dự án đầu tư và thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư trước, rồi mới thành lập tổ chức kinh tế.",
+   "new": "Nhà đầu tư nước ngoài được thành lập tổ chức kinh tế trước, sau đó mới thực hiện thủ tục cấp hoặc điều chỉnh Giấy chứng nhận đăng ký đầu tư, với điều kiện đáp ứng điều kiện tiếp cận thị trường đối với nhà đầu tư nước ngoài tại Điều 8.",
+   "reason": {
+    "text": "Quy định cũ không tạo bình đẳng giữa nhà đầu tư trong nước và nước ngoài, làm giảm sức hấp dẫn của hình thức đầu tư thành lập tổ chức kinh tế.",
+    "src": [
+     {
+      "t": "Đề xuất cắt giảm 25 ngành, nghề đầu tư kinh doanh có điều kiện (Tờ trình của Chính phủ) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/de-xuat-cat-giam-25-nganh-nghe-dau-tu-kinh-doanh-co-dieu-kien-119251111103957111.htm"
+     },
+     {
+      "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+      "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Tài chính Nguyễn Văn Thắng",
+     "text": "Coi đây là cải cách căn bản, rút ngắn thủ tục và phù hợp thông lệ quốc tế; nghị định có thể yêu cầu báo cáo hoạt động trong giai đoạn trước khi có dự án và đáp ứng điều kiện tiếp cận thị trường ngay từ khi thành lập.",
+     "src": {
+      "t": "Quốc hội thông qua Luật Đầu tư (sửa đổi) với tỷ lệ tán thành 89,85% – VnEconomy",
+      "u": "https://vneconomy.vn/quoc-hoi-thong-qua-luat-dau-tu-sua-doi-voi-ty-le-tan-thanh-8985.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Chủ nhiệm Ủy ban Kinh tế và Tài chính Phan Văn Mãi (Báo cáo thẩm tra)",
+     "text": "Đề nghị rà soát kỹ lưỡng và hết sức thận trọng khi cho phép thành lập tổ chức kinh tế mà không cần có dự án trước.",
+     "src": {
+      "t": "Tháo gỡ khó khăn, cắt giảm và đơn giản hóa thủ tục trong đầu tư, kinh doanh (Tờ trình và Báo cáo thẩm tra, 11/11/2025) – Báo Điện tử Chính phủ",
+      "u": "https://baochinhphu.vn/thao-go-kho-khan-cat-giam-va-don-gian-hoa-thu-tuc-trong-dau-tu-kinh-doanh-102251111094347329.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Trần Việt Anh",
+     "text": "Cơ bản đồng tình, nhưng đề nghị bổ sung yêu cầu chứng minh năng lực tài chính, mục đích kinh doanh, giám sát dòng vốn, giao dịch bất thường và hậu kiểm bắt buộc.",
+     "src": {
+      "t": "Chính sách thu hút đầu tư cần tránh biến Việt Nam thành “vùng trũng” (thảo luận tổ, 11/11/2025) – Báo Đầu tư",
+      "u": "https://baodautu.vn/chinh-sach-thu-hut-dau-tu-can-tranh-bien-viet-nam-thanh-vung-trung-d432401.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Forvis Mazars Việt Nam",
+     "text": "Còn bỏ ngỏ: thời hạn phải nộp hồ sơ cấp Giấy chứng nhận đăng ký đầu tư, doanh nghiệp được hoạt động thế nào khi chờ, và hệ quả nếu bị từ chối; tất cả chờ hướng dẫn của Chính phủ.",
+     "src": {
+      "t": "Một số điểm mới đáng chú ý của Luật Đầu tư 2025 – Forvis Mazars Việt Nam",
+      "u": "https://www.forvismazars.com/vn/vi/an-pham-su-kien/cap-nhat-ve-viet-nam/ban-tin-thong-bao-chuyen-mon/ban-tin-ve-thue-va-phap-ly/mot-so-diem-moi-dang-chu-y-cua-luat-dau-tu-2025"
+     }
+    }
+   ],
+   "todo": [
+    "Với giao dịch nhà đầu tư nước ngoài vào Việt Nam: cân nhắc phương án lập công ty trước để rút ngắn tiến độ, nhưng kiểm tra kỹ điều kiện tiếp cận thị trường ngay từ bước thành lập.",
+    "Theo dõi nghị định về thời hạn và nghĩa vụ báo cáo trong giai đoạn chưa có dự án."
+   ],
+   "sources": [
+    {
+     "t": "Luật Đầu tư số 61/2020/QH14 – Cơ sở dữ liệu quốc gia về văn bản pháp luật",
+     "u": "https://vbpl.vn/TW/Pages/vbpq-van-ban-goc.aspx?ItemID=142867"
+    },
+    {
+     "t": "Luật Đầu tư số 143/2025/QH15 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+     "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Bỏ hai trường hợp phải điều chỉnh chủ trương đầu tư",
+   "article": "Điều 33 (Luật 2025) – khoản 3 Điều 41 (Luật 2020)",
+   "kind": "Bãi bỏ",
+   "effective": "01/3/2026",
+   "verdict": "Khen",
+   "old": "Dự án đã được chấp thuận chủ trương phải làm thủ tục điều chỉnh chủ trương trong nhiều trường hợp, trong đó có thay đổi tổng vốn đầu tư từ 20% trở lên làm thay đổi quy mô và thay đổi công nghệ đã được thẩm định; kéo dài tiến độ quá 12 tháng cũng phải điều chỉnh, và không được kéo dài quá 24 tháng trừ một số trường hợp.",
+   "new": "Chỉ còn 5 trường hợp phải điều chỉnh chủ trương; bỏ trường hợp thay đổi tổng vốn từ 20% trở lên và thay đổi công nghệ đã thẩm định.",
+   "reason": {
+    "text": "Tránh việc điều chỉnh nhỏ cũng phải điều chỉnh chủ trương đầu tư, đơn giản hóa thủ tục cho nhà đầu tư.",
+    "src": [
+     {
+      "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+      "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Tăng vốn sau khi mua lại dự án (thường gặp sau giao dịch M&A) không còn tự động kéo theo thủ tục điều chỉnh chủ trương, giúp kế hoạch hậu sáp nhập linh hoạt hơn.",
+     "src": {
+      "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+      "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát các dự án đang chờ điều chỉnh chủ trương vì tăng vốn để xác định thủ tục còn cần thiết hay không."
+   ],
+   "sources": [
+    {
+     "t": "Hỏi đáp chính sách tài chính trích Điều 41 Luật Đầu tư 2020 – Bộ Tài chính",
+     "u": "https://trial.mof.gov.vn/hoidapcstc/home/cthoidap/152550"
+    },
+    {
+     "t": "Luật Đầu tư số 143/2025/QH15 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+     "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Mở rộng thủ tục đầu tư đặc biệt (hậu kiểm thay tiền kiểm)",
+   "article": "Điều 28 (Luật 2025)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2026",
+   "verdict": "Khen",
+   "old": "Thủ tục đầu tư đặc biệt có phạm vi hẹp hơn; bản tin chưa đối chiếu được nguyên văn phạm vi áp dụng theo Luật Đầu tư 2020 đã sửa đổi.",
+   "new": "Nhà đầu tư được lựa chọn thủ tục đặc biệt cho dự án trong khu công nghiệp, khu chế xuất, khu công nghệ cao, khu công nghệ số tập trung, khu thương mại tự do, trung tâm tài chính quốc tế và khu chức năng. Dự án không phải làm chấp thuận chủ trương, thẩm định công nghệ, đánh giá tác động môi trường, quy hoạch chi tiết, giấy phép xây dựng, phòng cháy chữa cháy; thay bằng cam kết đáp ứng điều kiện.",
+   "reason": {
+    "text": "Chuyển mạnh từ tiền kiểm sang hậu kiểm.",
+    "src": [
+     {
+      "t": "Luật Đầu tư 2025 có hiệu lực từ 01/03/2026 – Bản tin pháp lý Bizconsult",
+      "u": "https://www.bizconsult.vn/ban-tin-phap-ly-thang-2-2026-luat-dau-tu-2025-co-hieu-luc-tu-01-03-2026-voi-mot-so-thay-doi-quan-trong-nha-dau-tu-va-doanh-nghiep-can-luu-y/"
+     },
+     {
+      "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+      "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Nhà đầu tư tự chịu trách nhiệm với cam kết; rủi ro tuân thủ chuyển sang giai đoạn hậu kiểm, nên khi thẩm định M&A cần kiểm tra dự án nào được cấp theo thủ tục đặc biệt và tình trạng thực hiện cam kết.",
+     "src": {
+      "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+      "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+     }
+    }
+   ],
+   "todo": [],
+   "sources": [
+    {
+     "t": "Luật Đầu tư số 143/2025/QH15 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+     "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+    },
+    {
+     "t": "8 điểm mới của Luật Đầu tư 2025 – LuatVietnam",
+     "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-dau-tu-2025-883-106003-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Nhà đầu tư được chủ động tăng, giảm thời hạn hoạt động của dự án",
+   "article": "Điều 31 (Luật 2025) – Điều 44 (Luật 2020)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2026",
+   "verdict": "Khen",
+   "old": "Trần thời hạn: không quá 70 năm trong khu kinh tế, không quá 50 năm ngoài khu kinh tế. Luật chỉ quy định việc gia hạn khi hết thời hạn; điều chỉnh thời hạn trong quá trình thực hiện được chấp nhận trong thực tế nhưng thiếu căn cứ rõ ràng.",
+   "new": "Giữ nguyên trần 50 và 70 năm; nhà đầu tư có quyền điều chỉnh tăng hoặc giảm thời hạn hoạt động trong quá trình thực hiện dự án, trong giới hạn trần. Khoản 6 Điều 52 xử lý dự án đang hoạt động trước ngày luật có hiệu lực.",
+   "reason": {
+    "text": "Tạo căn cứ pháp lý rõ cho việc điều chỉnh thời hạn đã diễn ra trong thực tế.",
+    "src": [
+     {
+      "t": "Một số điểm mới đáng chú ý của Luật Đầu tư 2025 – Forvis Mazars Việt Nam",
+      "u": "https://www.forvismazars.com/vn/vi/an-pham-su-kien/cap-nhat-ve-viet-nam/ban-tin-thong-bao-chuyen-mon/ban-tin-ve-thue-va-phap-ly/mot-so-diem-moi-dang-chu-y-cua-luat-dau-tu-2025"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Forvis Mazars Việt Nam",
+     "text": "Quy định mới tạo nền tảng pháp lý rõ ràng hơn cho việc thay đổi thời hạn dự án.",
+     "src": {
+      "t": "Một số điểm mới đáng chú ý của Luật Đầu tư 2025 – Forvis Mazars Việt Nam",
+      "u": "https://www.forvismazars.com/vn/vi/an-pham-su-kien/cap-nhat-ve-viet-nam/ban-tin-thong-bao-chuyen-mon/ban-tin-ve-thue-va-phap-ly/mot-so-diem-moi-dang-chu-y-cua-luat-dau-tu-2025"
+     }
+    }
+   ],
+   "todo": [],
+   "sources": [
+    {
+     "t": "Luật Đầu tư số 61/2020/QH14 – Cơ sở dữ liệu quốc gia về văn bản pháp luật",
+     "u": "https://vbpl.vn/TW/Pages/vbpq-van-ban-goc.aspx?ItemID=142867"
+    },
+    {
+     "t": "Luật Đầu tư số 143/2025/QH15 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+     "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+    },
+    {
+     "t": "Một số điểm mới đáng chú ý của Luật Đầu tư 2025 – Forvis Mazars Việt Nam",
+     "u": "https://www.forvismazars.com/vn/vi/an-pham-su-kien/cap-nhat-ve-viet-nam/ban-tin-thong-bao-chuyen-mon/ban-tin-ve-thue-va-phap-ly/mot-so-diem-moi-dang-chu-y-cua-luat-dau-tu-2025"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Đơn giản hóa thủ tục đầu tư ra nước ngoài",
+   "article": "Điều 42 (Luật 2025) – Chương V (Luật 2020)",
+   "kind": "Bãi bỏ",
+   "effective": "01/3/2026",
+   "verdict": "Khen",
+   "old": "Dự án đầu tư ra nước ngoài thuộc diện quy định phải được Quốc hội hoặc Thủ tướng Chính phủ chấp thuận chủ trương đầu tư ra nước ngoài, sau đó cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài.",
+   "new": "Bỏ thủ tục chấp thuận chủ trương đầu tư ra nước ngoài. Chỉ dự án có vốn vượt ngưỡng Chính phủ quy định hoặc thuộc ngành có điều kiện (ngân hàng, bảo hiểm, chứng khoán, kinh doanh bất động sản, báo chí, phát thanh, truyền hình) mới phải có Giấy chứng nhận đăng ký đầu tư ra nước ngoài; dự án khác chỉ đăng ký giao dịch ngoại hối với Ngân hàng Nhà nước. Bộ Tài chính có thể ủy quyền.",
+   "reason": {
+    "text": "Thu hẹp diện dự án phải cấp phép, đồng thời siết giám sát ngoại hối và dòng vốn ra.",
+    "src": [
+     {
+      "t": "Quốc hội thông qua Luật Đầu tư (sửa đổi) với tỷ lệ tán thành 89,85% – VnEconomy",
+      "u": "https://vneconomy.vn/quoc-hoi-thong-qua-luat-dau-tu-sua-doi-voi-ty-le-tan-thanh-8985.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Forvis Mazars Việt Nam",
+     "text": "Thuận lợi hơn cho doanh nghiệp đầu tư ra nước ngoài, nhưng cần hướng dẫn chi tiết của Chính phủ để áp dụng thống nhất.",
+     "src": {
+      "t": "Một số điểm mới đáng chú ý của Luật Đầu tư 2025 – Forvis Mazars Việt Nam",
+      "u": "https://www.forvismazars.com/vn/vi/an-pham-su-kien/cap-nhat-ve-viet-nam/ban-tin-thong-bao-chuyen-mon/ban-tin-ve-thue-va-phap-ly/mot-so-diem-moi-dang-chu-y-cua-luat-dau-tu-2025"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Bộ trưởng Bộ Tài chính Nguyễn Văn Thắng",
+     "text": "Chính phủ sẽ quy định chi tiết dự án được miễn, đồng thời tăng cường giám sát ngoại hối và dòng vốn ra.",
+     "src": {
+      "t": "Quốc hội thông qua Luật Đầu tư (sửa đổi) với tỷ lệ tán thành 89,85% – VnEconomy",
+      "u": "https://vneconomy.vn/quoc-hoi-thong-qua-luat-dau-tu-sua-doi-voi-ty-le-tan-thanh-8985.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Doanh nghiệp Việt Nam mua lại công ty ở nước ngoài: kiểm tra ngưỡng vốn trong nghị định để xác định chỉ cần đăng ký ngoại hối hay phải xin Giấy chứng nhận."
+   ],
+   "sources": [
+    {
+     "t": "Luật Đầu tư số 61/2020/QH14 – Cơ sở dữ liệu quốc gia về văn bản pháp luật",
+     "u": "https://vbpl.vn/TW/Pages/vbpq-van-ban-goc.aspx?ItemID=142867"
+    },
+    {
+     "t": "Luật Đầu tư số 143/2025/QH15 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+     "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+    },
+    {
+     "t": "Một số điểm mới đáng chú ý của Luật Đầu tư 2025 – Forvis Mazars Việt Nam",
+     "u": "https://www.forvismazars.com/vn/vi/an-pham-su-kien/cap-nhat-ve-viet-nam/ban-tin-thong-bao-chuyen-mon/ban-tin-ve-thue-va-phap-ly/mot-so-diem-moi-dang-chu-y-cua-luat-dau-tu-2025"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Cắt giảm ngành, nghề kinh doanh có điều kiện, chuyển sang hậu kiểm",
+   "article": "Điều 7 và Phụ lục IV",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2026",
+   "verdict": "Lưu ý",
+   "old": "Phụ lục IV có 227 ngành, nghề đầu tư kinh doanh có điều kiện, chủ yếu kiểm soát trước bằng giấy phép.",
+   "new": "Còn 198 ngành, nghề: cắt 38 ngành không đáp ứng tiêu chí Điều 7, sửa phạm vi 20 ngành; bổ sung ngành mới như dịch vụ tài sản mã hóa, sàn dữ liệu, xử lý dữ liệu cá nhân. Chính phủ công bố hai danh mục: ngành vẫn cần giấy phép, chứng nhận và ngành chuyển sang hậu kiểm. Hiệu lực từ 01/7/2026.",
+   "reason": {
+    "text": "Thực hiện Nghị quyết số 68-NQ/TW và Nghị quyết số 198/2025/QH15 về cải thiện môi trường kinh doanh, bảo đảm quyền tự do đầu tư kinh doanh.",
+    "src": [
+     {
+      "t": "Luật Đầu tư: Cắt giảm 38 ngành nghề kinh doanh có điều kiện, sửa đổi 20 ngành nghề – Báo Điện tử Chính phủ, 11/12/2025",
+      "u": "https://baochinhphu.vn/cat-giam-38-nganh-nghe-kinh-doanh-co-dieu-kien-sua-doi-20-nganh-nghe-102251211091556943.htm"
+     },
+     {
+      "t": "Quốc hội thông qua Luật Đầu tư (sửa đổi) với tỷ lệ tán thành 89,85% – VnEconomy",
+      "u": "https://vneconomy.vn/quoc-hoi-thong-qua-luat-dau-tu-sua-doi-voi-ty-le-tan-thanh-8985.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Các nguồn chính thức nêu số ngành bị cắt khác nhau: 38 (Báo Chính phủ, 11/12/2025) và 39 (họp báo công bố luật). Danh mục này sau đó còn bị thay thế bởi Luật số 24/2026/QH16 (cắt thêm 62 ngành).",
+     "src": {
+      "t": "Công bố Lệnh của Chủ tịch nước về 12 luật lĩnh vực kinh tế – Báo Điện tử Chính phủ",
+      "u": "https://baochinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-12-luat-lien-quan-linh-vuc-kinh-te-voi-nhieu-diem-moi-102260106100306978.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Forvis Mazars Việt Nam",
+     "text": "Một số ngành bị bỏ khỏi danh mục chỉ vì đã được luật chuyên ngành điều chỉnh (ví dụ nhà thầu nước ngoài trong xây dựng theo Luật Xây dựng 2025), nên vẫn phải kiểm tra luật chuyên ngành.",
+     "src": {
+      "t": "Một số điểm mới đáng chú ý của Luật Đầu tư 2025 – Forvis Mazars Việt Nam",
+      "u": "https://www.forvismazars.com/vn/vi/an-pham-su-kien/cap-nhat-ve-viet-nam/ban-tin-thong-bao-chuyen-mon/ban-tin-ve-thue-va-phap-ly/mot-so-diem-moi-dang-chu-y-cua-luat-dau-tu-2025"
+     }
+    }
+   ],
+   "todo": [],
+   "sources": [
+    {
+     "t": "Luật Đầu tư số 143/2025/QH15 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Luật Đầu tư: Cắt giảm 38 ngành nghề kinh doanh có điều kiện, sửa đổi 20 ngành nghề – Báo Điện tử Chính phủ, 11/12/2025",
+     "u": "https://baochinhphu.vn/cat-giam-38-nganh-nghe-kinh-doanh-co-dieu-kien-sua-doi-20-nganh-nghe-102251211091556943.htm"
+    },
+    {
+     "t": "Công bố Lệnh của Chủ tịch nước về 12 luật lĩnh vực kinh tế – Báo Điện tử Chính phủ",
+     "u": "https://baochinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-12-luat-lien-quan-linh-vuc-kinh-te-voi-nhieu-diem-moi-102260106100306978.htm"
+    },
+    {
+     "t": "Nội dung cơ bản của Luật số 24/2026/QH16 – Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/noi-dung-co-ban-cua-luat-so-24-2026-qh16-sua-doi-bo-sung-mot-so-dieu-cua-luat-dau-tu-119260928153454059.htm"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "topic": "Cấm kinh doanh thuốc lá điện tử, thuốc lá nung nóng",
+   "article": "Điểm l khoản 1 Điều 6 (Luật 2025)",
+   "kind": "Bổ sung",
+   "effective": "01/3/2026",
+   "verdict": "Lưu ý",
+   "old": "Thuốc lá điện tử, thuốc lá nung nóng không nằm trong danh mục ngành, nghề cấm đầu tư kinh doanh.",
+   "new": "Cấm kinh doanh thuốc lá điện tử, thuốc lá nung nóng từ 01/3/2026. Chính phủ quy định xử lý dự án sản xuất thiết bị thuốc lá điện tử chỉ để xuất khẩu đã đăng ký trước 01/01/2025.",
+   "reason": {
+    "text": "Thực hiện Nghị quyết số 173/2024/QH15 ngày 30/11/2024 của Quốc hội.",
+    "src": [
+     {
+      "t": "Công bố Lệnh của Chủ tịch nước về 12 luật lĩnh vực kinh tế – Báo Điện tử Chính phủ",
+      "u": "https://baochinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-12-luat-lien-quan-linh-vuc-kinh-te-voi-nhieu-diem-moi-102260106100306978.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Trần Việt Anh",
+     "text": "Ủng hộ lệnh cấm, nhưng đề nghị đánh giá tác động trực tiếp, gián tiếp tới nhà nhập khẩu, phân phối, bán lẻ và sản xuất phụ kiện trong chuỗi cung ứng.",
+     "src": {
+      "t": "Chính sách thu hút đầu tư cần tránh biến Việt Nam thành “vùng trũng” (thảo luận tổ, 11/11/2025) – Báo Đầu tư",
+      "u": "https://baodautu.vn/chinh-sach-thu-hut-dau-tu-can-tranh-bien-viet-nam-thanh-vung-trung-d432401.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Phạm vi cấm sau đó được mở rộng thêm (túi ngậm nicotine, shisha...) bởi Luật số 34/2026/QH16 từ 01/7/2027; sàn thương mại điện tử cần cập nhật danh mục hàng cấm theo cả hai mốc.",
+     "src": {
+      "t": "Luật Đầu tư số 143/2025/QH15 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+     }
+    }
+   ],
+   "todo": [],
+   "sources": [
+    {
+     "t": "Luật Đầu tư số 143/2025/QH15 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Công bố Lệnh của Chủ tịch nước về 12 luật lĩnh vực kinh tế – Báo Điện tử Chính phủ",
+     "u": "https://baochinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-12-luat-lien-quan-linh-vuc-kinh-te-voi-nhieu-diem-moi-102260106100306978.htm"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "topic": "Mở rộng khả năng chuyển nhượng dự án đầu tư",
+   "article": "Khoản 7 Điều 51 (Luật 2025)",
+   "kind": "Bổ sung",
+   "effective": "01/3/2026",
+   "verdict": "Khen",
+   "old": "Việc chuyển nhượng dự án bất động sản chịu điều kiện chặt của Luật Kinh doanh bất động sản 2023; chỉ một số dự án đủ điều kiện mới được chuyển nhượng.",
+   "new": "Mọi dự án đã được chấp thuận chủ trương đầu tư hoặc đã được cấp, điều chỉnh Giấy chứng nhận đăng ký đầu tư đều có thể được chuyển nhượng.",
+   "reason": {
+    "text": "Tháo gỡ vướng mắc cho các dự án chuyển tiếp.",
+    "src": [
+     {
+      "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+      "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Mở thêm lối thoát cho giao dịch M&A theo hình thức mua dự án (asset deal), thay vì buộc phải mua cổ phần, phần vốn góp của công ty sở hữu dự án; cần đối chiếu điều kiện cụ thể trong nghị định và luật chuyên ngành.",
+     "src": {
+      "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+      "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+     }
+    }
+   ],
+   "todo": [
+    "Khi cấu trúc giao dịch mua dự án bất động sản: so sánh phương án chuyển nhượng dự án theo khoản 7 Điều 51 với phương án mua cổ phần, phần vốn góp."
+   ],
+   "sources": [
+    {
+     "t": "Luật Đầu tư số 143/2025/QH15 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực, trừ quy định về điều kiện kinh doanh – Báo Đầu tư",
+     "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật Đầu tư số 143/2025/QH15 – văn bản gốc",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+  },
+  {
+   "t": "Luật Đầu tư số 61/2020/QH14",
+   "o": "Cơ sở dữ liệu quốc gia về văn bản pháp luật",
+   "u": "https://vbpl.vn/TW/Pages/vbpq-van-ban-goc.aspx?ItemID=142867"
+  },
+  {
+   "t": "Luật số 61/2020/QH14 – thuộc tính",
+   "o": "Công báo Chính phủ",
+   "u": "https://congbao.chinhphu.vn/van-ban/luat-so-61-2020-qh14-31682.htm"
+  },
+  {
+   "t": "Tờ trình của Chính phủ về dự án Luật Đầu tư (sửa đổi)",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/de-xuat-cat-giam-25-nganh-nghe-dau-tu-kinh-doanh-co-dieu-kien-119251111103957111.htm"
+  },
+  {
+   "t": "Tờ trình và Báo cáo thẩm tra, 11/11/2025",
+   "o": "Báo Điện tử Chính phủ",
+   "u": "https://baochinhphu.vn/thao-go-kho-khan-cat-giam-va-don-gian-hoa-thu-tuc-trong-dau-tu-kinh-doanh-102251111094347329.htm"
+  },
+  {
+   "t": "Luật Đầu tư: Cắt giảm 38 ngành nghề kinh doanh có điều kiện",
+   "o": "Báo Điện tử Chính phủ",
+   "u": "https://baochinhphu.vn/cat-giam-38-nganh-nghe-kinh-doanh-co-dieu-kien-sua-doi-20-nganh-nghe-102251211091556943.htm"
+  },
+  {
+   "t": "Công bố Lệnh của Chủ tịch nước về 12 luật",
+   "o": "Báo Điện tử Chính phủ",
+   "u": "https://baochinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-12-luat-lien-quan-linh-vuc-kinh-te-voi-nhieu-diem-moi-102260106100306978.htm"
+  },
+  {
+   "t": "Hỏi đáp chính sách tài chính – Điều 41 Luật Đầu tư 2020",
+   "o": "Bộ Tài chính",
+   "u": "https://trial.mof.gov.vn/hoidapcstc/home/cthoidap/152550"
+  },
+  {
+   "t": "Từ 1/3/2026, Luật Đầu tư 2025 có hiệu lực",
+   "o": "Báo Đầu tư",
+   "u": "https://baodautu.vn/tu-132026-luat-dau-tu-2025-co-hieu-luc-tru-quy-dinh-ve-dieu-kien-kinh-doanh-d534553.html"
+  },
+  {
+   "t": "Chính sách thu hút đầu tư cần tránh biến Việt Nam thành “vùng trũng”",
+   "o": "Báo Đầu tư",
+   "u": "https://baodautu.vn/chinh-sach-thu-hut-dau-tu-can-tranh-bien-viet-nam-thanh-vung-trung-d432401.html"
+  },
+  {
+   "t": "Quốc hội thông qua Luật Đầu tư (sửa đổi)",
+   "o": "VnEconomy",
+   "u": "https://vneconomy.vn/quoc-hoi-thong-qua-luat-dau-tu-sua-doi-voi-ty-le-tan-thanh-8985.htm"
+  },
+  {
+   "t": "Một số điểm mới đáng chú ý của Luật Đầu tư 2025",
+   "o": "Forvis Mazars Việt Nam",
+   "u": "https://www.forvismazars.com/vn/vi/an-pham-su-kien/cap-nhat-ve-viet-nam/ban-tin-thong-bao-chuyen-mon/ban-tin-ve-thue-va-phap-ly/mot-so-diem-moi-dang-chu-y-cua-luat-dau-tu-2025"
+  },
+  {
+   "t": "Luật Đầu tư 2025 có hiệu lực từ 01/03/2026",
+   "o": "Bizconsult",
+   "u": "https://www.bizconsult.vn/ban-tin-phap-ly-thang-2-2026-luat-dau-tu-2025-co-hieu-luc-tu-01-03-2026-voi-mot-so-thay-doi-quan-trong-nha-dau-tu-va-doanh-nghiep-can-luu-y/"
+  }
+ ]
+}

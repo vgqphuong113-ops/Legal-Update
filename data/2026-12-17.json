@@ -1,0 +1,875 @@
+{
+ "date": "2026-12-17",
+ "headline": "Ngưỡng phân tán 15%/100 nhà đầu tư rời khỏi điều kiện đăng ký chào bán lần đầu, Luật Chứng khoán mở cơ chế thử nghiệm có kiểm soát và gỡ bớt điều kiện cấp phép, lưu ký",
+ "summary": "Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán (Luật số 26/2026/QH16) chuyển ngưỡng phân tán cổ phiếu từ điều kiện đăng ký sang điều kiện xét sau đợt chào bán lần đầu, bỏ một số hồ sơ, điều kiện cấp phép và lưu ký, mở rộng tài sản của quỹ hoán đổi danh mục và bổ sung cơ chế thử nghiệm có kiểm soát. Luật có hiệu lực từ 01/3/2027, kèm 6 khoản chuyển tiếp.",
+ "law": {
+  "name": "Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán",
+  "number": "26/2026/QH16",
+  "amends": "Luật Chứng khoán số 54/2019/QH14, đã được sửa đổi, bổ sung bởi Luật số 56/2024/QH15 (điều khoản chuyển tiếp của luật mới nhắc thêm Luật số 142/2025/QH15)",
+  "passed": "13/11/2026 – Kỳ họp thứ hai, Quốc hội khóa XVI (463/464 đại biểu tham gia biểu quyết tán thành)",
+  "effective": "01/3/2027",
+  "status": "Đã thông qua, đã công bố (11/12/2026), chưa có hiệu lực",
+  "text_note": "Quy định hiện hành lấy từ văn bản hợp nhất Luật Chứng khoán số 24/VBHN-VPQH trên Cơ sở dữ liệu quốc gia về văn bản pháp luật (Bộ Tư pháp). Cổng Thông tin điện tử Chính phủ chưa đăng toàn văn Luật số 26/2026/QH16, nên từng khoản của luật mới được đối chiếu với toàn văn trên LuatVietnam và Thư viện Pháp luật, cùng tóm tắt chính thức của Chính phủ. Riêng điểm a khoản 2 Điều 69 bị bãi bỏ và một số căn cứ thu hồi chứng chỉ tại Điều 97 chưa đối chiếu được nguyên văn, nên chỉ nêu những nội dung đã xác minh. Ý kiến đại biểu Quốc hội nêu khi thảo luận dự thảo (tháng 9–10/2026); bản cuối có thể đã chỉnh lý. Mỗi “Nhận xét của bản tin” dẫn kèm căn cứ."
+ },
+ "context": {
+  "text": "Luật Chứng khoán năm 2019 đã được sửa đổi, bổ sung bởi Luật số 56/2024/QH15; lần sửa này do Bộ Tài chính (Ủy ban Chứng khoán Nhà nước) chủ trì soạn thảo, Chính phủ trình theo hướng cắt giảm điều kiện kinh doanh, thủ tục hành chính, thúc đẩy chuyển đổi số và hỗ trợ nâng hạng thị trường. Dự thảo trình Ủy ban Thường vụ Quốc hội ngày 03/9/2026, trình Quốc hội ngày 17/10/2026 và được thông qua ngày 13/11/2026 với 3 điều; Ủy ban Thường vụ Quốc hội yêu cầu chỉ xử lý vấn đề cấp bách, để chính sách lớn cho lần sửa toàn diện. Vì vậy, các vấn đề như chào mua công khai và tỷ lệ sở hữu nước ngoài không được sửa lần này.",
+  "src": [
+   {
+    "t": "Không làm giảm chuẩn an toàn của thị trường chứng khoán (phiên họp Ủy ban Thường vụ Quốc hội, 03/9/2026) – Báo Phụ nữ Việt Nam",
+    "u": "https://phunuvietnam.vn/khong-lam-giam-chuan-an-toan-cua-thi-truong-chung-khoan-23826090415261154.htm"
+   },
+   {
+    "t": "Tờ trình và báo cáo thẩm tra, 17/10/2026 – Báo Đại biểu Nhân dân",
+    "u": "https://daibieunhandan.vn/hoan-thien-khung-phap-ly-ve-co-che-thu-nghiem-co-kiem-soat-trong-linh-vuc-chung-khoan-10434391.html"
+   },
+   {
+    "t": "Quốc hội thông qua Luật sửa đổi Luật Chứng khoán – Cổng Thông tin điện tử Chính phủ",
+    "u": "https://xaydungchinhsach.chinhphu.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-chung-khoan-119261113094839658.htm"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "463/464",
+   "l": "đại biểu tham gia biểu quyết tán thành"
+  },
+  {
+   "v": "27 khoản",
+   "l": "trong Điều 1 sửa đổi, bổ sung, bãi bỏ, thay cụm từ"
+  },
+  {
+   "v": "15% – 100",
+   "l": "ngưỡng phân tán, nay xét sau đợt chào bán lần đầu (10% nếu vốn từ 1.000 tỷ đồng)"
+  },
+  {
+   "v": "2 năm",
+   "l": "chuyển tiếp để có người đại diện theo pháp luật đạt chuẩn"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "03/9/2026",
+   "l": "Ủy ban Thường vụ Quốc hội cho ý kiến dự thảo"
+  },
+  {
+   "d": "17/10/2026",
+   "l": "Chính phủ trình Quốc hội; báo cáo thẩm tra"
+  },
+  {
+   "d": "28/10/2026",
+   "l": "Thảo luận tại Hội trường"
+  },
+  {
+   "d": "13/11/2026",
+   "l": "Quốc hội thông qua"
+  },
+  {
+   "d": "11/12/2026",
+   "l": "Công bố Lệnh của Chủ tịch nước"
+  },
+  {
+   "d": "01/3/2027",
+   "l": "Ngày hiệu lực chung của luật"
+  },
+  {
+   "d": "01/3/2028",
+   "l": "Hạn Thủ tướng Chính phủ quyết định mô hình Sở giao dịch chứng khoán"
+  },
+  {
+   "d": "01/3/2029",
+   "l": "Hết chuyển tiếp 2 năm về người đại diện theo pháp luật"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Ngưỡng phân tán cổ phiếu khi chào bán cổ phiếu lần đầu ra công chúng",
+   "article": "Bãi bỏ điểm d khoản 1 Điều 15; sửa đổi điểm b khoản 1 Điều 28",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Điểm d khoản 1 Điều 15 đặt ngưỡng phân tán là một điều kiện để được chào bán cổ phiếu lần đầu ra công chúng: tối thiểu 15% số cổ phiếu có quyền biểu quyết phải được bán cho ít nhất 100 nhà đầu tư không phải cổ đông lớn; nếu vốn điều lệ từ 1.000 tỷ đồng trở lên thì tỷ lệ tối thiểu là 10%. Hồ sơ đăng ký phải thể hiện việc đáp ứng điều kiện này. Theo điểm b khoản 1 Điều 28, nếu đợt chào bán không bán được đủ tỷ lệ đó thì đợt chào bán bị hủy bỏ và phải hoàn trả tiền cho nhà đầu tư. Các điều kiện khác giữ nguyên: vốn điều lệ đã góp từ 30 tỷ đồng, có lãi 2 năm liền trước và không có lỗ lũy kế, cổ đông lớn trước chào bán cam kết cùng nắm giữ tối thiểu 20% vốn điều lệ trong 1 năm, có công ty chứng khoán tư vấn, cam kết niêm yết và mở tài khoản phong tỏa.",
+   "new": "Điểm d khoản 1 Điều 15 bị bãi bỏ, nên ngưỡng phân tán không còn là điều kiện đăng ký chào bán. Ngưỡng này được chuyển sang điểm b khoản 1 Điều 28 và xét sau khi kết thúc đợt chào bán: tối thiểu 15% số cổ phiếu có quyền biểu quyết, tính cả số cổ phiếu đã phân phối trong đợt chào bán, phải do ít nhất 100 nhà đầu tư không phải cổ đông lớn nắm giữ; tỷ lệ là 10% nếu vốn điều lệ tại thời điểm đăng ký từ 1.000 tỷ đồng trở lên. Không đạt ngưỡng này thì đợt chào bán vẫn thuộc trường hợp bị hủy bỏ theo khoản 1 Điều 28. Các điều kiện khác tại khoản 1 Điều 15 không thay đổi.",
+   "reason": {
+    "text": "Chính phủ (Bộ Tài chính soạn thảo) nêu mục tiêu cắt giảm, đơn giản hóa thủ tục hành chính và điều kiện cho doanh nghiệp huy động vốn. Khi trình bày báo cáo tiếp thu ngày 13/11/2026, Bộ trưởng Bộ Tài chính Ngô Văn Tuấn cho biết dự luật đã bỏ quy định về tỷ lệ cổ phiếu bán được cho nhà đầu tư. Tạp chí Kinh tế và Tài chính (Bộ Tài chính) phân tích rằng kết quả phân phối phụ thuộc biến động thị trường, và khi không đạt ngưỡng doanh nghiệp phải hoàn tiền, làm lại hồ sơ, chịu thêm chi phí.",
+    "src": [
+     {
+      "t": "Chính phủ muốn nới điều kiện chào bán cổ phiếu lần đầu (Tờ trình, 17/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/chinh-phu-muon-noi-dieu-kien-ipo-5133658.html"
+     },
+     {
+      "t": "Nới điều kiện chào bán cổ phiếu lần đầu từ 1/3/2027 – VnExpress",
+      "u": "https://vnexpress.net/noi-dieu-kien-chao-ban-co-phieu-lan-dau-tu-1-3-2027-5144177.html"
+     },
+     {
+      "t": "Bỏ điều kiện phân phối, doanh nghiệp thêm chủ động – Tạp chí Kinh tế và Tài chính",
+      "u": "https://tapchikinhtetaichinh.vn/bo-dieu-kien-phan-phoi-doanh-nghiep-them-chu-dong-khi-ipo-164589.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Phó Chủ tịch Quốc hội Nguyễn Hồng Diên",
+     "text": "Đồng tình với cách xác định ngưỡng phân tán sau khi phân phối thay vì đặt thành điều kiện đăng ký, vì gắn với kết quả thực tế của đợt chào bán.",
+     "src": {
+      "t": "Thảo luận tại Tổ 13 khi thảo luận dự thảo, 17/10/2026 – Tin nhanh Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/sua-luat-chung-khoan-phai-lam-ro-dieu-kien-ipo-luu-ky-va-dai-dien-trai-chu-post399664.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Phó Chủ tịch Quốc hội Nguyễn Hồng Diên",
+     "text": "Cảnh báo rủi ro hoàn tiền khi đợt chào bán bị hủy (ví dụ chỉ còn 90 nhà đầu tư); đề nghị quy định rõ thời điểm xác định, công bố kết quả, thời hạn hoàn tiền và quản lý tách biệt tiền đặt mua.",
+     "src": {
+      "t": "Thảo luận tại Tổ 13 khi thảo luận dự thảo, 17/10/2026 – Tin nhanh Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/sua-luat-chung-khoan-phai-lam-ro-dieu-kien-ipo-luu-ky-va-dai-dien-trai-chu-post399664.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Nguyễn Như So (Bắc Ninh)",
+     "text": "Không tán thành hủy toàn bộ đợt chào bán khi không đạt chỉ tiêu phân phối; đề nghị có thời hạn khắc phục hợp lý với điều kiện, thời hạn và trách nhiệm của tổ chức phát hành. Bản cuối vẫn giữ hậu quả hủy bỏ tại khoản 1 Điều 28.",
+     "src": {
+      "t": "Thảo luận tại Tổ khi thảo luận dự thảo, 17/10/2026 – Báo Công Thương",
+      "u": "https://congthuong.vn/dai-bieu-de-nghi-kiem-soat-rui-ro-bao-ve-nha-dau-tu-chung-khoan-477409.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Tạp chí Kinh tế và Tài chính (bài phân tích của tác giả Minh Lâm)",
+     "text": "Bỏ ngưỡng chủ yếu giảm rủi ro thủ tục, không bảo đảm đợt chào bán thành công; tỷ lệ cổ phiếu tự do chuyển nhượng thấp có thể làm thanh khoản mỏng và khó định giá sau niêm yết.",
+     "src": {
+      "t": "Bỏ điều kiện phân phối, doanh nghiệp thêm chủ động – Tạp chí Kinh tế và Tài chính, 16/8/2026",
+      "u": "https://tapchikinhtetaichinh.vn/bo-dieu-kien-phan-phoi-doanh-nghiep-them-chu-dong-khi-ipo-164589.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Vì ngưỡng mới tính trên cơ cấu cổ đông sau đợt chào bán, công ty đã có nhiều cổ đông nhỏ (ví dụ công ty có chương trình cổ phiếu cho người lao động) sẽ dễ đạt hơn; ngược lại, công ty do một nhà đầu tư nước ngoài hoặc một tập đoàn nắm gần như toàn bộ vốn vẫn phải phân phối đủ để không bị hủy. Với M&A công ty đại chúng: bản cuối không sửa Điều 35 về chào mua công khai, dù dự thảo từng đề xuất sửa điểm b khoản 2 Điều 35 về miễn chào mua công khai – cơ chế chào mua công khai giữ nguyên.",
+     "src": {
+      "t": "Luật số 26/2026/QH16, khoản 8 và khoản 26 Điều 1 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Với khách hàng dự kiến chào bán cổ phiếu lần đầu sau 01/3/2027: lập bảng cơ cấu cổ đông dự kiến sau phân phối để kiểm tra ngưỡng 15% (hoặc 10%) và 100 nhà đầu tư không phải cổ đông lớn.",
+    "Trong thỏa thuận đầu tư trước niêm yết, bổ sung điều khoản xử lý khi đợt chào bán bị hủy theo khoản 1 Điều 28 (hoàn tiền, kéo dài thời hạn cam kết, quyền rút lui)."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 54/2019/QH14, điểm d khoản 1 Điều 15 và khoản 1 Điều 28 – văn bản hợp nhất, Bộ Tư pháp",
+     "u": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/177809/24_VBHN-VPQH_651215.doc"
+    },
+    {
+     "t": "Luật số 26/2026/QH16, khoản 8 và khoản 26 Điều 1 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Hồ sơ chào bán thêm và công bố Bản thông báo phát hành",
+   "article": "Điều 18 (bãi bỏ điểm d khoản 2); khoản 3 Điều 20; khoản 3 Điều 25",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Hồ sơ chào bán thêm cổ phiếu ra công chúng của công ty đại chúng phải có báo cáo sử dụng vốn của đợt chào bán gần nhất đã được kiểm toán trong 2 năm, trừ khi báo cáo tài chính đã kiểm toán đã thuyết minh chi tiết việc sử dụng vốn (điểm d khoản 2 Điều 18). Báo cáo tài chính năm phải được kiểm toán bởi tổ chức kiểm toán được chấp thuận; ý kiến ngoại trừ không cản trở chào bán nếu có giải thích hợp lý và tổ chức kiểm toán xác nhận (khoản 3 Điều 20). Trong 7 ngày làm việc kể từ khi Giấy chứng nhận đăng ký chào bán có hiệu lực, tổ chức phát hành phải công bố Bản thông báo phát hành trên 01 báo điện tử hoặc báo in trong 03 số liên tiếp (khoản 3 Điều 25).",
+   "new": "Bãi bỏ yêu cầu nộp báo cáo sử dụng vốn đã kiểm toán của đợt chào bán gần nhất. Hồ sơ đăng ký chào bán được bổ sung văn bản cam kết đáp ứng điều kiện tại điểm e khoản 1 Điều 15. Khoản 3 Điều 20 được viết lại: ý kiến kiểm toán phải là chấp nhận toàn phần; ý kiến ngoại trừ chỉ được chấp nhận nếu khoản ngoại trừ không ảnh hưởng đến điều kiện chào bán, có giải thích hợp lý và được tổ chức kiểm toán xác nhận. Bản thông báo phát hành được công bố trong 7 ngày làm việc trên trang thông tin điện tử của tổ chức phát hành, của Sở giao dịch chứng khoán nơi dự kiến niêm yết hoặc đăng ký giao dịch và tối thiểu 01 báo điện tử; bỏ yêu cầu đăng 03 số liên tiếp và bỏ báo in.",
+   "reason": {
+    "text": "Tờ trình của Chính phủ nêu việc bỏ báo cáo sử dụng vốn đã kiểm toán trong hai năm nằm trong nhóm cắt giảm hồ sơ, thủ tục cho doanh nghiệp; việc công bố trên môi trường điện tử phù hợp yêu cầu chuyển đổi số mà Tờ trình đặt ra.",
+    "src": [
+     {
+      "t": "Chính phủ muốn nới điều kiện chào bán cổ phiếu lần đầu – VnExpress",
+      "u": "https://vnexpress.net/chinh-phu-muon-noi-dieu-kien-ipo-5133658.html"
+     },
+     {
+      "t": "Sửa đổi Luật Chứng khoán: đẩy mạnh chuyển đổi số, đơn giản hóa thủ tục – Báo Nhân Dân",
+      "u": "https://nhandan.vn/sua-doi-luat-chung-khoan-day-manh-chuyen-doi-so-don-gian-hoa-thu-tuc-post996058.html"
+     },
+     {
+      "t": "Thay đổi phương thức công bố thông báo phát hành từ 01/3/2027 – LuatVietnam",
+      "u": "https://luatvietnam.vn/tin-van-ban-moi/thay-doi-phuong-thuc-cong-bo-thong-bao-phat-hanh-chung-khoan-tu-01-3-2027-186-117137-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Chủ nhiệm Ủy ban Kinh tế và Tài chính Phan Văn Mãi (báo cáo thẩm tra)",
+     "text": "Ủy ban cơ bản tán thành cắt giảm thủ tục nhưng đề nghị gắn với công cụ giám sát để bảo đảm an toàn thị trường và tài sản nhà đầu tư.",
+     "src": {
+      "t": "Báo cáo thẩm tra, 17/10/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hoan-thien-khung-phap-ly-ve-co-che-thu-nghiem-co-kiem-soat-trong-linh-vuc-chung-khoan-10434391.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Phó Chủ tịch Quốc hội Nguyễn Hồng Diên",
+     "text": "Đề nghị có tiêu chí xác định khi nào ý kiến ngoại trừ ảnh hưởng đến điều kiện chào bán, kèm công bố rõ và trách nhiệm của tổ chức kiểm toán.",
+     "src": {
+      "t": "Thảo luận tại Tổ 13 khi thảo luận dự thảo, 17/10/2026 – Tin nhanh Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/sua-luat-chung-khoan-phai-lam-ro-dieu-kien-ipo-luu-ky-va-dai-dien-trai-chu-post399664.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Công bố trên trang của tổ chức phát hành và Sở giao dịch chứng khoán giúp nhà đầu tư tra cứu tập trung, rẻ hơn ba kỳ báo in.",
+     "src": {
+      "t": "Luật số 26/2026/QH16, khoản 7 Điều 1 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Khi thẩm định M&A một công ty đại chúng từng chào bán thêm, không còn báo cáo sử dụng vốn đã kiểm toán làm tài liệu sẵn có; bên mua cần tự đối chiếu phương án sử dụng vốn được Đại hội đồng cổ đông thông qua với thuyết minh báo cáo tài chính.",
+     "src": {
+      "t": "Luật số 26/2026/QH16, khoản 26 Điều 1 (bãi bỏ điểm d khoản 2 Điều 18) – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Bổ sung danh mục tài liệu thẩm định: phương án sử dụng vốn và thuyết minh báo cáo tài chính về sử dụng vốn các đợt chào bán gần nhất.",
+    "Cập nhật quy trình công bố thông tin nội bộ: đăng Bản thông báo phát hành lên trang thông tin điện tử của công ty trong 7 ngày làm việc."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 54/2019/QH14, Điều 18, 20, 25 – văn bản hợp nhất, Bộ Tư pháp",
+     "u": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/177809/24_VBHN-VPQH_651215.doc"
+    },
+    {
+     "t": "Luật số 26/2026/QH16, khoản 5, 6, 7 và 26 Điều 1 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Cơ chế thử nghiệm có kiểm soát trong lĩnh vực chứng khoán",
+   "article": "Bổ sung Điều 6a",
+   "kind": "Bổ sung",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Luật Chứng khoán không có cơ chế cho phép thử nghiệm công nghệ, sản phẩm, dịch vụ hoặc mô hình kinh doanh chứng khoán mới chưa được pháp luật quy định. Mọi hoạt động kinh doanh chứng khoán phải thuộc nghiệp vụ đã được cấp phép theo Điều 72 và Điều 86, theo đúng điều kiện luật định.",
+   "new": "Cơ quan có thẩm quyền được cho phép thử nghiệm có giới hạn về phạm vi, đối tượng, không gian và thời gian đối với công nghệ, sản phẩm, dịch vụ, mô hình kinh doanh mới mà pháp luật chưa quy định hoặc quy định khác. Thử nghiệm phải bảo đảm quốc phòng, an ninh và an toàn thị trường; tổ chức tham gia phải đáp ứng điều kiện, tiêu chí, được cấp giấy chứng nhận và chịu giám sát của Nhà nước; cơ quan có thẩm quyền được gia hạn, tạm dừng, chấm dứt thử nghiệm. Người tham gia tự chịu trách nhiệm và vẫn phải tuân thủ pháp luật về bảo vệ dữ liệu cá nhân, an ninh mạng, khoa học, công nghệ và đổi mới sáng tạo. Sau khi đánh giá, cơ quan có thẩm quyền quyết định tiếp tục thử nghiệm hoặc hoàn thiện khung pháp lý; Chính phủ quy định chi tiết.",
+   "reason": {
+    "text": "Tờ trình của Chính phủ nêu yêu cầu kịp thời triển khai sản phẩm, mô hình mới và đáp ứng yêu cầu phát triển khoa học, công nghệ, chuyển đổi số. Trong báo cáo tiếp thu, Bộ trưởng Ngô Văn Tuấn cho biết đã chỉnh lý để cơ quan có thẩm quyền đánh giá kết quả trước khi quyết định tiếp tục thử nghiệm hay hoàn thiện pháp luật.",
+    "src": [
+     {
+      "t": "Tờ trình và báo cáo thẩm tra, 17/10/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hoan-thien-khung-phap-ly-ve-co-che-thu-nghiem-co-kiem-soat-trong-linh-vuc-chung-khoan-10434391.html"
+     },
+     {
+      "t": "Quốc hội thông qua Luật, 13/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-chung-khoan-10443214.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Chủ nhiệm Ủy ban Kinh tế và Tài chính Phan Văn Mãi (báo cáo thẩm tra)",
+     "text": "Đề nghị không miễn bồi thường thiệt hại do lỗi, vi phạm của tổ chức thử nghiệm; giữ khả năng can thiệp của con người với giao dịch bằng trí tuệ nhân tạo, thuật toán.",
+     "src": {
+      "t": "Báo cáo thẩm tra, 17/10/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hoan-thien-khung-phap-ly-ve-co-che-thu-nghiem-co-kiem-soat-trong-linh-vuc-chung-khoan-10434391.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Dương Khắc Mai (Lâm Đồng)",
+     "text": "Đề nghị việc tham gia thử nghiệm phải trên cơ sở tự nguyện, có cảnh báo rủi ro đầy đủ, tách bạch tài sản khách hàng và phương án xử lý tài sản, hợp đồng khi dừng thử nghiệm.",
+     "src": {
+      "t": "Thảo luận tại Hội trường khi thảo luận dự thảo, 28/10/2026 – Báo Nhân Dân",
+      "u": "https://nhandan.vn/sua-luat-chung-khoan-lam-ro-co-che-thu-nghiem-cong-nghe-moi-bao-ve-nha-dau-tu-post998484.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Tô Ái Vang (Cần Thơ)",
+     "text": "Cho rằng Điều 6a còn nặng tính hành chính; nếu không rõ cơ chế miễn trừ trách nhiệm với tổn thất khách quan do công nghệ, cơ quan quản lý sẽ e ngại phê duyệt mô hình công nghệ tài chính.",
+     "src": {
+      "t": "Thảo luận tại Hội trường khi thảo luận dự thảo, 28/10/2026 – Bnews",
+      "u": "https://bnews.vn/hoan-thien-co-che-thu-nghiem-cong-nghe-bao-dam-an-toan-thi-truong-chung-khoan/442203.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Phương Thủy (Hà Nội)",
+     "text": "Chỉ ra thời hạn thử nghiệm 5 năm trong dự thảo khác Luật Khoa học, công nghệ và đổi mới sáng tạo (3 năm, gia hạn một lần); miễn trừ không được áp dụng cho gian lận.",
+     "src": {
+      "t": "Thảo luận tại Hội trường khi thảo luận dự thảo, 28/10/2026 – Báo Nhân Dân",
+      "u": "https://nhandan.vn/sua-luat-chung-khoan-lam-ro-co-che-thu-nghiem-cong-nghe-moi-bao-ve-nha-dau-tu-post998484.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Điều 6a chỉ là khung; điều kiện, thời hạn và cơ quan cấp giấy chứng nhận do Chính phủ quy định. Doanh nghiệp công nghệ hoặc sàn thương mại điện tử muốn tích hợp dịch vụ liên quan chứng khoán chưa thể dựa trực tiếp vào Điều 6a cho đến khi có nghị định.",
+     "src": {
+      "t": "Luật số 26/2026/QH16, khoản 3 Điều 1 (Điều 6a) – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Theo dõi dự thảo nghị định hướng dẫn Điều 6a (điều kiện tham gia, thời hạn, giới hạn khách hàng).",
+    "Với dự án công nghệ tài chính liên quan chứng khoán: chuẩn bị hồ sơ đánh giá rủi ro, phương án bảo vệ dữ liệu cá nhân và phương án thoát khỏi thử nghiệm."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 54/2019/QH14 – văn bản hợp nhất, Bộ Tư pháp",
+     "u": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/177809/24_VBHN-VPQH_651215.doc"
+    },
+    {
+     "t": "Luật số 26/2026/QH16, khoản 3 Điều 1 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Điều kiện cấp phép công ty chứng khoán, công ty quản lý quỹ và tiêu chuẩn người đại diện theo pháp luật",
+   "article": "Điều 74, Điều 75, điểm a, b khoản 2 Điều 76, điểm b khoản 1 Điều 78; Điều 3 (chuyển tiếp)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027 (chuyển tiếp 2 năm cho người đại diện theo pháp luật)",
+   "verdict": "Lưu ý",
+   "old": "Cổ đông, thành viên góp vốn là cá nhân không được thuộc đối tượng bị cấm thành lập, quản lý doanh nghiệp theo Luật Doanh nghiệp (điểm a khoản 2 Điều 74); cổ đông tổ chức phải có lãi 2 năm liền trước và báo cáo tài chính năm gần nhất kiểm toán với ý kiến chấp nhận toàn phần. Hồ sơ phải có dự thảo điều lệ phù hợp khoản 1 Điều 80 (khoản 6 Điều 74, khoản 6 Điều 75). Công ty chứng khoán cần tối thiểu 3 người có chứng chỉ hành nghề cho mỗi nghiệp vụ và 1 nhân viên kiểm soát tuân thủ; Tổng giám đốc phải có tối thiểu 2 năm kinh nghiệm và chứng chỉ phân tích tài chính hoặc quản lý quỹ. Công ty quản lý quỹ cần tối thiểu 5 người có chứng chỉ quản lý quỹ; Tổng giám đốc cần 4 năm kinh nghiệm. Luật không đặt tiêu chuẩn riêng cho người đại diện theo pháp luật khác Tổng giám đốc.",
+   "new": "Bãi bỏ điều kiện về cổ đông cá nhân tại điểm a khoản 2 Điều 74 và yêu cầu dự thảo điều lệ tại khoản 6 Điều 74, khoản 6 Điều 75; vẫn giữ yêu cầu cổ đông tổ chức có lãi 2 năm liền trước năm đề nghị cấp giấy phép. Số lượng người có chứng chỉ hành nghề và tiêu chuẩn Tổng giám đốc cơ bản giữ nguyên; người đại diện theo pháp luật không phải là Tổng giám đốc phải đáp ứng tiêu chuẩn tương tự. Công ty đang hoạt động có 2 năm để có ít nhất một người đại diện theo pháp luật đạt chuẩn; mọi lần thay đổi người đại diện theo pháp luật từ 01/3/2027 phải đáp ứng ngay. Điều kiện lập chi nhánh công ty quản lý quỹ nước ngoài và văn phòng đại diện được viết lại, gắn với giấy phép, chấp thuận của cơ quan quản lý nước nguồn và thỏa thuận hợp tác với Ủy ban Chứng khoán Nhà nước. Điều 77 về tỷ lệ sở hữu của nhà đầu tư nước ngoài không bị sửa.",
+   "reason": {
+    "text": "Chính phủ nêu mục tiêu bỏ một số điều kiện cấp phép và đơn giản hóa điều kiện với chi nhánh, văn phòng đại diện của công ty nước ngoài. Theo báo cáo tiếp thu, dự thảo đã chỉnh lý để chỉ yêu cầu ít nhất một người đại diện theo pháp luật đạt chuẩn, không buộc tất cả người đại diện có chứng chỉ, kèm thời gian chuyển tiếp 2 năm.",
+    "src": [
+     {
+      "t": "Quốc hội thông qua Luật sửa đổi Luật Chứng khoán – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-chung-khoan-119261113094839658.htm"
+     },
+     {
+      "t": "Luật Chứng khoán sửa đổi: tạo dư địa phát triển thị trường – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/luat-chung-khoan-sua-doi-tao-du-dia-phat-trien-thi-truong-trong-giai-doan-moi-208622.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn (báo cáo tiếp thu, giải trình)",
+     "text": "Tiếp thu ý kiến đại biểu: chỉ yêu cầu ít nhất một người đại diện theo pháp luật đạt chuẩn và có thời gian chuyển tiếp 2 năm, giảm xáo trộn nhân sự.",
+     "src": {
+      "t": "Báo cáo tiếp thu, 13/11/2026 – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-chung-khoan-119261113094839658.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Thường vụ Quốc hội (ý kiến thẩm tra sơ bộ)",
+     "text": "Đề nghị đánh giá tính tương xứng của tiêu chuẩn với người đại diện và có cơ chế cảnh báo, khắc phục trước khi xử lý.",
+     "src": {
+      "t": "Phiên họp Ủy ban Thường vụ Quốc hội, 03/9/2026 – Thời báo Ngân hàng",
+      "u": "https://thoibaonganhang.vn/sua-luat-chung-khoan-mo-khong-gian-cho-cong-nghe-moi-cat-giam-thu-tuc-nhung-khong-ha-chuan-an-toan-187067.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Phó Chủ tịch Quốc hội Nguyễn Thị Hồng (kết luận phiên họp)",
+     "text": "Yêu cầu việc cắt giảm không làm giảm chuẩn an toàn và phải làm rõ cơ chế quản lý thay thế các điều kiện bị bãi bỏ.",
+     "src": {
+      "t": "Phiên họp Ủy ban Thường vụ Quốc hội, 03/9/2026 – Báo Phụ nữ Việt Nam",
+      "u": "https://phunuvietnam.vn/khong-lam-giam-chuan-an-toan-cua-thi-truong-chung-khoan-23826090415261154.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Trong M&A công ty chứng khoán, công ty quản lý quỹ: điều kiện với bên mua nước ngoài (sở hữu đến 100% nếu là tổ chức hoạt động ngân hàng, chứng khoán, bảo hiểm liên tục 2 năm, có lãi 2 năm) vẫn theo Điều 77 không đổi. Điểm mới cần đưa vào kế hoạch sau hoàn tất giao dịch: người đại diện theo pháp luật mới do bên mua bổ nhiệm phải đạt chuẩn ngay.",
+     "src": {
+      "t": "Luật số 54/2019/QH14, Điều 77 – văn bản hợp nhất, Bộ Tư pháp",
+      "u": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/177809/24_VBHN-VPQH_651215.doc"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát người đại diện theo pháp luật hiện tại của công ty chứng khoán, công ty quản lý quỹ trong danh mục; lập lộ trình đạt chuẩn trước 01/3/2029.",
+    "Trong hợp đồng mua bán cổ phần công ty chứng khoán: đưa tiêu chuẩn người đại diện theo pháp luật vào điều kiện tiên quyết và cam kết sau hoàn tất."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 54/2019/QH14, Điều 74–78 – văn bản hợp nhất, Bộ Tư pháp",
+     "u": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/177809/24_VBHN-VPQH_651215.doc"
+    },
+    {
+     "t": "Luật số 26/2026/QH16, khoản 14–17, 26 Điều 1 và Điều 3 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Mở rộng nghiệp vụ của công ty chứng khoán: đại diện người sở hữu trái phiếu, đại lý quản lý tài sản bảo đảm",
+   "article": "Điều 86 (điểm a khoản 1, khoản 3, khoản 8); khoản 4 Điều 89; khoản 4a Điều 50; Điều 3 (chuyển tiếp)",
+   "kind": "Bổ sung",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Nghiệp vụ môi giới cho phép quản lý tài khoản giao dịch của nhà đầu tư cá nhân, phân phối, làm đại lý chứng khoán, quản lý sổ cổ đông và các dịch vụ giao dịch trực tuyến, cho vay ký quỹ, lưu ký, bù trừ. Nghiệp vụ bảo lãnh phát hành cho phép tư vấn hồ sơ chào bán, làm đại lý lưu ký, thanh toán, chuyển nhượng, tư vấn tái cấu trúc, mua bán, sáp nhập doanh nghiệp, quản trị, chiến lược, niêm yết, cổ phần hóa. Khoản 3 Điều 86 không ghi nhận dịch vụ đại diện người sở hữu trái phiếu.",
+   "new": "Bổ sung vào phạm vi nghiệp vụ các dịch vụ như đại lý quản lý tài sản bảo đảm và đại diện người sở hữu trái phiếu (gắn với nghiệp vụ bảo lãnh phát hành); dịch vụ tư vấn mua bán, sáp nhập doanh nghiệp được giữ. Bộ trưởng Bộ Tài chính quy định chi tiết phạm vi nghiệp vụ, trường hợp tạm ngừng và việc ứng dụng công nghệ mới; giao dịch điện tử và an toàn giao dịch theo quy định của Bộ Tài chính và pháp luật về giao dịch điện tử. Hợp đồng với khách hàng được lập bằng văn bản hoặc hình thức điện tử. Hợp đồng đại diện người sở hữu trái phiếu (ký khi chưa có nghiệp vụ bảo lãnh) và hợp đồng đại lý tài sản bảo đảm ký trước 01/3/2027 được tiếp tục thực hiện.",
+   "reason": {
+    "text": "Dự thảo do Chính phủ trình cho phép công ty chứng khoán có nghiệp vụ bảo lãnh phát hành làm đại diện người sở hữu trái phiếu, nhằm tạo cơ sở pháp lý rõ cho dịch vụ đang có trên thị trường trái phiếu và cho giao dịch điện tử.",
+    "src": [
+     {
+      "t": "Thảo luận dự thảo tại Tổ 13, 17/10/2026 – Tin nhanh Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/sua-luat-chung-khoan-phai-lam-ro-dieu-kien-ipo-luu-ky-va-dai-dien-trai-chu-post399664.html"
+     },
+     {
+      "t": "Phiên họp Ủy ban Thường vụ Quốc hội, 03/9/2026 – Thời báo Ngân hàng",
+      "u": "https://thoibaonganhang.vn/sua-luat-chung-khoan-mo-khong-gian-cho-cong-nghe-moi-cat-giam-thu-tuc-nhung-khong-ha-chuan-an-toan-187067.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Phó Chủ tịch Quốc hội Nguyễn Hồng Diên",
+     "text": "Một công ty có thể vừa tư vấn, bảo lãnh, phân phối vừa đại diện người sở hữu trái phiếu trong cùng đợt phát hành, gây xung đột lợi ích khi tổ chức phát hành vỡ nợ; đề nghị giới hạn việc kiêm nhiệm và cho phép thay người đại diện.",
+     "src": {
+      "t": "Thảo luận tại Tổ 13 khi thảo luận dự thảo, 17/10/2026 – Tin nhanh Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/sua-luat-chung-khoan-phai-lam-ro-dieu-kien-ipo-luu-ky-va-dai-dien-trai-chu-post399664.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Dương Khắc Mai (Lâm Đồng)",
+     "text": "Cho rằng có giấy phép bảo lãnh chưa đủ bảo đảm tính độc lập; đề nghị Điều 86 yêu cầu tách bạch tài sản bảo đảm.",
+     "src": {
+      "t": "Thảo luận tại Hội trường khi thảo luận dự thảo, 28/10/2026 – Báo Nhân Dân",
+      "u": "https://nhandan.vn/sua-luat-chung-khoan-lam-ro-co-che-thu-nghiem-cong-nghe-moi-bao-ve-nha-dau-tu-post998484.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Trần Đình Gia (Hà Tĩnh)",
+     "text": "Cho rằng việc giao Bộ trưởng Bộ Tài chính quy định giao dịch điện tử và công nghệ mới (khoản 10 và 18 Điều 1 dự thảo) quá rộng, cần ranh giới rõ và làm rõ quan hệ với Điều 6a.",
+     "src": {
+      "t": "Thảo luận tại Hội trường khi thảo luận dự thảo, 28/10/2026 – Bnews",
+      "u": "https://bnews.vn/hoan-thien-co-che-thu-nghiem-cong-nghe-bao-dam-an-toan-thi-truong-chung-khoan/442203.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với nhà đầu tư mua trái phiếu doanh nghiệp hoặc bên cho vay trong giao dịch M&A dùng trái phiếu: cần kiểm tra công ty chứng khoán làm đại diện có đồng thời là tổ chức bảo lãnh, tư vấn cho tổ chức phát hành hay không.",
+     "src": {
+      "t": "Luật số 26/2026/QH16, khoản 18 Điều 1 và khoản 2, 3 Điều 3 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát các hợp đồng đại diện người sở hữu trái phiếu, đại lý tài sản bảo đảm đang hiệu lực; xác định hợp đồng thuộc diện chuyển tiếp.",
+    "Khi thẩm định đợt phát hành trái phiếu: thêm câu hỏi về xung đột lợi ích giữa tổ chức bảo lãnh và đại diện người sở hữu trái phiếu."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 54/2019/QH14, Điều 86 – văn bản hợp nhất, Bộ Tư pháp",
+     "u": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/177809/24_VBHN-VPQH_651215.doc"
+    },
+    {
+     "t": "Luật số 26/2026/QH16, khoản 10, 18, 19 Điều 1 và Điều 3 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Đăng ký lưu ký của ngân hàng và ngân hàng thanh toán",
+   "article": "Khoản 1 Điều 57; bãi bỏ điểm c, d, đ khoản 1 Điều 58; khoản 1 và bãi bỏ điểm a khoản 2 Điều 69; khoản 1 Điều 116",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Ngân hàng thương mại, chi nhánh ngân hàng nước ngoài muốn đăng ký hoạt động lưu ký phải có giấy phép có nghiệp vụ lưu ký, đáp ứng tỷ lệ an toàn vốn tối thiểu, có lãi năm gần nhất và có trụ sở, trang thiết bị cho lưu ký, thanh toán (khoản 1 Điều 57). Hồ sơ phải có thuyết minh cơ sở vật chất, tài liệu chứng minh tỷ lệ an toàn vốn và báo cáo tài chính kiểm toán năm gần nhất (điểm c, d, đ khoản 1 Điều 58). Ngân hàng thanh toán là Ngân hàng Nhà nước hoặc ngân hàng thương mại do Ủy ban Chứng khoán Nhà nước lựa chọn theo các điều kiện tại khoản 2 Điều 69 (vốn điều lệ trên 10.000 tỷ đồng, lãi 2 năm, đáp ứng tỷ lệ an toàn vốn, hạ tầng kết nối, lưu trữ dữ liệu 10 năm).",
+   "new": "Ngân hàng thương mại, chi nhánh ngân hàng nước ngoài có Giấy phép thành lập và hoạt động tại Việt Nam được đăng ký hoạt động lưu ký chứng khoán; bỏ các điều kiện riêng về tỷ lệ an toàn vốn, kết quả kinh doanh, cơ sở vật chất và các tài liệu tương ứng trong hồ sơ. Ngân hàng giám sát được xác định gồm cả chi nhánh ngân hàng nước ngoài có Giấy chứng nhận đăng ký lưu ký. Ngân hàng thanh toán là Ngân hàng Nhà nước Việt Nam hoặc ngân hàng thương mại thành lập tại Việt Nam; điểm a khoản 2 Điều 69 bị bãi bỏ, các điều kiện lựa chọn còn lại giữ nguyên. Theo báo cáo tiếp thu, các yêu cầu về kỹ thuật, an toàn vận hành, tách bạch tài sản và giám sát lưu ký vẫn được giữ.",
+   "reason": {
+    "text": "Cơ quan soạn thảo cho rằng các điều kiện về năng lực tài chính, tỷ lệ an toàn vốn trùng với nội dung đã được Ngân hàng Nhà nước giám sát theo pháp luật ngân hàng; cắt bỏ để tránh trùng lặp, chuyển sang hậu kiểm.",
+    "src": [
+     {
+      "t": "Báo cáo tiếp thu, giải trình, 13/11/2026 – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-chung-khoan-119261113094839658.htm"
+     },
+     {
+      "t": "Sửa đổi Luật Chứng khoán: đẩy mạnh chuyển đổi số, đơn giản hóa thủ tục – Báo Nhân Dân",
+      "u": "https://nhandan.vn/sua-doi-luat-chung-khoan-day-manh-chuyen-doi-so-don-gian-hoa-thu-tuc-post996058.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Chủ nhiệm Ủy ban Kinh tế và Tài chính Phan Văn Mãi (báo cáo thẩm tra)",
+     "text": "Đề nghị cân nhắc giữ điều kiện tối thiểu về năng lực tài chính và tỷ lệ an toàn vốn với ngân hàng lưu ký vì lưu ký gắn trực tiếp với tài sản nhà đầu tư. Bản cuối vẫn bỏ các điều kiện này.",
+     "src": {
+      "t": "Báo cáo thẩm tra, 17/10/2026 – VnExpress",
+      "u": "https://vnexpress.net/chinh-phu-muon-noi-dieu-kien-ipo-5133658.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Phó Chủ tịch Quốc hội Nguyễn Hồng Diên",
+     "text": "Ủng hộ bỏ điều kiện trùng lặp, nhưng cho rằng đáp ứng yêu cầu ngân hàng chung chưa bao quát rủi ro riêng của lưu ký; đề nghị phối hợp Ngân hàng Nhà nước, Ủy ban Chứng khoán Nhà nước, Tổng công ty Lưu ký và Bù trừ chứng khoán và quy định chuyển tài sản khi ngân hàng lưu ký gặp sự cố.",
+     "src": {
+      "t": "Thảo luận tại Tổ 13 khi thảo luận dự thảo, 17/10/2026 – Tin nhanh Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/sua-luat-chung-khoan-phai-lam-ro-dieu-kien-ipo-luu-ky-va-dai-dien-trai-chu-post399664.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn (báo cáo tiếp thu, giải trình)",
+     "text": "Giải trình việc cắt giảm chỉ bỏ phần trùng với giám sát an toàn ngân hàng, còn giữ yêu cầu kỹ thuật, tách bạch tài sản và giám sát lưu ký.",
+     "src": {
+      "t": "Báo cáo tiếp thu, 13/11/2026 – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-chung-khoan-119261113094839658.htm"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Chi nhánh ngân hàng nước ngoài có giấy phép tại Việt Nam được tiếp cận nghiệp vụ lưu ký và ngân hàng giám sát dễ hơn, có lợi cho quỹ đầu tư nước ngoài muốn dùng ngân hàng lưu ký của tập đoàn.",
+     "src": {
+      "t": "Luật số 26/2026/QH16, khoản 11, 12, 24 Điều 1 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Khi chọn ngân hàng lưu ký cho quỹ hoặc tài khoản ký quỹ giao dịch M&A: tự đánh giá năng lực tài chính, tỷ lệ an toàn vốn vì luật không còn đặt sẵn điều kiện này.",
+    "Trong hợp đồng lưu ký, quy định phương án chuyển tài sản khi ngân hàng lưu ký mất tư cách hoặc gặp sự cố."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 54/2019/QH14, Điều 57, 58, 69, 116 – văn bản hợp nhất, Bộ Tư pháp",
+     "u": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/177809/24_VBHN-VPQH_651215.doc"
+    },
+    {
+     "t": "Luật số 26/2026/QH16, khoản 11, 12, 13, 24, 26 Điều 1 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Quỹ hoán đổi danh mục (quỹ ETF) và hạn mức đầu tư 10% của quỹ đại chúng",
+   "article": "Khoản 42 Điều 4; điểm b khoản 1 Điều 110",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Quỹ hoán đổi danh mục là quỹ mở hình thành từ việc nhận, hoán đổi danh mục chứng khoán cơ cấu lấy chứng chỉ quỹ; chứng chỉ quỹ được niêm yết trên hệ thống giao dịch chứng khoán niêm yết. Công ty quản lý quỹ không được dùng tài sản của quỹ đại chúng đầu tư vào chứng khoán của một tổ chức phát hành quá 10% tổng giá trị chứng khoán đang lưu hành của tổ chức đó, trừ trái phiếu Chính phủ.",
+   "new": "Quỹ hoán đổi danh mục được nhận, hoán đổi danh mục chứng khoán cơ cấu hoặc tài sản khác theo quy định của Chính phủ để lấy chứng chỉ quỹ; chứng chỉ quỹ vẫn niêm yết, giao dịch trên hệ thống giao dịch chứng khoán niêm yết. Hạn mức 10% tại điểm b khoản 1 Điều 110 có thêm ngoại lệ: không áp dụng với chứng khoán thuộc chỉ số tham chiếu của quỹ hoán đổi danh mục (bên cạnh trái phiếu Chính phủ).",
+   "reason": {
+    "text": "Chính phủ nêu mục tiêu mở rộng tài sản hình thành quỹ hoán đổi danh mục, đa dạng hóa sản phẩm, và xử lý vướng mắc khi quỹ chỉ số buộc phải mô phỏng đúng chỉ số tham chiếu nhưng bị giới hạn 10%.",
+    "src": [
+     {
+      "t": "Công bố 8 luật mới lĩnh vực tài chính, 11/12/2026 – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/cong-bo-8-luat-moi-trong-linh-vuc-tai-chinh-208329.html"
+     },
+     {
+      "t": "Sửa đổi Luật Chứng khoán: đẩy mạnh chuyển đổi số, đơn giản hóa thủ tục – Báo Nhân Dân",
+      "u": "https://nhandan.vn/sua-doi-luat-chung-khoan-day-manh-chuyen-doi-so-don-gian-hoa-thu-tuc-post996058.html"
+     },
+     {
+      "t": "Luật Chứng khoán sửa đổi: tạo dư địa phát triển thị trường – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/luat-chung-khoan-sua-doi-tao-du-dia-phat-trien-thi-truong-trong-giai-doan-moi-208622.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Ủy ban Thường vụ Quốc hội (ý kiến thẩm tra sơ bộ)",
+     "text": "Cơ bản đồng tình với việc đa dạng hóa sản phẩm quỹ hoán đổi danh mục.",
+     "src": {
+      "t": "Phiên họp Ủy ban Thường vụ Quốc hội, 03/9/2026 – Thời báo Ngân hàng",
+      "u": "https://thoibaonganhang.vn/sua-luat-chung-khoan-mo-khong-gian-cho-cong-nghe-moi-cat-giam-thu-tuc-nhung-khong-ha-chuan-an-toan-187067.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Thường vụ Quốc hội (ý kiến thẩm tra sơ bộ)",
+     "text": "Đề nghị xác định ngay tiêu chí cho tài sản khác (tính hợp pháp, định giá, thanh khoản, lưu ký, rủi ro) và gắn việc nới hạn mức với công bố thông tin, tái cơ cấu danh mục.",
+     "src": {
+      "t": "Phiên họp Ủy ban Thường vụ Quốc hội, 03/9/2026 – Thời báo Ngân hàng",
+      "u": "https://thoibaonganhang.vn/sua-luat-chung-khoan-mo-khong-gian-cho-cong-nghe-moi-cat-giam-thu-tuc-nhung-khong-ha-chuan-an-toan-187067.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Khi quỹ chỉ số được nắm trên 10% chứng khoán thuộc chỉ số, các quỹ này có thể trở thành cổ đông lớn của công ty niêm yết. Bên mua trong M&A công ty niêm yết cần tính tỷ lệ của nhóm quỹ hoán đổi danh mục khi ước lượng số cổ phần có thể mua được và kết quả biểu quyết.",
+     "src": {
+      "t": "Luật số 26/2026/QH16, khoản 23 Điều 1 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Theo dõi nghị định quy định tài sản khác được dùng hoán đổi lấy chứng chỉ quỹ hoán đổi danh mục.",
+    "Khi lập kế hoạch thâu tóm công ty niêm yết thuộc rổ chỉ số: rà soát tỷ lệ nắm giữ của các quỹ hoán đổi danh mục trong danh sách cổ đông."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 54/2019/QH14, khoản 42 Điều 4 và Điều 110 – văn bản hợp nhất, Bộ Tư pháp",
+     "u": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/177809/24_VBHN-VPQH_651215.doc"
+    },
+    {
+     "t": "Luật số 26/2026/QH16, khoản 1 và 23 Điều 1 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Mô hình Sở giao dịch chứng khoán và cơ cấu lại vốn nhà nước",
+   "article": "Khoản 2 Điều 43; khoản 27 Điều 1 (thay cụm từ); Điều 2, khoản 6 Điều 3",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027 (Thủ tướng Chính phủ quyết định mô hình trong 1 năm)",
+   "verdict": "Lưu ý",
+   "old": "Sở giao dịch chứng khoán Việt Nam là doanh nghiệp do Nhà nước nắm giữ trên 50% vốn điều lệ hoặc tổng số cổ phần có quyền biểu quyết, tổ chức theo mô hình công ty mẹ – công ty con (khoản 1 Điều 43). Thủ tướng Chính phủ quyết định thành lập, giải thể, mô hình hoạt động, hình thức sở hữu, chức năng, quyền và nghĩa vụ của Sở giao dịch chứng khoán Việt Nam và công ty con theo đề nghị của Bộ trưởng Bộ Tài chính (khoản 2 Điều 43). Mô hình cụ thể được gọi tên trong luật.",
+   "new": "Luật không còn quy định cụ thể mô hình “Sở giao dịch chứng khoán Việt Nam và công ty con”; các cụm từ này được thay bằng “Sở giao dịch chứng khoán”. Thủ tướng Chính phủ quyết định thành lập, mô hình hoạt động, hình thức sở hữu, chức năng, nhiệm vụ của Sở giao dịch chứng khoán và quyết định cơ cấu lại vốn nhà nước tại Sở, theo đề nghị của Bộ trưởng Bộ Tài chính; nguyên tắc Nhà nước nắm giữ trên 50% vốn điều lệ được giữ. Thủ tướng Chính phủ phải ban hành quyết định trong 1 năm kể từ 01/3/2027; đến khi quyết định có hiệu lực, Sở giao dịch chứng khoán Việt Nam và công ty con tiếp tục hoạt động theo luật hiện hành.",
+   "reason": {
+    "text": "Chính phủ giữ phương án để Thủ tướng Chính phủ quyết định mô hình Sở giao dịch chứng khoán, với nguyên tắc Nhà nước nắm trên 50% vốn điều lệ, nhằm linh hoạt sắp xếp và đáp ứng yêu cầu nâng hạng thị trường; làm rõ quy định về cơ cấu lại vốn nhà nước tại Sở.",
+    "src": [
+     {
+      "t": "Báo cáo tiếp thu, giải trình, 13/11/2026 – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-chung-khoan-119261113094839658.htm"
+     },
+     {
+      "t": "Công bố 8 luật mới lĩnh vực tài chính – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/cong-bo-8-luat-moi-trong-linh-vuc-tai-chinh-208329.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Quốc hội Trần Hoàng Ngân (Thành phố Hồ Chí Minh)",
+     "text": "Ủng hộ Nhà nước đầu tư hạ tầng công nghệ cho thị trường; đề xuất giao dịch liên tục không nghỉ trưa và kết nối Sở giao dịch với trung tâm tài chính quốc tế.",
+     "src": {
+      "t": "Thảo luận tại Hội trường khi thảo luận dự thảo, 28/10/2026 – Báo Nhân Dân",
+      "u": "https://nhandan.vn/sua-luat-chung-khoan-lam-ro-co-che-thu-nghiem-cong-nghe-moi-bao-ve-nha-dau-tu-post998484.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Trần Hoàng Ngân (Thành phố Hồ Chí Minh)",
+     "text": "Nêu vấn đề giới hạn sở hữu nước ngoài cần được xử lý cùng mục tiêu nâng hạng; luật sửa đổi lần này không thay đổi quy định về tỷ lệ sở hữu nước ngoài tại công ty đại chúng.",
+     "src": {
+      "t": "Thảo luận tại Hội trường khi thảo luận dự thảo, 28/10/2026 – Báo Nhân Dân",
+      "u": "https://nhandan.vn/sua-luat-chung-khoan-lam-ro-co-che-thu-nghiem-cong-nghe-moi-bao-ve-nha-dau-tu-post998484.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Việc bỏ tên mô hình khỏi luật cho phép tổ chức lại Sở giao dịch bằng quyết định của Thủ tướng Chính phủ, nhưng quy chế niêm yết, giao dịch có thể thay đổi trong năm 2027–2028; giao dịch M&A có bước niêm yết hoặc chuyển sàn cần dự phòng thời gian.",
+     "src": {
+      "t": "Luật số 26/2026/QH16, Điều 2 và khoản 6 Điều 3 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Theo dõi quyết định của Thủ tướng Chính phủ về mô hình Sở giao dịch chứng khoán (hạn chót 01/3/2028).",
+    "Với giao dịch có điều kiện niêm yết: ghi rõ trong hợp đồng cách xử lý nếu quy chế niêm yết thay đổi do tổ chức lại Sở."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 54/2019/QH14, Điều 43 – văn bản hợp nhất, Bộ Tư pháp",
+     "u": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/177809/24_VBHN-VPQH_651215.doc"
+    },
+    {
+     "t": "Luật số 26/2026/QH16, khoản 9, 27 Điều 1, Điều 2 và Điều 3 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "topic": "Chứng chỉ hành nghề chứng khoán: căn cứ thu hồi, cập nhật kiến thức, cấm làm việc đồng thời",
+   "article": "Điều 97, khoản 3 Điều 98; bổ sung khoản 47a Điều 4; khoản 4, 5 Điều 3",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Có 3 loại chứng chỉ: môi giới, phân tích tài chính, quản lý quỹ. Điều kiện cấp: năng lực hành vi dân sự đầy đủ, không đang bị truy cứu trách nhiệm hình sự hoặc cấm hành nghề, trình độ đại học trở lên, chuyên môn chứng khoán, đạt kỳ thi sát hạch. Chứng chỉ bị thu hồi khi không còn đáp ứng điều kiện, vi phạm Điều 12 hoặc khoản 2 Điều 98, hoặc không hành nghề 3 năm liên tục. Người hành nghề phải tham gia khóa cập nhật kiến thức do Ủy ban Chứng khoán Nhà nước, Sở giao dịch, Tổng công ty Lưu ký và Bù trừ chứng khoán tổ chức.",
+   "new": "Giữ 3 loại chứng chỉ và điều kiện cấp. Căn cứ thu hồi được viết lại, gồm: không còn đáp ứng điều kiện; không cập nhật kiến thức hằng năm trong 3 năm liên tục; không làm việc tại tổ chức sử dụng người hành nghề chứng khoán trong 3 năm liên tục (có loại trừ một số vị trí theo luật). Bổ sung định nghĩa “tổ chức sử dụng người hành nghề chứng khoán”. Người có chứng chỉ không được làm việc đồng thời cho từ 2 tổ chức như vậy trở lên và phải cập nhật kiến thức hằng năm theo quy định của Bộ trưởng Bộ Tài chính. Hồ sơ thu hồi chưa có quyết định trước 01/3/2027 xử lý theo luật cũ; người đã bị thu hồi trước đây được đề nghị cấp lại nếu đáp ứng điều kiện mới.",
+   "reason": {
+    "text": "Chính phủ nêu yêu cầu nâng chất lượng nhân lực và phân biệt người thực sự hành nghề với người chỉ có chứng chỉ; Luật đồng thời bổ sung chính sách đãi ngộ, thu hút nhân lực ngành chứng khoán.",
+    "src": [
+     {
+      "t": "Phiên họp Ủy ban Thường vụ Quốc hội, 03/9/2026 – Thời báo Ngân hàng",
+      "u": "https://thoibaonganhang.vn/sua-luat-chung-khoan-mo-khong-gian-cho-cong-nghe-moi-cat-giam-thu-tuc-nhung-khong-ha-chuan-an-toan-187067.html"
+     },
+     {
+      "t": "Quốc hội thông qua Luật, 13/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-chung-khoan-10443214.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Thường vụ Quốc hội (ý kiến thẩm tra sơ bộ)",
+     "text": "Đề nghị phân biệt người đang hành nghề với người chỉ được cấp chứng chỉ khi áp dụng nghĩa vụ cập nhật kiến thức và căn cứ thu hồi.",
+     "src": {
+      "t": "Phiên họp Ủy ban Thường vụ Quốc hội, 03/9/2026 – Thời báo Ngân hàng",
+      "u": "https://thoibaonganhang.vn/sua-luat-chung-khoan-mo-khong-gian-cho-cong-nghe-moi-cat-giam-thu-tuc-nhung-khong-ha-chuan-an-toan-187067.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Bùi Xuân Hải (Hải Phòng)",
+     "text": "Đề nghị làm rõ phạm vi, nguồn lực và cơ chế đãi ngộ, tuyển dụng nhân lực ngành chứng khoán.",
+     "src": {
+      "t": "Thảo luận tại Hội trường khi thảo luận dự thảo, 28/10/2026 – Bnews",
+      "u": "https://bnews.vn/phat-trien-thi-truong-chung-khoan-gan-voi-bao-ve-nha-dau-tu/442193.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Người có chứng chỉ chuyển sang làm pháp chế, đầu tư tại doanh nghiệp ngoài ngành (kể cả bộ phận M&A của tập đoàn) có thể bị thu hồi sau 3 năm không làm việc tại tổ chức sử dụng người hành nghề; muốn giữ chứng chỉ phải theo dõi thời hạn.",
+     "src": {
+      "t": "Luật số 26/2026/QH16, khoản 20, 21 Điều 1 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Lập danh sách nhân sự có chứng chỉ hành nghề, nơi làm việc hiện tại và lịch cập nhật kiến thức hằng năm.",
+    "Rà soát trường hợp nhân sự kiêm nhiệm tại hai tổ chức sử dụng người hành nghề chứng khoán để chấm dứt trước 01/3/2027."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 54/2019/QH14, Điều 97, 98 – văn bản hợp nhất, Bộ Tư pháp",
+     "u": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/177809/24_VBHN-VPQH_651215.doc"
+    },
+    {
+     "t": "Luật số 26/2026/QH16, khoản 1, 20, 21 Điều 1 và Điều 3 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật Chứng khoán số 54/2019/QH14 – văn bản hợp nhất số 24/VBHN-VPQH",
+   "o": "Cơ sở dữ liệu quốc gia về văn bản pháp luật, Bộ Tư pháp",
+   "u": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/177809/24_VBHN-VPQH_651215.doc"
+  },
+  {
+   "t": "Luật số 26/2026/QH16 – toàn văn (nguồn thứ cấp, Cổng Chính phủ chưa đăng toàn văn)",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/chung-khoan/luat-chung-khoan-sua-doi-2026-so-26-2026-qh16-459431-d1.html"
+  },
+  {
+   "t": "Luật số 26/2026/QH16 – toàn văn (nguồn thứ cấp)",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Chung-khoan/Luat-Chung-khoan-sua-doi-708078.aspx"
+  },
+  {
+   "t": "Quốc hội thông qua Luật sửa đổi, bổ sung Luật Chứng khoán",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-chung-khoan-119261113094839658.htm"
+  },
+  {
+   "t": "Công bố Lệnh của Chủ tịch nước về 10 luật lĩnh vực kinh tế – tài chính – đầu tư",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+  },
+  {
+   "t": "Công bố thêm 19 luật",
+   "o": "Báo Điện tử Chính phủ",
+   "u": "https://baochinhphu.vn/cong-bo-them-19-luat-nhung-thay-doi-quan-trong-ve-gia-thuoc-gia-dat-va-boi-thuong-khi-thu-hoi-dat-102261211172509113.htm"
+  },
+  {
+   "t": "Quốc hội thông qua Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-chung-khoan-10443214.html"
+  },
+  {
+   "t": "Hoàn thiện khung pháp lý về cơ chế thử nghiệm có kiểm soát (Tờ trình, báo cáo thẩm tra)",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/hoan-thien-khung-phap-ly-ve-co-che-thu-nghiem-co-kiem-soat-trong-linh-vuc-chung-khoan-10434391.html"
+  },
+  {
+   "t": "Không làm giảm chuẩn an toàn của thị trường chứng khoán",
+   "o": "Báo Phụ nữ Việt Nam",
+   "u": "https://phunuvietnam.vn/khong-lam-giam-chuan-an-toan-cua-thi-truong-chung-khoan-23826090415261154.htm"
+  },
+  {
+   "t": "Sửa Luật Chứng khoán: mở không gian cho công nghệ mới, không hạ chuẩn an toàn",
+   "o": "Thời báo Ngân hàng",
+   "u": "https://thoibaonganhang.vn/sua-luat-chung-khoan-mo-khong-gian-cho-cong-nghe-moi-cat-giam-thu-tuc-nhung-khong-ha-chuan-an-toan-187067.html"
+  },
+  {
+   "t": "Sửa đổi Luật Chứng khoán: đẩy mạnh chuyển đổi số, đơn giản hóa thủ tục",
+   "o": "Báo Nhân Dân",
+   "u": "https://nhandan.vn/sua-doi-luat-chung-khoan-day-manh-chuyen-doi-so-don-gian-hoa-thu-tuc-post996058.html"
+  },
+  {
+   "t": "Sửa Luật Chứng khoán: làm rõ cơ chế thử nghiệm công nghệ mới, bảo vệ nhà đầu tư",
+   "o": "Báo Nhân Dân",
+   "u": "https://nhandan.vn/sua-luat-chung-khoan-lam-ro-co-che-thu-nghiem-cong-nghe-moi-bao-ve-nha-dau-tu-post998484.html"
+  },
+  {
+   "t": "Sửa Luật Chứng khoán: phải làm rõ điều kiện chào bán, lưu ký và đại diện trái chủ",
+   "o": "Tin nhanh Chứng khoán",
+   "u": "https://www.tinnhanhchungkhoan.vn/sua-luat-chung-khoan-phai-lam-ro-dieu-kien-ipo-luu-ky-va-dai-dien-trai-chu-post399664.html"
+  },
+  {
+   "t": "Đại biểu đề nghị kiểm soát rủi ro, bảo vệ nhà đầu tư chứng khoán",
+   "o": "Báo Công Thương",
+   "u": "https://congthuong.vn/dai-bieu-de-nghi-kiem-soat-rui-ro-bao-ve-nha-dau-tu-chung-khoan-477409.html"
+  },
+  {
+   "t": "Phát triển thị trường chứng khoán gắn với bảo vệ nhà đầu tư",
+   "o": "Bnews (Thông tấn xã Việt Nam)",
+   "u": "https://bnews.vn/phat-trien-thi-truong-chung-khoan-gan-voi-bao-ve-nha-dau-tu/442193.html"
+  },
+  {
+   "t": "Hoàn thiện cơ chế thử nghiệm công nghệ, bảo đảm an toàn thị trường chứng khoán",
+   "o": "Bnews (Thông tấn xã Việt Nam)",
+   "u": "https://bnews.vn/hoan-thien-co-che-thu-nghiem-cong-nghe-bao-dam-an-toan-thi-truong-chung-khoan/442203.html"
+  },
+  {
+   "t": "Chính phủ muốn nới điều kiện chào bán cổ phiếu lần đầu",
+   "o": "VnExpress",
+   "u": "https://vnexpress.net/chinh-phu-muon-noi-dieu-kien-ipo-5133658.html"
+  },
+  {
+   "t": "Nới điều kiện chào bán cổ phiếu lần đầu từ 1/3/2027",
+   "o": "VnExpress",
+   "u": "https://vnexpress.net/noi-dieu-kien-chao-ban-co-phieu-lan-dau-tu-1-3-2027-5144177.html"
+  },
+  {
+   "t": "Bỏ điều kiện phân phối, doanh nghiệp thêm chủ động",
+   "o": "Tạp chí Kinh tế và Tài chính",
+   "u": "https://tapchikinhtetaichinh.vn/bo-dieu-kien-phan-phoi-doanh-nghiep-them-chu-dong-khi-ipo-164589.html"
+  },
+  {
+   "t": "Luật Chứng khoán sửa đổi: tạo dư địa phát triển thị trường",
+   "o": "Thời báo Tài chính Việt Nam",
+   "u": "https://thoibaotaichinhvietnam.vn/luat-chung-khoan-sua-doi-tao-du-dia-phat-trien-thi-truong-trong-giai-doan-moi-208622.html"
+  },
+  {
+   "t": "Công bố 8 luật mới trong lĩnh vực tài chính",
+   "o": "Thời báo Tài chính Việt Nam",
+   "u": "https://thoibaotaichinhvietnam.vn/cong-bo-8-luat-moi-trong-linh-vuc-tai-chinh-208329.html"
+  },
+  {
+   "t": "Thay đổi phương thức công bố thông báo phát hành chứng khoán từ 01/3/2027",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/tin-van-ban-moi/thay-doi-phuong-thuc-cong-bo-thong-bao-phat-hanh-chung-khoan-tu-01-3-2027-186-117137-article.html"
+  }
+ ]
+}

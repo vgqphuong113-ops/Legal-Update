@@ -1,0 +1,718 @@
+{
+ "date": "2026-12-15",
+ "headline": "Ưu đãi đầu tư chuyển từ “cho trước” sang “đổi lấy cam kết”",
+ "summary": "Luật sửa đổi, bổ sung một số điều của Luật Đầu tư (Luật số 34/2026/QH16) gắn ưu đãi, hỗ trợ đặc biệt với cam kết công nghệ, nội địa hóa, đào tạo và cho phép thu hồi khi nhà đầu tư không thực hiện; đồng thời trao cho Chính phủ cơ chế nới điều kiện tiếp cận thị trường đối với nhà đầu tư nước ngoài và mở rộng danh mục ngành, nghề cấm liên quan đến thuốc lá.",
+ "law": {
+  "name": "Luật sửa đổi, bổ sung một số điều của Luật Đầu tư",
+  "number": "34/2026/QH16",
+  "amends": "Luật Đầu tư số 143/2025/QH15, đã được sửa đổi, bổ sung bởi Luật số 24/2026/QH16",
+  "passed": "20/11/2026 – Kỳ họp thứ hai, Quốc hội khóa XVI",
+  "effective": "31/3/2027 (một số khoản có ngày hiệu lực riêng)",
+  "status": "Đã thông qua, đã công bố, chưa có hiệu lực",
+  "text_note": "Nội dung quy định hiện hành lấy từ văn bản gốc Luật số 143/2025/QH15 trên Cổng Thông tin điện tử Chính phủ. Cổng Chính phủ chưa đăng toàn văn Luật số 34/2026/QH16, nên từng khoản của luật mới được đối chiếu với tóm tắt chính thức của Chính phủ và bản toàn văn trên Thư viện Pháp luật. Ý kiến của đại biểu Quốc hội được nêu khi thảo luận dự thảo (tháng 10–11/2026); bản cuối có thể đã chỉnh lý theo hoặc không theo các ý kiến này. Mỗi “Nhận xét của bản tin” dẫn kèm căn cứ."
+ },
+ "figures": [
+  {
+   "v": "9",
+   "l": "thay đổi được phân tích"
+  },
+  {
+   "v": "4",
+   "l": "hình thức hỗ trợ đầu tư mới"
+  },
+  {
+   "v": "2 lần",
+   "l": "mức khấu hao nhanh tối đa cho dự án xanh"
+  },
+  {
+   "v": "70 năm",
+   "l": "thời hạn tối đa cho thêm nhóm dự án ngoài khu kinh tế"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "20/11/2026",
+   "l": "Quỹ hỗ trợ đầu tư (Điều 16): hiệu lực ngay khi thông qua"
+  },
+  {
+   "d": "01/3/2027",
+   "l": "Một số khoản về khu kinh tế, khu công nghiệp và điều khoản chuyển tiếp"
+  },
+  {
+   "d": "31/3/2027",
+   "l": "Ngày hiệu lực chung của luật"
+  },
+  {
+   "d": "01/7/2027",
+   "l": "Mở rộng ngành, nghề cấm về thuốc lá; ngành định danh điện tử; một phần Điều 14"
+  },
+  {
+   "d": "01/01/2028",
+   "l": "Ngành dịch vụ tư vấn môi trường thành ngành có điều kiện"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Cơ chế nới điều kiện tiếp cận thị trường cho nhà đầu tư nước ngoài",
+   "article": "Điều 8, bổ sung khoản 3a",
+   "kind": "Bổ sung",
+   "effective": "31/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Chính phủ công bố Danh mục ngành, nghề hạn chế tiếp cận thị trường đối với nhà đầu tư nước ngoài, gồm ngành chưa được tiếp cận và ngành tiếp cận có điều kiện. Điều kiện tiếp cận gồm tỷ lệ sở hữu vốn điều lệ, hình thức đầu tư, phạm vi hoạt động, năng lực nhà đầu tư, đối tác tham gia và điều kiện khác theo luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội, nghị định của Chính phủ và điều ước quốc tế. Luật không có cơ chế riêng để nới nhanh các điều kiện này.",
+   "new": "Chính phủ được xem xét, quyết định nới điều kiện tiếp cận thị trường đối với nhà đầu tư nước ngoài trong ngành, nghề hạn chế, phù hợp với điều ước quốc tế và bảo đảm quốc phòng, an ninh. Với điều kiện được quy định trong luật, nghị quyết của Quốc hội hoặc văn bản của Ủy ban Thường vụ Quốc hội, Chính phủ trình sửa đổi theo trình tự, thủ tục rút gọn; cơ quan đã ban hành điều kiện là cơ quan quyết định việc nới.",
+   "reason": {
+    "text": "Bộ Tài chính đề xuất để có cơ chế phản ứng nhanh trong cạnh tranh thu hút vốn đầu tư nước ngoài, thực hiện yêu cầu về cơ chế nhanh, linh hoạt của Nghị quyết số 10-NQ/TW. Theo Bộ trưởng Ngô Văn Tuấn, dự thảo đã được chỉnh lý sau ý kiến của Ủy ban Thường vụ Quốc hội để Chính phủ không tự nới điều kiện do luật quy định.",
+    "src": [
+     {
+      "t": "Đề xuất một số quy định mới về đầu tư (Bộ Tài chính, giai đoạn dự thảo) – Báo Điện tử Chính phủ",
+      "u": "https://baochinhphu.vn/de-xuat-mot-so-quy-dinh-moi-ve-dau-tu-102260819165154435.htm"
+     },
+     {
+      "t": "Quốc hội thông qua Luật Đầu tư (sửa đổi) 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/tin-van-ban-moi/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-dau-tu-186-115970-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Hoàng Minh Hiếu (Nghệ An)",
+     "text": "Phản đối việc để Chính phủ nới điều kiện do luật, nghị quyết của Quốc hội quy định: văn bản của Chính phủ có hiệu lực thấp hơn, tiêu chí còn mơ hồ, và theo tờ trình của Chính phủ thì thị trường đã mở sẽ không thể thu hẹp lại vì cam kết quốc tế. Đề nghị mọi việc nới điều kiện đi theo quy trình lập pháp thông thường.",
+     "src": {
+      "t": "Thảo luận tại Tổ 10, 24/10/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/can-nhac-than-trong-tham-quyen-noi-long-dieu-kien-tiep-can-thi-truong-doi-voi-nha-dau-tu-nuoc-ngoai-10440303.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Trần Nhật Minh (Nghệ An)",
+     "text": "Cụm từ “điều kiện kinh tế – xã hội và yêu cầu quản lý nhà nước” quá chung; dự thảo yêu cầu xin ý kiến Ủy ban Thường vụ Quốc hội nhưng chưa nói rõ xử lý ra sao nếu Ủy ban không đồng ý.",
+     "src": {
+      "t": "Thảo luận tại Tổ 10, 24/10/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/can-nhac-than-trong-tham-quyen-noi-long-dieu-kien-tiep-can-thi-truong-doi-voi-nha-dau-tu-nuoc-ngoai-10440303.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Dương Khắc Mai (Lâm Đồng)",
+     "text": "Ghi nhận cách phân quyền đã linh hoạt hơn, nhưng đề nghị đánh giá tác động riêng cho từng ngành nhạy cảm và lấy ý kiến các cơ quan liên quan trước khi nới.",
+     "src": {
+      "t": "Thảo luận tại Hội trường và giải trình của Bộ trưởng, 02/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/tiep-tuc-hoan-thien-moi-truong-dau-tu-dap-ung-yeu-cau-tang-truong-tren-10-nam-10441470.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Robert Linh, Giám đốc vận hành Vietnam IZ",
+     "text": "Coi cơ chế phản ứng nhanh là bước đáng chú ý, với điều kiện có tiêu chí rõ, đầu mối chịu trách nhiệm và thời hạn xử lý để bảo đảm minh bạch, không phân biệt đối xử.",
+     "src": {
+      "t": "Luật Đầu tư (sửa đổi) năm 2026: “Mở khóa” thể chế – VnEconomy",
+      "u": "https://vneconomy.vn/luat-dau-tu-sua-doi-nam-2026-mo-khoa-the-che-khoi-thong-dong-von-cho-tang-truong-hai-con-so.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Bản cuối đã chuyển quyền quyết định về cơ quan ban hành điều kiện, giải quyết một phần lo ngại về thứ bậc văn bản; nhưng tính “một chiều” (mở rồi khó thu hẹp) vẫn còn. Với giao dịch M&A trong ngành hạn chế (vận chuyển, logistics, viễn thông...), đây là kênh mới để xin nới tỷ lệ sở hữu, nhưng thời gian và kết quả còn phụ thuộc nghị định.",
+     "src": {
+      "t": "Luật số 143/2025/QH15, Điều 8 khoản 2, 3 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Lập danh sách các giao dịch M&A đang vướng điều kiện tiếp cận thị trường để theo dõi khi Chính phủ ban hành hướng dẫn.",
+    "Khi thẩm định, ghi rõ điều kiện tiếp cận đang áp dụng tại thời điểm ký và thời điểm hoàn tất giao dịch."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 143/2025/QH15, Điều 8 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Luật số 34/2026/QH16, khoản 4 Điều 1 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Dau-tu/Luat-Dau-tu-sua-doi-732833.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Ưu đãi, hỗ trợ đầu tư đặc biệt gắn với cam kết và bị thu hồi khi vi phạm",
+   "article": "Điều 17 (sửa đổi toàn bộ)",
+   "kind": "Sửa đổi",
+   "effective": "31/3/2027",
+   "verdict": "Khen",
+   "old": "Chính phủ quy định việc áp dụng ưu đãi, hỗ trợ đầu tư đặc biệt cho một số dự án có tác động lớn: trung tâm đổi mới sáng tạo, trung tâm nghiên cứu và phát triển, hạ tầng dữ liệu và điện toán đám mây, chip bán dẫn, trung tâm dữ liệu trí tuệ nhân tạo và các dự án khác. Mức, thời hạn ưu đãi theo Luật Thuế thu nhập doanh nghiệp và pháp luật đất đai. Không áp dụng cho dự án đã được cấp phép trước khi luật có hiệu lực. Thủ tướng Chính phủ được quyết định ưu đãi khác cho dự án đặc biệt quan trọng. Luật không quy định cơ chế thu hồi khi nhà đầu tư không thực hiện cam kết.",
+   "new": "Ưu đãi, hỗ trợ đặc biệt áp dụng trên cơ sở kết quả thực hiện cam kết của nhà đầu tư về công nghệ, nghiên cứu và phát triển, chuyển giao công nghệ, đào tạo nhân lực, liên kết nhà cung cấp trong nước, chuyển đổi xanh và giá trị gia tăng. Mở rộng đối tượng sang trung tâm logistics quốc tế và kho lưu trữ năng lượng. Điểm c khoản 4: cơ quan có thẩm quyền thu hồi (không còn là “xem xét thu hồi”) ưu đãi, hỗ trợ khi nhà đầu tư không đáp ứng tiêu chí, điều kiện hoặc không thực hiện đầy đủ cam kết. Không áp dụng cho dự án được chấp thuận trước 01/3/2026, trừ phần mở rộng. Chính phủ quy định chi tiết.",
+   "reason": {
+    "text": "Thực hiện chủ trương của Nghị quyết số 10-NQ/TW: chuyển từ ưu đãi theo đầu vào (quy mô vốn) sang hỗ trợ gắn với kết quả, lấy công nghệ, chuyển giao công nghệ, chuỗi cung ứng và giá trị gia tăng làm tiêu chí chính; đồng thời đáp ứng cạnh tranh ưu đãi từ các nước trong khu vực cho bán dẫn, điện tử, công nghệ cao.",
+    "src": [
+     {
+      "t": "Đề xuất một số quy định mới về đầu tư (Bộ Tài chính, giai đoạn dự thảo) – Báo Điện tử Chính phủ",
+      "u": "https://baochinhphu.vn/de-xuat-mot-so-quy-dinh-moi-ve-dau-tu-102260819165154435.htm"
+     },
+     {
+      "t": "Thảo luận tại Hội trường và giải trình của Bộ trưởng, 02/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/tiep-tuc-hoan-thien-moi-truong-dau-tu-dap-ung-yeu-cau-tang-truong-tren-10-nam-10441470.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn",
+     "text": "Giải trình rằng ưu đãi phải gắn với kết quả thực tế, có kiểm tra, giám sát và chỉ tiêu định lượng; chế tài thu hồi giúp giảm nguy cơ tranh chấp đầu tư quốc tế phức tạp.",
+     "src": {
+      "t": "Thảo luận tại Hội trường và giải trình của Bộ trưởng, 02/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/tiep-tuc-hoan-thien-moi-truong-dau-tu-dap-ung-yeu-cau-tang-truong-tren-10-nam-10441470.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Văn Huy (Hưng Yên)",
+     "text": "Ủng hộ gắn ưu đãi với cam kết, nhưng dự thảo chưa định nghĩa thế nào là “đáp ứng cam kết” và cách xử lý khi thực hiện một phần; đề nghị đánh giá theo từng cam kết và thu hồi tương xứng mức vi phạm.",
+     "src": {
+      "t": "Thảo luận tại Hội trường, 02/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/uu-dai-ho-tro-dau-tu-dac-biet-phai-di-cung-hieu-qua-thuc-chat-10441530.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Thị Việt Nga (Hải Phòng)",
+     "text": "Đề nghị phân biệt điều kiện bắt buộc với chỉ tiêu thực hiện theo giai đoạn, hạng mục, tránh thu hồi cả khoản hỗ trợ cho hạng mục độc lập đã làm đúng; nghị định cần nêu rõ kết quả đầu ra, phương pháp, thời điểm kiểm chứng và chủ thể xác nhận.",
+     "src": {
+      "t": "Thảo luận tại Hội trường, 02/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/ho-tro-dau-tu-gan-voi-ket-qua-duoc-kiem-chung-cong-khai-minh-bach-10441497.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Trần Nhật Minh và Vũ Thị Lan Anh (Nghệ An)",
+     "text": "Dự thảo chưa nói rõ nhà đầu tư có phải hoàn trả phần ưu đãi đã hưởng hay không, cách tính số tiền thu hồi và ai có nghĩa vụ hoàn trả.",
+     "src": {
+      "t": "Thảo luận tại Tổ 10, 24/10/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/can-nhac-than-trong-tham-quyen-noi-long-dieu-kien-tiep-can-thi-truong-doi-voi-nha-dau-tu-nuoc-ngoai-10440303.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Nguyễn Ngọc Sơn (Hải Phòng)",
+     "text": "Quy mô vốn và tiến độ giải ngân chưa phản ánh chất lượng dự án; tiêu chí cần tính đến trình độ công nghệ, giá trị gia tăng trong nước, hiệu quả năng lượng và liên kết nhà cung cấp.",
+     "src": {
+      "t": "Thảo luận tại Hội trường, 02/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/uu-dai-ho-tro-dau-tu-dac-biet-phai-di-cung-hieu-qua-thuc-chat-10441530.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Rủi ro chính với M&A: nghĩa vụ hoàn trả ưu đãi nếu công ty mục tiêu không đạt cam kết có thể chuyển sang chủ sở hữu mới sau giao dịch. Ngoài ra, ở giai đoạn dự thảo Bộ Tài chính đề xuất loại trừ hoạt động M&A và tái cơ cấu khỏi diện hỗ trợ lợi nhuận tái đầu tư; cần kiểm tra quy định này trong bản cuối và nghị định.",
+     "src": {
+      "t": "Đề xuất một số quy định mới về đầu tư (Bộ Tài chính, giai đoạn dự thảo) – Báo Điện tử Chính phủ",
+      "u": "https://baochinhphu.vn/de-xuat-mot-so-quy-dinh-moi-ve-dau-tu-102260819165154435.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Trong thẩm định công ty mục tiêu: liệt kê toàn bộ ưu đãi, hỗ trợ đặc biệt đang hưởng, các cam kết gắn kèm và tiến độ thực hiện.",
+    "Đưa vào hợp đồng mua bán điều khoản cam đoan, bảo đảm và bồi hoàn riêng cho rủi ro bị thu hồi ưu đãi.",
+    "Theo dõi nghị định hướng dẫn Điều 17 về cách tính số tiền thu hồi."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 143/2025/QH15, Điều 17 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Tóm tắt chính thức tại họp báo công bố Lệnh của Chủ tịch nước – Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+    },
+    {
+     "t": "Luật số 34/2026/QH16, khoản 9 Điều 1 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Dau-tu/Luat-Dau-tu-sua-doi-732833.aspx"
+    },
+    {
+     "t": "Hoàn thiện cơ chế ưu đãi đầu tư – Báo Điện tử Chính phủ",
+     "u": "https://baochinhphu.vn/hoan-thien-co-che-uu-dai-dau-tu-bao-dam-hieu-qua-su-dung-nguon-luc-nha-nuoc-102261102093656103.htm"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Bốn hình thức hỗ trợ đầu tư mới và miễn, giảm tiền sử dụng khu vực biển",
+   "article": "Điều 14, bổ sung điểm c1 khoản 2 và các điểm h1–h4 khoản 3",
+   "kind": "Bổ sung",
+   "effective": "31/3/2027 (một số điểm từ 01/7/2027)",
+   "verdict": "Khen",
+   "old": "Khoản 2 Điều 14 liệt kê các hình thức ưu đãi: thuế thu nhập doanh nghiệp, miễn thuế nhập khẩu, miễn, giảm tiền sử dụng đất, tiền thuê đất, khấu hao nhanh và hình thức khác do Chính phủ quy định. Khoản 3 liệt kê 8 hình thức hỗ trợ: hạ tầng trong và ngoài hàng rào dự án; đào tạo nguồn nhân lực; tín dụng; tiếp cận mặt bằng; khoa học, kỹ thuật, chuyển giao công nghệ; phát triển thị trường, cung cấp thông tin; nghiên cứu và phát triển; chuyển đổi xanh, giảm phát thải, chuyển đổi số.",
+   "new": "Khoản 2 bổ sung điểm c1: miễn, giảm tiền sử dụng khu vực biển. Khoản 3 bổ sung 4 hình thức hỗ trợ: phát triển chuỗi cung ứng (h1); sản xuất sản phẩm công nghệ cao (h2); đầu tư tài sản cố định (h3); liên kết đào tạo, nghiên cứu với cơ sở giáo dục đại học, viện nghiên cứu (h4). Mức cụ thể theo pháp luật thuế, kế toán, đất đai, biển.",
+   "reason": {
+    "text": "Theo Bộ Tài chính, Luật Đầu tư 2025 có nêu hình thức hỗ trợ nhưng chưa rõ ai được hưởng và hỗ trợ thế nào; sửa đổi cho phép Nhà nước chia sẻ trực tiếp một phần chi phí phát triển nhà cung cấp trong nước, nghiên cứu với tổ chức Việt Nam, đào tạo lao động Việt Nam.",
+    "src": [
+     {
+      "t": "Đề xuất một số quy định mới về đầu tư (Bộ Tài chính, giai đoạn dự thảo) – Báo Điện tử Chính phủ",
+      "u": "https://baochinhphu.vn/de-xuat-mot-so-quy-dinh-moi-ve-dau-tu-102260819165154435.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nguyễn Anh Tuấn, Chủ tịch Hiệp hội Doanh nghiệp đầu tư nước ngoài",
+     "text": "Ủng hộ việc chuyển từ ưu đãi đầu vào sang hỗ trợ theo đầu ra; chất lượng thu hút đầu tư sẽ do nghị định quyết định, nhất là tiêu chí đo tỷ lệ nội địa hóa, mua hàng từ nhà cung cấp Việt Nam cấp 1, cấp 2, đào tạo và chuyển giao công nghệ.",
+     "src": {
+      "t": "Luật Đầu tư (sửa đổi) năm 2026: “Mở khóa” thể chế – VnEconomy",
+      "u": "https://vneconomy.vn/luat-dau-tu-sua-doi-nam-2026-mo-khoa-the-che-khoi-thong-dong-von-cho-tang-truong-hai-con-so.htm"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Nguyễn Ngọc Sơn (Hải Phòng)",
+     "text": "Hỗ trợ chi phí tài sản cố định từ lợi nhuận tái đầu tư trong dự thảo chỉ dành cho doanh nghiệp có vốn đầu tư nước ngoài; đề nghị áp dụng bình đẳng cho doanh nghiệp trong nước đủ điều kiện.",
+     "src": {
+      "t": "Thảo luận tại Hội trường, 02/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/uu-dai-ho-tro-dau-tu-dac-biet-phai-di-cung-hieu-qua-thuc-chat-10441530.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Robert Linh, Giám đốc vận hành Vietnam IZ",
+     "text": "Ưu đãi cho chip, trí tuệ nhân tạo, trung tâm dữ liệu cần đi kèm điện, nước, viễn thông, logistics và nhân lực; tránh thu hút “bằng mọi giá”.",
+     "src": {
+      "t": "Luật Đầu tư (sửa đổi) năm 2026: “Mở khóa” thể chế – VnEconomy",
+      "u": "https://vneconomy.vn/luat-dau-tu-sua-doi-nam-2026-mo-khoa-the-che-khoi-thong-dong-von-cho-tang-truong-hai-con-so.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát các dự án của doanh nghiệp có thể đăng ký hình thức hỗ trợ mới (chuỗi cung ứng, tài sản cố định) khi nghị định ban hành."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 143/2025/QH15, Điều 14 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Tóm tắt chính thức tại họp báo công bố Lệnh của Chủ tịch nước – Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+    },
+    {
+     "t": "Luật số 34/2026/QH16, khoản 6 Điều 1 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Dau-tu/Luat-Dau-tu-sua-doi-732833.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Khấu hao nhanh tới 2 lần cho dự án xanh; Hội đồng nhân dân tỉnh hỗ trợ đào tạo lao động",
+   "article": "Bổ sung Điều 17a và Điều 17b",
+   "kind": "Bổ sung",
+   "effective": "31/3/2027",
+   "verdict": "Khen",
+   "old": "Khấu hao nhanh chỉ được nêu chung là một hình thức ưu đãi đầu tư tại khoản 2 Điều 14, không có quy định riêng cho dự án xanh. Luật không có điều khoản riêng cho phép địa phương dùng ngân sách hỗ trợ doanh nghiệp đào tạo lao động.",
+   "new": "Điều 17b: dự án khu công nghiệp sinh thái và dự án thuộc danh mục phân loại xanh được khấu hao nhanh tài sản cố định tối đa 2 lần mức thông thường. Điều 17a: Hội đồng nhân dân cấp tỉnh được dùng ngân sách địa phương hỗ trợ doanh nghiệp đào tạo lao động, trong giới hạn Chính phủ quy định.",
+   "reason": {
+    "text": "Bộ Tài chính đề xuất khấu hao nhanh cho nhà đầu tư hạ tầng khu công nghiệp chuyển đổi sang khu công nghiệp sinh thái, hướng tới khoảng 10% khu công nghiệp là khu sinh thái theo Nghị quyết số 10-NQ/TW.",
+    "src": [
+     {
+      "t": "Đề xuất một số quy định mới về đầu tư (Bộ Tài chính, giai đoạn dự thảo) – Báo Điện tử Chính phủ",
+      "u": "https://baochinhphu.vn/de-xuat-mot-so-quy-dinh-moi-ve-dau-tu-102260819165154435.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Vũ Thị Lan Anh (Nghệ An)",
+     "text": "Pháp luật hiện hành chỉ cho khấu hao tài sản cố định, trong khi dự thảo nhắc tới chi phí xây dựng và “tài sản khác” chưa rõ; đề nghị giới hạn ở tài sản cố định của dự án hạ tầng khu công nghiệp sinh thái, và đánh giá tác động của Điều 17, 17a, 17b, tránh hỗ trợ trùng cùng một khoản chi phí.",
+     "src": {
+      "t": "Thảo luận tại Tổ 10, 24/10/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/can-nhac-than-trong-tham-quyen-noi-long-dieu-kien-tiep-can-thi-truong-doi-voi-nha-dau-tu-nuoc-ngoai-10440303.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Trần Nhật Minh (Nghệ An)",
+     "text": "Đề nghị Ủy ban nhân dân tỉnh trực tiếp quyết định thủ tục hỗ trợ đầu tư tại địa phương, thay vì để Hội đồng nhân dân hoặc Ủy ban cùng quyết định.",
+     "src": {
+      "t": "Thảo luận tại Tổ 10, 24/10/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/can-nhac-than-trong-tham-quyen-noi-long-dieu-kien-tiep-can-thi-truong-doi-voi-nha-dau-tu-nuoc-ngoai-10440303.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Khấu hao nhanh giúp giảm thuế thu nhập doanh nghiệp những năm đầu và rút ngắn thời gian hoàn vốn; nhưng chỉ có tác dụng khi dự án được xác nhận thuộc danh mục phân loại xanh, nên tiêu chí xác nhận là điểm cần theo dõi.",
+     "src": {
+      "t": "Tóm tắt chính thức tại họp báo công bố Lệnh của Chủ tịch nước – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Với dự án khu công nghiệp: đánh giá khả năng đạt tiêu chí khu công nghiệp sinh thái để hưởng khấu hao nhanh và thời hạn 70 năm."
+   ],
+   "sources": [
+    {
+     "t": "Tóm tắt chính thức tại họp báo công bố Lệnh của Chủ tịch nước – Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+    },
+    {
+     "t": "Luật số 143/2025/QH15, khoản 2 Điều 14 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Luật số 34/2026/QH16, khoản 9 Điều 1 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Dau-tu/Luat-Dau-tu-sua-doi-732833.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Thời hạn hoạt động tới 70 năm cho thêm nhóm dự án ngoài khu kinh tế",
+   "article": "Điều 31, sửa đổi khoản 2",
+   "kind": "Sửa đổi",
+   "effective": "31/3/2027",
+   "verdict": "Khen",
+   "old": "Dự án trong khu kinh tế: không quá 70 năm. Dự án ngoài khu kinh tế: không quá 50 năm; chỉ một số trường hợp luật quy định được tới 70 năm.",
+   "new": "Dự án ngoài khu kinh tế vẫn không quá 50 năm, nhưng mở rộng các nhóm được tới 70 năm: dự án tại địa bàn có điều kiện kinh tế – xã hội khó khăn, dự án chậm thu hồi vốn, hạ tầng công nghệ cao, dự án khu công nghiệp sinh thái và dự án thuộc danh mục phân loại xanh.",
+   "reason": {
+    "text": "Bộ Tài chính đề xuất cho dự án khu công nghiệp sinh thái được hoạt động dài hơn thời hạn hiện hành, tới 70 năm, như một ưu đãi cho chuyển đổi xanh.",
+    "src": [
+     {
+      "t": "Đề xuất một số quy định mới về đầu tư (Bộ Tài chính, giai đoạn dự thảo) – Báo Điện tử Chính phủ",
+      "u": "https://baochinhphu.vn/de-xuat-mot-so-quy-dinh-moi-ve-dau-tu-102260819165154435.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Thời hạn dài hơn làm tăng giá trị dự án khi định giá trong giao dịch M&A và giảm rủi ro phải gia hạn. Tuy nhiên thời hạn sử dụng đất được tính theo Luật Đất đai (sửa đổi) mới thông qua, nên cần đối chiếu hai thời hạn.",
+     "src": {
+      "t": "Luật số 143/2025/QH15, Điều 31 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Khi định giá dự án mục tiêu, kiểm tra khả năng xin điều chỉnh thời hạn hoạt động lên 70 năm và thời hạn sử dụng đất tương ứng."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 143/2025/QH15, Điều 31 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Tóm tắt chính thức tại họp báo công bố Lệnh của Chủ tịch nước – Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+    },
+    {
+     "t": "Luật số 34/2026/QH16, khoản 14 Điều 1 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Dau-tu/Luat-Dau-tu-sua-doi-732833.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Doanh nghiệp có vốn đầu tư nước ngoài được khuyến khích công bố nhu cầu mua sắm",
+   "article": "Điều 5, sửa đổi khoản 5",
+   "kind": "Sửa đổi",
+   "effective": "31/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Nhà nước đối xử bình đẳng giữa các nhà đầu tư; có chính sách khuyến khích và tạo điều kiện thuận lợi để các thành phần kinh tế phát triển bền vững.",
+   "new": "Giữ nguyên tắc đối xử bình đẳng, gắn ưu đãi với hài hòa lợi ích; khuyến khích tổ chức kinh tế có vốn đầu tư nước ngoài công bố nhu cầu mua sắm, tiêu chuẩn kỹ thuật và lộ trình nội địa hóa (trên Cổng một cửa đầu tư quốc gia).",
+   "reason": {
+    "text": "Gắn với mục tiêu tăng giá trị gia tăng trong nước và liên kết chuỗi cung ứng của Nghị quyết số 10-NQ/TW.",
+    "src": [
+     {
+      "t": "Đề xuất một số quy định mới về đầu tư (Bộ Tài chính, giai đoạn dự thảo) – Báo Điện tử Chính phủ",
+      "u": "https://baochinhphu.vn/de-xuat-mot-so-quy-dinh-moi-ve-dau-tu-102260819165154435.htm"
+     },
+     {
+      "t": "Luật Đầu tư (sửa đổi) năm 2026: “Mở khóa” thể chế – VnEconomy",
+      "u": "https://vneconomy.vn/luat-dau-tu-sua-doi-nam-2026-mo-khoa-the-che-khoi-thong-dong-von-cho-tang-truong-hai-con-so.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Ngọc Sơn (Hải Phòng)",
+     "text": "Công bố nhu cầu mua sắm và lộ trình nội địa hóa chỉ là bước đầu; quan trọng hơn là năng lực đáp ứng của doanh nghiệp trong nước. Đề nghị công khai doanh nghiệp được hỗ trợ, mức hỗ trợ, chi phí, có hiệp hội tham gia và ưu tiên doanh nghiệp nhỏ và vừa.",
+     "src": {
+      "t": "Thảo luận tại Hội trường, 02/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/uu-dai-ho-tro-dau-tu-dac-biet-phai-di-cung-hieu-qua-thuc-chat-10441530.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Văn Huy (Hưng Yên)",
+     "text": "Đề nghị quy định rõ hơn trách nhiệm kết nối, nâng cấp nhà cung cấp trong nước và đánh giá kết quả liên kết sau khi dự án vận hành.",
+     "src": {
+      "t": "Thảo luận tại Hội trường, 02/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/uu-dai-ho-tro-dau-tu-dac-biet-phai-di-cung-hieu-qua-thuc-chat-10441530.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Mới là “khuyến khích”, chưa phải nghĩa vụ, nên không tạo trách nhiệm pháp lý cho doanh nghiệp có vốn đầu tư nước ngoài.",
+     "src": {
+      "t": "Luật số 34/2026/QH16, khoản 2 Điều 1 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Dau-tu/Luat-Dau-tu-sua-doi-732833.aspx"
+     }
+    }
+   ],
+   "todo": [],
+   "sources": [
+    {
+     "t": "Luật số 143/2025/QH15, khoản 5 Điều 5 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Luật số 34/2026/QH16, khoản 2 Điều 1 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Dau-tu/Luat-Dau-tu-sua-doi-732833.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Cổng một cửa đầu tư quốc gia: dữ liệu có giá trị chính thức",
+   "article": "Điều 46, sửa đổi",
+   "kind": "Sửa đổi",
+   "effective": "31/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Bản tin chưa đối chiếu được nguyên văn Điều 46 Luật số 143/2025/QH15; phần này chỉ trình bày nội dung mới.",
+   "new": "Cổng một cửa đầu tư quốc gia do Bộ Tài chính chủ trì, thực hiện thủ tục trực tuyến liên thông trung ương và địa phương, tích hợp dữ liệu xúc tiến đầu tư, quy hoạch khu công nghiệp và kênh phản ánh của nhà đầu tư; dữ liệu trên Cổng có giá trị chính thức.",
+   "reason": {
+    "text": "Giảm giấy tờ, chi phí thủ tục và tăng minh bạch thông tin đầu tư.",
+    "src": [
+     {
+      "t": "Luật Đầu tư (sửa đổi) năm 2026: “Mở khóa” thể chế – VnEconomy",
+      "u": "https://vneconomy.vn/luat-dau-tu-sua-doi-nam-2026-mo-khoa-the-che-khoi-thong-dong-von-cho-tang-truong-hai-con-so.htm"
+     },
+     {
+      "t": "Thảo luận tại Hội trường và giải trình của Bộ trưởng, 02/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/tiep-tuc-hoan-thien-moi-truong-dau-tu-dap-ung-yeu-cau-tang-truong-tren-10-nam-10441470.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Hoàng Minh Hiếu (Nghệ An)",
+     "text": "Dự thảo thu phí khai thác cơ sở dữ liệu quốc gia về đầu tư, trong khi Điều 38 Luật Dữ liệu miễn phí cho tổ chức khai thác dữ liệu của chính mình; đề nghị miễn phí cho nhà đầu tư khai thác dữ liệu của mình.",
+     "src": {
+      "t": "Thảo luận tại Hội trường và giải trình của Bộ trưởng, 02/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/tiep-tuc-hoan-thien-moi-truong-dau-tu-dap-ung-yeu-cau-tang-truong-tren-10-nam-10441470.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Sùng A Lềnh (Lào Cai)",
+     "text": "Chưa rõ thông tin nào là dữ liệu gốc, ai xác minh và sửa dữ liệu, xử lý thế nào khi dữ liệu trên hệ thống khác với quyết định hoặc giấy chứng nhận đã cấp.",
+     "src": {
+      "t": "Thảo luận tại Hội trường và giải trình của Bộ trưởng, 02/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/tiep-tuc-hoan-thien-moi-truong-dau-tu-dap-ung-yeu-cau-tang-truong-tren-10-nam-10441470.html"
+     }
+    }
+   ],
+   "todo": [
+    "Khi thẩm định M&A sau 31/3/2027: đối chiếu thông tin dự án trên Cổng một cửa với Giấy chứng nhận đăng ký đầu tư bản giấy, xử lý ngay nếu lệch."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 34/2026/QH16, khoản 17 Điều 1 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Dau-tu/Luat-Dau-tu-sua-doi-732833.aspx"
+    },
+    {
+     "t": "Luật Đầu tư (sửa đổi) năm 2026: “Mở khóa” thể chế – VnEconomy",
+     "u": "https://vneconomy.vn/luat-dau-tu-sua-doi-nam-2026-mo-khoa-the-che-khoi-thong-dong-von-cho-tang-truong-hai-con-so.htm"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Mở rộng ngành, nghề cấm kinh doanh liên quan đến thuốc lá",
+   "article": "Điều 6, sửa đổi điểm l khoản 1",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Cấm kinh doanh thuốc lá điện tử, thuốc lá nung nóng.",
+   "new": "Cấm kinh doanh thuốc lá điện tử, thuốc lá nung nóng, túi ngậm nicotine, shisha và sản phẩm thuốc lá khác, kể cả sản phẩm ngụy trang, thiết bị, bộ phận chứa nguyên liệu thuốc lá, trừ trường hợp pháp luật cho phép.",
+   "reason": {
+    "text": "Bịt các khoảng trống khi sản phẩm nicotine mới chưa nằm trong danh mục cấm của Luật Đầu tư 2025.",
+    "src": [
+     {
+      "t": "Luật số 34/2026/QH16, khoản 3 Điều 1 – LuatVietnam",
+      "u": "https://luatvietnam.vn/tin-van-ban-moi/luat-dau-tu-sua-doi-2026-bo-sung-2-nganh-nghe-dau-tu-kinh-doanh-co-dieu-kien-186-117122-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Ảnh hưởng trực tiếp đến sàn thương mại điện tử và nhà bán lẻ: cần cập nhật danh mục hàng cấm đăng bán, chính sách người bán và quy trình gỡ sản phẩm trước 01/7/2027.",
+     "src": {
+      "t": "Luật số 34/2026/QH16, khoản 3 Điều 1 – LuatVietnam",
+      "u": "https://luatvietnam.vn/tin-van-ban-moi/luat-dau-tu-sua-doi-2026-bo-sung-2-nganh-nghe-dau-tu-kinh-doanh-co-dieu-kien-186-117122-article.html"
+     }
+    }
+   ],
+   "todo": [
+    "Cập nhật danh mục hàng cấm trên sàn và thông báo người bán trước 01/7/2027."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 143/2025/QH15, điểm l khoản 1 Điều 6 – văn bản gốc, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+    },
+    {
+     "t": "Luật số 34/2026/QH16, khoản 3 Điều 1 – LuatVietnam",
+     "u": "https://luatvietnam.vn/tin-van-ban-moi/luat-dau-tu-sua-doi-2026-bo-sung-2-nganh-nghe-dau-tu-kinh-doanh-co-dieu-kien-186-117122-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "topic": "Thêm 2 ngành, nghề kinh doanh có điều kiện",
+   "article": "Phụ lục IV, sửa mục 29, bổ sung mục 138 và 139",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027 và 01/01/2028",
+   "verdict": "Chê",
+   "old": "Danh mục theo Luật số 24/2026/QH16 (đã cắt giảm 62 ngành, nghề và sửa 14 ngành, nghề). Mục 29 loại trừ thuốc lá điện tử, thuốc lá nung nóng.",
+   "new": "Bổ sung kinh doanh dịch vụ định danh điện tử (từ 01/7/2027) và dịch vụ tư vấn môi trường (từ 01/01/2028); mục 29 bỏ phần loại trừ.",
+   "reason": {
+    "text": "Đồng bộ với các luật chuyên ngành mới về định danh điện tử và bảo vệ môi trường.",
+    "src": [
+     {
+      "t": "Tóm tắt chính thức tại họp báo công bố Lệnh của Chủ tịch nước – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Hoàng Minh Hiếu (Nghệ An)",
+     "text": "Luật Đầu tư đã sửa 16 lần từ đầu nhiệm kỳ Quốc hội khóa XV, gần ba lần mỗi năm; đề nghị thu hẹp luật về quyền tự do kinh doanh và các trường hợp Nhà nước buộc phải can thiệp.",
+     "src": {
+      "t": "Thảo luận tại Hội trường và giải trình của Bộ trưởng, 02/11/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/tiep-tuc-hoan-thien-moi-truong-dau-tu-dap-ung-yeu-cau-tang-truong-tren-10-nam-10441470.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nhận xét của bản tin",
+     "text": "Chỉ ba tháng sau khi Luật số 24/2026/QH16 cắt giảm 62 ngành, nghề có điều kiện, danh mục lại được bổ sung, đi ngược xu hướng cắt giảm.",
+     "src": {
+      "t": "Nội dung cơ bản của Luật số 24/2026/QH16 – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/noi-dung-co-ban-cua-luat-so-24-2026-qh16-sua-doi-bo-sung-mot-so-dieu-cua-luat-dau-tu-119260928153454059.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Đơn vị tư vấn môi trường, cung cấp dịch vụ định danh điện tử: theo dõi nghị định về điều kiện kinh doanh."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 34/2026/QH16, khoản 20 Điều 1 – LuatVietnam",
+     "u": "https://luatvietnam.vn/tin-van-ban-moi/luat-dau-tu-sua-doi-2026-bo-sung-2-nganh-nghe-dau-tu-kinh-doanh-co-dieu-kien-186-117122-article.html"
+    },
+    {
+     "t": "Nội dung cơ bản của Luật số 24/2026/QH16 – Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/noi-dung-co-ban-cua-luat-so-24-2026-qh16-sua-doi-bo-sung-mot-so-dieu-cua-luat-dau-tu-119260928153454059.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật Đầu tư số 143/2025/QH15 – văn bản gốc",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat143-2025.pdf"
+  },
+  {
+   "t": "Luật số 143/2025/QH15 – thuộc tính văn bản",
+   "o": "Công báo Chính phủ",
+   "u": "https://congbao.chinhphu.vn/van-ban/luat-so-143-2025-qh15-468703.htm"
+  },
+  {
+   "t": "Công bố Lệnh của Chủ tịch nước về 10 luật lĩnh vực kinh tế – tài chính – đầu tư",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+  },
+  {
+   "t": "Công bố thêm 19 luật",
+   "o": "Báo Điện tử Chính phủ",
+   "u": "https://baochinhphu.vn/cong-bo-them-19-luat-nhung-thay-doi-quan-trong-ve-gia-thuoc-gia-dat-va-boi-thuong-khi-thu-hoi-dat-102261211172509113.htm"
+  },
+  {
+   "t": "Hoàn thiện cơ chế ưu đãi đầu tư, bảo đảm hiệu quả sử dụng nguồn lực nhà nước",
+   "o": "Báo Điện tử Chính phủ",
+   "u": "https://baochinhphu.vn/hoan-thien-co-che-uu-dai-dau-tu-bao-dam-hieu-qua-su-dung-nguon-luc-nha-nuoc-102261102093656103.htm"
+  },
+  {
+   "t": "Tiếp tục hoàn thiện môi trường đầu tư, đáp ứng yêu cầu tăng trưởng trên 10%/năm",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/tiep-tuc-hoan-thien-moi-truong-dau-tu-dap-ung-yeu-cau-tang-truong-tren-10-nam-10441470.html"
+  },
+  {
+   "t": "Luật số 34/2026/QH16 – toàn văn (nguồn thứ cấp, Cổng Chính phủ chưa đăng toàn văn)",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Dau-tu/Luat-Dau-tu-sua-doi-732833.aspx"
+  },
+  {
+   "t": "Luật Đầu tư (sửa đổi) năm 2026: “Mở khóa” thể chế",
+   "o": "VnEconomy",
+   "u": "https://vneconomy.vn/luat-dau-tu-sua-doi-nam-2026-mo-khoa-the-che-khoi-thong-dong-von-cho-tang-truong-hai-con-so.htm"
+  },
+  {
+   "t": "Ưu đãi, hỗ trợ đầu tư đặc biệt phải đi cùng hiệu quả thực chất",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/uu-dai-ho-tro-dau-tu-dac-biet-phai-di-cung-hieu-qua-thuc-chat-10441530.html"
+  },
+  {
+   "t": "Cân nhắc thận trọng thẩm quyền nới lỏng điều kiện tiếp cận thị trường",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/can-nhac-than-trong-tham-quyen-noi-long-dieu-kien-tiep-can-thi-truong-doi-voi-nha-dau-tu-nuoc-ngoai-10440303.html"
+  },
+  {
+   "t": "Hỗ trợ đầu tư gắn với kết quả được kiểm chứng",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/ho-tro-dau-tu-gan-voi-ket-qua-duoc-kiem-chung-cong-khai-minh-bach-10441497.html"
+  },
+  {
+   "t": "Đề xuất một số quy định mới về đầu tư",
+   "o": "Báo Điện tử Chính phủ",
+   "u": "https://baochinhphu.vn/de-xuat-mot-so-quy-dinh-moi-ve-dau-tu-102260819165154435.htm"
+  },
+  {
+   "t": "Nội dung cơ bản của Luật số 24/2026/QH16",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/noi-dung-co-ban-cua-luat-so-24-2026-qh16-sua-doi-bo-sung-mot-so-dieu-cua-luat-dau-tu-119260928153454059.htm"
+  },
+  {
+   "t": "Luật Đầu tư sửa đổi 2026: Bổ sung 2 ngành, nghề đầu tư kinh doanh có điều kiện",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/tin-van-ban-moi/luat-dau-tu-sua-doi-2026-bo-sung-2-nganh-nghe-dau-tu-kinh-doanh-co-dieu-kien-186-117122-article.html"
+  }
+ ],
+ "context": {
+  "text": "Đây là lần sửa thứ hai trong năm 2026 đối với Luật Đầu tư số 143/2025/QH15 (lần trước là Luật số 24/2026/QH16, cắt giảm 62 ngành, nghề kinh doanh có điều kiện). Dự án luật do Bộ Tài chính chủ trì soạn thảo, nhằm thể chế hóa Kết luận số 18-KL/TW ngày 02/4/2026 về kế hoạch phát triển kinh tế – xã hội 2026–2030 và Nghị quyết số 10-NQ/TW ngày 08/6/2026 của Bộ Chính trị về thu hút đầu tư nước ngoài gắn với nâng cao năng lực trong nước. Mục tiêu nêu tại họp báo công bố luật: đưa môi trường đầu tư Việt Nam vào nhóm 3 nước dẫn đầu ASEAN và nhóm 30 thế giới vào năm 2028.",
+  "src": [
+   {
+    "t": "Đề xuất một số quy định mới về đầu tư (Bộ Tài chính, giai đoạn dự thảo) – Báo Điện tử Chính phủ",
+    "u": "https://baochinhphu.vn/de-xuat-mot-so-quy-dinh-moi-ve-dau-tu-102260819165154435.htm"
+   },
+   {
+    "t": "Tóm tắt chính thức tại họp báo công bố Lệnh của Chủ tịch nước – Cổng Thông tin điện tử Chính phủ",
+    "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+   }
+  ]
+ }
+}

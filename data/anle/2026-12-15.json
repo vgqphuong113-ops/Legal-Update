@@ -1,0 +1,410 @@
+{
+ "date": "2026-12-15",
+ "kicker": "Án lệ tuần",
+ "big": "09/2016/AL",
+ "title": "Án lệ số 09/2016/AL về xác định lãi suất nợ quá hạn trung bình trên thị trường và việc trả lãi trên số tiền phạt vi phạm, bồi thường thiệt hại",
+ "headline": "Án lệ về lãi chậm trả sắp mất điểm tựa: Điều 306 Luật Thương mại bị bãi bỏ từ 01/01/2028",
+ "summary": "Án lệ số 09/2016/AL vẫn đang có hiệu lực và được tòa án, trọng tài viện dẫn nhiều; nhưng phần công thức tính lãi đã được Nghị quyết số 01/2019/NQ-HĐTP luật hóa, còn căn cứ của án lệ là Điều 306 Luật Thương mại sẽ bị bãi bỏ cùng toàn bộ chế định hợp đồng và chế tài của Luật Thương mại từ 01/01/2028.",
+ "summary_src": [
+  {
+   "t": "Án lệ số 09/2016/AL – Trang tin điện tử về án lệ, Tòa án nhân dân tối cao",
+   "u": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014309"
+  },
+  {
+   "t": "Trịnh Thục Hiền, Nguyễn Trường Ngọc, “Lãi suất nợ quá hạn đối với số tiền chậm trả: Nhìn từ án lệ số 09/2016/AL”, Tạp chí Phát triển Khoa học và Công nghệ – Kinh tế-Luật và Quản lý, tập 8 số 1 (2024)",
+   "u": "https://ebl.vnuhcmjournal.com.vn/index.php/ebl/article/view/1288"
+  },
+  {
+   "t": "Công bố Lệnh của Chủ tịch nước về 10 luật lĩnh vực kinh tế – tài chính – đầu tư – Cổng Pháp luật quốc gia",
+   "u": "https://phapluat.gov.vn/tin-tuc/chinh-sach-moi/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu"
+  }
+ ],
+ "meta": [
+  [
+   "Trạng thái",
+   "Đang có hiệu lực (theo Trang tin điện tử về án lệ)"
+  ],
+  [
+   "Công bố",
+   "Quyết định số 698/QĐ-CA ngày 17/10/2016 của Chánh án Tòa án nhân dân tối cao"
+  ],
+  [
+   "Nguồn án lệ",
+   "Quyết định giám đốc thẩm số 07/2013/KDTM-GĐT ngày 15/3/2013 của Hội đồng Thẩm phán Tòa án nhân dân tối cao"
+  ],
+  [
+   "Lĩnh vực",
+   "Kinh doanh, thương mại – tranh chấp hợp đồng mua bán hàng hóa"
+  ]
+ ],
+ "meta_src": [
+  {
+   "t": "Án lệ số 09/2016/AL – Trang tin điện tử về án lệ, Tòa án nhân dân tối cao",
+   "u": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014309"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "15/3/2013",
+   "l": "Hội đồng Thẩm phán ra Quyết định giám đốc thẩm số 07/2013/KDTM-GĐT",
+   "src": [
+    {
+     "t": "Án lệ số 09/2016/AL – Trang tin điện tử về án lệ, Tòa án nhân dân tối cao",
+     "u": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014309"
+    }
+   ]
+  },
+  {
+   "d": "17/10/2016",
+   "l": "Án lệ số 09/2016/AL được công bố theo Quyết định số 698/QĐ-CA",
+   "src": [
+    {
+     "t": "Án lệ số 09/2016/AL – Trang tin điện tử về án lệ, Tòa án nhân dân tối cao",
+     "u": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014309"
+    }
+   ]
+  },
+  {
+   "d": "15/3/2019",
+   "l": "Nghị quyết số 01/2019/NQ-HĐTP có hiệu lực, Điều 11 hướng dẫn cách tính lãi suất nợ quá hạn trung bình",
+   "src": [
+    {
+     "t": "Nghị quyết số 01/2019/NQ-HĐTP – Tạp chí Tòa án nhân dân điện tử",
+     "u": "https://tapchitoaan.vn/nghi-quyet-so-01-2019-nq-hdtp-huong-dan-ap-dung-mot-so-quy-dinh-cua-phap-luat-ve-lai-lai-suat-phat-vi-pham"
+    },
+    {
+     "t": "Trịnh Thục Hiền, Nguyễn Trường Ngọc, “Lãi suất nợ quá hạn đối với số tiền chậm trả: Nhìn từ án lệ số 09/2016/AL”, Tạp chí Phát triển Khoa học và Công nghệ – Kinh tế-Luật và Quản lý, tập 8 số 1 (2024)",
+     "u": "https://ebl.vnuhcmjournal.com.vn/index.php/ebl/article/view/1288"
+    }
+   ]
+  },
+  {
+   "d": "13/11/2026",
+   "l": "Quốc hội thông qua Luật số 27/2026/QH16 sửa đổi Luật Thương mại",
+   "src": [
+    {
+     "t": "Quốc hội thông qua Luật sửa đổi, bổ sung một số điều của 4 luật thuộc lĩnh vực công thương – Báo Điện tử Chính phủ",
+     "u": "https://baochinhphu.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-4-luat-thuoc-linh-vuc-cong-thuong-102261113153743625.htm"
+    }
+   ]
+  },
+  {
+   "d": "01/01/2028",
+   "l": "Bãi bỏ chế định hợp đồng và Chương VII (chế tài) của Luật Thương mại",
+   "src": [
+    {
+     "t": "Công bố Lệnh của Chủ tịch nước về 10 luật lĩnh vực kinh tế – tài chính – đầu tư – Cổng Pháp luật quốc gia",
+     "u": "https://phapluat.gov.vn/tin-tuc/chinh-sach-moi/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu"
+    },
+    {
+     "t": "Bỏ mức trần phạt vi phạm hợp đồng 8% trong thương mại từ 01/01/2028 – LuatVietnam",
+     "u": "https://luatvietnam.vn/tin-van-ban-moi/bo-muc-tran-phat-vi-pham-hop-dong-trong-thuong-mai-tu-01-01-2028-186-116701-article.html"
+    }
+   ],
+   "hot": true
+  }
+ ],
+ "sections": [
+  {
+   "id": "tinh-huong",
+   "h": "Tình huống và giải pháp pháp lý",
+   "type": "text",
+   "p": [
+    {
+     "text": "Vụ án: tranh chấp hợp đồng mua bán phôi thép giữa Công ty thép Việt Ý (bên mua) và Công ty kim khí Hưng Yên (bên bán). Bên mua đã ứng trước tiền cho bốn hợp đồng nhưng bên bán không giao hoặc không giao đủ hàng. Hợp đồng thỏa thuận bên bán chịu phạt 2% giá trị đơn hàng đã xác nhận nếu giao sai chủng loại hoặc không giao hàng. Tòa án cấp sơ thẩm chỉ dựa vào các hợp đồng bên mua ký với nhà sản xuất khác để buộc bên bán bồi thường khoản chênh lệch giá.",
+     "src": [
+      {
+       "t": "Án lệ số 09/2016/AL – Trang tin điện tử về án lệ, Tòa án nhân dân tối cao",
+       "u": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014309"
+      },
+      {
+       "t": "Trịnh Thục Hiền, Nguyễn Trường Ngọc, “Lãi suất nợ quá hạn đối với số tiền chậm trả: Nhìn từ án lệ số 09/2016/AL”, Tạp chí Phát triển Khoa học và Công nghệ – Kinh tế-Luật và Quản lý, tập 8 số 1 (2024)",
+       "u": "https://ebl.vnuhcmjournal.com.vn/index.php/ebl/article/view/1288"
+      }
+     ]
+    },
+    {
+     "text": "Tình huống 1 – Giải pháp 1: bên bán không giao hàng phải hoàn trả tiền ứng trước kèm tiền lãi do chậm thanh toán, tính theo lãi suất nợ quá hạn trung bình của ít nhất ba ngân hàng tại địa phương tại thời điểm thanh toán (xét xử sơ thẩm), trừ trường hợp có thỏa thuận khác hoặc pháp luật có quy định khác.",
+     "src": [
+      {
+       "t": "Án lệ số 09/2016/AL – Trang tin điện tử về án lệ, Tòa án nhân dân tối cao",
+       "u": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014309"
+      }
+     ]
+    },
+    {
+     "text": "Tình huống 2 – Giải pháp 2: khi hợp đồng mua bán hàng hóa phát sinh nghĩa vụ trả tiền phạt vi phạm, bồi thường thiệt hại, người có nghĩa vụ không phải trả lãi trên số tiền phạt vi phạm, tiền bồi thường thiệt hại đó.",
+     "src": [
+      {
+       "t": "Án lệ số 09/2016/AL – Trang tin điện tử về án lệ, Tòa án nhân dân tối cao",
+       "u": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014309"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doi-chieu",
+   "h": "Án lệ so với quy định hiện hành",
+   "type": "compare",
+   "l1": "Án lệ nói gì",
+   "l2": "Quy định hiện hành",
+   "rows": [
+    {
+     "topic": "Cách tính lãi suất nợ quá hạn trung bình",
+     "tag": "Lưu ý",
+     "left": "Lấy trung bình lãi suất nợ quá hạn của ít nhất ba ngân hàng tại địa phương, tại thời điểm xét xử sơ thẩm.",
+     "right": "Điều 306 Luật Thương mại 2005 chỉ nêu “lãi suất nợ quá hạn trung bình trên thị trường”, không nói cách tính. Điều 11 Nghị quyết số 01/2019/NQ-HĐTP (hiệu lực 15/3/2019) hướng dẫn: lấy trung bình của ít nhất ba ngân hàng thương mại có trụ sở, chi nhánh hoặc phòng giao dịch tại tỉnh nơi Tòa án giải quyết.",
+     "note": "Theo nhóm tác giả Trịnh Thục Hiền và Nguyễn Trường Ngọc, phần công thức của án lệ đã được Điều 11 Nghị quyết số 01/2019/NQ-HĐTP thay thế, vì nghị quyết có hiệu lực cao hơn án lệ.",
+     "src": [
+      {
+       "t": "Án lệ số 09/2016/AL – Trang tin điện tử về án lệ, Tòa án nhân dân tối cao",
+       "u": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014309"
+      },
+      {
+       "t": "“Khó khăn khi xác định mức lãi suất chậm thanh toán trong hợp đồng xây dựng” – Tạp chí Tòa án nhân dân điện tử",
+       "u": "https://tapchitoaan.vn/kho-khan-khi-xac-dinh-muc-lai-suat-cham-thanh-toan-trong-hop-dong-xay-dung9311.html"
+      },
+      {
+       "t": "Trịnh Thục Hiền, Nguyễn Trường Ngọc, “Lãi suất nợ quá hạn đối với số tiền chậm trả: Nhìn từ án lệ số 09/2016/AL”, Tạp chí Phát triển Khoa học và Công nghệ – Kinh tế-Luật và Quản lý, tập 8 số 1 (2024)",
+       "u": "https://ebl.vnuhcmjournal.com.vn/index.php/ebl/article/view/1288"
+      }
+     ]
+    },
+    {
+     "topic": "Phạm vi khoản tiền được tính lãi chậm trả",
+     "tag": "Khen",
+     "left": "Áp dụng lãi chậm trả theo Điều 306 cho cả khoản tiền ứng trước mà bên bán phải hoàn trả khi không giao hàng.",
+     "right": "Điều 306 Luật Thương mại 2005 quy định quyền yêu cầu tiền lãi khi bên vi phạm chậm thanh toán tiền hàng, thù lao dịch vụ và chi phí hợp lý khác.",
+     "note": "Đây là phần còn nguyên giá trị: án lệ mở rộng Điều 306 sang các khoản tiền phải trả do một bên không thực hiện hợp đồng, không chỉ tiền hàng.",
+     "src": [
+      {
+       "t": "Trịnh Thục Hiền, Nguyễn Trường Ngọc, “Lãi suất nợ quá hạn đối với số tiền chậm trả: Nhìn từ án lệ số 09/2016/AL”, Tạp chí Phát triển Khoa học và Công nghệ – Kinh tế-Luật và Quản lý, tập 8 số 1 (2024)",
+       "u": "https://ebl.vnuhcmjournal.com.vn/index.php/ebl/article/view/1288"
+      },
+      {
+       "t": "“Khó khăn khi xác định mức lãi suất chậm thanh toán trong hợp đồng xây dựng” – Tạp chí Tòa án nhân dân điện tử",
+       "u": "https://tapchitoaan.vn/kho-khan-khi-xac-dinh-muc-lai-suat-cham-thanh-toan-trong-hop-dong-xay-dung9311.html"
+      }
+     ]
+    },
+    {
+     "topic": "Không tính lãi trên tiền phạt vi phạm, bồi thường thiệt hại",
+     "tag": "Khen",
+     "left": "Không buộc trả lãi trên số tiền phạt vi phạm và tiền bồi thường thiệt hại.",
+     "right": "Điều 306 Luật Thương mại 2005 chỉ nói tiền lãi trên tiền hàng, thù lao dịch vụ và chi phí hợp lý; luật không quy định trực tiếp việc tính lãi trên tiền phạt, tiền bồi thường.",
+     "note": "Án lệ lấp khoảng trống, tránh tình trạng tính lãi chồng lên chế tài.",
+     "src": [
+      {
+       "t": "Án lệ số 09/2016/AL – Trang tin điện tử về án lệ, Tòa án nhân dân tối cao",
+       "u": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014309"
+      },
+      {
+       "t": "“Khó khăn khi xác định mức lãi suất chậm thanh toán trong hợp đồng xây dựng” – Tạp chí Tòa án nhân dân điện tử",
+       "u": "https://tapchitoaan.vn/kho-khan-khi-xac-dinh-muc-lai-suat-cham-thanh-toan-trong-hop-dong-xay-dung9311.html"
+      }
+     ]
+    },
+    {
+     "topic": "Điểm tựa pháp lý từ 01/01/2028",
+     "tag": "Chê",
+     "left": "Toàn bộ giải pháp dựa trên Điều 306 Luật Thương mại 2005.",
+     "right": "Luật số 27/2026/QH16 bãi bỏ chế định hợp đồng và Chương VII (chế tài, giải quyết tranh chấp) của Luật Thương mại từ 01/01/2028; hợp đồng mua bán hàng hóa, dịch vụ khi đó áp dụng Bộ luật Dân sự 2015. Lãi chậm trả theo Điều 357 Bộ luật Dân sự: theo thỏa thuận nhưng không vượt khoản 1 Điều 468 (20%/năm); không thỏa thuận thì theo khoản 2 Điều 468 (10%/năm). Hợp đồng giao kết trước 01/01/2028 vẫn áp dụng luật tại thời điểm giao kết, trừ khi các bên thỏa thuận khác.",
+     "note": "Với hợp đồng giao kết từ 01/01/2028, căn cứ để áp dụng án lệ (Điều 306) không còn; mức lãi mặc định chuyển từ lãi suất nợ quá hạn của ngân hàng sang 10%/năm theo Bộ luật Dân sự nếu các bên không thỏa thuận.",
+     "src": [
+      {
+       "t": "Công bố Lệnh của Chủ tịch nước về 10 luật lĩnh vực kinh tế – tài chính – đầu tư – Cổng Pháp luật quốc gia",
+       "u": "https://phapluat.gov.vn/tin-tuc/chinh-sach-moi/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu"
+      },
+      {
+       "t": "Bỏ mức trần phạt vi phạm hợp đồng 8% trong thương mại từ 01/01/2028 – LuatVietnam",
+       "u": "https://luatvietnam.vn/tin-van-ban-moi/bo-muc-tran-phat-vi-pham-hop-dong-trong-thuong-mai-tu-01-01-2028-186-116701-article.html"
+      },
+      {
+       "t": "“Khó khăn khi xác định mức lãi suất chậm thanh toán trong hợp đồng xây dựng” – Tạp chí Tòa án nhân dân điện tử",
+       "u": "https://tapchitoaan.vn/kho-khan-khi-xac-dinh-muc-lai-suat-cham-thanh-toan-trong-hop-dong-xay-dung9311.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "binh-luan",
+   "h": "Bình luận của chuyên gia",
+   "type": "points",
+   "items": [
+    {
+     "tag": "Khen",
+     "who": "Bài nghiên cứu trên Cổng thông tin điện tử Tòa án nhân dân tối cao",
+     "text": "Đánh giá nội dung Án lệ số 09/2016/AL là thuyết phục; dù hình thành từ hợp đồng kinh tế, hướng giải quyết cần được vận dụng tương tự cho các trường hợp khác.",
+     "src": {
+      "t": "“Lãi chậm trả tiền trong án lệ năm 2016” – Cổng thông tin điện tử Tòa án nhân dân tối cao",
+      "u": "https://www.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND156062"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Trịnh Thục Hiền (Trường Đại học Kinh tế – Luật, Đại học Quốc gia Thành phố Hồ Chí Minh) và Nguyễn Trường Ngọc (Trường Đại học Hoa Sen)",
+     "text": "Án lệ chỉ còn hiệu lực một phần: công thức tính lãi đã bị Điều 11 Nghị quyết số 01/2019/NQ-HĐTP thay thế, phần mở rộng phạm vi Điều 306 vẫn giữ giá trị. Nhóm đếm được khoảng 55 bản án áp dụng mức lãi của án lệ; một số tòa coi mức này là trần đối với lãi suất thỏa thuận, điều các tác giả không đồng ý.",
+     "src": {
+      "t": "Trịnh Thục Hiền, Nguyễn Trường Ngọc, “Lãi suất nợ quá hạn đối với số tiền chậm trả: Nhìn từ án lệ số 09/2016/AL”, Tạp chí Phát triển Khoa học và Công nghệ – Kinh tế-Luật và Quản lý, tập 8 số 1 (2024)",
+      "u": "https://ebl.vnuhcmjournal.com.vn/index.php/ebl/article/view/1288"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Thạc sĩ, luật sư Kiều Anh Vũ (KAV Lawyers)",
+     "text": "Án lệ không nói rõ lấy lãi suất nợ quá hạn của loại khoản vay nào (ngắn, trung hay dài hạn), nên mỗi tòa chọn một kiểu; lấy mốc xét xử sơ thẩm khiến lãi không chạy trong thời gian phúc thẩm; chưa rõ trọng tài có được áp dụng án lệ hay không. Đề nghị Tòa án nhân dân tối cao ban hành án lệ mới chính xác hơn, trong lúc chờ thì dùng án lệ song song với Nghị quyết số 01/2019/NQ-HĐTP.",
+     "src": {
+      "t": "Kiều Anh Vũ, “Áp dụng Án lệ số 09/2016/AL trong giải quyết tranh chấp kinh doanh, thương mại tại Tòa án và Trọng tài” – Trung tâm Trọng tài Thương mại Miền Trung, 15/12/2023",
+      "u": "https://mcac.vn/giai-quyet-tranh-chap-kinh-doanh-thuong-mai-tai-toa-an-va-trong-tai"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Ngọc Sơn (Hải Phòng), khi thảo luận dự thảo Luật sửa đổi Luật Thương mại",
+     "text": "Bãi bỏ toàn bộ chế định hợp đồng và Chương VII không chỉ là kỹ thuật lập pháp mà làm thay đổi cách phân bổ quyền, nghĩa vụ và rủi ro; bỏ trần phạt 8% có thể bất lợi cho doanh nghiệp nhỏ và vừa. Đề nghị có bảng đối chiếu từng quy định bị bãi bỏ với quy định thay thế.",
+     "src": {
+      "t": "Thảo luận tại Hội trường, 28/10/2026 – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hieu-qua-bao-ve-nguoi-tieu-dung-phai-duoc-do-bang-thiet-hai-duoc-giai-quyet-thuc-chat-10440885.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "thuc-tien",
+   "h": "Án lệ trong thực tiễn xét xử và trọng tài",
+   "type": "table",
+   "cols": [
+    "Vụ việc",
+    "Cách áp dụng",
+    "Nguồn"
+   ],
+   "rows": [
+    {
+     "c": [
+      "Bản án số 109/2017/KDTM-PT, Tòa án nhân dân Thành phố Hà Nội",
+      "Áp dụng án lệ; giữ mức 7,7%/năm của cấp sơ thẩm vì thấp hơn, có lợi cho bị đơn."
+     ],
+     "src": [
+      {
+       "t": "Kiều Anh Vũ, “Áp dụng Án lệ số 09/2016/AL trong giải quyết tranh chấp kinh doanh, thương mại tại Tòa án và Trọng tài” – Trung tâm Trọng tài Thương mại Miền Trung, 15/12/2023",
+       "u": "https://mcac.vn/giai-quyet-tranh-chap-kinh-doanh-thuong-mai-tai-toa-an-va-trong-tai"
+      }
+     ]
+    },
+    {
+     "c": [
+      "Bản án số 04/2020/KDTM-ST, Tòa án nhân dân quận Sơn Trà, Đà Nẵng",
+      "Tính trung bình lãi suất nợ quá hạn ngắn hạn của ba ngân hàng (12,75%, 10,5%, 14,25%) được khoảng 12,5%/năm; chấp nhận mức 7%/năm nguyên đơn yêu cầu."
+     ],
+     "src": [
+      {
+       "t": "Kiều Anh Vũ, “Áp dụng Án lệ số 09/2016/AL trong giải quyết tranh chấp kinh doanh, thương mại tại Tòa án và Trọng tài” – Trung tâm Trọng tài Thương mại Miền Trung, 15/12/2023",
+       "u": "https://mcac.vn/giai-quyet-tranh-chap-kinh-doanh-thuong-mai-tai-toa-an-va-trong-tai"
+      }
+     ]
+    },
+    {
+     "c": [
+      "Bản án số 03/2021/KDTM-PT, Tòa án nhân dân tỉnh Hải Dương",
+      "Dùng khoảng lãi suất 11,55% – 17,6% theo án lệ để đánh giá mức nguyên đơn yêu cầu là phù hợp."
+     ],
+     "src": [
+      {
+       "t": "Kiều Anh Vũ, “Áp dụng Án lệ số 09/2016/AL trong giải quyết tranh chấp kinh doanh, thương mại tại Tòa án và Trọng tài” – Trung tâm Trọng tài Thương mại Miền Trung, 15/12/2023",
+       "u": "https://mcac.vn/giai-quyet-tranh-chap-kinh-doanh-thuong-mai-tai-toa-an-va-trong-tai"
+      }
+     ]
+    },
+    {
+     "c": [
+      "Bản án số 04/2019/KDTM-PT, Tòa án nhân dân Thành phố Hải Phòng",
+      "Áp dụng án lệ để tính lãi chậm thi hành án; tác giả cho rằng áp dụng sai vì án lệ chỉ về chậm thanh toán tiền hàng."
+     ],
+     "src": [
+      {
+       "t": "Kiều Anh Vũ, “Áp dụng Án lệ số 09/2016/AL trong giải quyết tranh chấp kinh doanh, thương mại tại Tòa án và Trọng tài” – Trung tâm Trọng tài Thương mại Miền Trung, 15/12/2023",
+       "u": "https://mcac.vn/giai-quyet-tranh-chap-kinh-doanh-thuong-mai-tai-toa-an-va-trong-tai"
+      }
+     ]
+    },
+    {
+     "c": [
+      "Phán quyết của Trung tâm Trọng tài Quốc tế Việt Nam (không nêu số)",
+      "Lấy trung bình lãi suất USD của ba ngân hàng, được 9,4%/năm, theo cách của án lệ."
+     ],
+     "src": [
+      {
+       "t": "Kiều Anh Vũ, “Áp dụng Án lệ số 09/2016/AL trong giải quyết tranh chấp kinh doanh, thương mại tại Tòa án và Trọng tài” – Trung tâm Trọng tài Thương mại Miền Trung, 15/12/2023",
+       "u": "https://mcac.vn/giai-quyet-tranh-chap-kinh-doanh-thuong-mai-tai-toa-an-va-trong-tai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "viec-can-lam",
+   "h": "Việc cần làm",
+   "type": "todo",
+   "items": [
+    "Hợp đồng thương mại ký trước 01/01/2028: ghi rõ mức lãi chậm trả hoặc cách tính (ngân hàng tham chiếu, loại khoản vay, thời điểm tính) để tránh tranh cãi.",
+    "Hợp đồng ký từ 01/01/2028: không còn Điều 306; nếu muốn lãi chậm trả cao hơn 10%/năm thì phải thỏa thuận (tối đa 20%/năm theo Bộ luật Dân sự).",
+    "Khi khởi kiện: chuẩn bị chứng cứ lãi suất nợ quá hạn của ít nhất ba ngân hàng thương mại tại tỉnh nơi tòa án giải quyết; không yêu cầu lãi trên tiền phạt, tiền bồi thường."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Án lệ số 09/2016/AL – Trang tin điện tử về án lệ, Tòa án nhân dân tối cao",
+   "o": "Tòa án nhân dân tối cao",
+   "u": "https://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND014309"
+  },
+  {
+   "t": "“Lãi chậm trả tiền trong án lệ năm 2016” – Cổng thông tin điện tử Tòa án nhân dân tối cao",
+   "o": "Tòa án nhân dân tối cao",
+   "u": "https://www.toaan.gov.vn/webcenter/ShowProperty?nodeId=/UCMServer/TAND156062"
+  },
+  {
+   "t": "Nghị quyết số 01/2019/NQ-HĐTP – Tạp chí Tòa án nhân dân điện tử",
+   "o": "Tạp chí Tòa án nhân dân",
+   "u": "https://tapchitoaan.vn/nghi-quyet-so-01-2019-nq-hdtp-huong-dan-ap-dung-mot-so-quy-dinh-cua-phap-luat-ve-lai-lai-suat-phat-vi-pham"
+  },
+  {
+   "t": "“Khó khăn khi xác định mức lãi suất chậm thanh toán trong hợp đồng xây dựng” – Tạp chí Tòa án nhân dân điện tử",
+   "o": "Tạp chí Tòa án nhân dân",
+   "u": "https://tapchitoaan.vn/kho-khan-khi-xac-dinh-muc-lai-suat-cham-thanh-toan-trong-hop-dong-xay-dung9311.html"
+  },
+  {
+   "t": "Công bố Lệnh của Chủ tịch nước về 10 luật lĩnh vực kinh tế – tài chính – đầu tư – Cổng Pháp luật quốc gia",
+   "o": "Bộ Tư pháp",
+   "u": "https://phapluat.gov.vn/tin-tuc/chinh-sach-moi/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu"
+  },
+  {
+   "t": "Quốc hội thông qua Luật sửa đổi, bổ sung một số điều của 4 luật thuộc lĩnh vực công thương – Báo Điện tử Chính phủ",
+   "o": "Báo Điện tử Chính phủ",
+   "u": "https://baochinhphu.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-4-luat-thuoc-linh-vuc-cong-thuong-102261113153743625.htm"
+  },
+  {
+   "t": "Thảo luận tại Hội trường, 28/10/2026 – Báo Đại biểu Nhân dân",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/hieu-qua-bao-ve-nguoi-tieu-dung-phai-duoc-do-bang-thiet-hai-duoc-giai-quyet-thuc-chat-10440885.html"
+  },
+  {
+   "t": "Trịnh Thục Hiền, Nguyễn Trường Ngọc, “Lãi suất nợ quá hạn đối với số tiền chậm trả: Nhìn từ án lệ số 09/2016/AL”, Tạp chí Phát triển Khoa học và Công nghệ – Kinh tế-Luật và Quản lý, tập 8 số 1 (2024)",
+   "o": "Đại học Quốc gia Thành phố Hồ Chí Minh",
+   "u": "https://ebl.vnuhcmjournal.com.vn/index.php/ebl/article/view/1288"
+  },
+  {
+   "t": "Kiều Anh Vũ, “Áp dụng Án lệ số 09/2016/AL trong giải quyết tranh chấp kinh doanh, thương mại tại Tòa án và Trọng tài” – Trung tâm Trọng tài Thương mại Miền Trung, 15/12/2023",
+   "o": "Trung tâm Trọng tài Thương mại Miền Trung",
+   "u": "https://mcac.vn/giai-quyet-tranh-chap-kinh-doanh-thuong-mai-tai-toa-an-va-trong-tai"
+  },
+  {
+   "t": "Bỏ mức trần phạt vi phạm hợp đồng 8% trong thương mại từ 01/01/2028 – LuatVietnam",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/tin-van-ban-moi/bo-muc-tran-phat-vi-pham-hop-dong-trong-thuong-mai-tu-01-01-2028-186-116701-article.html"
+  }
+ ],
+ "note": "Trang tin điện tử về án lệ của Tòa án nhân dân tối cao không mở được bằng công cụ tự động lúc soạn; nội dung án lệ được đối chiếu qua bản hiển thị của chính trang này trong kết quả tìm kiếm và bài phân tích của nhóm tác giả Trịnh Thục Hiền, Nguyễn Trường Ngọc. Ý kiến đại biểu Quốc hội được nêu khi thảo luận dự thảo."
+}

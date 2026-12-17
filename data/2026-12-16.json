@@ -1,0 +1,726 @@
+{
+ "date": "2026-12-16",
+ "headline": "Luật Cạnh tranh bước vào kinh tế số: ngưỡng thống lĩnh 10% kèm sức mạnh thị trường, thời hiệu 5 năm, và Luật Thương mại trả hợp đồng về Bộ luật Dân sự",
+ "summary": "Luật số 27/2026/QH16 sửa bốn luật cùng lúc: Luật Cạnh tranh bổ sung công cụ xử lý nền tảng số (thị phần theo giao dịch số, hành vi tự ưu tiên, giao diện thao túng), làm chắc thời hạn thẩm định tập trung kinh tế và nâng thời hiệu lên 5 năm; Luật Thương mại bỏ chế định hợp đồng, chế tài (kể cả trần phạt 8%) từ 01/01/2028; Luật Bảo vệ quyền lợi người tiêu dùng yêu cầu đồng ý dữ liệu theo từng mục đích.",
+ "labels": [
+  "Quy định hiện hành",
+  "Luật số 27/2026/QH16"
+ ],
+ "law": {
+  "name": "Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng",
+  "number": "27/2026/QH16",
+  "amends": "Luật Thương mại số 36/2005/QH11; Luật Cạnh tranh số 23/2018/QH14; Luật Quản lý ngoại thương số 05/2017/QH14; Luật Bảo vệ quyền lợi người tiêu dùng số 19/2023/QH15 (cùng các luật sửa đổi, bổ sung)",
+  "passed": "13/11/2026 – Kỳ họp thứ hai, Quốc hội khóa XVI",
+  "effective": "01/7/2027 (bãi bỏ chế định hợp đồng, chế tài trong Luật Thương mại: 01/01/2028)",
+  "status": "Đã thông qua, đã công bố, chưa có hiệu lực",
+  "text_note": "Quy định hiện hành đối chiếu với văn bản Luật Cạnh tranh 2018 và Luật Bảo vệ quyền lợi người tiêu dùng 2023 đăng trên cổng thông tin cơ quan nhà nước địa phương và toàn văn trên Thư viện Pháp luật. Cổng Thông tin điện tử Chính phủ mới đăng thông tin công bố, chưa đăng toàn văn Luật số 27/2026/QH16, nên từng khoản của luật mới được đối chiếu với toàn văn trên Thư viện Pháp luật và bản tóm tắt của LuatVietnam. Nội dung Luật Thương mại 2005 (trần phạt 8%, thời hiệu 2 năm) lấy theo tóm tắt của LuatVietnam, chưa đối chiếu được trên cổng chính thống. Ý kiến đại biểu Quốc hội nêu khi thảo luận dự thảo (tháng 8–10/2026); bản cuối có thể đã chỉnh lý. Bài này tập trung vào Luật Cạnh tranh, Luật Thương mại và Luật Bảo vệ quyền lợi người tiêu dùng; phần Luật Quản lý ngoại thương (phân cấp cấp giấy chứng nhận xuất xứ cho Ủy ban nhân dân cấp tỉnh, quá cảnh chuyển sang thông báo) chỉ nêu tại bối cảnh."
+ },
+ "context": {
+  "text": "Luật số 27/2026/QH16 là luật “một luật sửa nhiều luật” do Bộ Công Thương chủ trì soạn thảo, được Bộ trưởng Lê Mạnh Hùng trình Quốc hội ngày 20/10/2026 và thông qua ngày 13/11/2026. Dự án thể chế hóa chủ trương phân cấp, phân quyền, cắt giảm thủ tục hành chính và tháo gỡ điểm nghẽn, đặc biệt trong kinh tế số: bãi bỏ hoặc đơn giản hóa 20 thủ tục, điều kiện kinh doanh, phân cấp 10 nội dung và xử lý 31 vướng mắc. Đây là lần sửa đổi đầu tiên của Luật Cạnh tranh 2018 và Luật Bảo vệ quyền lợi người tiêu dùng 2023; với Luật Quản lý ngoại thương, giấy chứng nhận xuất xứ được phân cấp cho Ủy ban nhân dân cấp tỉnh và quá cảnh chuyển sang thông báo với hải quan.",
+  "src": [
+   {
+    "t": "Bộ trưởng Lê Mạnh Hùng trình bày tờ trình dự án luật, 20/10/2026 – Cổng Thông tin Bộ Công Thương",
+    "u": "https://moit.gov.vn/tin-tuc/bo-truong-le-manh-hung-trinh-bay-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thuong-mai-luat-canh-tranh-luat-quan-ly.html"
+   },
+   {
+    "t": "Bộ trưởng Lê Mạnh Hùng giải trình 6 vấn đề đại biểu Quốc hội nêu, 28/10/2026 – Cổng Thông tin Bộ Công Thương",
+    "u": "https://moit.gov.vn/tin-tuc/bo-truong-le-manh-hung-giai-trinh-6-van-de-dai-bieu-quoc-hoi-neu-ve-du-an-sua-4-luat-trong-linh-vuc-thuong-mai.html"
+   },
+   {
+    "t": "Công bố Lệnh của Chủ tịch nước về 10 luật lĩnh vực kinh tế – tài chính – đầu tư – Cổng Thông tin điện tử Chính phủ",
+    "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "10%",
+   "l": "thị phần tối thiểu để bị xét thống lĩnh khi có sức mạnh thị trường đáng kể"
+  },
+  {
+   "v": "16",
+   "l": "yếu tố đánh giá sức mạnh thị trường (trước đây 9)"
+  },
+  {
+   "v": "5 năm",
+   "l": "thời hiệu xử phạt vi phạm cạnh tranh đặc thù"
+  },
+  {
+   "v": "2 tỷ đồng",
+   "l": "mức phạt tối đa vi phạm khác (trước đây 200 triệu đồng)"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "20/10/2026",
+   "l": "Chính phủ trình dự án luật tại Kỳ họp thứ hai, Quốc hội khóa XVI"
+  },
+  {
+   "d": "13/11/2026",
+   "l": "Quốc hội thông qua Luật số 27/2026/QH16"
+  },
+  {
+   "d": "12/2026",
+   "l": "Công bố Lệnh của Chủ tịch nước"
+  },
+  {
+   "d": "01/7/2027",
+   "l": "Ngày hiệu lực chung của luật"
+  },
+  {
+   "d": "01/01/2028",
+   "l": "Bãi bỏ chế định hợp đồng, chế tài trong Luật Thương mại; hợp đồng mới áp dụng Bộ luật Dân sự"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Ngưỡng vị trí thống lĩnh và tiêu chí “sức mạnh thị trường đáng kể”",
+   "article": "Luật Cạnh tranh: Điều 24, Điều 26 (khoản 9, 10 Điều 2 Luật số 27/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Doanh nghiệp bị coi là có vị trí thống lĩnh nếu có sức mạnh thị trường đáng kể theo Điều 26 hoặc có thị phần từ 30% trở lên trên thị trường liên quan. Nhóm doanh nghiệp thống lĩnh được xác định theo thị phần kết hợp (hai doanh nghiệp từ 50%, ba từ 65%, bốn từ 75%, năm trở lên từ 85%), không tính doanh nghiệp có thị phần dưới 10%. Điều 26 liệt kê 9 yếu tố đánh giá sức mạnh thị trường: tương quan thị phần, sức mạnh tài chính, rào cản gia nhập, khả năng kiểm soát phân phối, lợi thế công nghệ, hạ tầng, quyền sở hữu trí tuệ, khả năng chuyển đổi nguồn cung, cầu và yếu tố đặc thù ngành.",
+   "new": "Doanh nghiệp có thị phần từ 30% trở lên vẫn bị coi là thống lĩnh; doanh nghiệp có thị phần từ 10% trở lên chỉ bị coi là thống lĩnh khi được chứng minh có sức mạnh thị trường đáng kể. Theo các tài liệu thảo luận, doanh nghiệp dưới 10% thị phần không bị xác định là thống lĩnh dù có bằng chứng khác. Điều 26 được mở rộng thành 16 yếu tố (điểm a đến điểm p), bổ sung các yếu tố đặc thù của kinh tế số như dữ liệu, hiệu ứng mạng lưới, chi phí chuyển đổi và hệ sinh thái.",
+   "reason": {
+    "text": "Bộ Công Thương giải trình rằng ngưỡng 10% tham khảo kinh nghiệm Hàn Quốc và Liên minh châu Âu, nhằm tạo vùng an toàn cho doanh nghiệp nhỏ; đồng thời cần bộ tiêu chí phản ánh sức mạnh thị trường trên nền tảng số (dữ liệu người dùng, hiệu ứng mạng, hệ sinh thái), và việc sở hữu công nghệ, dữ liệu từ đổi mới sáng tạo không tự động bị coi là vi phạm.",
+    "src": [
+     {
+      "t": "Bộ trưởng Lê Mạnh Hùng giải trình 6 vấn đề đại biểu Quốc hội nêu, 28/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/tin-tuc/bo-truong-le-manh-hung-giai-trinh-6-van-de-dai-bieu-quoc-hoi-neu-ve-du-an-sua-4-luat-trong-linh-vuc-thuong-mai.html"
+     },
+     {
+      "t": "Hoàn thiện phương pháp tính thị phần trên nền tảng số, 28/10/2026 – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/nhieu-giai-phap-dot-pha-de-hoan-thien-phuong-phap-tinh-thi-phan-tren-nen-tang-so-post1144750.vnp"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Trần Mạnh Huy (Thành phố Đà Nẵng)",
+     "text": "Khi thảo luận dự thảo ngày 28/10/2026, ông không đồng tình coi ngưỡng 10% là ranh giới tuyệt đối, vì quyền kiểm soát dữ liệu, hạ tầng hoặc khả năng tiếp cận có thể quan trọng hơn thị phần; đề nghị giữ khả năng xác định thống lĩnh dựa trên bằng chứng.",
+     "src": {
+      "t": "Đại biểu Quốc hội đánh giá cao nhiều nội dung sửa đổi 4 luật, 28/10/2026 – Tạp chí Công Thương",
+      "u": "https://tapchicongthuong.vn/dai-bieu-quoc-hoi-dong-tinh--danh-gia-cao-nhieu-noi-dung-sua-doi-4-luat-linh-vuc-cong-thuong-561708.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Ngọc Sơn (Thành phố Hải Phòng)",
+     "text": "Khi thảo luận dự thảo ngày 28/10/2026, ông ủng hộ ngoại lệ cho doanh nghiệp dưới ngưỡng nếu có bằng chứng rõ về sức mạnh thị trường, nhưng đề nghị quy định chặt chẽ ai có nghĩa vụ chứng minh để tránh can thiệp tùy tiện.",
+     "src": {
+      "t": "Đại biểu Quốc hội đánh giá cao nhiều nội dung sửa đổi 4 luật, 28/10/2026 – Tạp chí Công Thương",
+      "u": "https://tapchicongthuong.vn/dai-bieu-quoc-hoi-dong-tinh--danh-gia-cao-nhieu-noi-dung-sua-doi-4-luat-linh-vuc-cong-thuong-561708.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Đặng Ân (Lạng Sơn)",
+     "text": "Khi thảo luận dự thảo ngày 28/10/2026, ông cho rằng sức mạnh thị trường trên môi trường số đến từ dữ liệu, khả năng tiếp cận khách hàng và sự phụ thuộc vào nền tảng; thiếu phương pháp đánh giá phù hợp thì vừa có thể bỏ lọt lạm dụng, vừa gây rủi ro pháp lý cho đổi mới.",
+     "src": {
+      "t": "Hoàn thiện phương pháp tính thị phần trên nền tảng số, 28/10/2026 – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/nhieu-giai-phap-dot-pha-de-hoan-thien-phuong-phap-tinh-thi-phan-tren-nen-tang-so-post1144750.vnp"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với sàn thương mại điện tử và doanh nghiệp có hệ sinh thái (thanh toán, vận chuyển, quảng cáo), nguy cơ bị coi là thống lĩnh tăng lên dù thị phần dưới 30%. Trong thẩm định M&A, cần đánh giá lại vị thế của bên mục tiêu theo 16 yếu tố mới chứ không chỉ theo thị phần.",
+     "src": {
+      "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Lập hồ sơ tự đánh giá thị phần và các yếu tố sức mạnh thị trường (dữ liệu, hiệu ứng mạng lưới, chi phí chuyển đổi) cho từng thị trường liên quan mà doanh nghiệp có thị phần từ 10% trở lên.",
+    "Trong thẩm định M&A: bổ sung câu hỏi về vị trí thống lĩnh theo tiêu chí mới và các hành vi có rủi ro bị coi là lạm dụng."
+   ],
+   "sources": [
+    {
+     "t": "Luật Cạnh tranh số 23/2018/QH14 – văn bản đăng trên cổng Bảo hiểm xã hội tỉnh Bình Định",
+     "u": "https://binhdinh.baohiemxahoi.gov.vn:4545/File_Server_BHXH/documents/upload/luat-so-23-2018-qh14.pdf"
+    },
+    {
+     "t": "Luật Cạnh tranh số 23/2018/QH14 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/doanh-nghiep/luat-canh-tranh-345182.aspx"
+    },
+    {
+     "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Cách tính thị phần trên nền tảng số và nhóm doanh nghiệp liên kết",
+   "article": "Luật Cạnh tranh: Điều 3, Điều 9, Điều 10 (khoản 1, 3, 4 Điều 2 Luật số 27/2026/QH16)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Thị phần được tính theo tỷ lệ doanh thu bán ra, doanh số mua vào hoặc số lượng đơn vị bán ra, mua vào của doanh nghiệp so với toàn thị trường liên quan, theo tháng, quý hoặc năm. Thị phần kết hợp là tổng thị phần của các doanh nghiệp tham gia. Luật không có khái niệm “nhóm doanh nghiệp liên kết” và không có phương pháp riêng cho giao dịch qua nền tảng số.",
+   "new": "Bổ sung cách tính thị phần theo số lượng và giá trị giao dịch thực hiện qua nền tảng số (điểm đ, e khoản 1 Điều 10). Thị phần của nhóm doanh nghiệp liên kết là thị phần của cả nhóm (khoản 1a Điều 10); khái niệm nhóm doanh nghiệp liên kết được bổ sung vào Điều 3 và do Chính phủ quy định chi tiết. Thị trường liên quan được tách rõ thành thị trường sản phẩm và thị trường địa lý; doanh nghiệp hoạt động chưa đủ một năm tài chính được tính thị phần từ khi bắt đầu hoạt động.",
+   "reason": {
+    "text": "Tờ trình của Chính phủ nêu mục tiêu hoàn thiện công cụ xử lý hành vi phản cạnh tranh trong kinh tế số và mô hình kinh doanh mới; Ủy ban Kinh tế và Tài chính đề nghị làm rõ thị trường liên quan, thị phần kết hợp, nhóm doanh nghiệp liên kết, bao quát cả thị trường đa diện và nền tảng số.",
+    "src": [
+     {
+      "t": "Bộ trưởng Lê Mạnh Hùng trình bày tờ trình dự án luật, 20/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/tin-tuc/bo-truong-le-manh-hung-trinh-bay-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thuong-mai-luat-canh-tranh-luat-quan-ly.html"
+     },
+     {
+      "t": "Báo cáo thẩm tra của Ủy ban Kinh tế và Tài chính, 20/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/ho-tro-2/bo-cong-thuong-voi-quoc-hoi-va-cu-tri/bao-cao-tham-tra-dong-thuan-sua-doi-bo-sung-4-luat-nganh-cong-thuong.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Quốc hội Dương Khắc Mai (Lâm Đồng)",
+     "text": "Khi thảo luận dự thảo ngày 28/10/2026, ông đồng tình tính thị phần theo số lượng, giá trị giao dịch trên nền tảng số và tính gộp nhóm liên kết, nhưng đề nghị chỉ tính giao dịch thực tế đã hoàn tất, loại trừ giao dịch hủy, hoàn trả, giả tạo và không cộng trùng giao dịch nội bộ nhóm.",
+     "src": {
+      "t": "Hoàn thiện phương pháp tính thị phần trên nền tảng số, 28/10/2026 – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/nhieu-giai-phap-dot-pha-de-hoan-thien-phuong-phap-tinh-thi-phan-tren-nen-tang-so-post1144750.vnp"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi)",
+     "text": "Trong báo cáo thẩm tra ngày 20/10/2026, Ủy ban đề nghị làm rõ các khái niệm “sức mạnh thị trường đáng kể”, “nhóm doanh nghiệp liên kết” để bảo đảm khả thi.",
+     "src": {
+      "t": "Báo cáo thẩm tra của Ủy ban Kinh tế và Tài chính, 20/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/ho-tro-2/bo-cong-thuong-voi-quoc-hoi-va-cu-tri/bao-cao-tham-tra-dong-thuan-sua-doi-bo-sung-4-luat-nganh-cong-thuong.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Việc gộp thị phần cả nhóm liên kết khiến tập đoàn có nhiều pháp nhân (ví dụ sàn thương mại điện tử, ví điện tử, đơn vị vận chuyển cùng tập đoàn) dễ vượt ngưỡng hơn; trong giao dịch M&A, thị phần kết hợp để xét ngưỡng thông báo cũng phải tính cả nhóm của bên mua.",
+     "src": {
+      "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát cơ cấu nhóm công ty để xác định “nhóm doanh nghiệp liên kết” ngay khi Chính phủ ban hành nghị định hướng dẫn.",
+    "Chuẩn hóa dữ liệu giao dịch trên nền tảng (loại giao dịch hủy, hoàn trả) để có số liệu thị phần nhất quán khi nộp hồ sơ tập trung kinh tế."
+   ],
+   "sources": [
+    {
+     "t": "Luật Cạnh tranh số 23/2018/QH14 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/doanh-nghiep/luat-canh-tranh-345182.aspx"
+    },
+    {
+     "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Hành vi lạm dụng vị trí thống lĩnh mới: tự ưu tiên, khóa dữ liệu, dùng dữ liệu của đối tác",
+   "article": "Luật Cạnh tranh: Điều 27 (khoản 11 Điều 2 Luật số 27/2026/QH16)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Doanh nghiệp có vị trí thống lĩnh bị cấm: bán dưới giá thành toàn bộ nhằm loại bỏ đối thủ; áp đặt giá mua, giá bán bất hợp lý; hạn chế sản xuất, phân phối, kỹ thuật, công nghệ gây thiệt hại khách hàng; áp dụng điều kiện thương mại khác nhau trong giao dịch tương tự; áp đặt điều kiện cho doanh nghiệp khác hoặc buộc chấp nhận nghĩa vụ không liên quan; ngăn cản việc tham gia, mở rộng thị trường. Chưa có hành vi riêng gắn với dữ liệu hay nền tảng số.",
+   "new": "Bổ sung các hành vi bị cấm: ưu tiên sản phẩm, dịch vụ của chính doanh nghiệp hoặc nhóm doanh nghiệp liên kết, gây khó khăn cho đối thủ và thiệt hại cho khách hàng (điểm g); hạn chế khả năng lựa chọn, chuyển đổi sang sản phẩm của doanh nghiệp khác; từ chối hoặc đặt điều kiện, chi phí bất hợp lý khi khách hàng truy cập, truy xuất, chia sẻ bản sao dữ liệu giao dịch của chính họ; sử dụng dữ liệu không công khai do người dùng hoặc doanh nghiệp khác tạo ra để cạnh tranh với chính họ (điểm i, k). Trường hợp nhằm bảo vệ dữ liệu cá nhân hoặc an ninh mạng được loại trừ.",
+   "reason": {
+    "text": "Theo giải trình của Bộ trưởng Bộ Công Thương, sửa đổi nhằm xử lý hành vi lạm dụng trên nền tảng số, có xét đến dữ liệu người dùng, hiệu ứng mạng và hệ sinh thái.",
+    "src": [
+     {
+      "t": "Bộ trưởng Lê Mạnh Hùng giải trình 6 vấn đề đại biểu Quốc hội nêu, 28/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/tin-tuc/bo-truong-le-manh-hung-giai-trinh-6-van-de-dai-bieu-quoc-hoi-neu-ve-du-an-sua-4-luat-trong-linh-vuc-thuong-mai.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Quốc hội Nguyễn Minh Đức (Thành phố Hồ Chí Minh)",
+     "text": "Khi thảo luận dự thảo ngày 28/10/2026, ông đề nghị bổ sung các hành vi như tự ưu tiên bằng thuật toán, đánh giá giả có tổ chức và khóa dữ liệu; bản cuối đã đưa vào các hành vi tự ưu tiên và liên quan đến dữ liệu.",
+     "src": {
+      "t": "Đại biểu Quốc hội đánh giá cao nhiều nội dung sửa đổi 4 luật, 28/10/2026 – Tạp chí Công Thương",
+      "u": "https://tapchicongthuong.vn/dai-bieu-quoc-hoi-dong-tinh--danh-gia-cao-nhieu-noi-dung-sua-doi-4-luat-linh-vuc-cong-thuong-561708.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Ngoại lệ “bảo vệ dữ liệu cá nhân, an ninh mạng” là căn cứ phòng vệ quan trọng cho sàn thương mại điện tử khi từ chối chia sẻ dữ liệu, nhưng cần lưu chứng cứ cho thấy biện pháp hạn chế là cần thiết và tương xứng.",
+     "src": {
+      "t": "Điểm mới Luật Cạnh tranh sửa đổi 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-canh-tranh-sua-doi-2026-883-116836-article.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với sàn thương mại điện tử có nhãn hàng riêng hoặc dịch vụ vận chuyển nội bộ nhóm, cơ chế xếp hạng hiển thị, phí và điều kiện ưu tiên sẽ là điểm rủi ro trọng yếu khi thẩm định M&A.",
+     "src": {
+      "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát thuật toán xếp hạng, cơ chế gợi ý sản phẩm và chính sách dùng dữ liệu người bán để loại bỏ yếu tố tự ưu tiên không có lý do chính đáng.",
+    "Xây dựng quy trình cho phép người bán, người dùng truy xuất, chia sẻ bản sao dữ liệu giao dịch với điều kiện, chi phí hợp lý."
+   ],
+   "sources": [
+    {
+     "t": "Luật Cạnh tranh số 23/2018/QH14 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/doanh-nghiep/luat-canh-tranh-345182.aspx"
+    },
+    {
+     "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Thẩm định tập trung kinh tế: chốt hệ quả khi hết hạn thẩm định sơ bộ, chuyển hồ sơ xuống văn bản dưới luật",
+   "article": "Luật Cạnh tranh: Điều 29, 33, 36, 37, 39, 43; bãi bỏ Điều 34, 35, 38 (khoản 12–17, 27 Điều 2 Luật số 27/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Doanh nghiệp tham gia tập trung kinh tế đạt ngưỡng (theo tổng tài sản, tổng doanh thu tại Việt Nam, giá trị giao dịch hoặc thị phần kết hợp; mức cụ thể do Chính phủ quy định) phải thông báo trước. Hồ sơ thông báo do luật liệt kê (Điều 34), Ủy ban Cạnh tranh Quốc gia kiểm tra tính đầy đủ (Điều 35). Thẩm định sơ bộ trong 30 ngày kể từ ngày nhận đủ hồ sơ; hết hạn mà không có thông báo thì được thực hiện tập trung. Thẩm định chính thức 90 ngày, vụ việc phức tạp gia hạn không quá 60 ngày; Ủy ban được yêu cầu bổ sung hồ sơ tối đa hai lần (Điều 38).",
+   "new": "Ngưỡng thông báo vẫn dựa trên tổng tài sản, doanh thu tại Việt Nam, giá trị giao dịch và thị phần kết hợp, do Chính phủ quy định chi tiết; bổ sung định nghĩa liên doanh (khoản 5 Điều 29). Kết quả thẩm định sơ bộ chỉ có hai khả năng: được thực hiện hoặc phải thẩm định chính thức; nếu hết thời hạn mà Ủy ban Cạnh tranh Quốc gia chưa thông báo thì việc tập trung được thực hiện và Ủy ban không được chuyển sang thẩm định chính thức. Ủy ban được tham vấn cơ quan quản lý ngành (Điều 39). Sau khi tập trung, doanh nghiệp được kiến nghị sửa đổi hoặc chấm dứt một phần, toàn bộ điều kiện trong quyết định (Điều 43). Các Điều 34, 35, 38 về hồ sơ, tiếp nhận, bổ sung hồ sơ bị bãi bỏ (chuyển xuống văn bản hướng dẫn).",
+   "reason": {
+    "text": "Tờ trình nêu Luật Cạnh tranh được sửa để đơn giản hóa 2 thủ tục theo phương thức điện tử; Ủy ban Kinh tế và Tài chính đề nghị làm rõ bản chất hành vi tập trung kinh tế, bao quát hai hình thức tập trung khác đang có trong dự thảo nghị định.",
+    "src": [
+     {
+      "t": "Bộ trưởng Lê Mạnh Hùng trình bày tờ trình dự án luật, 20/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/tin-tuc/bo-truong-le-manh-hung-trinh-bay-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thuong-mai-luat-canh-tranh-luat-quan-ly.html"
+     },
+     {
+      "t": "Báo cáo thẩm tra của Ủy ban Kinh tế và Tài chính, 20/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/ho-tro-2/bo-cong-thuong-voi-quoc-hoi-va-cu-tri/bao-cao-tham-tra-dong-thuan-sua-doi-bo-sung-4-luat-nganh-cong-thuong.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Quy định cấm chuyển sang thẩm định chính thức sau khi hết hạn thẩm định sơ bộ tạo tính chắc chắn cho lịch đóng giao dịch M&A: bên mua có thể đặt điều kiện tiên quyết theo mốc thời hạn luật định.",
+     "src": {
+      "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Quyền kiến nghị sửa hoặc chấm dứt điều kiện sau tập trung (Điều 43) giúp doanh nghiệp điều chỉnh cam kết khắc phục khi thị trường thay đổi.",
+     "src": {
+      "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi)",
+     "text": "Tại phiên họp Ủy ban Thường vụ Quốc hội ngày 27/8/2026, cơ quan thẩm tra cho rằng nhiều vướng mắc cốt lõi về cạnh tranh chưa được giải quyết trong luật mà được đẩy xuống văn bản dưới luật.",
+     "src": {
+      "t": "Gỡ vướng một số quy định tại 4 luật lĩnh vực Công Thương (Ủy ban Thường vụ Quốc hội, 27/8/2026) – Báo Đầu tư",
+      "u": "https://baodautu.vn/go-vuong-mot-so-quy-dinh-tai-4-luat-linh-vuc-cong-thuong-d685486.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Bãi bỏ Điều 34, 35, 38 đồng nghĩa thành phần hồ sơ, thời hạn bổ sung hồ sơ sẽ do nghị định quy định; cần theo dõi nghị định hướng dẫn trước khi lập kế hoạch nộp hồ sơ sau ngày 01/7/2027.",
+     "src": {
+      "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Với giao dịch dự kiến ký trước và đóng sau 01/7/2027: theo điều khoản chuyển tiếp, thông báo tập trung kinh tế đã nộp trước ngày luật có hiệu lực tiếp tục xử lý theo Luật Cạnh tranh 2018; cân nhắc nộp sớm.",
+    "Cập nhật mẫu hợp đồng mua bán cổ phần, phần vốn góp: điều kiện tiên quyết về chấp thuận tập trung kinh tế nên dẫn chiếu cả trường hợp hết thời hạn thẩm định sơ bộ mà không có thông báo."
+   ],
+   "sources": [
+    {
+     "t": "Luật Cạnh tranh số 23/2018/QH14 – văn bản đăng trên cổng Bảo hiểm xã hội tỉnh Bình Định",
+     "u": "https://binhdinh.baohiemxahoi.gov.vn:4545/File_Server_BHXH/documents/upload/luat-so-23-2018-qh14.pdf"
+    },
+    {
+     "t": "Luật Cạnh tranh số 23/2018/QH14 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/doanh-nghiep/luat-canh-tranh-345182.aspx"
+    },
+    {
+     "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Mức phạt tối đa và thời hiệu xử phạt 5 năm",
+   "article": "Luật Cạnh tranh: Điều 111, Điều 94a mới, Điều 110 (khoản 22–24 Điều 2 Luật số 27/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Mức phạt tối đa: 10% tổng doanh thu trên thị trường liên quan của năm tài chính liền kề trước năm vi phạm đối với thỏa thuận hạn chế cạnh tranh, lạm dụng vị trí thống lĩnh, độc quyền (và phải thấp hơn mức phạt thấp nhất trong Bộ luật Hình sự); 5% tổng doanh thu trên thị trường liên quan đối với mọi vi phạm về tập trung kinh tế; 2 tỷ đồng đối với cạnh tranh không lành mạnh; 200 triệu đồng đối với vi phạm khác. Cá nhân bị phạt tối đa bằng một nửa. Luật Cạnh tranh không có điều riêng về thời hiệu xử phạt.",
+   "new": "Giữ mức 10% cho thỏa thuận hạn chế cạnh tranh, lạm dụng vị trí thống lĩnh, độc quyền. Vi phạm về tập trung kinh tế được tách hai nhóm: thực hiện tập trung bị cấm hoặc không thực hiện, thực hiện không đầy đủ điều kiện trong quyết định thì tối đa 5% doanh thu trên thị trường liên quan; vi phạm khác về tập trung kinh tế tối đa 2 tỷ đồng. Vi phạm khác của Luật Cạnh tranh tăng lên tối đa 2 tỷ đồng; trường hợp doanh thu trên thị trường liên quan bằng 0 thì mức tối đa là 2 tỷ đồng. Thời hiệu 5 năm cho thỏa thuận hạn chế, lạm dụng, tập trung kinh tế, cạnh tranh không lành mạnh; 1 năm cho vi phạm khác. Bổ sung biện pháp buộc nộp lại lợi nhuận bất chính.",
+   "reason": {
+    "text": "Bộ trưởng Bộ Công Thương giải trình Điều 94a quy định thời hiệu 5 năm với vi phạm cạnh tranh đặc thù và 1 năm với vi phạm khác; Chủ nhiệm Ủy ban Pháp luật và Tư pháp Phan Chí Hiếu lưu ý thời hiệu, mức phạt, thẩm quyền xử phạt cần thống nhất với Luật Xử lý vi phạm hành chính (sửa đổi).",
+    "src": [
+     {
+      "t": "Bộ trưởng Lê Mạnh Hùng giải trình 6 vấn đề đại biểu Quốc hội nêu, 28/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/tin-tuc/bo-truong-le-manh-hung-giai-trinh-6-van-de-dai-bieu-quoc-hoi-neu-ve-du-an-sua-4-luat-trong-linh-vuc-thuong-mai.html"
+     },
+     {
+      "t": "Sửa đổi 4 luật về thương mại (Ủy ban Thường vụ Quốc hội, 27/8/2026) – đăng lại trên trang Liên đoàn Thương mại và Công nghiệp Việt Nam",
+      "u": "https://vcci.com.vn/tin-tuc/sua-doi-4-luat-ve-thuong-mai-bao-dam-giai-quyet-can-ban-nhung-kho-khan-vuong-mac-trong-thuc-tien"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Chủ nhiệm Ủy ban Pháp luật và Tư pháp Phan Chí Hiếu",
+     "text": "Tại phiên họp Ủy ban Thường vụ Quốc hội ngày 27/8/2026 (khi cho ý kiến dự án), ông đề nghị quy định thống nhất về thời hiệu, mức phạt tối đa, thẩm quyền xử phạt trong Luật Xử lý vi phạm hành chính thay vì để rải rác.",
+     "src": {
+      "t": "Sửa đổi 4 luật về thương mại (Ủy ban Thường vụ Quốc hội, 27/8/2026) – đăng lại trên trang Liên đoàn Thương mại và Công nghiệp Việt Nam",
+      "u": "https://vcci.com.vn/tin-tuc/sua-doi-4-luat-ve-thuong-mai-bao-dam-giai-quyet-can-ban-nhung-kho-khan-vuong-mac-trong-thuc-tien"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi)",
+     "text": "Báo cáo thẩm tra ngày 20/10/2026 lưu ý Bộ luật Hình sự (sửa đổi) và Luật Xử lý vi phạm hành chính (sửa đổi) dự kiến thông qua cùng kỳ họp, cần thống nhất quan điểm về xử phạt.",
+     "src": {
+      "t": "Báo cáo thẩm tra của Ủy ban Kinh tế và Tài chính, 20/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/ho-tro-2/bo-cong-thuong-voi-quoc-hoi-va-cu-tri/bao-cao-tham-tra-dong-thuan-sua-doi-bo-sung-4-luat-nganh-cong-thuong.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Thời hiệu 5 năm (tính từ quyết định điều tra với nhóm vi phạm đặc thù) có nghĩa giao dịch M&A chưa thông báo trong quá khứ của bên mục tiêu có thể bị xử lý lâu hơn; cần đưa rủi ro “không thông báo tập trung kinh tế” vào phạm vi bảo đảm và bồi hoàn.",
+     "src": {
+      "t": "Điểm mới Luật Cạnh tranh sửa đổi 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-canh-tranh-sua-doi-2026-883-116836-article.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Theo các bản tóm tắt, vi phạm tập trung kinh tế không thuộc nhóm bị cấm hoặc vi phạm điều kiện chuyển sang khung tối đa 2 tỷ đồng; việc không thông báo thuộc khung nào cần đối chiếu nghị định hướng dẫn, chưa nên coi là mức phạt đã giảm.",
+     "src": {
+      "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát các giao dịch mua lại, liên doanh của doanh nghiệp và bên mục tiêu trong 5 năm gần nhất để phát hiện giao dịch đạt ngưỡng nhưng chưa thông báo.",
+    "Bổ sung điều khoản bồi hoàn riêng cho rủi ro chế tài cạnh tranh (kể cả buộc nộp lại lợi nhuận bất chính) trong hợp đồng M&A."
+   ],
+   "sources": [
+    {
+     "t": "Luật Cạnh tranh số 23/2018/QH14 – văn bản đăng trên cổng Bảo hiểm xã hội tỉnh Bình Định",
+     "u": "https://binhdinh.baohiemxahoi.gov.vn:4545/File_Server_BHXH/documents/upload/luat-so-23-2018-qh14.pdf"
+    },
+    {
+     "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Ba nhóm hành vi cạnh tranh không lành mạnh mới, gồm giao diện thao túng (dark pattern)",
+   "article": "Luật Cạnh tranh: Điều 45, bổ sung khoản 6a, 6b, 6c; Điều 8 khoản 2 (khoản 2, 18 Điều 2 Luật số 27/2026/QH16)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 45 cấm 7 nhóm hành vi cạnh tranh không lành mạnh: xâm phạm bí mật kinh doanh; ép buộc khách hàng, đối tác của doanh nghiệp khác; cung cấp thông tin không trung thực về doanh nghiệp khác; gây rối hoạt động kinh doanh; lôi kéo khách hàng bất chính (thông tin gian dối, so sánh không chứng minh được); bán dưới giá thành toàn bộ để loại bỏ đối thủ; hành vi khác bị luật khác cấm. Chưa có quy định về giao diện điện tử.",
+   "new": "Bổ sung: (6a) lạm dụng quyền phân phối, quyền bán hàng – từ chối cấp, đặt điều kiện bất hợp lý, đơn phương thu hồi, đình chỉ, không gia hạn hoặc phân biệt đối xử với đối tác có điều kiện tương tự mà không có lý do chính đáng; (6b) sử dụng dấu hiệu, thông tin gây nhầm lẫn về chủ thể kinh doanh hoặc nguồn gốc thương mại, kể cả qua thương mại điện tử; (6c) giao diện điện tử gây sai lệch quyết định của khách hàng, như hiển thị sai số lượng còn lại, số người quan tâm, thời hạn khuyến mại, làm nổi bật một lựa chọn và làm mờ lựa chọn khác, thiết kế quy trình gây khó khi từ chối, hủy, gia hạn. Điều 8 mở rộng trách nhiệm với người tổ chức, ép buộc, vận động, giúp sức.",
+   "reason": {
+    "text": "Theo giải trình của Bộ trưởng Bộ Công Thương, Điều 45 được sửa để làm rõ hành vi thiết kế giao diện số gây nhầm lẫn, đáp ứng yêu cầu xử lý hành vi phản cạnh tranh trong kinh tế số.",
+    "src": [
+     {
+      "t": "Bộ trưởng Lê Mạnh Hùng giải trình 6 vấn đề đại biểu Quốc hội nêu, 28/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/tin-tuc/bo-truong-le-manh-hung-giai-trinh-6-van-de-dai-bieu-quoc-hoi-neu-ve-du-an-sua-4-luat-trong-linh-vuc-thuong-mai.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Quốc hội Nguyễn Minh Đức (Thành phố Hồ Chí Minh)",
+     "text": "Khi thảo luận dự thảo ngày 28/10/2026, ông tán thành bổ sung hành vi “giúp sức” và quy định về thiết kế lừa đảo, đề nghị nêu rõ hành vi làm sai lệch ý chí tự nguyện của khách hàng là hành vi bị cấm.",
+     "src": {
+      "t": "Đại biểu Quốc hội đề nghị bảo đảm an toàn pháp lý, 28/10/2026 – Báo Công Thương",
+      "u": "https://congthuong.vn/dai-bieu-quoc-hoi-de-nghi-bao-dam-an-toan-phap-ly-tang-kha-nang-du-bao-moi-truong-kinh-doanh-478843.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Trần Quốc Tuấn (Vĩnh Long)",
+     "text": "Khi thảo luận dự thảo ngày 28/10/2026, ông đề nghị có cơ chế phối hợp giữa Ủy ban Cạnh tranh Quốc gia, lực lượng quản lý thị trường và cơ quan bảo vệ người tiêu dùng để tránh bỏ sót hoặc xử lý trùng.",
+     "src": {
+      "t": "Hoàn thiện phương pháp tính thị phần trên nền tảng số, 28/10/2026 – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/nhieu-giai-phap-dot-pha-de-hoan-thien-phuong-phap-tinh-thi-phan-tren-nen-tang-so-post1144750.vnp"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Đồng hồ đếm ngược khuyến mại, thông báo “sắp hết hàng”, luồng hủy gói thành viên trên sàn thương mại điện tử đều thuộc phạm vi khoản 6c; người bán và sàn có thể cùng chịu trách nhiệm theo quy định về “giúp sức” tại Điều 8.",
+     "src": {
+      "t": "Điểm mới Luật Cạnh tranh sửa đổi 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-canh-tranh-sua-doi-2026-883-116836-article.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Khoản 6a tác động trực tiếp đến hợp đồng phân phối, đại lý độc quyền: việc chấm dứt, không gia hạn quyền phân phối sau M&A (khi bên mua tái cấu trúc kênh) cần có lý do chính đáng được ghi nhận.",
+     "src": {
+      "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Kiểm toán giao diện (UX audit) các luồng mua hàng, khuyến mại, hủy, gia hạn dịch vụ để loại bỏ yếu tố khan hiếm giả và cản trở khi hủy.",
+    "Rà soát chính sách cấp, thu hồi, không gia hạn quyền phân phối; lưu hồ sơ lý do chính đáng cho từng quyết định."
+   ],
+   "sources": [
+    {
+     "t": "Luật Cạnh tranh số 23/2018/QH14 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/doanh-nghiep/luat-canh-tranh-345182.aspx"
+    },
+    {
+     "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Bãi bỏ chế định hợp đồng và chế tài trong Luật Thương mại (trần phạt 8%, thời hiệu khởi kiện 2 năm)",
+   "article": "Luật Thương mại 2005: bãi bỏ Điều 24, Điều 74, Mục 2 Chương II, Mục 2 Chương III, Chương VII (khoản 11 Điều 1, khoản 2 Điều 5, Điều 6 Luật số 27/2026/QH16)",
+   "kind": "Bãi bỏ",
+   "effective": "01/01/2028",
+   "verdict": "Lưu ý",
+   "old": "Luật Thương mại 2005 quy định riêng về hình thức hợp đồng mua bán hàng hóa, cung ứng dịch vụ và hệ thống chế tài thương mại (Chương VII). Tổng mức phạt vi phạm hợp đồng không quá 8% giá trị phần nghĩa vụ bị vi phạm (trừ trường hợp giám định sai); thời hiệu khởi kiện tranh chấp thương mại là 2 năm kể từ khi quyền, lợi ích hợp pháp bị xâm phạm (có ngoại lệ cho dịch vụ logistics). Các quy định này được áp dụng ưu tiên so với Bộ luật Dân sự.",
+   "new": "Từ 01/01/2028, các quy định riêng về hợp đồng và chế tài trong Luật Thương mại bị bãi bỏ; hợp đồng mua bán hàng hóa, cung ứng dịch vụ giao kết từ ngày này áp dụng Bộ luật Dân sự 2015 (mức phạt vi phạm do các bên thỏa thuận, thời hiệu theo Bộ luật Dân sự). Hợp đồng giao kết trước 01/01/2028 tiếp tục áp dụng luật tại thời điểm giao kết, kể cả thời hiệu khởi kiện; các bên có thể thỏa thuận khác. Một số nội dung khác (điều kiện kinh doanh logistics, đấu giá hàng hóa, điều kiện kinh doanh giám định) bị bãi bỏ từ 01/7/2027.",
+   "reason": {
+    "text": "Chính phủ đề xuất bãi bỏ để tránh chồng chéo với Bộ luật Dân sự (nhóm vấn đề thứ nhất trong giải trình của Bộ trưởng); Ủy ban Kinh tế và Tài chính đồng tình nhưng nhận định đây là thay đổi về chế định, đề nghị có bảng đối chiếu, đánh giá tác động và quy định chuyển tiếp; việc rà soát tổng thể được chuyển sang lần sửa đổi toàn diện năm 2028.",
+    "src": [
+     {
+      "t": "Bộ trưởng Lê Mạnh Hùng giải trình 6 vấn đề đại biểu Quốc hội nêu, 28/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/tin-tuc/bo-truong-le-manh-hung-giai-trinh-6-van-de-dai-bieu-quoc-hoi-neu-ve-du-an-sua-4-luat-trong-linh-vuc-thuong-mai.html"
+     },
+     {
+      "t": "Báo cáo thẩm tra của Ủy ban Kinh tế và Tài chính, 20/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/ho-tro-2/bo-cong-thuong-voi-quoc-hoi-va-cu-tri/bao-cao-tham-tra-dong-thuan-sua-doi-bo-sung-4-luat-nganh-cong-thuong.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Quốc hội Nguyễn Khánh Ngọc (Thành phố Đà Nẵng)",
+     "text": "Khi thảo luận dự thảo ngày 28/10/2026, bà ủng hộ mạnh việc bãi bỏ để thống nhất với Bộ luật Dân sự, đề xuất hiệu lực sớm hơn (01/7/2027) và chuyển tiếp bảo đảm hiệu lực hợp đồng đã ký.",
+     "src": {
+      "t": "Đại biểu Quốc hội đánh giá cao nhiều nội dung sửa đổi 4 luật, 28/10/2026 – Tạp chí Công Thương",
+      "u": "https://tapchicongthuong.vn/dai-bieu-quoc-hoi-dong-tinh--danh-gia-cao-nhieu-noi-dung-sua-doi-4-luat-linh-vuc-cong-thuong-561708.htm"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Nguyễn Ngọc Sơn (Thành phố Hải Phòng)",
+     "text": "Khi thảo luận dự thảo ngày 28/10/2026, ông cho rằng đây không đơn thuần là kỹ thuật; trần phạt 8% đang bảo vệ doanh nghiệp nhỏ trước đối tác mạnh hơn, đề nghị rà soát từng chế định, không chuyển rủi ro sang doanh nghiệp.",
+     "src": {
+      "t": "Đại biểu Quốc hội đề nghị bảo đảm an toàn pháp lý, 28/10/2026 – Báo Công Thương",
+      "u": "https://congthuong.vn/dai-bieu-quoc-hoi-de-nghi-bao-dam-an-toan-phap-ly-tang-kha-nang-du-bao-moi-truong-kinh-doanh-478843.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi)",
+     "text": "Báo cáo thẩm tra ngày 20/10/2026 gọi đây là thay đổi về chế định, đề nghị hoàn thiện chuyển tiếp về hợp đồng, tranh chấp và thời hiệu.",
+     "src": {
+      "t": "Báo cáo thẩm tra của Ủy ban Kinh tế và Tài chính, 20/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/ho-tro-2/bo-cong-thuong-voi-quoc-hoi-va-cu-tri/bao-cao-tham-tra-dong-thuan-sua-doi-bo-sung-4-luat-nganh-cong-thuong.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với hợp đồng thương mại điện tử, mua sắm và hợp đồng giao dịch (SPA) có cam kết mua bán hàng hóa, bên mạnh có thể thỏa thuận mức phạt cao hơn 8%; khi thẩm định M&A cần phân loại hợp đồng theo ngày giao kết để xác định luật áp dụng và thời hiệu.",
+     "src": {
+      "t": "Tổng hợp điểm mới Luật Thương mại sửa đổi 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-thuong-mai-sua-doi-2026-883-116749-article.html"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát mẫu hợp đồng nội bộ: chuẩn hóa điều khoản phạt vi phạm, bồi thường, thời hiệu theo Bộ luật Dân sự cho hợp đồng ký từ 01/01/2028; xem lại mức phạt có lợi hoặc bất lợi khi không còn trần 8%.",
+    "Lập danh sách hợp đồng ký trước và sau 01/01/2028 trong phòng dữ liệu (data room) khi thẩm định M&A."
+   ],
+   "sources": [
+    {
+     "t": "Tổng hợp điểm mới Luật Thương mại sửa đổi 2026 – LuatVietnam",
+     "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-thuong-mai-sua-doi-2026-883-116749-article.html"
+    },
+    {
+     "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Đồng ý xử lý dữ liệu theo từng mục đích, hợp đồng theo mẫu và hỗ trợ thương lượng",
+   "article": "Luật Bảo vệ quyền lợi người tiêu dùng: Điều 17, Điều 28, Điều 56, 57, 77 (Điều 4 Luật số 27/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Tổ chức, cá nhân kinh doanh phải xây dựng phương thức rõ ràng để người tiêu dùng lựa chọn thông tin đồng ý cung cấp và thể hiện việc đồng ý hoặc không đồng ý. Doanh nghiệp kinh doanh sản phẩm thuộc Danh mục do Thủ tướng Chính phủ ban hành phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung trước khi sử dụng. Khi người tiêu dùng đề nghị hỗ trợ thương lượng, cơ quan quản lý nhà nước hoặc tổ chức xã hội chuyển yêu cầu trong 7 ngày làm việc; doanh nghiệp thương lượng trong 7 ngày làm việc và báo kết quả trong 5 ngày làm việc.",
+   "new": "Doanh nghiệp phải có phương thức để người tiêu dùng lựa chọn từng mục đích thu thập, sử dụng dữ liệu và đồng ý hoặc không đồng ý theo từng mục đích, không được ép chấp thuận gộp. Thẩm quyền ban hành, sửa đổi Danh mục sản phẩm phải đăng ký hợp đồng theo mẫu chuyển cho Bộ trưởng Bộ Công Thương. Hỗ trợ thương lượng được phân cấp: Ủy ban nhân dân cấp xã tiếp nhận yêu cầu tại địa phương, Ủy ban nhân dân cấp tỉnh tiếp nhận yêu cầu liên quan từ hai xã trở lên; Bộ Công Thương quy định quy trình chi tiết.",
+   "reason": {
+    "text": "Tờ trình nêu Luật Bảo vệ quyền lợi người tiêu dùng được sửa để phân cấp 4 nội dung và thống nhất với pháp luật bảo vệ dữ liệu cá nhân; Bộ trưởng giải trình yêu cầu đồng ý theo từng mục đích, không ép chấp thuận gộp.",
+    "src": [
+     {
+      "t": "Bộ trưởng Lê Mạnh Hùng trình bày tờ trình dự án luật, 20/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/tin-tuc/bo-truong-le-manh-hung-trinh-bay-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thuong-mai-luat-canh-tranh-luat-quan-ly.html"
+     },
+     {
+      "t": "Bộ trưởng Lê Mạnh Hùng giải trình 6 vấn đề đại biểu Quốc hội nêu, 28/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/tin-tuc/bo-truong-le-manh-hung-giai-trinh-6-van-de-dai-bieu-quoc-hoi-neu-ve-du-an-sua-4-luat-trong-linh-vuc-thuong-mai.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Quốc hội Nguyễn Vũ Trung (Thành phố Hồ Chí Minh)",
+     "text": "Khi thảo luận dự thảo ngày 28/10/2026, ông hoan nghênh quy định đồng ý theo mục đích nhưng đề nghị làm rõ quyền rút lại đồng ý, việc từ chối dịch vụ khi người tiêu dùng không cung cấp dữ liệu không cần thiết, và doanh nghiệp phải chứng minh đồng ý hợp lệ; đề nghị có tiêu chí lập danh mục hợp đồng mẫu.",
+     "src": {
+      "t": "Đại biểu Quốc hội đánh giá cao nhiều nội dung sửa đổi 4 luật, 28/10/2026 – Tạp chí Công Thương",
+      "u": "https://tapchicongthuong.vn/dai-bieu-quoc-hoi-dong-tinh--danh-gia-cao-nhieu-noi-dung-sua-doi-4-luat-linh-vuc-cong-thuong-561708.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi)",
+     "text": "Báo cáo thẩm tra ngày 20/10/2026 đề nghị tách dữ liệu cần cho hợp đồng với dữ liệu dùng cho quảng cáo, làm rõ quyền rút lại đồng ý, dữ liệu của người chưa thành niên; tiêu chí danh mục hợp đồng mẫu nên định lượng hơn.",
+     "src": {
+      "t": "Báo cáo thẩm tra của Ủy ban Kinh tế và Tài chính, 20/10/2026 – Cổng Thông tin Bộ Công Thương",
+      "u": "https://moit.gov.vn/ho-tro-2/bo-cong-thuong-voi-quoc-hoi-va-cu-tri/bao-cao-tham-tra-dong-thuan-sua-doi-bo-sung-4-luat-nganh-cong-thuong.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Luật sư Trương Tiến Dũng (Công ty Luật TNHH Quốc tế BMVN)",
+     "text": "Tại hội thảo của Trường Đại học Luật Hà Nội ngày 26/10/2026, ông nêu tình trạng số điện thoại cung cấp để nhận hàng bị dùng cho quảng cáo, dữ liệu qua nhiều trung gian khiến khó xác định trách nhiệm.",
+     "src": {
+      "t": "Hoàn thiện “bộ ba” trụ cột pháp lý cho kỷ nguyên kinh tế số, 30/11/2026 – Thương hiệu và Sản phẩm",
+      "u": "https://thuonghieusanpham.vn/hoan-thien-bo-ba-tru-cot-phap-ly-cho-ky-nguyen-kinh-te-so"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Sàn thương mại điện tử cần tách ô đồng ý (giao hàng, cá nhân hóa, tiếp thị, chia sẻ cho người bán) trong luồng đăng ký; trong M&A, dữ liệu khách hàng thu thập theo đồng ý gộp có thể bị hạn chế sử dụng sau giao dịch.",
+     "src": {
+      "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Thiết kế lại thông báo và giao diện đồng ý theo từng mục đích, đồng bộ với Luật Bảo vệ dữ liệu cá nhân; lưu nhật ký đồng ý để chứng minh.",
+    "Theo dõi Danh mục mới do Bộ trưởng Bộ Công Thương ban hành để xác định hợp đồng mẫu, điều kiện giao dịch chung phải đăng ký."
+   ],
+   "sources": [
+    {
+     "t": "Luật Bảo vệ quyền lợi người tiêu dùng số 19/2023/QH15 – văn bản đăng trên Cổng thông tin tỉnh Bình Phước",
+     "u": "https://binhphuoc.gov.vn/uploads/binhphuoc/news/2024_04/luat19_2023.pdf"
+    },
+    {
+     "t": "Luật số 27/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật số 27/2026/QH16 – toàn văn",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/thuong-mai/Luat-sua-doi-Luat-Thuong-mai-Luat-Quan-ly-ngoai-thuong-va-Luat-Bao-ve-quyen-loi-nguoi-tieu-dung-2026-so-27-2026-QH16-709586.aspx"
+  },
+  {
+   "t": "Công bố Lệnh của Chủ tịch nước về 10 luật lĩnh vực kinh tế – tài chính – đầu tư",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+  },
+  {
+   "t": "Công bố Lệnh của Chủ tịch nước về 10 luật lĩnh vực kinh tế – tài chính – đầu tư",
+   "o": "Cổng Pháp luật quốc gia",
+   "u": "https://phapluat.gov.vn/tin-tuc/chinh-sach-moi/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu"
+  },
+  {
+   "t": "Công bố thêm 19 luật",
+   "o": "Báo Điện tử Chính phủ",
+   "u": "https://baochinhphu.vn/cong-bo-them-19-luat-nhung-thay-doi-quan-trong-ve-gia-thuoc-gia-dat-va-boi-thuong-khi-thu-hoi-dat-102261211172509113.htm"
+  },
+  {
+   "t": "Luật Cạnh tranh số 23/2018/QH14",
+   "o": "Cổng Bảo hiểm xã hội tỉnh Bình Định",
+   "u": "https://binhdinh.baohiemxahoi.gov.vn:4545/File_Server_BHXH/documents/upload/luat-so-23-2018-qh14.pdf"
+  },
+  {
+   "t": "Luật Bảo vệ quyền lợi người tiêu dùng số 19/2023/QH15",
+   "o": "Cổng thông tin tỉnh Bình Phước",
+   "u": "https://binhphuoc.gov.vn/uploads/binhphuoc/news/2024_04/luat19_2023.pdf"
+  },
+  {
+   "t": "Tờ trình dự án luật (20/10/2026)",
+   "o": "Bộ Công Thương",
+   "u": "https://moit.gov.vn/tin-tuc/bo-truong-le-manh-hung-trinh-bay-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thuong-mai-luat-canh-tranh-luat-quan-ly.html"
+  },
+  {
+   "t": "Giải trình 6 vấn đề (28/10/2026)",
+   "o": "Bộ Công Thương",
+   "u": "https://moit.gov.vn/tin-tuc/bo-truong-le-manh-hung-giai-trinh-6-van-de-dai-bieu-quoc-hoi-neu-ve-du-an-sua-4-luat-trong-linh-vuc-thuong-mai.html"
+  },
+  {
+   "t": "Báo cáo thẩm tra (20/10/2026)",
+   "o": "Bộ Công Thương",
+   "u": "https://moit.gov.vn/ho-tro-2/bo-cong-thuong-voi-quoc-hoi-va-cu-tri/bao-cao-tham-tra-dong-thuan-sua-doi-bo-sung-4-luat-nganh-cong-thuong.html"
+  },
+  {
+   "t": "Ý kiến đại biểu Quốc hội (28/10/2026)",
+   "o": "Tạp chí Công Thương",
+   "u": "https://tapchicongthuong.vn/dai-bieu-quoc-hoi-dong-tinh--danh-gia-cao-nhieu-noi-dung-sua-doi-4-luat-linh-vuc-cong-thuong-561708.htm"
+  },
+  {
+   "t": "Phương pháp tính thị phần trên nền tảng số (28/10/2026)",
+   "o": "VietnamPlus",
+   "u": "https://www.vietnamplus.vn/nhieu-giai-phap-dot-pha-de-hoan-thien-phuong-phap-tinh-thi-phan-tren-nen-tang-so-post1144750.vnp"
+  },
+  {
+   "t": "Điểm mới Luật Cạnh tranh sửa đổi 2026",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-canh-tranh-sua-doi-2026-883-116836-article.html"
+  },
+  {
+   "t": "Điểm mới Luật Thương mại sửa đổi 2026",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-thuong-mai-sua-doi-2026-883-116749-article.html"
+  }
+ ]
+}
