@@ -1,0 +1,52 @@
+name: Bản tin dự phòng (Gemini miễn phí)
+
+# Chạy lúc 10:00 giờ Việt Nam mỗi ngày. Chuyên mục nào đã có bài hôm nay (do Claude viết lúc 8h) thì bỏ qua.
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+    inputs:
+      section:
+        description: "Chuyên mục (auto = theo lịch; d = Văn Bản Pháp Lý, a = Án lệ, m = M&A, l = LS Group và E1)"
+        type: choice
+        options: [auto, d, a, m, l]
+        default: auto
+      force:
+        description: "Viết lại dù hôm nay đã có bài"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ban-tin-du-phong
+  cancel-in-progress: false
+
+jobs:
+  viet-bai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Viết bài bằng Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LS_KEY: ${{ secrets.LS_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          ARGS="--section ${{ inputs.section || 'auto' }}"
+          if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          node scripts/auto.mjs $ARGS
+      - name: Lưu vào kho
+        run: |
+          git config user.name "Bản tin tự động"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Không có bài mới."; exit 0; fi
+          git commit -m "Bài dự phòng $(TZ=Asia/Ho_Chi_Minh date +%d/%m/%Y)"
+          git pull --rebase origin main
+          git push origin HEAD:main
