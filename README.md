@@ -1,6 +1,6 @@
 # Bản tin pháp lý
 
-Trang bản tin cá nhân gồm 4 chuyên mục: Luật và nghị định (hằng ngày), Án lệ tuần, Thương vụ M&A, LS Group và E1.
+Trang bản tin cá nhân gồm 4 chuyên mục: Văn bản pháp lý (hằng ngày), Án lệ tuần, Thương vụ M&A, LS Group và E1.
 
 - Nội dung nằm trong thư mục `data/` (mỗi bản một file JSON), được cập nhật tự động theo lịch.
 - Trạng thái đã đọc đồng bộ qua Supabase bằng tài khoản của trang Nhật ký (lưu trong thông tin tài khoản, không cần bảng riêng).
