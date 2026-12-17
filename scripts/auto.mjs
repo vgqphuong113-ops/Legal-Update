@@ -8,7 +8,8 @@ import crypto from 'node:crypto';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const args = process.argv.slice(2);
 const opt = (k) => { const i = args.indexOf('--' + k); return i < 0 ? null : (args[i + 1] && !args[i + 1].startsWith('--') ? args[i + 1] : true); };
-const MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const MODELS = [process.env.GEMINI_MODEL, 'gemini-3.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-3-flash-preview'].filter(Boolean);
+let MODEL = MODELS[0];
 const KEY = process.env.GEMINI_API_KEY || '';
 const LS_KEY = process.env.LS_KEY || '';
 const MOCK = opt('mock');
@@ -53,7 +54,7 @@ function trimSample(s, obj) {
   return o;
 }
 
-function buildPrompt(s) {
+async function buildPrompt(s) {
   const idx = readData(s, 'index') || [];
   const parts = [readPrompt('common.md'), readPrompt(s === 'l' ? 'ls.md' : s + '.md')];
   parts.push(`HÔM NAY: ${DDMM} (giờ Việt Nam).`);
@@ -68,27 +69,62 @@ function buildPrompt(s) {
       if (sample) parts.push('BẢN TIN GẦN NHẤT:\n' + JSON.stringify(sample));
     } else if (sample) parts.push('BÀI MẪU (chỉ để biết cấu trúc và văn phong, đã rút gọn):\n' + JSON.stringify(trimSample(s, sample)));
   }
-  return parts.join('\n\n').replaceAll('{DATE}', DATE);
+  const found = await gather(parts[1]);
+  parts.push('KẾT QUẢ TÌM KIẾM (do hệ thống tìm sẵn; chỉ dùng các link này hoặc link xuất hiện trong chính các trang bạn đọc):\n' + found.map((e, i) => `${i + 1}. ${e.t} | ${e.s || ''} | ${e.d || ''} | ${e.u}${e.x ? ' | ' + e.x : ''}`).join('\n'));
+  if (!found.length) throw new Error('Không tìm được tin nào, không viết bài.');
+  return parts.join('\n\n').replaceAll('{DATE}', DATE).split('\n').filter((l) => !l.startsWith('TRUY VẤN:')).join('\n');
 }
 
 // ---------- gọi Gemini ----------
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function gemini(prompt) {
   if (MOCK) return fs.readFileSync(MOCK, 'utf8');
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
-  const body = { contents: [{ role: 'user', parts: [{ text: prompt }] }], tools: [{ google_search: {} }, { url_context: {} }], generationConfig: { temperature: 0.3, maxOutputTokens: 65536, thinkingConfig: { thinkingBudget: 8192 } } };
-  for (let i = 0; i < 4; i++) {
-    log(`Gọi ${MODEL}, khóa dài ${KEY.length} ký tự…`);
+  const body = { contents: [{ role: 'user', parts: [{ text: prompt }] }], tools: [{ url_context: {} }], generationConfig: { temperature: 0.3, maxOutputTokens: 65536 } };
+  for (let i = 0; i < 6; i++) {
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
+    log(`Gọi ${MODEL}…`);
     const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(body) });
+    if (r.status === 404 || (r.status === 400 && i === 0)) {
+      const e = await r.text(); const k = MODELS.indexOf(MODEL);
+      if (k >= 0 && k < MODELS.length - 1) { log(`${MODEL} không dùng được (${r.status}), chuyển mẫu khác.`, e.slice(0, 200)); MODEL = MODELS[k + 1]; continue; }
+      throw new Error(`Gemini lỗi ${r.status}: ` + e.slice(0, 600));
+    }
     if (r.status === 429 || r.status >= 500) { log(`Gemini trả ${r.status}, đợi rồi thử lại…`); await sleep(30000 * (i + 1)); continue; }
     const j = await r.json();
     if (!r.ok) throw new Error(`Gemini lỗi ${r.status}: ` + JSON.stringify(j.error || j).slice(0, 800));
     const txt = (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('');
-    if (txt.trim()) return txt;
+    const read = (j.candidates?.[0]?.url_context_metadata?.url_metadata || j.candidates?.[0]?.urlContextMetadata?.urlMetadata || []).length;
+    if (txt.trim()) { log(`Gemini đã đọc ${read} trang.`); return txt; }
     log('Gemini trả về rỗng, thử lại…', JSON.stringify(j).slice(0, 300));
   }
   throw new Error('Gemini không trả lời sau nhiều lần thử');
 }
+
+// ---------- tìm tin (miễn phí, qua RSS của Bing) ----------
+const unesc = (t) => t.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/<[^>]+>/g, '').trim();
+function realLink(l) { try { const u = new URL(l); const p = u.searchParams.get('url'); return p ? decodeURIComponent(p) : l; } catch { return l; } }
+async function search(q) {
+  const web = q.startsWith('web:'); const query = web ? q.slice(4).trim() : q;
+  const vi = /[ăâđêôơưàáạảãèéẹẻẽìíịỉĩòóọỏõùúụủũỳýỵỷỹ]/i.test(query);
+  const url = web ? `https://www.bing.com/search?format=rss&count=20&q=${encodeURIComponent(query)}` : `https://www.bing.com/news/search?format=rss&count=20&q=${encodeURIComponent(query)}${vi ? '&setlang=vi&cc=VN' : '&setlang=en'}`;
+  try {
+    const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000) });
+    const x = await r.text();
+    return [...x.matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => {
+      const g = (t) => { const k = m[1].match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`)); return k ? unesc(k[1]) : ''; };
+      return { t: g('title'), u: realLink(g('link')), d: g('pubDate'), s: g('News:Source'), x: g('description').slice(0, 220) };
+    }).filter((e) => /^https?:/.test(e.u));
+  } catch (e) { log('Không tìm được:', q, e.message); return []; }
+}
+async function gather(prompt) {
+  const line = prompt.split('\n').find((l) => l.startsWith('TRUY VẤN:'));
+  const qs = line ? line.slice(9).split('|').map((x) => x.trim()).filter(Boolean) : [];
+  const seen = new Set(); const out = [];
+  for (const q of qs) { for (const e of await search(q)) { if (!seen.has(e.u)) { seen.add(e.u); out.push(e); } } await sleep(800); }
+  log(`Tìm được ${out.length} kết quả từ ${qs.length} truy vấn.`);
+  return out.slice(0, 80);
+}
+
 function parseJSON(txt) {
   const m = txt.match(/```json\s*([\s\S]*?)```/) || txt.match(/```\s*([\s\S]*?)```/);
   let t = m ? m[1] : txt.slice(txt.indexOf('{'), txt.lastIndexOf('}') + 1);
@@ -149,7 +185,7 @@ async function runSection(s) {
   if (fs.existsSync(file(s, DATE)) && !FORCE) { log(`[${S.name}] Đã có bài ngày ${DDMM}, bỏ qua.`); summary.push(`- ${S.name}: đã có bài, bỏ qua`); return; }
   if (S.enc && !LS_KEY) { log(`[${S.name}] Thiếu LS_KEY, bỏ qua.`); summary.push(`- ${S.name}: thiếu LS_KEY, bỏ qua`); return; }
   log(`[${S.name}] Đang viết bài ngày ${DDMM} bằng ${MODEL}…`);
-  const prompt = buildPrompt(s);
+  const prompt = await buildPrompt(s);
   let out = null, lastErr;
   for (let i = 0; i < 2 && !out; i++) {
     try { out = parseJSON(await gemini(prompt)); } catch (e) { lastErr = e; log('Không đọc được kết quả, thử lại:', e.message); }

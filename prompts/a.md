@@ -7,3 +7,5 @@ NHIỆM VỤ: chuyên mục "Án lệ tuần" ngày {DATE}: tóm tắt MỘT án
 3. NỘI DUNG: kicker "Án lệ tuần"; big: số án lệ (ví dụ "09/2016/AL"); title: tên đầy đủ; headline: điểm nổi bật nhất so với quy định hiện hành; summary 2–3 câu + summary_src; meta: Trạng thái, Công bố, Nguồn án lệ, Lĩnh vực + meta_src; timeline (mốc quan trọng sắp tới "hot": true, mỗi mốc có src); sections theo thứ tự: "tinh-huong" (text), "doi-chieu" (compare, l1 "Án lệ nói gì", l2 "Quy định hiện hành", 3–6 dòng có tag, note, src), "binh-luan" (points 3–6 quan điểm chuyên gia, cả khen và chê nếu có), "thuc-tien" (table bản án đã áp dụng án lệ, nếu tìm được nguồn; không có thì bỏ mục này), "viec-can-lam" (todo 2–4 việc); sources; note.
 
 ĐẦU RA: {"entry": <bài, đúng CẤU TRÚC CHUNG, "date":"{DATE}">, "index_item": {"date":"{DATE}","title":"Án lệ số ...","headline":"..."}}
+
+TRUY VẤN: án lệ | Hội đồng Thẩm phán thông qua án lệ | án lệ hợp đồng | án lệ tranh chấp cổ phần phần vốn góp | án lệ đặt cọc | án lệ trọng tài thương mại | web:site:anle.toaan.gov.vn án lệ | web:án lệ bình luận tạp chí tòa án
