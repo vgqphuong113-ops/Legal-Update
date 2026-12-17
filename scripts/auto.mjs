@@ -80,7 +80,8 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function gemini(prompt) {
   if (MOCK) return fs.readFileSync(MOCK, 'utf8');
   const body = { contents: [{ role: 'user', parts: [{ text: prompt }] }], tools: [{ url_context: {} }], generationConfig: { temperature: 0.3, maxOutputTokens: 65536 } };
-  for (let i = 0; i < 6; i++) {
+  let busy = 0;
+  for (let i = 0; i < 12; i++) {
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
     log(`Gọi ${MODEL}…`);
     const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(body) });
@@ -89,12 +90,18 @@ async function gemini(prompt) {
       if (k >= 0 && k < MODELS.length - 1) { log(`${MODEL} không dùng được (${r.status}), chuyển mẫu khác.`, e.slice(0, 200)); MODEL = MODELS[k + 1]; continue; }
       throw new Error(`Gemini lỗi ${r.status}: ` + e.slice(0, 600));
     }
-    if (r.status === 429 || r.status >= 500) { log(`Gemini trả ${r.status}, đợi rồi thử lại…`); await sleep(30000 * (i + 1)); continue; }
+    if (r.status === 429 || r.status >= 500) {
+      busy = (busy || 0) + 1;
+      const k = MODELS.indexOf(MODEL);
+      if (busy >= 2 && k < MODELS.length - 1) { log(`${MODEL} đang quá tải (${r.status}), chuyển sang mẫu khác.`); MODEL = MODELS[k + 1]; busy = 0; continue; }
+      log(`Gemini trả ${r.status}, đợi rồi thử lại…`); await sleep(20000); continue;
+    }
     const j = await r.json();
     if (!r.ok) throw new Error(`Gemini lỗi ${r.status}: ` + JSON.stringify(j.error || j).slice(0, 800));
     const txt = (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('');
     const read = (j.candidates?.[0]?.url_context_metadata?.url_metadata || j.candidates?.[0]?.urlContextMetadata?.urlMetadata || []).length;
-    if (txt.trim()) { log(`Gemini đã đọc ${read} trang.`); return txt; }
+    busy = 0;
+    if (txt.trim()) { log(`Gemini (${MODEL}) đã đọc ${read} trang.`); return txt; }
     log('Gemini trả về rỗng, thử lại…', JSON.stringify(j).slice(0, 300));
   }
   throw new Error('Gemini không trả lời sau nhiều lần thử');
@@ -188,7 +195,7 @@ async function runSection(s) {
   const prompt = await buildPrompt(s);
   let out = null, lastErr;
   for (let i = 0; i < 2 && !out; i++) {
-    try { out = parseJSON(await gemini(prompt)); } catch (e) { lastErr = e; log('Không đọc được kết quả, thử lại:', e.message); }
+    try { out = parseJSON(await gemini(prompt)); } catch (e) { lastErr = e; log('Không đọc được kết quả:', e.message); if (/không trả lời|Gemini lỗi/.test(e.message)) break; }
   }
   if (!out) throw lastErr;
   let { entry, index_item, moc } = out;
