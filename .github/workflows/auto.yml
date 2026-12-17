@@ -54,5 +54,5 @@ jobs:
           git add data logs
           if git diff --cached --quiet; then echo "Không có bài mới."; exit 0; fi
           git commit -m "Bài dự phòng $(TZ=Asia/Ho_Chi_Minh date +%d/%m/%Y)"
-          git pull --rebase origin main
+          git pull --rebase -X theirs origin main || { git checkout --theirs logs 2>/dev/null; git add logs; GIT_EDITOR=true git rebase --continue; }
           git push origin HEAD:main
