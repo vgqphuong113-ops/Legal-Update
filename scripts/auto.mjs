@@ -81,7 +81,7 @@ async function gemini(prompt) {
   if (MOCK) return fs.readFileSync(MOCK, 'utf8');
   const body = { contents: [{ role: 'user', parts: [{ text: prompt }] }], tools: [{ url_context: {} }], generationConfig: { temperature: 0.3, maxOutputTokens: 65536 } };
   let busy = 0;
-  for (let i = 0; i < 12; i++) {
+  for (let i = 0; i < 16; i++) {
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
     log(`Gọi ${MODEL}…`);
     const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(body) });
@@ -93,8 +93,8 @@ async function gemini(prompt) {
     if (r.status === 429 || r.status >= 500) {
       busy = (busy || 0) + 1;
       const k = MODELS.indexOf(MODEL);
-      if (busy >= 2 && k < MODELS.length - 1) { log(`${MODEL} đang quá tải (${r.status}), chuyển sang mẫu khác.`); MODEL = MODELS[k + 1]; busy = 0; continue; }
-      log(`Gemini trả ${r.status}, đợi rồi thử lại…`); await sleep(20000); continue;
+      if (busy >= 3 && k < MODELS.length - 1) { log(`${MODEL} đang quá tải (${r.status}), chuyển sang mẫu khác.`); MODEL = MODELS[k + 1]; busy = 0; continue; }
+      log(`Gemini trả ${r.status}, đợi rồi thử lại…`); await sleep(45000); continue;
     }
     const j = await r.json();
     if (!r.ok) throw new Error(`Gemini lỗi ${r.status}: ` + JSON.stringify(j.error || j).slice(0, 800));
@@ -219,11 +219,13 @@ async function runSection(s) {
   else entry.note = [entry.note, 'Bài do quy trình dự phòng tự động viết.'].filter(Boolean).join(' ');
 
   // Ngưỡng chất lượng tối thiểu
-  if (s === 'd') { if (!Array.isArray(entry.changes) || entry.changes.length < 3) throw new Error('Còn quá ít thay đổi có nguồn hợp lệ, không đăng.'); entry.changes.forEach((c, i) => { c.id = 'c' + (i + 1); }); }
+  if (s === 'd') { if (!Array.isArray(entry.changes) || entry.changes.length < 4) throw new Error('Còn quá ít thay đổi có nguồn hợp lệ, không đăng.'); entry.changes.forEach((c, i) => { c.id = 'c' + (i + 1); }); }
   else {
     entry.sections = (entry.sections || []).filter((x) => (x.p || x.items || x.rows || []).length > 0);
     const n = entry.sections.reduce((a, x) => a + (x.p || x.items || x.rows || []).length, 0);
-    if (n < (s === 'l' ? 1 : 4)) throw new Error('Còn quá ít nội dung có nguồn hợp lệ, không đăng.');
+    if (n < (s === 'l' ? 1 : 8)) throw new Error(`Bài quá sơ sài (${n} ý có nguồn), không đăng.`);
+    const pts = entry.sections.filter((x) => x.type === 'points').reduce((a, x) => a + x.items.length, 0);
+    if (s !== 'l' && pts < 3) throw new Error(`Quá ít bình luận chuyên gia có nguồn (${pts}), không đăng.`);
   }
 
   writeData(s, DATE, entry);
