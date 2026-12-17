@@ -186,7 +186,7 @@ button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{ou
   <button id="gdone">Đánh dấu đã đọc bản này</button>
 </div></section>
 </main>
-<section id="gempty" class="band" hidden><div class="wrap"><h1 id="geh"></h1><p id="gep"></p><div id="lock" hidden><button type="button" class="pri" id="lklogin">Đăng nhập</button><form id="lkform" hidden><label for="lkkey">Mã khóa chuyên mục (chỉ nhập một lần, sau đó tự đồng bộ theo tài khoản)</label><input id="lkkey" autocomplete="off" spellcheck="false"><button class="pri" type="submit">Mở khóa</button><p id="lkerr" hidden></p></form></div></div></section>
+<section id="gempty" class="band" hidden><div class="wrap"><h1 id="geh"></h1><p id="gep"></p><div id="lock" hidden><button type="button" class="pri" id="lklogin">Đăng nhập</button></div></div></section>
 
 <style>
 #arch h2{font-size:28px;margin-bottom:6px}
@@ -232,9 +232,15 @@ const key=e=>e.id||e.date;
 const readSet=c=>stGet('R:'+c);
 const isRead=(c,id)=>readSet(c).includes(id);
 function setRead(c,id,on){let r=readSet(c).filter(x=>x!==id);if(on)r.push(id);stSet('R:'+c,r);renderArch();renderResume()}
-let LSK=null;
+let LSK=null;let PK=null;try{PK=sessionStorage.getItem('bt-pk')}catch(e){}
+if(location.hash.startsWith('#k=')){PK=location.hash.slice(3);try{sessionStorage.setItem('bt-pk',PK)}catch(e){}history.replaceState(null,'',location.pathname+'#l-moc')}
 function b64(s){s=s.trim().replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';return Uint8Array.from(atob(s),x=>x.charCodeAt(0))}
-async function lsKey(raw){if(LSK&&!raw)return LSK;if(!USER)return null;const v=raw||USER.user_metadata?.ls_key;if(!v)return null;try{const k=await crypto.subtle.importKey('raw',b64(v),'AES-GCM',false,['decrypt']);if(raw)LSK=k;else LSK=k;return k}catch(e){return null}}
+async function imp(v){try{return await crypto.subtle.importKey('raw',b64(v),'AES-GCM',false,['decrypt'])}catch(e){return null}}
+async function lsKey(){if(LSK)return LSK;if(!USER)return null;
+  const v=USER.user_metadata?.ls_key;if(v){LSK=await imp(v);if(LSK)return LSK}
+  if(PK){const k=await imp(PK);if(k){LSK=k;try{await getJSON('l','index')}catch(e){LSK=null}}
+    if(LSK){const p=PK;PK=null;try{sessionStorage.removeItem('bt-pk')}catch(e){}try{const {data}=await SB.auth.updateUser({data:{ls_key:p}});if(data?.user)USER=data.user}catch(e){}}}
+  return LSK}
 async function getJSON(c,name){if(c!=='l'){const r=await fetch(CH[c].p+name+'.json');if(!r.ok)throw 0;return r.json()}
   const k=await lsKey();if(!k)throw 'lock';const r=await fetch(CH[c].p+name+'.enc',{cache:'no-cache'});if(!r.ok)throw 0;const u=b64(await r.text());
   const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:u.slice(0,12)},k,u.slice(12));return JSON.parse(new TextDecoder().decode(pt))}
@@ -319,7 +325,7 @@ function watch(){
 }
 async function open(c,id){
   ch=c;document.documentElement.dataset.ch=c;
-  if(c==='l'&&!(await lsKey())){curId=null;show('E');$('#geh').textContent='Chuyên mục riêng';$('#gep').textContent=USER?'Nhập mã khóa để mở chuyên mục này trên tài khoản của bạn.':'Chuyên mục này chỉ chủ tài khoản xem được. Đăng nhập để mở.';$('#lock').hidden=false;$('#arch').hidden=true;$('#lklogin').hidden=!!USER;$('#lkform').hidden=!USER;renderArch();renderResume();return}
+  if(c==='l'&&!(await lsKey())){curId=null;show('E');$('#geh').textContent='Chuyên mục riêng';$('#gep').textContent=USER?'Tài khoản này chưa được mở chuyên mục riêng.':'Đăng nhập bằng tài khoản Nhật ký để xem chuyên mục này.';$('#lock').hidden=false;$('#arch').hidden=true;$('#lklogin').hidden=!!USER;renderArch();renderResume();return}
   $('#lock').hidden=true;$('#arch').hidden=false;
   let idx;try{idx=await getIdx(c)}catch(e){idx=[]}
   if(!id){id=idx.length?key(idx[0]):(c==='l'?'moc':null)}
@@ -349,11 +355,6 @@ $('#aform').addEventListener('submit',async e=>{e.preventDefault();const er=$('#
  if(error){er.textContent='Không đăng nhập được: '+error.message;er.hidden=false;return}
  USER=data.user;mergeRemote(USER?.user_metadata?.news);saveST();$('#auth').hidden=true;$('#apass').value='';acctUI();renderArch();renderResume();if(ch==='l')route()});
 $('#lklogin').addEventListener('click',()=>{$('#auth').hidden=false;$('#aemail').focus()});
-$('#lkform').addEventListener('submit',async e=>{e.preventDefault();const er=$('#lkerr');er.hidden=true;const v=$('#lkkey').value.trim();LSK=null;const k=await lsKey(v);
- if(k){try{await getJSON('l','index')}catch(x){LSK=null}}
- if(!LSK){er.textContent='Mã khóa không đúng.';er.hidden=false;return}
- try{const {data}=await SB.auth.updateUser({data:{ls_key:v}});if(data?.user)USER=data.user}catch(x){}
- $('#lkkey').value='';delete idxs.l;route()});
 route();initSB();
 
 }
