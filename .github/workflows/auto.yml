@@ -43,12 +43,15 @@ jobs:
           ARGS="--section ${{ inputs.section || 'auto' }}"
           if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
           if [ "${{ github.event_name }}" = "push" ]; then ARGS="$(head -1 .github/chay-thu.txt)"; fi
-          node scripts/auto.mjs $ARGS
+          set -o pipefail
+          mkdir -p logs
+          node scripts/auto.mjs $ARGS 2>&1 | tee logs/lan-chay-cuoi.txt
       - name: Lưu vào kho
+        if: always()
         run: |
           git config user.name "Bản tin tự động"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add data logs
           if git diff --cached --quiet; then echo "Không có bài mới."; exit 0; fi
           git commit -m "Bài dự phòng $(TZ=Asia/Ho_Chi_Minh date +%d/%m/%Y)"
           git pull --rebase origin main

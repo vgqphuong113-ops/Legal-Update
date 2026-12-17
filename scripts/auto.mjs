@@ -78,10 +78,11 @@ async function gemini(prompt) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
   const body = { contents: [{ role: 'user', parts: [{ text: prompt }] }], tools: [{ google_search: {} }, { url_context: {} }], generationConfig: { temperature: 0.3, maxOutputTokens: 65536, thinkingConfig: { thinkingBudget: 8192 } } };
   for (let i = 0; i < 4; i++) {
+    log(`Gọi ${MODEL}, khóa dài ${KEY.length} ký tự…`);
     const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(body) });
     if (r.status === 429 || r.status >= 500) { log(`Gemini trả ${r.status}, đợi rồi thử lại…`); await sleep(30000 * (i + 1)); continue; }
     const j = await r.json();
-    if (!r.ok) throw new Error('Gemini lỗi: ' + JSON.stringify(j).slice(0, 500));
+    if (!r.ok) throw new Error(`Gemini lỗi ${r.status}: ` + JSON.stringify(j.error || j).slice(0, 800));
     const txt = (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('');
     if (txt.trim()) return txt;
     log('Gemini trả về rỗng, thử lại…', JSON.stringify(j).slice(0, 300));
