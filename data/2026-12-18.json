@@ -1,0 +1,840 @@
+{
+ "date": "2026-12-18",
+ "headline": "Luật số 33/2026/QH16: doanh nghiệp nhỏ và vừa được miễn thuế thu nhập doanh nghiệp 3 năm ở tầm luật, ngưỡng lựa chọn tính thuế theo doanh thu nâng lên 10 tỷ đồng, đất bỏ hoang chịu thuế 0,2%",
+ "summary": "Luật sửa đổi ba luật thuế luật hóa ưu đãi của Nghị quyết 198/2025/QH15 cho doanh nghiệp nhỏ và vừa (kèm loại trừ trường hợp tổ chức lại), cho doanh nghiệp và cá nhân kinh doanh đến 10 tỷ đồng chọn phương pháp tính thuế, mở rộng miễn thuế cho giáo dục, suất ăn và áp thuế 0,2% với đất bỏ hoang. Luật có hiệu lực từ 01/01/2027, một số nội dung áp dụng từ 01/7/2027 và 01/01/2028.",
+ "law": {
+  "name": "Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập doanh nghiệp, Luật Thuế sử dụng đất phi nông nghiệp và Luật Thuế thu nhập cá nhân",
+  "number": "33/2026/QH16",
+  "amends": "Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15; Luật Thuế sử dụng đất phi nông nghiệp số 48/2010/QH12; Luật Thuế thu nhập cá nhân số 109/2025/QH15; bãi bỏ khoản 4, khoản 5 Điều 10 Nghị quyết số 198/2025/QH15",
+  "passed": "20/11/2026 – Kỳ họp thứ hai, Quốc hội khóa XVI (475/477 đại biểu tham gia biểu quyết tán thành)",
+  "effective": "01/01/2027",
+  "status": "Đã thông qua, đã có toàn văn (Chủ tịch Quốc hội Trần Thanh Mẫn ký ngày 20/11/2026), sắp có hiệu lực",
+  "text_note": "Cổng Thông tin điện tử Chính phủ chưa đăng toàn văn Luật số 33/2026/QH16, nên từng khoản được đối chiếu với toàn văn trên Thư viện Pháp luật và LuatVietnam, cùng tóm tắt chính thức của Chính phủ. Quy định hiện hành: Luật số 48/2010/QH12 đối chiếu trên Cổng Chính phủ; Nghị quyết 198/2025/QH15 trên Cổng Chính phủ; Luật số 67/2025/QH15 đối chiếu toàn văn trên Thư viện Pháp luật; quy định hiện hành về cá nhân kinh doanh (Luật số 109/2025/QH15, Nghị định 68/2026/NĐ-CP) đối chiếu qua bài của VTV, chưa đối chiếu được nguyên văn. Danh sách loại trừ miễn thuế doanh nghiệp nhỏ và vừa sẽ do Chính phủ quy định (theo báo cáo giải trình); điều khoản chuyển tiếp cho doanh nghiệp đang hưởng theo Nghị quyết 198 và việc sửa khoản 2 Điều 15 về lao động khuyết tật chưa đối chiếu được nguyên văn nên không phân tích riêng. Ý kiến đại biểu ghi “khi thảo luận dự thảo” là về bản dự thảo; bản cuối có thể đã chỉnh lý. Mỗi “Nhận xét của bản tin” dẫn kèm căn cứ."
+ },
+ "context": {
+  "text": "Đây là lần sửa đổi đầu tiên đối với Luật Thuế thu nhập doanh nghiệp năm 2025 và Luật Thuế thu nhập cá nhân năm 2025, chỉ khoảng một năm sau khi ban hành, gộp cùng Luật Thuế sử dụng đất phi nông nghiệp năm 2010 trong một luật 4 điều. Chính phủ (Bộ Tài chính) trình ngày 23/10/2026 nhằm thể chế hóa Nghị quyết 71-NQ/TW (giáo dục), 72-NQ/TW (sức khỏe) và 21-NQ/TW (thuế đất đai). Trong quá trình xem xét, Ủy ban Kinh tế và Tài chính đề nghị chuyển các nội dung thuế của dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (miễn thuế 3 năm, ngưỡng 10 tỷ đồng) sang dự án này để thống nhất với Nghị quyết 198/2025/QH15. Quốc hội thông qua ngày 20/11/2026.",
+  "src": [
+   {
+    "t": "Bảo đảm hiệu quả, thiết thực, phù hợp với nguồn lực ngân sách (Tờ trình, thẩm tra 23/10/2026) – Báo Đại biểu Nhân dân",
+    "u": "https://daibieunhandan.vn/bao-dam-hieu-qua-thiet-thuc-phu-hop-voi-nguon-luc-ngan-sach-nha-nuoc-10439654.html"
+   },
+   {
+    "t": "Hộ kinh doanh thu đến 10 tỷ đồng có thể được nộp thuế theo doanh thu (17/10/2026) – VnExpress",
+    "u": "https://vnexpress.net/ho-kinh-doanh-thu-den-10-ty-dong-co-the-duoc-nop-thue-theo-doanh-thu-5133647.html"
+   },
+   {
+    "t": "Thông qua Luật sửa đổi 3 luật thuế (20/11/2026) – Cổng Thông tin điện tử Chính phủ",
+    "u": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thue-thu-nhap-doanh-nghiep-luat-thue-su-dung-dat-phi-nong-nghiep-luat-thue-thu-nhap-ca-nhan-119261120172604828.htm"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "475/477",
+   "l": "đại biểu tham gia biểu quyết tán thành"
+  },
+  {
+   "v": "3 năm",
+   "l": "miễn thuế thu nhập doanh nghiệp cho doanh nghiệp nhỏ và vừa từ lần đầu đăng ký"
+  },
+  {
+   "v": "10 tỷ đồng",
+   "l": "ngưỡng doanh thu năm được chọn tính thuế theo doanh thu (trước là 3 tỷ đồng)"
+  },
+  {
+   "v": "0,2%",
+   "l": "thuế suất đất bỏ hoang, không áp dụng hạn mức, từ 01/7/2027"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "23/10/2026",
+   "l": "Chính phủ trình Tờ trình; Ủy ban Kinh tế và Tài chính trình báo cáo thẩm tra; thảo luận tại tổ"
+  },
+  {
+   "d": "06/11/2026",
+   "l": "Thảo luận tại Hội trường"
+  },
+  {
+   "d": "20/11/2026",
+   "l": "Quốc hội thông qua"
+  },
+  {
+   "d": "01/01/2027",
+   "l": "Ngày hiệu lực chung của luật; bãi bỏ khoản 4, 5 Điều 10 Nghị quyết 198/2025/QH15"
+  },
+  {
+   "d": "Kỳ tính thuế 2027",
+   "l": "Áp dụng quyền chọn phương pháp tính thuế cho doanh nghiệp và cá nhân kinh doanh đến 10 tỷ đồng"
+  },
+  {
+   "d": "01/7/2027",
+   "l": "Áp dụng diện tích tính thuế mới và thuế suất 0,2% đất bỏ hoang"
+  },
+  {
+   "d": "01/01/2028",
+   "l": "Áp dụng giá đất theo bảng giá đất, chu kỳ ổn định 3 năm"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Miễn thuế thu nhập doanh nghiệp 3 năm cho doanh nghiệp nhỏ và vừa được đưa vào luật, kèm cơ chế chống lợi dụng tổ chức lại",
+   "article": "Khoản 1 Điều 1 Luật số 33/2026/QH16 – bổ sung khoản 14b Điều 4 Luật Thuế thu nhập doanh nghiệp; khoản 5 Điều 4 Luật số 33 bãi bỏ khoản 4 Điều 10 Nghị quyết 198/2025/QH15",
+   "kind": "Bổ sung",
+   "effective": "01/01/2027",
+   "verdict": "Khen",
+   "old": "Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15 không có trường hợp miễn thuế chung cho doanh nghiệp nhỏ và vừa mới thành lập. Ưu đãi này chỉ nằm ở khoản 4 Điều 10 Nghị quyết 198/2025/QH15 về cơ chế đặc biệt phát triển kinh tế tư nhân (hiệu lực từ 17/5/2025): doanh nghiệp nhỏ và vừa được miễn thuế thu nhập doanh nghiệp 3 năm kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu. Nghị quyết không tự quy định các trường hợp loại trừ đối với doanh nghiệp hình thành từ tổ chức lại.",
+   "new": "Khoản 14b Điều 4 đưa ưu đãi vào chính Luật Thuế thu nhập doanh nghiệp: thu nhập của doanh nghiệp nhỏ và vừa được miễn thuế trong 3 năm kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu. Theo báo cáo giải trình, Chính phủ sẽ quy định không áp dụng cho doanh nghiệp thành lập do sáp nhập, hợp nhất, chia, tách, chuyển đổi, hoặc thành lập mới sau khi giải thể doanh nghiệp khác có cùng chủ sở hữu hoặc cổ đông chi phối. Đồng thời khoản 4 Điều 10 Nghị quyết 198/2025/QH15 bị bãi bỏ để tránh trùng lặp. Quy định chuyển tiếp cho doanh nghiệp đang hưởng theo Nghị quyết 198 chưa đối chiếu được nguyên văn.",
+   "reason": {
+    "text": "Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi) cho rằng các quy định thuế trong dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa trùng lặp hoặc chưa thống nhất với Luật Thuế thu nhập doanh nghiệp và Nghị quyết 198/2025/QH15, nên đề nghị chuyển sang dự án sửa ba luật thuế. Việc luật hóa giúp ưu đãi ổn định ở tầm luật; cơ chế loại trừ nhằm ngăn việc lập doanh nghiệp mới hoặc tổ chức lại chỉ để hưởng lại ưu đãi.",
+    "src": [
+     {
+      "t": "Hộ kinh doanh thu đến 10 tỷ đồng có thể được nộp thuế theo doanh thu (17/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/ho-kinh-doanh-thu-den-10-ty-dong-co-the-duoc-nop-thue-theo-doanh-thu-5133647.html"
+     },
+     {
+      "t": "Doanh nghiệp có doanh thu 10 tỷ đồng thêm lựa chọn phương pháp tính thuế (21/11/2026) – Tin nhanh Chứng khoán (Báo Đầu tư)",
+      "u": "https://www.tinnhanhchungkhoan.vn/doanh-nghiep-co-doanh-thu-10-ty-dong-them-lua-chon-phuong-phap-tinh-thue-ap-thue-02-voi-dat-bo-hoang-post401810.html"
+     },
+     {
+      "t": "Thông qua Luật sửa đổi 3 luật thuế (20/11/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thue-thu-nhap-doanh-nghiep-luat-thue-su-dung-dat-phi-nong-nghiep-luat-thue-thu-nhap-ca-nhan-119261120172604828.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn (báo cáo tiếp thu, giải trình, 20/11/2026)",
+     "text": "Luật hóa ưu đãi cho doanh nghiệp nhỏ và vừa, đồng thời giao Chính phủ loại trừ các trường hợp tổ chức lại để chống trục lợi.",
+     "src": {
+      "t": "Thông qua Luật sửa đổi 3 luật thuế (20/11/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thue-thu-nhap-doanh-nghiep-luat-thue-su-dung-dat-phi-nong-nghiep-luat-thue-thu-nhap-ca-nhan-119261120172604828.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Đào Chí Nghĩa (Cần Thơ)",
+     "text": "Khi thảo luận dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (29/10/2026), đề nghị quy định rõ các trường hợp tổ chức lại, chia tách, chuyển đổi hoặc có quan hệ liên kết và rà soát với Luật Thuế thu nhập doanh nghiệp để tránh ưu đãi trùng lặp.",
+     "src": {
+      "t": "Thảo luận dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (29/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/ho-tro-doanh-nghiep-nang-cao-hieu-qua-hoat-dong-ngay-tu-giai-doan-khoi-dau-10441085.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Trịnh Thị Tú Anh (Lâm Đồng)",
+     "text": "Khi thảo luận dự thảo (29/10/2026), cho rằng miễn thuế tính từ ngày đăng ký chỉ có lợi khi đã có thuế phải nộp; doanh nghiệp công nghệ, R&D chu kỳ dài có thể hết thời gian miễn trước khi có lãi.",
+     "src": {
+      "t": "Thảo luận dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (29/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/ho-tro-doanh-nghiep-nang-cao-hieu-qua-hoat-dong-ngay-tu-giai-doan-khoi-dau-10441085.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Văn Thân (Thành phố Hồ Chí Minh)",
+     "text": "Khi thảo luận dự thảo (29/10/2026), đề nghị tính 3 năm từ khi có lợi nhuận nhưng không quá 5 năm kể từ khi đăng ký lần đầu. Bản luật cuối vẫn tính từ ngày cấp giấy chứng nhận lần đầu.",
+     "src": {
+      "t": "Thảo luận dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (29/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/ho-tro-doanh-nghiep-nang-cao-hieu-qua-hoat-dong-ngay-tu-giai-doan-khoi-dau-10441085.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với M&A: công ty mục tiêu hình thành từ chia, tách, sáp nhập hoặc chuyển đổi (kể cả pháp nhân dự án tách ra trước giao dịch) sẽ không hưởng miễn thuế này; mua lại cổ phần của doanh nghiệp nhỏ và vừa đang hưởng ưu đãi không làm thay đổi ngày cấp giấy chứng nhận lần đầu, nhưng cần chờ nghị định về trường hợp “chuyển đổi chủ sở hữu”.",
+     "src": {
+      "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Khi thẩm định M&A, kiểm tra công ty mục tiêu có được miễn thuế theo Nghị quyết 198 hay khoản 14b không, nguồn gốc thành lập (mới hay do tổ chức lại) và tiêu chí doanh nghiệp nhỏ và vừa còn đáp ứng sau giao dịch.",
+    "Không thiết kế cấu trúc tách pháp nhân hoặc giải thể – lập lại chỉ để hưởng ưu đãi; theo dõi nghị định hướng dẫn trường hợp loại trừ."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+    },
+    {
+     "t": "Nghị quyết số 198/2025/QH15 (Điều 10) – Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-198-2025-qh15-ve-mot-so-co-che-chinh-sach-dac-biet-phat-trien-kinh-te-tu-nhan-119250517191622422.htm"
+    },
+    {
+     "t": "Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Thue-thu-nhap-doanh-nghiep-2025-so-67-2025-QH15-580594.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Mở rộng chi phí được trừ cho đào tạo nghề và hỗ trợ doanh nghiệp nhỏ và vừa trong chuỗi giá trị",
+   "article": "Khoản 2 Điều 1 Luật số 33/2026/QH16 – sửa đổi điểm b3 khoản 1 Điều 9 Luật Thuế thu nhập doanh nghiệp; bãi bỏ khoản 5 Điều 10 Nghị quyết 198/2025/QH15",
+   "kind": "Sửa đổi",
+   "effective": "01/01/2027",
+   "verdict": "Khen",
+   "old": "Điểm b khoản 1 Điều 9 Luật số 67/2025/QH15 liệt kê một số khoản chi thực tế đặc thù được trừ (như chi cho nghiên cứu và phát triển, chi hỗ trợ khắc phục thiên tai). Khoản 5 Điều 10 Nghị quyết 198/2025/QH15 cho phép tính vào chi phí được trừ khoản chi đào tạo, đào tạo lại nhân lực mà doanh nghiệp lớn chi cho doanh nghiệp nhỏ và vừa tham gia chuỗi. Các khoản tư vấn kỹ thuật, chuyển giao công nghệ cho doanh nghiệp nhỏ trong chuỗi chưa được luật liệt kê.",
+   "new": "Điểm b3 khoản 1 Điều 9 được sửa để chi được trừ bao gồm: chi giáo dục nghề nghiệp, đào tạo nghề cho người lao động; và chi đào tạo, đào tạo lại, tư vấn kỹ thuật, hoàn thiện sản phẩm, chuyển giao công nghệ mà doanh nghiệp đầu chuỗi hoặc doanh nghiệp lớn hỗ trợ doanh nghiệp nhỏ và vừa trong chuỗi giá trị. Phạm vi rộng hơn khoản 5 Điều 10 Nghị quyết 198 (bị bãi bỏ). Khoản chi vẫn phải đáp ứng điều kiện chung về chi phí được trừ (thực tế phát sinh, có hóa đơn, chứng từ).",
+   "reason": {
+    "text": "Luật hóa và mở rộng chính sách tại Nghị quyết 198/2025/QH15 nhằm khuyến khích doanh nghiệp lớn kéo doanh nghiệp nhỏ và vừa vào chuỗi cung ứng; nội dung được chuyển từ dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa sang luật thuế để thống nhất.",
+    "src": [
+     {
+      "t": "Quốc hội thông qua Luật sửa đổi 3 luật về thuế (20/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-3-luat-ve-thue-10444343.html"
+     },
+     {
+      "t": "Doanh nghiệp có doanh thu 10 tỷ đồng thêm lựa chọn phương pháp tính thuế (21/11/2026) – Tin nhanh Chứng khoán (Báo Đầu tư)",
+      "u": "https://www.tinnhanhchungkhoan.vn/doanh-nghiep-co-doanh-thu-10-ty-dong-them-lua-chon-phuong-phap-tinh-thue-ap-thue-02-voi-dat-bo-hoang-post401810.html"
+     },
+     {
+      "t": "Nghị quyết số 198/2025/QH15 (Điều 10) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-198-2025-qh15-ve-mot-so-co-che-chinh-sach-dac-biet-phat-trien-kinh-te-tu-nhan-119250517191622422.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Báo Đại biểu Nhân dân (tường thuật phiên thông qua)",
+     "text": "Ghi nhận việc cho trừ các khoản chi đào tạo, tư vấn kỹ thuật, chuyển giao công nghệ của doanh nghiệp lớn cho doanh nghiệp nhỏ và vừa trong chuỗi là chính sách hỗ trợ doanh nghiệp mới.",
+     "src": {
+      "t": "Quốc hội thông qua Luật sửa đổi 3 luật về thuế (20/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-3-luat-ve-thue-10444343.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Doanh nghiệp có vốn đầu tư nước ngoài đầu chuỗi (điện tử, ô tô, dệt may) có thêm cơ sở pháp lý rõ ràng để đưa chi phí phát triển nhà cung cấp nội địa vào chi phí được trừ, thay vì phụ thuộc nghị quyết có tính thí điểm.",
+     "src": {
+      "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Nếu doanh nghiệp nhỏ và vừa nhận hỗ trợ là bên liên kết, khoản chi vẫn chịu quy định về giao dịch liên kết; các khái niệm “doanh nghiệp đầu chuỗi”, “chuỗi giá trị” chờ hướng dẫn, nên cần hồ sơ chứng minh.",
+     "src": {
+      "t": "Luật số 33/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Luat-sua-doi-Luat-Thue-thu-nhap-doanh-nghiep-Luat-Thue-su-dung-dat-phi-nong-nghiep-so-33-2026-QH16-737155.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát chương trình phát triển nhà cung cấp; lập hợp đồng, kế hoạch đào tạo, biên bản nghiệm thu để chứng minh chi phí được trừ.",
+    "Kiểm tra quan hệ liên kết với nhà cung cấp nhận hỗ trợ để xử lý hồ sơ giao dịch liên kết."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+    },
+    {
+     "t": "Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Thue-thu-nhap-doanh-nghiep-2025-so-67-2025-QH15-580594.aspx"
+    },
+    {
+     "t": "Nghị quyết số 198/2025/QH15 (Điều 10) – Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-198-2025-qh15-ve-mot-so-co-che-chinh-sach-dac-biet-phat-trien-kinh-te-tu-nhan-119250517191622422.htm"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Doanh nghiệp doanh thu đến 10 tỷ đồng được lựa chọn phương pháp tính thuế",
+   "article": "Khoản 3 Điều 1 Luật số 33/2026/QH16 – sửa đổi điểm b khoản 2, bổ sung khoản 3 Điều 11 Luật Thuế thu nhập doanh nghiệp",
+   "kind": "Sửa đổi",
+   "effective": "Kỳ tính thuế năm 2027",
+   "verdict": "Khen",
+   "old": "Khoản 1 Điều 11 Luật số 67/2025/QH15 tính thuế bằng thu nhập tính thuế nhân thuế suất. Điểm b khoản 2 chỉ cho doanh nghiệp có doanh thu năm không quá 3 tỷ đồng nộp thuế theo tỷ lệ % trên doanh thu khi xác định được doanh thu nhưng không xác định được chi phí, thu nhập; đây không phải quyền lựa chọn. Tỷ lệ % do Chính phủ quy định.",
+   "new": "Điểm b khoản 2 Điều 11 áp dụng cho doanh nghiệp có tổng doanh thu năm không quá 10 tỷ đồng (xác định theo khoản 3 Điều 10); Chính phủ được điều chỉnh mức này theo từng thời kỳ. Khoản 3 mới cho nhóm này được lựa chọn tính thuế theo thu nhập nhân thuế suất (khoản 1) hoặc theo tỷ lệ % trên doanh thu (khoản 2). Chính phủ quy định thời gian phải ổn định phương pháp đã chọn. Áp dụng từ kỳ tính thuế năm 2027.",
+   "reason": {
+    "text": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn cho biết nâng ngưỡng từ 3 tỷ lên 10 tỷ đồng đáp ứng nguyện vọng của hơn 90% doanh nghiệp nhỏ và vừa, giảm chi phí tuân thủ. Mốc áp dụng từ kỳ tính thuế 2027 để tránh hồi tố, theo đề nghị của đại biểu khi thảo luận dự thảo.",
+    "src": [
+     {
+      "t": "Bộ trưởng Bộ Tài chính giải trình (06/11/2026) – Báo Công luận",
+      "u": "https://congluan.vn/bo-truong-bo-tai-chinh-lam-ro-doi-tuong-mien-thue-giam-chi-phi-cho-doanh-nghiep-nho-post366515.html"
+     },
+     {
+      "t": "Doanh nghiệp có doanh thu 10 tỷ đồng thêm lựa chọn phương pháp tính thuế (21/11/2026) – Tin nhanh Chứng khoán (Báo Đầu tư)",
+      "u": "https://www.tinnhanhchungkhoan.vn/doanh-nghiep-co-doanh-thu-10-ty-dong-them-lua-chon-phuong-phap-tinh-thue-ap-thue-02-voi-dat-bo-hoang-post401810.html"
+     },
+     {
+      "t": "Hộ kinh doanh thu đến 10 tỷ đồng có thể được nộp thuế theo doanh thu (17/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/ho-kinh-doanh-thu-den-10-ty-dong-co-the-duoc-nop-thue-theo-doanh-thu-5133647.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn (giải trình tại Hội trường, 06/11/2026)",
+     "text": "Phương pháp tính thuế đơn giản theo doanh thu mở cho doanh nghiệp đến 10 tỷ đồng, đáp ứng nguyện vọng của đa số doanh nghiệp nhỏ và vừa.",
+     "src": {
+      "t": "Bộ trưởng Bộ Tài chính giải trình (06/11/2026) – Báo Công luận",
+      "u": "https://congluan.vn/bo-truong-bo-tai-chinh-lam-ro-doi-tuong-mien-thue-giam-chi-phi-cho-doanh-nghiep-nho-post366515.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Văn Thân (Thành phố Hồ Chí Minh)",
+     "text": "Khi thảo luận dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (29/10/2026), đồng tình giao Chính phủ điều chỉnh ngưỡng nhưng đề nghị ghi rõ không thấp hơn 10 tỷ đồng/năm.",
+     "src": {
+      "t": "Thảo luận dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (29/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/ho-tro-doanh-nghiep-nang-cao-hieu-qua-hoat-dong-ngay-tu-giai-doan-khoi-dau-10441085.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Ngọc Sơn",
+     "text": "Khi thảo luận dự thảo (tháng 10/2026), đề nghị áp dụng từ kỳ tính thuế 2027 vì áp dụng từ 2026 có tính hồi tố, phải quyết toán lại; luật đã tiếp thu.",
+     "src": {
+      "t": "Hộ kinh doanh thu đến 10 tỷ đồng có thể được nộp thuế theo doanh thu (17/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/ho-kinh-doanh-thu-den-10-ty-dong-co-the-duoc-nop-thue-theo-doanh-thu-5133647.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Khoản 1 Điều 18 (sửa đổi) chỉ cho hưởng ưu đãi tại Điều 13, 14, 15 khi nộp thuế theo phương pháp kê khai; doanh nghiệp chọn nộp theo tỷ lệ % doanh thu có thể mất ưu đãi thuế suất, miễn, giảm. Cần so sánh trước khi chọn.",
+     "src": {
+      "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Trong M&A, công ty mục tiêu nộp thuế theo doanh thu thường không có số liệu lỗ được chuyển, chi phí, lợi nhuận tính thuế đáng tin cậy; định giá theo lợi nhuận và cam đoan về thuế phải điều chỉnh tương ứng.",
+     "src": {
+      "t": "Luật số 33/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Luat-sua-doi-Luat-Thue-thu-nhap-doanh-nghiep-Luat-Thue-su-dung-dat-phi-nong-nghiep-so-33-2026-QH16-737155.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Doanh nghiệp doanh thu đến 10 tỷ đồng (kể cả người bán trên sàn thương mại điện tử dưới dạng doanh nghiệp) tính thử hai phương pháp cho kỳ 2027, lưu ý mất ưu đãi nếu không kê khai.",
+    "Khi thẩm định, ghi nhận phương pháp tính thuế công ty mục tiêu đã chọn và thời gian phải ổn định."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+    },
+    {
+     "t": "Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Thue-thu-nhap-doanh-nghiep-2025-so-67-2025-QH15-580594.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Cá nhân kinh doanh doanh thu đến 10 tỷ đồng được chọn nộp thuế thu nhập cá nhân theo doanh thu",
+   "article": "Khoản 2 Điều 3 Luật số 33/2026/QH16 – sửa đổi điểm a khoản 3 và điểm b khoản 5 Điều 7 Luật Thuế thu nhập cá nhân số 109/2025/QH15",
+   "kind": "Sửa đổi",
+   "effective": "Kỳ tính thuế năm 2027",
+   "verdict": "Khen",
+   "old": "Theo Luật số 109/2025/QH15 và Nghị định 68/2026/NĐ-CP, cá nhân, hộ kinh doanh có doanh thu trên 500 triệu đồng đến 3 tỷ đồng/năm được chọn tính thuế theo doanh thu (phần vượt 500 triệu nhân tỷ lệ 0,5%–5% tùy ngành) hoặc theo thu nhập tính thuế nhân thuế suất. Trên 3 tỷ đồng/năm bắt buộc tính theo thu nhập; phương pháp thu nhập phải giữ ổn định 2 năm.",
+   "new": "Điểm a khoản 3 Điều 7 cho cá nhân kinh doanh có doanh thu năm trên mức không phải nộp thuế đến 10 tỷ đồng được lựa chọn nộp thuế theo thu nhập (khoản 2) hoặc theo thuế suất nhân doanh thu tính thuế. Điểm b khoản 5 giao Chính phủ quy định chi tiết, được điều chỉnh mức doanh thu và thời gian ổn định phương pháp đã chọn. Áp dụng từ kỳ tính thuế năm 2027.",
+   "reason": {
+    "text": "Đồng bộ với ngưỡng 10 tỷ đồng của doanh nghiệp và với nghị quyết giảm thuế cho đối tượng doanh thu đến 10 tỷ đồng; theo số liệu Bộ Tài chính, khoảng 99,86% trong 2,7 triệu hộ kinh doanh có doanh thu dưới 10 tỷ đồng.",
+    "src": [
+     {
+      "t": "Hộ kinh doanh thu đến 10 tỷ đồng có thể được nộp thuế theo doanh thu (17/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/ho-kinh-doanh-thu-den-10-ty-dong-co-the-duoc-nop-thue-theo-doanh-thu-5133647.html"
+     },
+     {
+      "t": "Doanh nghiệp có doanh thu 10 tỷ đồng thêm lựa chọn phương pháp tính thuế (21/11/2026) – Tin nhanh Chứng khoán (Báo Đầu tư)",
+      "u": "https://www.tinnhanhchungkhoan.vn/doanh-nghiep-co-doanh-thu-10-ty-dong-them-lua-chon-phuong-phap-tinh-thue-ap-thue-02-voi-dat-bo-hoang-post401810.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Bộ Tài chính (số liệu kèm Tờ trình, 17/10/2026)",
+     "text": "Chỉ 0,14% hộ kinh doanh có doanh thu trên 10 tỷ đồng, nên gần như toàn bộ hộ, cá nhân kinh doanh được dùng cách tính đơn giản.",
+     "src": {
+      "t": "Hộ kinh doanh thu đến 10 tỷ đồng có thể được nộp thuế theo doanh thu (17/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/ho-kinh-doanh-thu-den-10-ty-dong-co-the-duoc-nop-thue-theo-doanh-thu-5133647.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Văn Thân (Chủ tịch Hiệp hội Doanh nghiệp nhỏ và vừa Việt Nam)",
+     "text": "Khi thảo luận tại tổ dự thảo (23/10/2026), đề nghị nâng ngưỡng doanh thu chịu thuế của cá nhân, hộ kinh doanh lên tối thiểu 2 tỷ đồng/năm; luật không sửa ngưỡng này.",
+     "src": {
+      "t": "Thảo luận tại tổ khi thảo luận dự thảo (23/10/2026) – Báo Dân trí",
+      "u": "https://dantri.com.vn/thoi-su/e-ngai-mien-thue-lam-tang-loi-nhuan-cho-doanh-nghiep-cap-suat-an-truong-hoc-20261023192339313.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Ngưỡng 10 tỷ cho cả cá nhân và doanh nghiệp làm giảm động lực thuế khi chuyển hộ kinh doanh lên doanh nghiệp; sàn thương mại điện tử cần cập nhật hướng dẫn và dữ liệu cung cấp cho người bán là cá nhân theo phương pháp họ chọn.",
+     "src": {
+      "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Sàn thương mại điện tử rà soát quy trình khấu trừ, khai thay và thông báo cho người bán cá nhân trước kỳ tính thuế 2027.",
+    "Hộ kinh doanh doanh thu 3–10 tỷ đồng đánh giá lại phương pháp tính thuế khi Chính phủ ban hành hướng dẫn."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+    },
+    {
+     "t": "Phương pháp tính thuế đối với cá nhân kinh doanh theo Nghị định 68/2026/NĐ-CP – VTV",
+     "u": "https://vtv.vn/phuong-phap-tinh-thue-doi-voi-ca-nhan-kinh-doanh-ho-kinh-doanh-100260518094346185.htm"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Đất bỏ hoang chịu thuế suất 0,2%, không áp dụng hạn mức; diện tích tính thuế gồm phần bỏ hoang",
+   "article": "Điểm a khoản 1 và khoản 2 Điều 2 Luật số 33/2026/QH16 – sửa đổi điểm a khoản 2 Điều 6, khoản 6 và bổ sung khoản 8 Điều 7 Luật Thuế sử dụng đất phi nông nghiệp",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Điểm a khoản 2 Điều 6 Luật số 48/2010/QH12: diện tích tính thuế là diện tích đất thực tế sử dụng; khu công nghiệp không tính phần hạ tầng dùng chung. Khoản 6 Điều 7: đất sử dụng không đúng mục đích, đất chưa sử dụng theo đúng quy định chịu thuế suất 0,15%; đất của dự án đầu tư phân kỳ đã được phê duyệt không coi là chưa sử dụng, chịu 0,03%. Khoản 7: đất lấn, chiếm chịu 0,2% và không áp dụng hạn mức.",
+   "new": "Diện tích tính thuế là diện tích đất thực tế sử dụng hoặc bỏ hoang; người có nhiều thửa đất ở thì tính tổng diện tích; vẫn loại trừ hạ tầng dùng chung trong khu công nghiệp. Đất sử dụng không đúng mục đích giữ 0,15%. Khoản 8 mới: đất bỏ hoang (xác định theo pháp luật về đất đai) chịu 0,2% và không áp dụng hạn mức; đất dự án đầu tư phân kỳ theo đăng ký đã được cơ quan có thẩm quyền phê duyệt chịu 0,03%. Áp dụng từ 01/7/2027.",
+   "reason": {
+    "text": "Tờ trình của Chính phủ (Bộ trưởng Ngô Văn Tuấn, 23/10/2026) nêu mục tiêu thể chế hóa Nghị quyết 21-NQ/TW về chính sách thuế đất đai, hạn chế đầu cơ, găm giữ đất; mức 0,2% là mức cao nhất hiện hành, ngang đất lấn chiếm và gấp bảy lần đất ở trong hạn mức.",
+    "src": [
+     {
+      "t": "Tờ trình và Báo cáo thẩm tra (23/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-luat-sua-doi-bo-sung-mot-so-dieu-cua-3-luat-ve-thue-a181417.html"
+     },
+     {
+      "t": "Bảo đảm hiệu quả, thiết thực, phù hợp với nguồn lực ngân sách (Tờ trình, thẩm tra 23/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/bao-dam-hieu-qua-thiet-thuc-phu-hop-voi-nguon-luc-ngan-sach-nha-nuoc-10439654.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Quốc hội Nguyễn Văn Huy (Hưng Yên)",
+     "text": "Khi thảo luận dự thảo tại Hội trường (06/11/2026), đồng tình mức 0,2% để hạn chế đầu cơ, nhưng đề nghị chỉ áp cho phần diện tích thực tế bỏ hoang, không cho cả thửa hoặc dự án nhiều giai đoạn.",
+     "src": {
+      "t": "Đại biểu đề nghị làm rõ căn cứ đánh thuế đất bỏ hoang (thảo luận Hội trường 06/11/2026) – Báo Hà Nội Mới",
+      "u": "https://hanoimoi.vn/dai-bieu-quoc-hoi-de-nghi-lam-ro-can-cu-danh-thue-dat-bo-hoang-1764570.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Chủ nhiệm Ủy ban Kinh tế và Tài chính Phan Văn Mãi (báo cáo thẩm tra dự thảo, 23/10/2026)",
+     "text": "Chưa rõ quan hệ với mức 0,15% đất chưa sử dụng; Luật Đất đai sửa đổi chưa có khái niệm đất chậm đưa vào sử dụng; có nguy cơ trùng nghĩa vụ tài chính.",
+     "src": {
+      "t": "Tờ trình và Báo cáo thẩm tra (23/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-luat-sua-doi-bo-sung-mot-so-dieu-cua-3-luat-ve-thue-a181417.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Dương Khắc Mai (Lâm Đồng)",
+     "text": "Khi thảo luận dự thảo (06/11/2026), cần tiêu chí, thời hạn và trường hợp loại trừ rõ ràng, nhất là khi chậm do giải phóng mặt bằng, chậm bàn giao đất, điều chỉnh quy hoạch.",
+     "src": {
+      "t": "Đại biểu đề nghị làm rõ căn cứ đánh thuế đất bỏ hoang (thảo luận Hội trường 06/11/2026) – Báo Hà Nội Mới",
+      "u": "https://hanoimoi.vn/dai-bieu-quoc-hoi-de-nghi-lam-ro-can-cu-danh-thue-dat-bo-hoang-1764570.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Luật sư Phạm Thanh Tuấn (chuyên gia pháp lý bất động sản)",
+     "text": "Cho rằng 0,2% chưa đủ răn đe đầu cơ, đồng thời nếu không phân biệt đất vướng quy hoạch, thủ tục thì chỉ tăng chi phí cho người sử dụng đất (08/10/2026, về dự thảo).",
+     "src": {
+      "t": "Chuyên gia: Cần rõ tiêu chí xác định đất bỏ hoang (08/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/chuyen-gia-can-ro-tieu-chi-xac-dinh-dat-bo-hoang-truoc-khi-thu-thue-0-2-5129740.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Vũ Đăng Khuê, Phó Chủ tịch Hiệp hội Doanh nghiệp nhỏ và vừa Thành phố Hồ Chí Minh",
+     "text": "Doanh nghiệp mua quỹ đất chờ mở rộng nhà xưởng cần thời gian chuẩn bị vốn, máy móc; nếu không phân biệt nguyên nhân, dòng tiền doanh nghiệp sản xuất bị ảnh hưởng (10/12/2026).",
+     "src": {
+      "t": "Thu thuế đất bỏ hoang 0,2%: mua đất chờ mở xưởng đóng thuế sao? (10/12/2026) – Báo Dân trí",
+      "u": "https://dantri.com.vn/bat-dong-san/thu-thue-dat-bo-hoang-02-mua-dat-cho-xay-nha-mo-xuong-dong-thue-sao-20261210125529276.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với M&A bất động sản, khu công nghiệp: phần đất dự án chưa triển khai mà không có phê duyệt phân kỳ có thể chịu 0,2% từ 01/7/2027; cần tính vào định giá và cam đoan của bên bán.",
+     "src": {
+      "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát quỹ đất chưa đưa vào sử dụng; nếu dự án triển khai theo giai đoạn, bảo đảm tiến độ phân kỳ đã được phê duyệt trong hồ sơ dự án.",
+    "Khi thẩm định dự án bất động sản, yêu cầu bên bán cam đoan về tình trạng sử dụng đất và bồi hoàn nghĩa vụ thuế đất bỏ hoang phát sinh trước ngày chuyển giao."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+    },
+    {
+     "t": "Luật Thuế sử dụng đất phi nông nghiệp số 48/2010/QH12 – Cổng Thông tin điện tử Chính phủ",
+     "u": "https://chinhphu.vn/default.aspx?pageid=27160&docid=96038"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Giá đất tính thuế theo bảng giá đất, chu kỳ ổn định rút từ 5 năm xuống 3 năm",
+   "article": "Điểm b khoản 1 Điều 2 Luật số 33/2026/QH16 – sửa đổi khoản 3 Điều 6 Luật Thuế sử dụng đất phi nông nghiệp; khoản 4 Điều 4 về chuyển tiếp",
+   "kind": "Sửa đổi",
+   "effective": "01/01/2028",
+   "verdict": "Lưu ý",
+   "old": "Khoản 3 Điều 6 Luật số 48/2010/QH12: giá của 1 m² đất là giá theo mục đích sử dụng do Ủy ban nhân dân cấp tỉnh quy định, ổn định theo chu kỳ 5 năm kể từ ngày luật có hiệu lực. Cơ quan thuế cấp huyện quản lý khai, nộp theo địa giới cũ.",
+   "new": "Giá của 1 m² đất tính thuế là giá theo bảng giá đất, ổn định theo chu kỳ 3 năm. Áp dụng từ 01/01/2028; bảng giá đất năm 2027 vẫn theo chu kỳ ổn định trước liền kề. Luật cũng thay “cơ quan thuế cấp huyện” bằng “cơ quan thuế cơ sở” và cập nhật tên đơn vị hành chính (xã, phường, đặc khu).",
+   "reason": {
+    "text": "Đồng bộ với Luật Đất đai sửa đổi về bảng giá đất và với mô hình chính quyền địa phương hai cấp sau sắp xếp bộ máy.",
+    "src": [
+     {
+      "t": "Thông qua Luật sửa đổi 3 luật thuế (20/11/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thue-thu-nhap-doanh-nghiep-luat-thue-su-dung-dat-phi-nong-nghiep-luat-thue-thu-nhap-ca-nhan-119261120172604828.htm"
+     },
+     {
+      "t": "Doanh nghiệp có doanh thu 10 tỷ đồng thêm lựa chọn phương pháp tính thuế (21/11/2026) – Tin nhanh Chứng khoán (Báo Đầu tư)",
+      "u": "https://www.tinnhanhchungkhoan.vn/doanh-nghiep-co-doanh-thu-10-ty-dong-them-lua-chon-phuong-phap-tinh-thue-ap-thue-02-voi-dat-bo-hoang-post401810.html"
+     },
+     {
+      "t": "Tờ trình và Báo cáo thẩm tra (23/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-luat-sua-doi-bo-sung-mot-so-dieu-cua-3-luat-ve-thue-a181417.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Quốc hội Nguyễn Thị Việt Nga (Hải Phòng)",
+     "text": "Khi thảo luận dự thảo (06/11/2026), đồng tình không duy trì lâu dài cách tính theo địa giới cũ để bảo đảm công bằng.",
+     "src": {
+      "t": "Đại biểu đề nghị làm rõ căn cứ đánh thuế đất bỏ hoang (thảo luận Hội trường 06/11/2026) – Báo Hà Nội Mới",
+      "u": "https://hanoimoi.vn/dai-bieu-quoc-hoi-de-nghi-lam-ro-can-cu-danh-thue-dat-bo-hoang-1764570.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Thị Việt Nga (Hải Phòng)",
+     "text": "Đề nghị làm rõ tác động tới nghĩa vụ tài chính khi cộng gộp diện tích theo địa giới mới.",
+     "src": {
+      "t": "Đại biểu đề nghị làm rõ căn cứ đánh thuế đất bỏ hoang (thảo luận Hội trường 06/11/2026) – Báo Hà Nội Mới",
+      "u": "https://hanoimoi.vn/dai-bieu-quoc-hoi-de-nghi-lam-ro-can-cu-danh-thue-dat-bo-hoang-1764570.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Chu kỳ ngắn hơn khiến giá tính thuế bám bảng giá đất (có xu hướng tăng) nhanh hơn; mô hình tài chính khi mua lại doanh nghiệp nắm nhiều đất phi nông nghiệp cần giả định tăng chi phí thuế từ 2028.",
+     "src": {
+      "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Cập nhật dự báo chi phí thuế đất trong mô hình định giá M&A cho giai đoạn từ 2028.",
+    "Theo dõi bảng giá đất mới của địa phương nơi có nhà máy, dự án."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+    },
+    {
+     "t": "Luật Thuế sử dụng đất phi nông nghiệp số 48/2010/QH12 – Cổng Thông tin điện tử Chính phủ",
+     "u": "https://chinhphu.vn/default.aspx?pageid=27160&docid=96038"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Miễn thuế cho cơ sở giáo dục công lập, tư thục không vì lợi nhuận và đất giáo dục",
+   "article": "Khoản 4 Điều 1 Luật số 33/2026/QH16 – sửa đổi khoản 5, bổ sung khoản 5b Điều 15 Luật Thuế thu nhập doanh nghiệp; khoản 3 Điều 2 – bổ sung khoản 10, 11 Điều 9 Luật Thuế sử dụng đất phi nông nghiệp",
+   "kind": "Bổ sung",
+   "effective": "01/01/2027",
+   "verdict": "Lưu ý",
+   "old": "Khoản 5 Điều 15 Luật số 67/2025/QH15 chỉ miễn thuế cho một số tổ chức khoa học và cơ sở giáo dục công lập hoạt động không vì lợi nhuận; cơ sở tư thục không vì lợi nhuận chưa được miễn chung. Khoản 2 Điều 9 Luật số 48/2010/QH12 miễn thuế đất cho cơ sở thực hiện xã hội hóa trong giáo dục, dạy nghề, y tế, văn hóa, thể thao, môi trường.",
+   "new": "Tổ chức khoa học và công nghệ công lập, cơ sở giáo dục công lập và cơ sở giáo dục tư thục không vì lợi nhuận được miễn thuế thu nhập doanh nghiệp theo quy định của Chính phủ; tính chất không vì lợi nhuận xác định theo pháp luật giáo dục. Khoản 5b mở rộng miễn thuế cho đơn vị công lập nộp thuế theo tỷ lệ % doanh thu. Đất dùng cho giáo dục, đào tạo của cơ sở giáo dục được miễn thuế sử dụng đất phi nông nghiệp (khoản 10), trừ phần dùng kinh doanh, thương mại, dịch vụ; dùng sai mục đích bị truy thu, tính chậm nộp, xử phạt, thu hồi đất. Khoản 11 miễn đất ở trong hạn mức của hộ dân tộc thiểu số vùng đồng bào và miền núi.",
+   "reason": {
+    "text": "Thể chế hóa Nghị quyết 71-NQ/TW về đột phá phát triển giáo dục và Nghị quyết 21-NQ/TW. Chính phủ cam kết giới hạn bằng nghị định: chỉ miễn thu nhập gắn trực tiếp với giáo dục, đào tạo, nghiên cứu khoa học và dịch vụ hỗ trợ giáo dục.",
+    "src": [
+     {
+      "t": "Bảo đảm hiệu quả, thiết thực, phù hợp với nguồn lực ngân sách (Tờ trình, thẩm tra 23/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/bao-dam-hieu-qua-thiet-thuc-phu-hop-voi-nguon-luc-ngan-sach-nha-nuoc-10439654.html"
+     },
+     {
+      "t": "Thông qua Luật sửa đổi 3 luật thuế (20/11/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thue-thu-nhap-doanh-nghiep-luat-thue-su-dung-dat-phi-nong-nghiep-luat-thue-thu-nhap-ca-nhan-119261120172604828.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Chủ nhiệm Ủy ban Kinh tế và Tài chính Phan Văn Mãi (báo cáo thẩm tra dự thảo, 23/10/2026)",
+     "text": "Nghị quyết 71 nói “giảm” tiền thuê đất cho cơ sở giáo dục trong nước, nhưng dự thảo “miễn” cho mọi cơ sở kể cả có vốn nước ngoài; đề nghị làm rõ phạm vi và bảo đảm tương thích cam kết quốc tế.",
+     "src": {
+      "t": "Bảo đảm hiệu quả, thiết thực, phù hợp với nguồn lực ngân sách (Tờ trình, thẩm tra 23/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/bao-dam-hieu-qua-thiet-thuc-phu-hop-voi-nguon-luc-ngan-sach-nha-nuoc-10439654.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Nguyễn Văn Thân",
+     "text": "Khi thảo luận tại tổ dự thảo (23/10/2026), lo ngại chuyển giá và bất bình đẳng thuế giữa các cơ sở giáo dục; đề nghị làm rõ “không vì lợi nhuận” hoặc bỏ nếu tiêu chí chưa chặt.",
+     "src": {
+      "t": "Thảo luận tại tổ khi thảo luận dự thảo (23/10/2026) – Báo Dân trí",
+      "u": "https://dantri.com.vn/thoi-su/e-ngai-mien-thue-lam-tang-loi-nhuan-cho-doanh-nghiep-cap-suat-an-truong-hoc-20261023192339313.htm"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn (giải trình 06/11/2026)",
+     "text": "Tiêu chí không vì lợi nhuận do pháp luật giáo dục và cơ quan có thẩm quyền xác định; cơ quan thuế căn cứ giấy tờ pháp lý để miễn.",
+     "src": {
+      "t": "Bộ trưởng Bộ Tài chính giải trình (06/11/2026) – Báo Công luận",
+      "u": "https://congluan.vn/bo-truong-bo-tai-chinh-lam-ro-doi-tuong-mien-thue-giam-chi-phi-cho-doanh-nghiep-nho-post366515.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Miễn thuế đất (khoản 10 Điều 9) không phân biệt vốn trong nước hay nước ngoài, có lợi cho nhà đầu tư nước ngoài vào giáo dục; nhưng miễn thuế thu nhập chỉ dành cho mô hình không vì lợi nhuận, khó dùng cho nhà đầu tư tài chính kỳ vọng chia lợi nhuận.",
+     "src": {
+      "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Khi M&A trường tư, xác định mô hình (vì lợi nhuận hay không vì lợi nhuận) và việc tách hạch toán phần đất, thu nhập kinh doanh dịch vụ.",
+    "Lập hồ sơ phân định diện tích đất dùng cho giáo dục và phần cho thuê, kinh doanh để tránh truy thu."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+    },
+    {
+     "t": "Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Thue-thu-nhap-doanh-nghiep-2025-so-67-2025-QH15-580594.aspx"
+    },
+    {
+     "t": "Luật Thuế sử dụng đất phi nông nghiệp số 48/2010/QH12 – Cổng Thông tin điện tử Chính phủ",
+     "u": "https://chinhphu.vn/default.aspx?pageid=27160&docid=96038"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Miễn thuế thu nhập cho thu nhập từ cung cấp suất ăn cho cơ sở giáo dục, khám bệnh, chữa bệnh",
+   "article": "Khoản 4 Điều 1 Luật số 33/2026/QH16 – bổ sung khoản 5a Điều 15 Luật Thuế thu nhập doanh nghiệp; khoản 1 Điều 3 – bổ sung khoản 5a Điều 5 Luật Thuế thu nhập cá nhân",
+   "kind": "Bổ sung",
+   "effective": "01/01/2027",
+   "verdict": "Chê",
+   "old": "Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15 và Luật Thuế thu nhập cá nhân số 109/2025/QH15 không có ưu đãi riêng cho hoạt động cung cấp suất ăn; thu nhập này chịu thuế như hoạt động kinh doanh thông thường.",
+   "new": "Doanh nghiệp được miễn thuế thu nhập doanh nghiệp đối với thu nhập từ cung cấp suất ăn cho cơ sở giáo dục, cơ sở khám bệnh, chữa bệnh. Cá nhân cư trú được miễn thuế thu nhập cá nhân đối với thu nhập từ kinh doanh suất ăn cho các cơ sở này. Theo giải trình, điều kiện bắt buộc là hạch toán riêng thu nhập từ suất ăn.",
+   "reason": {
+    "text": "Tờ trình nêu mục tiêu giảm chi phí cho người học, người bệnh, thúc đẩy cơ sở quy mô lớn đạt chuẩn an toàn thực phẩm, thực hiện Nghị quyết 72-NQ/TW về chăm sóc sức khỏe; Bộ trưởng Ngô Văn Tuấn mô tả đây là chính sách có mục tiêu cụ thể, đối tượng hẹp.",
+    "src": [
+     {
+      "t": "Tờ trình và Báo cáo thẩm tra (23/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-luat-sua-doi-bo-sung-mot-so-dieu-cua-3-luat-ve-thue-a181417.html"
+     },
+     {
+      "t": "Doanh nghiệp có doanh thu 10 tỷ đồng thêm lựa chọn phương pháp tính thuế (21/11/2026) – Tin nhanh Chứng khoán (Báo Đầu tư)",
+      "u": "https://www.tinnhanhchungkhoan.vn/doanh-nghiep-co-doanh-thu-10-ty-dong-them-lua-chon-phuong-phap-tinh-thue-ap-thue-02-voi-dat-bo-hoang-post401810.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Ủy ban Kinh tế và Tài chính (báo cáo thẩm tra dự thảo, 23/10/2026)",
+     "text": "Đa số chưa nhất trí: Nghị quyết 71 không đề cập; thuế trực thu không bảo đảm giảm giá suất ăn; khó xác định thu nhập được miễn; đề nghị hỗ trợ trực tiếp người học, người bệnh.",
+     "src": {
+      "t": "Tờ trình và Báo cáo thẩm tra (23/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-luat-sua-doi-bo-sung-mot-so-dieu-cua-3-luat-ve-thue-a181417.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Nguyễn Thị Kim Thoa (Vĩnh Long)",
+     "text": "Khi thảo luận tại tổ dự thảo (23/10/2026), cho rằng doanh nghiệp là bên hưởng lợi trực tiếp; học sinh, người bệnh chỉ hưởng nếu giá, khẩu phần, chất lượng thực sự cải thiện.",
+     "src": {
+      "t": "Thảo luận tại tổ khi thảo luận dự thảo (23/10/2026) – Báo Dân trí",
+      "u": "https://dantri.com.vn/thoi-su/e-ngai-mien-thue-lam-tang-loi-nhuan-cho-doanh-nghiep-cap-suat-an-truong-hoc-20261023192339313.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Chủ tịch Quốc hội Trần Thanh Mẫn",
+     "text": "Khi thảo luận tại tổ dự thảo (23/10/2026), đề nghị tách riêng doanh thu, chi phí, thu nhập của hoạt động suất ăn, có xác nhận của cơ sở và cơ chế hậu kiểm.",
+     "src": {
+      "t": "Thảo luận tại tổ khi thảo luận dự thảo (23/10/2026) – Báo Dân trí",
+      "u": "https://dantri.com.vn/thoi-su/e-ngai-mien-thue-lam-tang-loi-nhuan-cho-doanh-nghiep-cap-suat-an-truong-hoc-20261023192339313.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Thị Việt Nga (Hải Phòng)",
+     "text": "Khi thảo luận dự thảo (06/11/2026), đề nghị Chính phủ báo cáo Quốc hội sau 3 năm áp dụng; không nên bắt buộc chuyển ngay phần thuế miễn thành giảm giá.",
+     "src": {
+      "t": "Đại biểu đề nghị làm rõ căn cứ đánh thuế đất bỏ hoang (thảo luận Hội trường 06/11/2026) – Báo Hà Nội Mới",
+      "u": "https://hanoimoi.vn/dai-bieu-quoc-hoi-de-nghi-lam-ro-can-cu-danh-thue-dat-bo-hoang-1764570.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Doanh nghiệp dịch vụ ăn uống có vốn nước ngoài phục vụ trường học, bệnh viện có thể hưởng; khi M&A cần kiểm tra việc hạch toán tách biệt để phần lợi nhuận được miễn không bị truy thu.",
+     "src": {
+      "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Doanh nghiệp suất ăn tách sổ sách doanh thu, chi phí theo hợp đồng với từng cơ sở giáo dục, y tế từ 01/01/2027.",
+    "Lưu giấy phép, hợp đồng và xác nhận của cơ sở giáo dục, y tế làm hồ sơ miễn thuế."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+    },
+    {
+     "t": "Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Thue-thu-nhap-doanh-nghiep-2025-so-67-2025-QH15-580594.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "topic": "Điều kiện hưởng ưu đãi: kê khai và loại trừ ưu đãi dự án mới khi sáp nhập, chia, tách, chuyển đổi",
+   "article": "Khoản 5 Điều 1 Luật số 33/2026/QH16 – sửa đổi khoản 1 Điều 18 Luật Thuế thu nhập doanh nghiệp",
+   "kind": "Sửa đổi",
+   "effective": "01/01/2027",
+   "verdict": "Lưu ý",
+   "old": "Khoản 1 Điều 18 Luật số 67/2025/QH15: ưu đãi tại Điều 13, 14, 15 chỉ áp dụng cho doanh nghiệp thực hiện chế độ kế toán, hóa đơn, chứng từ và nộp thuế theo phương pháp kê khai. Ưu đãi theo diện dự án đầu tư mới không áp dụng cho trường hợp sáp nhập, hợp nhất, chia, tách, chuyển đổi chủ sở hữu, chuyển đổi loại hình doanh nghiệp và trường hợp khác do Chính phủ quy định.",
+   "new": "Khoản 1 Điều 18 được viết lại, giữ hai điều kiện (chế độ kế toán, hóa đơn, chứng từ; nộp thuế theo phương pháp kê khai) và giữ nguyên tắc không áp dụng ưu đãi theo diện dự án đầu tư mới tại Điều 13, 14 khi sáp nhập, hợp nhất, chia, tách, chuyển đổi chủ sở hữu, chuyển đổi loại hình và trường hợp khác do Chính phủ quy định. Điểm mới là ngoại lệ cho khoản 5b Điều 15: đơn vị công lập nộp thuế theo tỷ lệ % doanh thu vẫn được miễn thuế. Nguyên văn phần dẫn chiếu khác trong khoản này chưa đối chiếu được trên cổng chính thống.",
+   "reason": {
+    "text": "Sửa để tương thích với khoản 5b Điều 15 mới (miễn thuế cho đơn vị công lập nộp theo doanh thu) và với quyền lựa chọn phương pháp tính thuế của doanh nghiệp đến 10 tỷ đồng, trong khi vẫn duy trì cơ chế chống lợi dụng ưu đãi qua tổ chức lại.",
+    "src": [
+     {
+      "t": "Doanh nghiệp có doanh thu 10 tỷ đồng thêm lựa chọn phương pháp tính thuế (21/11/2026) – Tin nhanh Chứng khoán (Báo Đầu tư)",
+      "u": "https://www.tinnhanhchungkhoan.vn/doanh-nghiep-co-doanh-thu-10-ty-dong-them-lua-chon-phuong-phap-tinh-thue-ap-thue-02-voi-dat-bo-hoang-post401810.html"
+     },
+     {
+      "t": "Tờ trình và Báo cáo thẩm tra (23/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-luat-sua-doi-bo-sung-mot-so-dieu-cua-3-luat-ve-thue-a181417.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Luật mới không nới mà tái khẳng định: mua lại, sáp nhập hay chuyển đổi loại hình không tạo ra ưu đãi dự án đầu tư mới; bên mua chỉ kế thừa ưu đãi còn lại nếu nghị định cho phép.",
+     "src": {
+      "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Kết hợp với Điều 11 mới: doanh nghiệp nhỏ chọn tính thuế theo doanh thu sẽ không đáp ứng điều kiện kê khai nên không hưởng ưu đãi Điều 13, 14, 15.",
+     "src": {
+      "t": "Luật số 33/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Luat-sua-doi-Luat-Thue-thu-nhap-doanh-nghiep-Luat-Thue-su-dung-dat-phi-nong-nghiep-so-33-2026-QH16-737155.aspx"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Đào Chí Nghĩa (Cần Thơ)",
+     "text": "Khi thảo luận dự thảo (29/10/2026), đề nghị quy định rõ các trường hợp tổ chức lại, chuyển đổi, có quan hệ liên kết để tránh ưu đãi trùng lặp.",
+     "src": {
+      "t": "Thảo luận dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (29/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/ho-tro-doanh-nghiep-nang-cao-hieu-qua-hoat-dong-ngay-tu-giai-doan-khoi-dau-10441085.html"
+     }
+    }
+   ],
+   "todo": [
+    "Trong thẩm định M&A, kiểm tra ưu đãi thuế công ty mục tiêu đang hưởng (căn cứ, thời hạn còn lại) và tác động của việc chuyển đổi chủ sở hữu, loại hình.",
+    "Cân nhắc cấu trúc mua cổ phần thay vì sáp nhập, chia tách khi giá trị ưu đãi thuế là yếu tố định giá; đưa điều khoản bồi hoàn nếu ưu đãi bị truy thu."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 33/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+    },
+    {
+     "t": "Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Thue-thu-nhap-doanh-nghiep-2025-so-67-2025-QH15-580594.aspx"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật số 33/2026/QH16 – toàn văn (nguồn thứ cấp, Cổng Chính phủ chưa đăng toàn văn)",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Luat-sua-doi-Luat-Thue-thu-nhap-doanh-nghiep-Luat-Thue-su-dung-dat-phi-nong-nghiep-so-33-2026-QH16-737155.aspx"
+  },
+  {
+   "t": "Luật số 33/2026/QH16 – toàn văn (nguồn thứ cấp)",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+  },
+  {
+   "t": "Thông qua Luật sửa đổi, bổ sung 3 luật thuế",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thue-thu-nhap-doanh-nghiep-luat-thue-su-dung-dat-phi-nong-nghiep-luat-thue-thu-nhap-ca-nhan-119261120172604828.htm"
+  },
+  {
+   "t": "Luật Thuế sử dụng đất phi nông nghiệp số 48/2010/QH12",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://chinhphu.vn/default.aspx?pageid=27160&docid=96038"
+  },
+  {
+   "t": "Nghị quyết số 198/2025/QH15",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-198-2025-qh15-ve-mot-so-co-che-chinh-sach-dac-biet-phat-trien-kinh-te-tu-nhan-119250517191622422.htm"
+  },
+  {
+   "t": "Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15 – toàn văn",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Thue-thu-nhap-doanh-nghiep-2025-so-67-2025-QH15-580594.aspx"
+  },
+  {
+   "t": "Tờ trình và Báo cáo thẩm tra (23/10/2026)",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/bao-dam-hieu-qua-thiet-thuc-phu-hop-voi-nguon-luc-ngan-sach-nha-nuoc-10439654.html"
+  },
+  {
+   "t": "Tờ trình và Báo cáo thẩm tra (23/10/2026)",
+   "o": "Tạp chí Luật sư Việt Nam",
+   "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-luat-sua-doi-bo-sung-mot-so-dieu-cua-3-luat-ve-thue-a181417.html"
+  },
+  {
+   "t": "12 điểm mới của Luật số 33/2026/QH16",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/thue-phi-le-phi/diem-moi-cua-luat-so-33-2026-qh16-ve-thue-tndn-thue-tncn-va-thue-su-dung-dat-phi-nong-nghiep-565-116860-article.html"
+  }
+ ]
+}
