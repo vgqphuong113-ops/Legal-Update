@@ -72,6 +72,8 @@ async function buildPrompt(s) {
   const found = await gather(parts[1]);
   parts.push('KẾT QUẢ TÌM KIẾM (do hệ thống tìm sẵn; chỉ dùng các link này hoặc link xuất hiện trong chính các trang bạn đọc):\n' + found.map((e, i) => `${i + 1}. ${e.t} | ${e.s || ''} | ${e.d || ''} | ${e.u}${e.x ? ' | ' + e.x : ''}`).join('\n'));
   if (!found.length) throw new Error('Không tìm được tin nào, không viết bài.');
+  const docs = await readPages(found);
+  if (docs.length) parts.push('TÀI LIỆU ĐÃ ĐỌC SẴN (nội dung trang, dùng làm căn cứ chính; link của tài liệu được phép dẫn):\n' + docs.map((d, i) => `=== [${i + 1}] ${d.t} | ${d.u}\n${d.x}`).join('\n\n'));
   return parts.join('\n\n').replaceAll('{DATE}', DATE).split('\n').filter((l) => !l.startsWith('TRUY VẤN:')).join('\n');
 }
 
@@ -93,8 +95,8 @@ async function gemini(prompt) {
     if (r.status === 429 || r.status >= 500) {
       busy = (busy || 0) + 1;
       const k = MODELS.indexOf(MODEL);
-      if (busy >= 3 && k < MODELS.length - 1) { log(`${MODEL} đang quá tải (${r.status}), chuyển sang mẫu khác.`); MODEL = MODELS[k + 1]; busy = 0; continue; }
-      log(`Gemini trả ${r.status}, đợi rồi thử lại…`); await sleep(45000); continue;
+      if (busy >= 4 && k < MODELS.length - 1) { log(`${MODEL} đang quá tải (${r.status}), chuyển sang mẫu khác.`); MODEL = MODELS[k + 1]; busy = 0; continue; }
+      log(`Gemini trả ${r.status}, đợi rồi thử lại…`); await sleep(60000); continue;
     }
     const j = await r.json();
     if (!r.ok) throw new Error(`Gemini lỗi ${r.status}: ` + JSON.stringify(j.error || j).slice(0, 800));
@@ -131,11 +133,53 @@ async function gather(prompt) {
   log(`Tìm được ${out.length} kết quả từ ${qs.length} truy vấn.`);
   return out.slice(0, 80);
 }
+const GOOD = /(\.gov\.vn|toaan|quochoi|chinhphu|vbpl|daibieunhandan|tapchitoaan|kiemsat|vnexpress|tuoitre|thanhnien|vneconomy|baodautu|plo\.vn|vietnamnet|luatvietnam|thuvienphapluat|reuters|bloomberg|ft\.com|wsj|cnbc|nytimes|apnews|nikkei|sec\.gov|europa\.eu|gov\.uk|ftc\.gov|justice\.gov|yonhap|koreaherald|joongang|todayenergy|vietnamnews|theinvestor)/i;
+function htmlText(h) {
+  h = h.replace(/<(script|style|noscript|svg|header|footer|nav|aside|form)[\s\S]*?<\/\1>/gi, ' ');
+  const art = h.match(/<article[\s\S]*?<\/article>/i); if (art && art[0].length > 1500) h = art[0];
+  return unesc(h.replace(/<br\s*\/?>|<\/p>|<\/h\d>|<\/li>|<\/tr>/gi, '\n')).replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim();
+}
+async function readPages(found, max = 10) {
+  const pick = [...found.filter((e) => GOOD.test(e.u)), ...found.filter((e) => !GOOD.test(e.u))];
+  const docs = [];
+  for (const e of pick) {
+    if (docs.length >= max) break;
+    try {
+      const r = await fetch(e.u, { headers: { 'user-agent': UA, accept: 'text/html' }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
+      if (!r.ok || !/html|text/.test(r.headers.get('content-type') || '')) continue;
+      const t = htmlText(await r.text());
+      if (t.length < 800) continue;
+      docs.push({ u: r.url || e.u, t: e.t, x: t.slice(0, 6000) });
+    } catch { /* bỏ qua trang không mở được */ }
+  }
+  log(`Đã tự đọc ${docs.length} trang.`);
+  return docs;
+}
 
-function parseJSON(txt) {
+function extractJSON(txt) {
   const m = txt.match(/```json\s*([\s\S]*?)```/) || txt.match(/```\s*([\s\S]*?)```/);
-  let t = m ? m[1] : txt.slice(txt.indexOf('{'), txt.lastIndexOf('}') + 1);
-  return JSON.parse(t);
+  return m ? m[1] : txt.slice(txt.indexOf('{'), txt.lastIndexOf('}') + 1);
+}
+function parseJSON(txt) {
+  const t = extractJSON(txt);
+  try { return JSON.parse(t); } catch (e) {
+    const t2 = t.replace(/,\s*([}\]])/g, '$1').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, ' ');
+    return JSON.parse(t2);
+  }
+}
+async function repairJSON(txt) {
+  if (MOCK) throw new Error('JSON hỏng');
+  log('Nhờ Gemini sửa JSON…');
+  const body = { contents: [{ role: 'user', parts: [{ text: 'Đoạn sau là JSON bị lỗi cú pháp. Trả về đúng JSON đó đã sửa cho hợp lệ, giữ nguyên toàn bộ nội dung, không thêm bớt chữ nào khác:\n\n' + extractJSON(txt) }] }], generationConfig: { temperature: 0, maxOutputTokens: 65536, responseMimeType: 'application/json' } };
+  for (const m of MODELS) {
+    try {
+      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(body) });
+      if (!r.ok) continue;
+      const j = await r.json();
+      return JSON.parse((j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join(''));
+    } catch { /* thử mẫu khác */ }
+  }
+  throw new Error('Không sửa được JSON');
 }
 
 // ---------- kiểm tra link ----------
@@ -195,7 +239,12 @@ async function runSection(s) {
   const prompt = await buildPrompt(s);
   let out = null, lastErr;
   for (let i = 0; i < 2 && !out; i++) {
-    try { out = parseJSON(await gemini(prompt)); } catch (e) { lastErr = e; log('Không đọc được kết quả:', e.message); if (/không trả lời|Gemini lỗi/.test(e.message)) break; }
+    let raw = '';
+    try { raw = await gemini(prompt); out = parseJSON(raw); } catch (e) {
+      lastErr = e; log('Không đọc được kết quả:', e.message);
+      if (/không trả lời|Gemini lỗi/.test(e.message)) break;
+      if (raw) { try { out = await repairJSON(raw); } catch (e2) { log(e2.message); } }
+    }
   }
   if (!out) throw lastErr;
   let { entry, index_item, moc } = out;

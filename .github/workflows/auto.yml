@@ -1,9 +1,11 @@
 name: Bản tin dự phòng (Gemini miễn phí)
 
-# Chạy lúc 10:00 giờ Việt Nam mỗi ngày. Chuyên mục nào đã có bài hôm nay (do Claude viết lúc 8h) thì bỏ qua.
+# Chạy lúc 10:00, 13:00 và 16:00 giờ Việt Nam mỗi ngày (lượt sau chỉ viết nếu lượt trước chưa được). Chuyên mục nào đã có bài hôm nay (do Claude viết lúc 8h) thì bỏ qua.
 on:
   schedule:
     - cron: "0 3 * * *"
+    - cron: "0 6 * * *"
+    - cron: "0 9 * * *"
   push:
     paths: [".github/chay-thu.txt"]
   workflow_dispatch:
