@@ -1,0 +1,806 @@
+{
+ "date": "2026-12-19",
+ "headline": "Luật Kinh doanh bất động sản 2026 (48/2026/QH16) cho chuyển nhượng dự án đang thế chấp nếu ngân hàng đồng ý, giao Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định chuyển nhượng dự án thay Thủ tướng và cấm thu tiền giữ chỗ dưới mọi hình thức",
+ "summary": "Luật thay thế Luật Kinh doanh bất động sản 2023, mở khóa chuyển nhượng dự án (thế chấp, phân cấp), mở rộng hợp đồng được chuyển nhượng, cho người nước ngoài mua diện tích sàn, siết huy động vốn trá hình và đưa mã định danh điện tử lên tầm luật. Hiệu lực từ 01/7/2027.",
+ "law": {
+  "name": "Luật Kinh doanh bất động sản",
+  "number": "48/2026/QH16",
+  "amends": "Thay thế Luật Kinh doanh bất động sản số 29/2023/QH15 (đã được sửa đổi bởi Luật số 43/2024/QH15 và Luật số 47/2024/QH15)",
+  "passed": "21/11/2026 – Kỳ họp thứ hai, Quốc hội khóa XVI (471/479 đại biểu tán thành, 94,39%)",
+  "effective": "01/7/2027",
+  "status": "Đã thông qua, đã có toàn văn trên Cổng Thông tin điện tử Chính phủ (Chủ tịch Quốc hội Trần Thanh Mẫn ký), sắp có hiệu lực",
+  "text_note": "Luật mới đối chiếu với toàn văn đăng trên Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn, 18/12/2026); Luật số 29/2023/QH15 đối chiếu với bản Công báo trên datafiles.chinhphu.vn. Một số tóm tắt điểm mới được kiểm tra chéo với LuatVietnam. Có thông tin báo chí trái chiều về phạm vi hợp đồng được chuyển nhượng và cơ chế 5% còn lại; bản tin theo toàn văn chính thức (Điều 38 có hợp đồng nhà, sàn có sẵn chưa có Giấy chứng nhận; Điều 20 giữ mức thu tối đa 95% trước khi cấp Giấy chứng nhận). Tỷ lệ diện tích sàn bán cho người nước ngoài và thủ tục chuyển nhượng dự án chờ nghị định. Ý kiến ghi “khi thảo luận dự thảo” hoặc “khi góp ý dự thảo” là về bản dự thảo; bản cuối có thể đã chỉnh lý."
+ },
+ "context": {
+  "text": "Đây là lần thay thế toàn diện Luật Kinh doanh bất động sản chỉ khoảng ba năm sau Luật năm 2023 (có hiệu lực từ 01/8/2024), do Bộ Xây dựng chủ trì soạn thảo. Chính phủ trình định hướng chính sách ngày 19/8/2026 và Tờ trình dự án ngày 22/10/2026, với mục tiêu phân quyền cho địa phương, cắt giảm 4/12 thủ tục và đơn giản hóa 9/31 điều kiện kinh doanh, đồng bộ với Luật Đất đai, Luật Nhà ở cùng được sửa tại kỳ họp. Luật gồm 10 chương, 63 điều, được thông qua ngày 21/11/2026.",
+  "src": [
+   {
+    "t": "Trình Quốc hội định hướng chính sách sửa đổi Luật Kinh doanh bất động sản (19/8/2026) – Báo Đại biểu Nhân dân",
+    "u": "https://daibieunhandan.vn/trinh-quoc-hoi-dinh-huong-chinh-sach-sua-doi-luat-kinh-doanh-bat-dong-san-10427884.html"
+   },
+   {
+    "t": "Dự án Luật Kinh doanh bất động sản (sửa đổi): Tờ trình và Báo cáo thẩm tra (22/10/2026) – Cổng Thông tin điện tử Chính phủ",
+    "u": "https://xaydungchinhsach.chinhphu.vn/du-an-luat-kinh-doanh-bat-dong-san-sua-doi-de-nghi-mo-rong-cac-loai-hop-dong-duoc-chuyen-nhuong-119261022093700874.htm"
+   },
+   {
+    "t": "Cấm thu tiền giữ chỗ mua nhà hình thành trong tương lai (21/11/2026) – VnExpress",
+    "u": "https://vnexpress.net/cam-thu-tien-giu-cho-mua-nha-hinh-thanh-trong-tuong-lai-5147383.html"
+   },
+   {
+    "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+    "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "471/479",
+   "l": "đại biểu tán thành (94,39%)"
+  },
+  {
+   "v": "63 điều",
+   "l": "10 chương, thay thế Luật Kinh doanh bất động sản 2023"
+  },
+  {
+   "v": "08 ngày",
+   "l": "thời hạn xác nhận đủ điều kiện bán nhà hình thành trong tương lai (trước là 15 ngày)"
+  },
+  {
+   "v": "4/12",
+   "l": "thủ tục hành chính được cắt giảm theo Tờ trình"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "19/8/2026",
+   "l": "Chính phủ trình Quốc hội định hướng chính sách sửa luật"
+  },
+  {
+   "d": "22/10/2026",
+   "l": "Trình Tờ trình và Báo cáo thẩm tra; thảo luận tại tổ"
+  },
+  {
+   "d": "30/10/2026",
+   "l": "Thảo luận tại Hội trường"
+  },
+  {
+   "d": "21/11/2026",
+   "l": "Quốc hội thông qua Luật số 48/2026/QH16"
+  },
+  {
+   "d": "01/7/2027",
+   "l": "Ngày hiệu lực chung; Luật số 29/2023/QH15 hết hiệu lực (trừ quy định chuyển tiếp tại Điều 63)"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Được chuyển nhượng dự án đang thế chấp mà không phải giải chấp trước",
+   "article": "Điểm e khoản 1 Điều 31 Luật số 48/2026/QH16 (thay điểm e khoản 1 Điều 40 Luật số 29/2023/QH15)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Điểm e khoản 1 Điều 40 Luật Kinh doanh bất động sản 2023 đặt điều kiện cứng: dự án hoặc phần dự án đang thế chấp để bảo đảm nghĩa vụ thì phải giải chấp trước khi chuyển nhượng. Các điều kiện khác gồm đã có chủ trương đầu tư, quy hoạch chi tiết, hoàn thành bồi thường, không tranh chấp, không bị kê biên, còn thời hạn thực hiện; chủ đầu tư phải có quyết định giao đất, cho thuê đất và hoàn thành nghĩa vụ tài chính về đất (khoản 3). Bên nhận chuyển nhượng phải đáp ứng khoản 1, 2 Điều 9 (doanh nghiệp, vốn chủ sở hữu tối thiểu 20%/15%).",
+   "new": "Điểm e khoản 1 Điều 31 vẫn yêu cầu giải chấp, nhưng thêm ngoại lệ: không phải giải chấp nếu bên nhận chuyển nhượng và bên nhận thế chấp cùng đồng ý, theo hướng bên nhận chuyển nhượng trở thành bên thế chấp theo pháp luật về các tổ chức tín dụng. Các điều kiện còn lại được giữ: bên chuyển nhượng phải hoàn thành nghĩa vụ tài chính về đất của dự án hoặc phần dự án (khoản 4 Điều 31, ngoại lệ riêng cho dự án BT), bên nhận chuyển nhượng phải đáp ứng Điều 6 (vốn chủ sở hữu tối thiểu 20% với dự án dưới 20 ha, 15% với dự án từ 20 ha). Bên nhận chuyển nhượng kế thừa quyền, nghĩa vụ của chủ đầu tư cũ (Điều 30, 33).",
+   "reason": {
+    "text": "Hiệp hội Bất động sản Thành phố Hồ Chí Minh kiến nghị không buộc giải chấp khi bên nhận chuyển nhượng và ngân hàng nhận thế chấp đồng ý bằng văn bản, vì nhiều dự án dang dở đang thế chấp không có vốn để giải chấp trước. Cơ quan soạn thảo (Bộ Xây dựng) tiếp thu theo hướng bỏ bắt buộc giải chấp khi bên nhận thế chấp chấp thuận, nhằm khơi thông chuyển nhượng dự án.",
+    "src": [
+     {
+      "t": "Sửa Luật Kinh doanh bất động sản: HoREA đề xuất 10 nhóm giải pháp trọng tâm (24/7/2026) – Diễn đàn Doanh nghiệp",
+      "u": "https://diendandoanhnghiep.vn/sua-luat-kinh-doanh-bat-dong-san-horea-de-xuat-10-nhom-giai-phap-trong-tam-10182329.html"
+     },
+     {
+      "t": "Cần thống nhất quy định chuyển nhượng dự án bất động sản (07/8/2026) – Tạp chí Kinh tế – Tài chính (Bộ Tài chính)",
+      "u": "https://tapchikinhtetaichinh.vn/can-thong-nhat-quy-dinh-chuyen-nhuong-du-an-bat-dong-san-de-thao-go-vuong-mac-trong-thuc-tien-163955.html"
+     },
+     {
+      "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Bà Hoàng Thu Hằng, Phó Cục trưởng Cục Quản lý nhà và thị trường bất động sản (Bộ Xây dựng)",
+     "text": "Khi giải thích dự thảo (8/2026), cho biết dự thảo không còn bắt buộc giải chấp trước khi chuyển nhượng nếu bên nhận thế chấp có văn bản chấp thuận.",
+     "src": {
+      "t": "Cần thống nhất quy định chuyển nhượng dự án bất động sản (07/8/2026) – Tạp chí Kinh tế – Tài chính (Bộ Tài chính)",
+      "u": "https://tapchikinhtetaichinh.vn/can-thong-nhat-quy-dinh-chuyen-nhuong-du-an-bat-dong-san-de-thao-go-vuong-mac-trong-thuc-tien-163955.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Ông Lê Hoàng Châu, Chủ tịch Hiệp hội Bất động sản Thành phố Hồ Chí Minh (Công văn 87/2026/CV-HoREA)",
+     "text": "Khi góp ý dự thảo (24/7/2026), đề xuất cho chuyển nhượng dự án đang thế chấp nếu bên nhận chuyển nhượng và ngân hàng đồng ý bằng văn bản; bản luật cuối đã tiếp thu ý này.",
+     "src": {
+      "t": "Sửa Luật Kinh doanh bất động sản: HoREA đề xuất 10 nhóm giải pháp trọng tâm (24/7/2026) – Diễn đàn Doanh nghiệp",
+      "u": "https://diendandoanhnghiep.vn/sua-luat-kinh-doanh-bat-dong-san-horea-de-xuat-10-nhom-giai-phap-trong-tam-10182329.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại diện Tập đoàn Sun Group",
+     "text": "Khi góp ý dự thảo (8/2026), đề nghị bỏ điều kiện hoàn thành nghĩa vụ tài chính về đất trước khi chuyển nhượng vì hai bên đã được thẩm định và nghĩa vụ có thể chuyển giao theo thỏa thuận.",
+     "src": {
+      "t": "Cần thống nhất quy định chuyển nhượng dự án bất động sản (07/8/2026) – Tạp chí Kinh tế – Tài chính (Bộ Tài chính)",
+      "u": "https://tapchikinhtetaichinh.vn/can-thong-nhat-quy-dinh-chuyen-nhuong-du-an-bat-dong-san-de-thao-go-vuong-mac-trong-thuc-tien-163955.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Chính phủ (báo cáo giải trình, 21/11/2026)",
+     "text": "Không tiếp thu đề nghị cho chuyển nhượng khi chủ đầu tư chưa nộp đủ tiền đất, nhằm bảo đảm thu ngân sách và ngăn đầu cơ.",
+     "src": {
+      "t": "Cấm thu tiền giữ chỗ mua nhà hình thành trong tương lai (21/11/2026) – VnExpress",
+      "u": "https://vnexpress.net/cam-thu-tien-giu-cho-mua-nha-hinh-thanh-trong-tuong-lai-5147383.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi, báo cáo thẩm tra 22/10/2026)",
+     "text": "Đề nghị nghiên cứu trường hợp chủ đầu tư không còn khả năng triển khai, cho bên nhận chuyển nhượng kế thừa nghĩa vụ tài chính khi đủ điều kiện và bảo vệ bên thứ ba; bản cuối chưa mở cơ chế này.",
+     "src": {
+      "t": "Dự án Luật Kinh doanh bất động sản (sửa đổi): Tờ trình và Báo cáo thẩm tra (22/10/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/du-an-luat-kinh-doanh-bat-dong-san-sua-doi-de-nghi-mo-rong-cac-loai-hop-dong-duoc-chuyen-nhuong-119261022093700874.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với M&A tài sản (asset deal), đây là thay đổi có giá trị: có thể thiết kế giao dịch trong đó bên mua dự án thế vai bên thế chấp, khoản vay được tái cấu trúc thay vì phải thu xếp vốn giải chấp trước. Tuy nhiên luật chỉ mở cửa khi ngân hàng đồng ý, nên chấp thuận của bên cho vay trở thành điều kiện tiên quyết (CP) chủ chốt; dự án còn nợ tiền sử dụng đất vẫn không chuyển nhượng được, nên M&A cổ phần (share deal) vẫn là lối đi phổ biến với dự án chưa hoàn thành nghĩa vụ tài chính.",
+     "src": {
+      "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Khi mua dự án đang thế chấp: đàm phán sớm với ngân hàng nhận thế chấp về văn bản đồng ý, phương án thế vai bên thế chấp hoặc tái cấp vốn, và đưa vào điều kiện tiên quyết của hợp đồng chuyển nhượng.",
+    "Thẩm định tình trạng nghĩa vụ tài chính về đất (tiền sử dụng đất, tiền thuê đất) của từng phần dự án; nếu chưa hoàn thành, cân nhắc cấu trúc mua cổ phần thay cho chuyển nhượng dự án."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kinh doanh bất động sản số 29/2023/QH15 – Công báo số 43+44 (datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat29.pdf"
+    },
+    {
+     "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Thẩm quyền cho phép chuyển nhượng dự án chuyển hẳn về Chủ tịch Ủy ban nhân dân cấp tỉnh",
+   "article": "Điều 32 và khoản 5 Điều 63 Luật số 48/2026/QH16 (thay Điều 41 Luật số 29/2023/QH15)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Điều 41 Luật 2023: dự án đã có quyết định chủ trương đầu tư hoặc đăng ký đầu tư theo Luật Đầu tư thì chuyển nhượng theo thủ tục của pháp luật đầu tư. Các dự án còn lại do Thủ tướng Chính phủ quyết định cho phép chuyển nhượng nếu Thủ tướng chấp thuận chủ trương đầu tư, và do Ủy ban nhân dân cấp tỉnh quyết định nếu cấp tỉnh chấp thuận.",
+   "new": "Điều 32 giữ nguyên tắc dẫn chiếu: dự án đã có quyết định chủ trương đầu tư theo Luật Đầu tư thì áp dụng thủ tục của pháp luật đầu tư. Với các dự án còn lại, Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định cho phép chuyển nhượng khi dự án do mình chấp thuận; với dự án do Thủ tướng Chính phủ chấp thuận, Chủ tịch Ủy ban nhân dân cấp tỉnh nơi có dự án quyết định. Chính phủ quy định trình tự, thủ tục. Khoản 5 Điều 63 cho phép Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định chuyển nhượng toàn bộ hoặc một phần dự án đã được mình chấp thuận chủ trương đầu tư trước ngày luật có hiệu lực.",
+   "reason": {
+    "text": "Tờ trình của Chính phủ nêu mục tiêu phân quyền, giao địa phương quyết định chuyển nhượng toàn bộ hoặc một phần dự án thay cho thẩm quyền của Thủ tướng Chính phủ, đồng thời cắt giảm 4/12 thủ tục và rút ngắn 7/12 thủ tục hành chính.",
+    "src": [
+     {
+      "t": "Dự án Luật Kinh doanh bất động sản (sửa đổi): Tờ trình và Báo cáo thẩm tra (22/10/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/du-an-luat-kinh-doanh-bat-dong-san-sua-doi-de-nghi-mo-rong-cac-loai-hop-dong-duoc-chuyen-nhuong-119261022093700874.htm"
+     },
+     {
+      "t": "Trình Quốc hội định hướng chính sách sửa đổi Luật Kinh doanh bất động sản (19/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/trinh-quoc-hoi-dinh-huong-chinh-sach-sua-doi-luat-kinh-doanh-bat-dong-san-10427884.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Chính phủ (Tờ trình trình Quốc hội ngày 22/10/2026)",
+     "text": "Giao cấp tỉnh quyết định chuyển nhượng dự án thay Thủ tướng nhằm rút ngắn thời gian, phù hợp chủ trương phân cấp mạnh cho địa phương.",
+     "src": {
+      "t": "Dự án Luật Kinh doanh bất động sản (sửa đổi): Tờ trình và Báo cáo thẩm tra (22/10/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/du-an-luat-kinh-doanh-bat-dong-san-sua-doi-de-nghi-mo-rong-cac-loai-hop-dong-duoc-chuyen-nhuong-119261022093700874.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Luật sư Phạm Thanh Tuấn (Đoàn Luật sư Thành phố Hà Nội)",
+     "text": "Khi góp ý dự thảo (8/2026), cảnh báo dự thảo giao Ủy ban nhân dân cấp tỉnh trong khi Luật Đầu tư giao Chủ tịch Ủy ban nhân dân cấp tỉnh, dễ vướng với dự án chịu cả hai luật; bản cuối đã thống nhất giao Chủ tịch.",
+     "src": {
+      "t": "Cần thống nhất quy định chuyển nhượng dự án bất động sản (07/8/2026) – Tạp chí Kinh tế – Tài chính (Bộ Tài chính)",
+      "u": "https://tapchikinhtetaichinh.vn/can-thong-nhat-quy-dinh-chuyen-nhuong-du-an-bat-dong-san-de-thao-go-vuong-mac-trong-thuc-tien-163955.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Luật sư Phạm Thanh Tuấn (Đoàn Luật sư Thành phố Hà Nội)",
+     "text": "Khi góp ý dự thảo (8/2026), cho rằng yêu cầu có quyết định giao đất, cho thuê đất loại trừ dự án hình thành qua nhận chuyển quyền sử dụng đất; bản cuối vẫn giữ yêu cầu này.",
+     "src": {
+      "t": "Cần thống nhất quy định chuyển nhượng dự án bất động sản (07/8/2026) – Tạp chí Kinh tế – Tài chính (Bộ Tài chính)",
+      "u": "https://tapchikinhtetaichinh.vn/can-thong-nhat-quy-dinh-chuyen-nhuong-du-an-bat-dong-san-de-thao-go-vuong-mac-trong-thuc-tien-163955.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với nhà đầu tư nước ngoài mua dự án: phần lớn dự án có vốn đầu tư nước ngoài đã có quyết định chủ trương đầu tư hoặc Giấy chứng nhận đăng ký đầu tư, nên vẫn đi theo thủ tục chuyển nhượng dự án của Luật Đầu tư; thẩm quyền mới chủ yếu rút ngắn đường đi cho dự án lớn trước đây phải trình Thủ tướng. Hồ sơ đã nộp trước 01/7/2027 tiếp tục theo luật cũ (khoản 4 Điều 63).",
+     "src": {
+      "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát lịch trình (timeline) các thương vụ chuyển nhượng dự án: xác định dự án thuộc nhánh Luật Đầu tư hay nhánh Luật Kinh doanh bất động sản; cân nhắc nộp hồ sơ trước hoặc sau 01/7/2027 tùy thủ tục nào có lợi hơn.",
+    "Theo dõi nghị định hướng dẫn trình tự, thủ tục chuyển nhượng dự án theo Điều 32."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kinh doanh bất động sản số 29/2023/QH15 – Công báo số 43+44 (datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat29.pdf"
+    },
+    {
+     "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Mở rộng loại hợp đồng được chuyển nhượng sang nhà, công trình, diện tích sàn có sẵn chưa có Giấy chứng nhận",
+   "article": "Khoản 1 Điều 38, khoản 1 Điều 39, khoản 7 Điều 63 Luật số 48/2026/QH16 (thay khoản 1 Điều 49 Luật số 29/2023/QH15)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Khoản 1 Điều 49 Luật 2023 chỉ cho chuyển nhượng ba loại hợp đồng: mua bán nhà ở hình thành trong tương lai, thuê mua nhà ở hình thành trong tương lai và thuê mua công trình xây dựng có sẵn; hợp đồng nhà ở xã hội bị loại trừ. Người đã mua nhà có sẵn nhưng chưa được cấp Giấy chứng nhận không được chuyển nhượng hợp đồng mà phải chờ có Giấy chứng nhận.",
+   "new": "Khoản 1 Điều 38 liệt kê thêm: hợp đồng mua bán nhà ở, công trình có sẵn chưa có Giấy chứng nhận; mua bán, thuê mua phần diện tích sàn hình thành trong tương lai; mua bán phần diện tích sàn có sẵn chưa có Giấy chứng nhận. Điều kiện: hồ sơ đề nghị cấp Giấy chứng nhận chưa nộp cho cơ quan nhà nước, không tranh chấp, không bị kê biên, không thế chấp trừ khi bên nhận thế chấp đồng ý; phải chuyển nhượng toàn bộ hợp đồng. Khoản 7 Điều 63: hợp đồng ký trước 01/7/2027 không thuộc diện được chuyển nhượng theo luật cũ thì không được chuyển nhượng theo luật mới.",
+   "reason": {
+    "text": "Tờ trình nêu mục tiêu mở rộng các loại hợp đồng kinh doanh bất động sản được chuyển nhượng để giải quyết vướng mắc của người mua đã nhận nhà nhưng chậm được cấp Giấy chứng nhận. Ủy ban Kinh tế và Tài chính đề nghị nghiên cứu kỹ và chưa quy định nếu chưa làm rõ cơ sở thực tiễn.",
+    "src": [
+     {
+      "t": "Dự án Luật Kinh doanh bất động sản (sửa đổi): Tờ trình và Báo cáo thẩm tra (22/10/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/du-an-luat-kinh-doanh-bat-dong-san-sua-doi-de-nghi-mo-rong-cac-loai-hop-dong-duoc-chuyen-nhuong-119261022093700874.htm"
+     },
+     {
+      "t": "Trình Quốc hội định hướng chính sách sửa đổi Luật Kinh doanh bất động sản (19/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/trinh-quoc-hoi-dinh-huong-chinh-sach-sua-doi-luat-kinh-doanh-bat-dong-san-10427884.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Lê Thanh Hoàn, Ủy viên chuyên trách Ủy ban Pháp luật và Tư pháp",
+     "text": "Khi thảo luận dự thảo (30/10/2026), đề nghị cấm chuyển nhượng hợp đồng mua nhà hình thành trong tương lai vì tạo dòng tiền đầu cơ, đẩy giá.",
+     "src": {
+      "t": "Đại biểu Quốc hội: Cần cấm 'lướt sóng' hợp đồng mua nhà ở hình thành trong tương lai (30/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/dai-bieu-quoc-hoi-can-cam-luot-song-hop-dong-mua-nha-o-hinh-thanh-trong-tuong-lai-5138623.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Thị Việt Nga (Thành phố Hải Phòng)",
+     "text": "Khi thảo luận dự thảo (30/10/2026), tán thành mở rộng nhưng đề nghị kiểm soát chặt hợp đồng chưa có Giấy chứng nhận để tránh giao dịch trùng lặp, tranh chấp và thất thu thuế.",
+     "src": {
+      "t": "Siết trách nhiệm chủ đầu tư, bảo vệ quyền lợi người mua bất động sản (thảo luận 30/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/siet-trach-nhiem-chu-dau-tu-bao-ve-quyen-loi-nguoi-mua-bat-dong-san-10441143.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính (báo cáo thẩm tra 22/10/2026)",
+     "text": "Đề nghị chưa quy định việc mở rộng nếu chưa làm rõ cơ sở thực tiễn và giá trị gia tăng của chính sách.",
+     "src": {
+      "t": "Dự án Luật Kinh doanh bất động sản (sửa đổi): Tờ trình và Báo cáo thẩm tra (22/10/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/du-an-luat-kinh-doanh-bat-dong-san-sua-doi-de-nghi-mo-rong-cac-loai-hop-dong-duoc-chuyen-nhuong-119261022093700874.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với doanh nghiệp, kể cả doanh nghiệp có vốn đầu tư nước ngoài mua sàn văn phòng: được nhận chuyển nhượng hợp đồng mua sàn có sẵn chưa có Giấy chứng nhận, nhưng chỉ khi chủ đầu tư chưa nộp hồ sơ cấp giấy; cần xác nhận của chủ đầu tư và kiểm tra tình trạng thế chấp. Hợp đồng ký trước 01/7/2027 không được hưởng mở rộng này.",
+     "src": {
+      "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Khi mua lại hợp đồng mua sàn, căn hộ có sẵn chưa có Giấy chứng nhận: lấy xác nhận của chủ đầu tư rằng hồ sơ cấp giấy chưa nộp, không có thế chấp hoặc có văn bản đồng ý của bên nhận thế chấp.",
+    "Kiểm tra ngày ký hợp đồng gốc; hợp đồng ký trước 01/7/2027 chỉ được chuyển nhượng nếu luật cũ cho phép."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kinh doanh bất động sản số 29/2023/QH15 – Công báo số 43+44 (datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat29.pdf"
+    },
+    {
+     "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Cấm thu tiền dưới mọi hình thức (giữ chỗ, phí thiện chí) khi bất động sản chưa đủ điều kiện kinh doanh",
+   "article": "Khoản 4, khoản 7 Điều 10 Luật số 48/2026/QH16 (bổ sung so với khoản 5 Điều 23 Luật số 29/2023/QH15)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Khoản 5 Điều 23 Luật 2023 chỉ quy định chủ đầu tư được thu tiền đặt cọc khi nhà ở đã đủ điều kiện đưa vào kinh doanh, mức đặt cọc không quá 5% giá bán, thỏa thuận đặt cọc phải ghi rõ giá bán. Luật không gọi tên các khoản thu khác như tiền giữ chỗ, phí thiện chí, phí ưu tiên, nên thị trường phát sinh các khoản thu trước khi dự án đủ điều kiện.",
+   "new": "Khoản 4 Điều 10 đưa vào danh mục hành vi bị cấm: chủ đầu tư thu tiền dưới mọi hình thức để bảo đảm ký hợp đồng khi bất động sản, dự án hoặc quyền sử dụng đất có hạ tầng chưa đủ điều kiện đưa vào kinh doanh. Khoản 7 Điều 10 cấm chủ đầu tư ủy quyền cho tổ chức, cá nhân khác ký hợp đồng đặt cọc. Mức đặt cọc vẫn tối đa 5% và lần thanh toán đầu không quá 30% (Điều 20).",
+   "reason": {
+    "text": "Chính phủ giải trình việc cấm nhằm ngăn huy động vốn trá hình qua đặt cọc, giữ chỗ, các khoản như phí thiện chí, phí ưu tiên từng bị thu trước khi dự án đủ điều kiện, bảo vệ người mua khỏi rủi ro pháp lý.",
+    "src": [
+     {
+      "t": "Cấm thu tiền giữ chỗ mua nhà hình thành trong tương lai (21/11/2026) – VnExpress",
+      "u": "https://vnexpress.net/cam-thu-tien-giu-cho-mua-nha-hinh-thanh-trong-tuong-lai-5147383.html"
+     },
+     {
+      "t": "Cấm thu tiền giữ chỗ mua bất động sản chưa đủ điều kiện (21/11/2026) – Thanh Niên",
+      "u": "https://thanhnien.vn/cam-thu-tien-giu-cho-mua-bat-dong-san-chua-du-dieu-kien-185261121115714706.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Xây dựng Trần Hồng Minh (báo cáo giải trình, 21/11/2026)",
+     "text": "Cấm thu tiền trước khi đủ điều kiện để chặn huy động vốn trá hình, kể cả qua đặt cọc và giữ chỗ.",
+     "src": {
+      "t": "Cấm thu tiền giữ chỗ mua nhà hình thành trong tương lai (21/11/2026) – VnExpress",
+      "u": "https://vnexpress.net/cam-thu-tien-giu-cho-mua-nha-hinh-thanh-trong-tuong-lai-5147383.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Quốc hội Nguyễn Văn Huy, Phó trưởng đoàn Hưng Yên",
+     "text": "Khi thảo luận dự thảo (30/10/2026), đề nghị liệt kê rõ các hành vi bị cấm như nhận đặt cọc, giữ chỗ, đăng ký nguyện vọng khi dự án chưa đủ điều kiện.",
+     "src": {
+      "t": "Đại biểu Quốc hội: Cần cấm 'lướt sóng' hợp đồng mua nhà ở hình thành trong tương lai (30/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/dai-bieu-quoc-hoi-can-cam-luot-song-hop-dong-mua-nha-o-hinh-thanh-trong-tuong-lai-5138623.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Bùi Xuân Hải, Hiệu trưởng Trường Đại học Hải Phòng",
+     "text": "Khi thảo luận dự thảo (22/10/2026), đề nghị cho thu cọc 5% sớm hơn, từ khi có chủ trương đầu tư, quy hoạch 1/500 và giấy phép xây dựng, kèm tài khoản phong tỏa.",
+     "src": {
+      "t": "Đại biểu Quốc hội: Nên để chủ đầu tư nhận tiền đặt cọc bất động sản sớm hơn (22/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/dai-bieu-quoc-hoi-nen-de-chu-dau-tu-nhan-tien-dat-coc-bat-dong-san-som-hon-5135570.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Trần Lan Phương, Ủy viên Ủy ban Văn hóa và Xã hội",
+     "text": "Khi thảo luận dự thảo (22/10/2026), đề nghị xác định trách nhiệm cả chủ đầu tư và đơn vị phân phối theo hành vi thực tế, tránh đổi tên khoản thu để né luật.",
+     "src": {
+      "t": "Đại biểu Quốc hội: Nên để chủ đầu tư nhận tiền đặt cọc bất động sản sớm hơn (22/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/dai-bieu-quoc-hoi-nen-de-chu-dau-tu-nhan-tien-dat-coc-bat-dong-san-som-hon-5135570.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Lệnh cấm bao trùm mọi hình thức thu và cấm ủy quyền ký đặt cọc, nên mô hình đại lý phân phối, sàn hoặc công ty con thu tiền giữ chỗ thay chủ đầu tư có rủi ro cao. Trong thẩm định M&A công ty bất động sản, khoản tiền giữ chỗ đã thu là nghĩa vụ hoàn trả tiềm ẩn và rủi ro vi phạm cần định lượng.",
+     "src": {
+      "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát hợp đồng với sàn, đại lý phân phối: chấm dứt mọi thỏa thuận thu tiền giữ chỗ hoặc ký đặt cọc thay chủ đầu tư trước 01/7/2027.",
+    "Trong thẩm định M&A: yêu cầu danh sách khoản đã thu của khách hàng theo từng giai đoạn pháp lý dự án, đưa cam đoan và bồi hoàn riêng."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kinh doanh bất động sản số 29/2023/QH15 – Công báo số 43+44 (datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat29.pdf"
+    },
+    {
+     "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Tổ chức, cá nhân nước ngoài được mua phần diện tích sàn trong công trình (condotel, officetel), tỷ lệ do Chính phủ quy định",
+   "article": "Điểm b khoản 2, khoản 3 Điều 8 và khoản 5 Điều 10 Luật số 48/2026/QH16 (thay khoản 2, khoản 4 Điều 15 Luật số 29/2023/QH15)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Khoản 2 Điều 15 Luật 2023: tổ chức, cá nhân nước ngoài chỉ được mua, thuê mua nhà ở theo pháp luật về nhà ở. Khoản 4 Điều 15: tổ chức nước ngoài đang hoạt động hợp pháp và cá nhân nước ngoài cư trú hợp pháp chỉ được thuê công trình xây dựng để sử dụng đúng công năng. Người nước ngoài không được mua phần diện tích sàn trong công trình du lịch, văn phòng.",
+   "new": "Điều 8 khoản 2: tổ chức nước ngoài đang hoạt động hợp pháp tại Việt Nam và cá nhân nước ngoài được phép nhập cảnh được mua, thuê mua nhà ở theo pháp luật về nhà ở; mua, thuê mua phần diện tích sàn xây dựng trong công trình; thuê bất động sản có sẵn. Khoản 3: Chính phủ quy định tỷ lệ diện tích sàn chủ đầu tư được bán, cho thuê mua cho đối tượng này để bảo đảm quốc phòng, an ninh. Giao dịch nhà ở phải gắn với quyền sử dụng đất (khoản 5 Điều 10), nhưng việc sở hữu của người nước ngoài không gắn với quyền sở hữu đất. Dự án bán cho người nước ngoài cần ý kiến Bộ Quốc phòng, Bộ Công an (thời hạn 15 ngày, khoản 4 Điều 19).",
+   "reason": {
+    "text": "Chính phủ giải trình việc cho tổ chức, cá nhân nước ngoài mua, thuê mua bất động sản theo hướng không gắn với quyền sở hữu đất, phù hợp Nghị quyết 21-NQ/TW. Hiệp hội Bất động sản Thành phố Hồ Chí Minh kiến nghị mở cho người nước ngoài mua căn hộ du lịch để gỡ vướng cho gần 147.000 căn condotel.",
+    "src": [
+     {
+      "t": "Quốc hội thông qua Luật Kinh doanh bất động sản (sửa đổi) (21/11/2026) – Báo Xây dựng (Bộ Xây dựng)",
+      "u": "https://baoxaydung.vn/quoc-hoi-thong-qua-luat-kinh-doanh-bat-dong-san-sua-doi-192261121093157195.htm"
+     },
+     {
+      "t": "Đề xuất cho phép người nước ngoài mua condotel (03/9/2026) – Báo Công lý",
+      "u": "https://congly.vn/de-xuat-cho-phep-nguoi-nuoc-ngoai-mua-condotel-537499.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Hiệp hội Bất động sản Thành phố Hồ Chí Minh (Văn bản 109/2026/CV-HoREA)",
+     "text": "Khi góp ý dự thảo (9/2026), đề xuất cho cá nhân nước ngoài nhập cảnh hợp pháp mua diện tích sàn công trình văn phòng, du lịch, lưu trú, tối đa 30% diện tích sàn kinh doanh của tòa nhà.",
+     "src": {
+      "t": "Đề xuất cho phép người nước ngoài mua condotel (03/9/2026) – Báo Công lý",
+      "u": "https://congly.vn/de-xuat-cho-phep-nguoi-nuoc-ngoai-mua-condotel-537499.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Xây dựng Trần Hồng Minh (báo cáo giải trình, 21/11/2026)",
+     "text": "Giải trình quyền mua, thuê mua của người nước ngoài không gắn với quyền sở hữu đất, phù hợp Nghị quyết 21-NQ/TW.",
+     "src": {
+      "t": "Quốc hội thông qua Luật Kinh doanh bất động sản (sửa đổi) (21/11/2026) – Báo Xây dựng (Bộ Xây dựng)",
+      "u": "https://baoxaydung.vn/quoc-hoi-thong-qua-luat-kinh-doanh-bat-dong-san-sua-doi-192261121093157195.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Luật không ấn định tỷ lệ mà giao Chính phủ, nên quy mô mở cửa thực tế phụ thuộc nghị định. Với nhà phát triển condotel, officetel, đây là kênh đầu ra mới đáng kể; khi định giá công ty mục tiêu sở hữu loại sản phẩm này, nên lập kịch bản theo tỷ lệ dự kiến và thời điểm ban hành nghị định.",
+     "src": {
+      "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Doanh nghiệp có vốn đầu tư nước ngoài thuộc diện phải đáp ứng điều kiện đầu tư như nhà đầu tư nước ngoài vẫn chỉ được kinh doanh theo các hình thức hẹp tại khoản 3 Điều 7 (tương tự khoản 4 Điều 10 Luật 2023); quyền mua sàn để sử dụng khác với quyền kinh doanh bất động sản.",
+     "src": {
+      "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Doanh nghiệp có vốn đầu tư nước ngoài muốn mua sàn văn phòng làm trụ sở: theo dõi nghị định về tỷ lệ và thủ tục xác nhận dự án được bán cho người nước ngoài.",
+    "Chủ đầu tư condotel, officetel: chuẩn bị hồ sơ xin ý kiến Bộ Quốc phòng, Bộ Công an và tách bạch diện tích bán cho người nước ngoài."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kinh doanh bất động sản số 29/2023/QH15 – Công báo số 43+44 (datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat29.pdf"
+    },
+    {
+     "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Bảo lãnh nhà ở hình thành trong tương lai: chủ đầu tư chỉ được nhận tiền sau khi người mua nhận thư bảo lãnh",
+   "article": "Khoản 1, khoản 3, khoản 6 Điều 21 và khoản 3 Điều 63 Luật số 48/2026/QH16 (thay Điều 26 Luật số 29/2023/QH15)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Điều 26 Luật 2023: trước khi bán, cho thuê mua nhà ở hình thành trong tương lai, chủ đầu tư phải được ngân hàng chấp thuận bảo lãnh nghĩa vụ tài chính khi không bàn giao nhà đúng cam kết. Người mua được chọn có hoặc không có bảo lãnh, lựa chọn phải thỏa thuận bằng văn bản (khoản 3). Chủ đầu tư cung cấp thư bảo lãnh trong 10 ngày làm việc kể từ khi ký hợp đồng hoặc thời hạn khác do các bên thỏa thuận (khoản 6); luật không nói rõ thời điểm chủ đầu tư được thu tiền so với thời điểm giao thư bảo lãnh.",
+   "new": "Điều 21 giữ nghĩa vụ bảo lãnh của ngân hàng thương mại trong nước hoặc chi nhánh ngân hàng nước ngoài, phạm vi bảo lãnh gồm số tiền ứng trước và khoản khác phải trả nếu không bàn giao nhà. Người mua vẫn được chọn có hoặc không có bảo lãnh (khoản 3). Khoản 6 bổ sung: chủ đầu tư chỉ được nhận tiền của người mua sau khi người mua đã nhận thư bảo lãnh. Khoản 3 Điều 63: hợp đồng ký theo luật cũ mà chưa bàn giao không áp dụng Điều 21.",
+   "reason": {
+    "text": "Dự thảo trình Quốc hội tháng 8/2026 từng bỏ quyền lựa chọn bảo lãnh của người mua để giảm chi phí; Ủy ban Kinh tế và Tài chính ghi nhận nhiều ý kiến đề nghị giữ quyền này với điều kiện từ chối phải tự nguyện, có hiểu biết. Bản cuối giữ quyền lựa chọn và siết thời điểm thu tiền để bảo vệ người mua.",
+    "src": [
+     {
+      "t": "Trình Quốc hội định hướng chính sách sửa đổi Luật Kinh doanh bất động sản (19/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/trinh-quoc-hoi-dinh-huong-chinh-sach-sua-doi-luat-kinh-doanh-bat-dong-san-10427884.html"
+     },
+     {
+      "t": "10 điểm mới của Luật Kinh doanh bất động sản 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai-nha-o/diem-moi-cua-luat-kinh-doanh-bat-dong-san-2026-567-117003-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Ủy ban Kinh tế và Tài chính (ý kiến về định hướng chính sách, 19/8/2026)",
+     "text": "Nhiều thành viên đề nghị giữ quyền lựa chọn bảo lãnh của người mua; việc từ chối phải tự nguyện và có hiểu biết, tránh lạm dụng do chênh lệch vị thế đàm phán.",
+     "src": {
+      "t": "Trình Quốc hội định hướng chính sách sửa đổi Luật Kinh doanh bất động sản (19/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/trinh-quoc-hoi-dinh-huong-chinh-sach-sua-doi-luat-kinh-doanh-bat-dong-san-10427884.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Ông Lê Hoàng Châu, Chủ tịch Hiệp hội Bất động sản Thành phố Hồ Chí Minh",
+     "text": "Khi góp ý dự thảo (24/7/2026), cho biết phí bảo lãnh thường từ 2% giá trị hợp đồng trở lên và bị chuyển sang người mua.",
+     "src": {
+      "t": "Sửa Luật Kinh doanh bất động sản: HoREA đề xuất 10 nhóm giải pháp trọng tâm (24/7/2026) – Diễn đàn Doanh nghiệp",
+      "u": "https://diendandoanhnghiep.vn/sua-luat-kinh-doanh-bat-dong-san-horea-de-xuat-10-nhom-giai-phap-trong-tam-10182329.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Lương Thị Hoa (Thanh Hóa)",
+     "text": "Khi thảo luận dự thảo (30/10/2026), đề nghị làm rõ thời điểm, phạm vi chuyển giao trách nhiệm bảo lãnh, bảo hành và tiền khách hàng đã nộp khi đổi chủ đầu tư.",
+     "src": {
+      "t": "Siết trách nhiệm chủ đầu tư, bảo vệ quyền lợi người mua bất động sản (thảo luận 30/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/siet-trach-nhiem-chu-dau-tu-bao-ve-quyen-loi-nguoi-mua-bat-dong-san-10441143.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Trong M&A dự án nhà ở đang bán: Điều 33 không nhắc riêng nghĩa vụ bảo lãnh khi chuyển nhượng dự án, nên hợp đồng chuyển nhượng phải tự xử lý việc ngân hàng bảo lãnh chấp thuận đổi bên được bảo lãnh, kèm hạn mức và tài sản bảo đảm.",
+     "src": {
+      "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Chủ đầu tư: điều chỉnh quy trình bán hàng để chỉ thu tiền sau khi người mua có thư bảo lãnh (hoặc văn bản từ chối bảo lãnh hợp lệ).",
+    "Khi mua dự án đang bán: lấy cam kết của ngân hàng bảo lãnh về việc tiếp tục bảo lãnh cho chủ đầu tư mới."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kinh doanh bất động sản số 29/2023/QH15 – Công báo số 43+44 (datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat29.pdf"
+    },
+    {
+     "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Rút thời hạn xác nhận đủ điều kiện bán nhà hình thành trong tương lai và phân lô bán nền từ 15 ngày xuống 08 ngày",
+   "article": "Khoản 4 Điều 19, điểm k khoản 1 Điều 24 Luật số 48/2026/QH16 (thay khoản 4 Điều 24, khoản 7 Điều 31 Luật số 29/2023/QH15)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Khoản 4 Điều 24 Luật 2023: trước khi bán, cho thuê mua nhà ở hình thành trong tương lai, chủ đầu tư thông báo cho cơ quan quản lý kinh doanh bất động sản cấp tỉnh; cơ quan này kiểm tra, trả lời trong 15 ngày. Khoản 7 Điều 31: trước khi chuyển nhượng quyền sử dụng đất có hạ tầng cho cá nhân tự xây nhà, chủ đầu tư thông báo và cơ quan trả lời trong 15 ngày.",
+   "new": "Khoản 4 Điều 19: thời hạn kiểm tra, trả lời là 08 ngày, hoặc 15 ngày nếu phải lấy ý kiến Bộ Quốc phòng, Bộ Công an (bán cho tổ chức, cá nhân nước ngoài); phạm vi mở rộng cho phần diện tích sàn có mục đích lưu trú. Điểm k khoản 1 Điều 24: thời hạn trả lời về chuyển nhượng quyền sử dụng đất có hạ tầng là 08 ngày, nêu rõ lý do nếu không đủ điều kiện. Khoản 1 Điều 63: nhà ở đã đủ điều kiện trước ngày luật có hiệu lực mà chưa ký hợp đồng không phải làm lại thủ tục này.",
+   "reason": {
+    "text": "Tờ trình nêu mục tiêu cắt giảm, đơn giản hóa thủ tục hành chính và điều kiện kinh doanh: cắt giảm 4/12 thủ tục, rút ngắn 7/12 thủ tục, đơn giản hóa 9/31 điều kiện đầu tư kinh doanh.",
+    "src": [
+     {
+      "t": "Dự án Luật Kinh doanh bất động sản (sửa đổi): Tờ trình và Báo cáo thẩm tra (22/10/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/du-an-luat-kinh-doanh-bat-dong-san-sua-doi-de-nghi-mo-rong-cac-loai-hop-dong-duoc-chuyen-nhuong-119261022093700874.htm"
+     },
+     {
+      "t": "Trình Quốc hội định hướng chính sách sửa đổi Luật Kinh doanh bất động sản (19/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/trinh-quoc-hoi-dinh-huong-chinh-sach-sua-doi-luat-kinh-doanh-bat-dong-san-10427884.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Chính phủ (Tờ trình 22/10/2026)",
+     "text": "Rút ngắn thời gian thực hiện 7/12 thủ tục hành chính, giảm chi phí tuân thủ cho chủ đầu tư.",
+     "src": {
+      "t": "Dự án Luật Kinh doanh bất động sản (sửa đổi): Tờ trình và Báo cáo thẩm tra (22/10/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/du-an-luat-kinh-doanh-bat-dong-san-sua-doi-de-nghi-mo-rong-cac-loai-hop-dong-duoc-chuyen-nhuong-119261022093700874.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Vũ Văn Tiến (Thành phố Hải Phòng)",
+     "text": "Khi thảo luận dự thảo (30/10/2026), đề nghị kiểm soát chặt khâu đưa bất động sản vào kinh doanh, công khai danh sách căn đủ điều kiện bán, chặn giao dịch căn vi phạm.",
+     "src": {
+      "t": "Siết trách nhiệm chủ đầu tư, bảo vệ quyền lợi người mua bất động sản (thảo luận 30/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/siet-trach-nhiem-chu-dau-tu-bao-ve-quyen-loi-nguoi-mua-bat-dong-san-10441143.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Thời hạn 15 ngày vẫn áp dụng khi dự án bán cho người nước ngoài, nên với dự án nhắm khách nước ngoài, lợi ích rút ngắn không đáng kể; cần tính vào kế hoạch mở bán.",
+     "src": {
+      "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Cập nhật kế hoạch mở bán: tính 08 ngày (hoặc 15 ngày nếu có bán cho người nước ngoài) kể từ khi cơ quan chuyên môn cấp tỉnh nhận thông báo hợp lệ."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kinh doanh bất động sản số 29/2023/QH15 – Công báo số 43+44 (datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat29.pdf"
+    },
+    {
+     "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Sàn giao dịch bất động sản bỏ giấy phép hoạt động, chuyển sang đăng ký tài khoản trên Hệ thống thông tin",
+   "article": "Điểm d khoản 2, khoản 3 Điều 41 và Điều 43 Luật số 48/2026/QH16 (thay khoản 3 Điều 54, điểm d khoản 1 Điều 61 Luật số 29/2023/QH15)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Khoản 3 Điều 54 Luật 2023: trước khi hoạt động, sàn giao dịch bất động sản phải gửi hồ sơ đến cơ quan quản lý kinh doanh bất động sản cấp tỉnh để được cấp giấy phép hoạt động. Điểm d khoản 1 Điều 61: doanh nghiệp môi giới phải gửi thông tin đến cơ quan cấp tỉnh trước khi hoạt động để đăng tải trên hệ thống thông tin; phải có ít nhất một cá nhân có chứng chỉ hành nghề.",
+   "new": "Điều 41: sàn phải thành lập doanh nghiệp, người quản lý điều hành phải có quyền quản lý doanh nghiệp tại Việt Nam, có cơ sở vật chất, quy chế hoạt động và đăng ký tài khoản, cập nhật thông tin doanh nghiệp trên Hệ thống thông tin về nhà ở và thị trường bất động sản; phải cập nhật khi thay đổi tình trạng hoạt động và danh sách người có chứng chỉ. Văn bản luật không còn quy định thủ tục cấp giấy phép hoạt động sàn. Doanh nghiệp môi giới vẫn phải có tối thiểu một cá nhân có chứng chỉ hành nghề.",
+   "reason": {
+    "text": "Chính phủ giải trình luật siết điều kiện hoạt động, năng lực hành nghề, đào tạo và cấp chứng chỉ đối với sàn và môi giới, đồng thời chuyển quản lý sang dữ liệu trên hệ thống tập trung, phù hợp mục tiêu cắt giảm thủ tục.",
+    "src": [
+     {
+      "t": "Quốc hội thông qua Luật Kinh doanh bất động sản (sửa đổi) (21/11/2026) – Báo Xây dựng (Bộ Xây dựng)",
+      "u": "https://baoxaydung.vn/quoc-hoi-thong-qua-luat-kinh-doanh-bat-dong-san-sua-doi-192261121093157195.htm"
+     },
+     {
+      "t": "Dự án Luật Kinh doanh bất động sản (sửa đổi): Tờ trình và Báo cáo thẩm tra (22/10/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/du-an-luat-kinh-doanh-bat-dong-san-sua-doi-de-nghi-mo-rong-cac-loai-hop-dong-duoc-chuyen-nhuong-119261022093700874.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Xây dựng Trần Hồng Minh (báo cáo giải trình, 21/11/2026)",
+     "text": "Luật quy định chặt hơn điều kiện hoạt động, năng lực hành nghề, đào tạo và cấp chứng chỉ của sàn giao dịch, môi giới.",
+     "src": {
+      "t": "Quốc hội thông qua Luật Kinh doanh bất động sản (sửa đổi) (21/11/2026) – Báo Xây dựng (Bộ Xây dựng)",
+      "u": "https://baoxaydung.vn/quoc-hoi-thong-qua-luat-kinh-doanh-bat-dong-san-sua-doi-192261121093157195.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Lê Hoàng Châu, Chủ tịch Hiệp hội Bất động sản Thành phố Hồ Chí Minh",
+     "text": "Khi góp ý dự thảo (24/7/2026), đề xuất môi giới phải có mã định danh ngoài chứng chỉ hành nghề, áp dụng sau 12 tháng kể từ khi ban hành luật.",
+     "src": {
+      "t": "Sửa Luật Kinh doanh bất động sản: HoREA đề xuất 10 nhóm giải pháp trọng tâm (24/7/2026) – Diễn đàn Doanh nghiệp",
+      "u": "https://diendandoanhnghiep.vn/sua-luat-kinh-doanh-bat-dong-san-horea-de-xuat-10-nhom-giai-phap-trong-tam-10182329.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Bỏ giấy phép giúp gia nhập nhanh, nhưng trách nhiệm chuyển sang hậu kiểm dựa trên dữ liệu: sàn phải kiểm tra hồ sơ pháp lý và chỉ niêm yết bất động sản đủ điều kiện. Với sàn thương mại điện tử, nền tảng rao vặt bất động sản có vốn đầu tư nước ngoài, cần đánh giá liệu hoạt động có bị xem là sàn giao dịch hoặc môi giới phải thành lập doanh nghiệp và đăng ký hay không.",
+     "src": {
+      "t": "Luật Kinh doanh bất động sản (sửa đổi): Siết chặt tính minh bạch và trách nhiệm (21/11/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/luat-kinh-doanh-bat-dong-san-sua-doi-siet-chat-tinh-minh-bach-va-trach-nhiem-post1149788.vnp"
+     }
+    }
+   ],
+   "todo": [
+    "Sàn giao dịch hiện hữu: đăng ký tài khoản và chuẩn hóa dữ liệu nhân sự có chứng chỉ trên Hệ thống trước 01/7/2027.",
+    "Nền tảng trực tuyến về bất động sản: rà soát mô hình để xác định có thuộc hoạt động sàn hoặc môi giới theo Điều 41–43 hay không."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kinh doanh bất động sản số 29/2023/QH15 – Công báo số 43+44 (datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat29.pdf"
+    },
+    {
+     "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "topic": "Mã định danh điện tử bắt buộc dùng trong giao dịch bất động sản đã được cấp mã",
+   "article": "Khoản 3 Điều 9, Điều 53–56 (đặc biệt Điều 54) Luật số 48/2026/QH16 (thay Điều 71–76 Luật số 29/2023/QH15)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 71–76 Luật 2023 quy định Hệ thống thông tin về nhà ở và thị trường bất động sản thống nhất toàn quốc, kết nối cơ sở dữ liệu đất đai, do Bộ Xây dựng quản lý; luật không quy định mã định danh cho từng bất động sản (mã định danh mới được đưa vào ở cấp nghị định, Nghị định 357/2025/NĐ-CP).",
+   "new": "Điều 9 đưa ra quy trình giao dịch và yêu cầu bất động sản đã được cấp mã định danh điện tử thì phải sử dụng mã khi giao dịch; chưa có mã thì giao dịch theo quy định hiện hành. Điều 54 quy định mã định danh điện tử cho nhà ở, công trình, phần diện tích sàn, quyền sử dụng đất có hạ tầng trong dự án, cho chứng chỉ hành nghề môi giới và đối tượng thụ hưởng chính sách nhà ở. Bộ Xây dựng quản lý Hệ thống (Điều 55).",
+   "reason": {
+    "text": "Tờ trình nêu mục tiêu xây dựng hệ thống thông tin, cơ sở dữ liệu và mã định danh điện tử cho tổ chức, cá nhân và bất động sản để minh bạch thị trường, liên thông với Luật Nhà ở.",
+    "src": [
+     {
+      "t": "Dự án Luật Kinh doanh bất động sản (sửa đổi): Tờ trình và Báo cáo thẩm tra (22/10/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/du-an-luat-kinh-doanh-bat-dong-san-sua-doi-de-nghi-mo-rong-cac-loai-hop-dong-duoc-chuyen-nhuong-119261022093700874.htm"
+     },
+     {
+      "t": "Trình Quốc hội định hướng chính sách sửa đổi Luật Kinh doanh bất động sản (19/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/trinh-quoc-hoi-dinh-huong-chinh-sach-sua-doi-luat-kinh-doanh-bat-dong-san-10427884.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Bà Hoàng Thu Hằng, Phó Cục trưởng Cục Quản lý nhà và thị trường bất động sản (Bộ Xây dựng)",
+     "text": "Mã định danh dùng xuyên suốt giao dịch và cấp giấy chứng nhận, có thể hạn chế kê khai hai giá, gom hàng, đẩy giá.",
+     "src": {
+      "t": "Mã định danh điện tử hướng tới minh bạch thị trường bất động sản (21/10/2026) – Báo Tin tức (Thông tấn xã Việt Nam)",
+      "u": "https://baotintuc.vn/ma-dinh-danh-dien-tu-huong-toi-minh-bach-thi-truong-bat-dong-san-post1396223.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Ông Matthew Powell, Giám đốc Savills Hà Nội",
+     "text": "Dữ liệu giao dịch đầy đủ là nền tảng cho định giá đất, quản lý thuế, giúp hạn chế kê khai giá thấp.",
+     "src": {
+      "t": "Mã định danh điện tử hướng tới minh bạch thị trường bất động sản (21/10/2026) – Báo Tin tức (Thông tấn xã Việt Nam)",
+      "u": "https://baotintuc.vn/ma-dinh-danh-dien-tu-huong-toi-minh-bach-thi-truong-bat-dong-san-post1396223.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Ông Nguyễn Quốc Hiệp, Chủ tịch Hiệp hội Nhà thầu xây dựng Việt Nam",
+     "text": "Nếu các hệ thống quản lý, thuế, công chứng, đăng ký đất đai không kết nối, dữ liệu sẽ phân mảnh, trùng lặp, tăng chi phí cho dân và Nhà nước.",
+     "src": {
+      "t": "Mã định danh điện tử hướng tới minh bạch thị trường bất động sản (21/10/2026) – Báo Tin tức (Thông tấn xã Việt Nam)",
+      "u": "https://baotintuc.vn/ma-dinh-danh-dien-tu-huong-toi-minh-bach-thi-truong-bat-dong-san-post1396223.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với thẩm định M&A, mã định danh và lịch sử giao dịch trên Hệ thống sẽ thành nguồn đối chiếu tình trạng pháp lý từng sản phẩm, nhưng giá giao dịch thực được ghi nhận cũng làm tăng rủi ro truy thu thuế với các giao dịch kê khai thấp trước đây của công ty mục tiêu.",
+     "src": {
+      "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Chủ đầu tư: chuẩn hóa dữ liệu sản phẩm (căn, sàn, lô) để xin cấp mã định danh và đưa mã vào mẫu hợp đồng.",
+    "Khi thẩm định M&A: đối chiếu danh mục sản phẩm với dữ liệu trên Hệ thống, kiểm tra chênh lệch giá kê khai."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kinh doanh bất động sản số 29/2023/QH15 – Công báo số 43+44 (datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat29.pdf"
+    },
+    {
+     "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật Kinh doanh bất động sản số 48/2026/QH16 – toàn văn",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-kinh-doanh-bat-dong-san-119261217170822265.htm"
+  },
+  {
+   "t": "Luật Kinh doanh bất động sản số 29/2023/QH15 – Công báo",
+   "o": "Cổng Thông tin điện tử Chính phủ (datafiles)",
+   "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat29.pdf"
+  },
+  {
+   "t": "Tờ trình và Báo cáo thẩm tra dự án Luật Kinh doanh bất động sản (sửa đổi)",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/du-an-luat-kinh-doanh-bat-dong-san-sua-doi-de-nghi-mo-rong-cac-loai-hop-dong-duoc-chuyen-nhuong-119261022093700874.htm"
+  },
+  {
+   "t": "Trình Quốc hội định hướng chính sách sửa đổi Luật Kinh doanh bất động sản",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/trinh-quoc-hoi-dinh-huong-chinh-sach-sua-doi-luat-kinh-doanh-bat-dong-san-10427884.html"
+  },
+  {
+   "t": "Thảo luận tại Hội trường 30/10/2026",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/siet-trach-nhiem-chu-dau-tu-bao-ve-quyen-loi-nguoi-mua-bat-dong-san-10441143.html"
+  },
+  {
+   "t": "Quốc hội thông qua Luật Kinh doanh bất động sản (sửa đổi)",
+   "o": "Báo Xây dựng",
+   "u": "https://baoxaydung.vn/quoc-hoi-thong-qua-luat-kinh-doanh-bat-dong-san-sua-doi-192261121093157195.htm"
+  },
+  {
+   "t": "Cấm thu tiền giữ chỗ mua nhà hình thành trong tương lai",
+   "o": "VnExpress",
+   "u": "https://vnexpress.net/cam-thu-tien-giu-cho-mua-nha-hinh-thanh-trong-tuong-lai-5147383.html"
+  },
+  {
+   "t": "10 điểm mới của Luật Kinh doanh bất động sản 2026",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/dat-dai-nha-o/diem-moi-cua-luat-kinh-doanh-bat-dong-san-2026-567-117003-article.html"
+  }
+ ]
+}
