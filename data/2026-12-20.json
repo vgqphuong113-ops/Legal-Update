@@ -1,0 +1,716 @@
+{
+ "date": "2026-12-20",
+ "headline": "Luật Đất đai 2026 (47/2026/QH16) cho nhà đầu tư tự chọn trả tiền thuê đất một lần hay hằng năm, bỏ giá đất cụ thể để tính theo bảng giá đất 3 năm/lần và thay thu hồi dự án chậm tiến độ bằng khoản thu tăng thêm",
+ "summary": "Luật thay thế Luật Đất đai 2024, rút từ 260 xuống 112 điều theo hướng luật khung: mở quyền chọn hình thức thuê đất, luật hóa cơ chế thu hồi phần đất còn lại khi đã thỏa thuận trên 75%, giao Chính phủ danh mục hợp đồng phải công chứng. Hiệu lực chung 01/7/2027; bảng giá đất mới từ 01/01/2028.",
+ "law": {
+  "name": "Luật Đất đai",
+  "number": "47/2026/QH16",
+  "amends": "Thay thế Luật Đất đai số 31/2024/QH15; Nghị quyết số 254/2025/QH15 hết hiệu lực từ 01/7/2027 (trừ một số nội dung về dự án BT); sửa đổi Luật Đầu tư theo phương thức đối tác công tư, Luật Quy hoạch, Luật Tổ chức chính quyền địa phương, Luật Công chứng",
+  "passed": "21/11/2026 – Kỳ họp thứ hai, Quốc hội khóa XVI (466/479 đại biểu có mặt tán thành)",
+  "effective": "01/7/2027 (trừ khoản 4, 5 Điều 109: bảng giá đất mới áp dụng từ 01/01/2028; Điều 108 sửa Luật Công chứng có hiệu lực từ 01/01/2027)",
+  "status": "Đã thông qua, Chủ tịch Quốc hội Trần Thanh Mẫn ký; Chủ tịch nước đã công bố; sắp có hiệu lực",
+  "text_note": "Thông tin văn bản (số hiệu, ngày ban hành, người ký, hiệu lực) đối chiếu trên Hệ thống văn bản Chính phủ (vanban.chinhphu.vn), có bản PDF ký số trên datafiles.chinhphu.vn nhưng chưa đọc được trực tiếp trong lần soạn này; vì vậy nội dung từng điều, khoản của Luật số 47/2026/QH16 và Luật số 31/2024/QH15 được đối chiếu với toàn văn trên Thư viện Pháp luật. Nội dung Nghị quyết 254/2025/QH15 lấy theo bài tóm tắt trên cổng thông tin cấp xã, chưa đối chiếu toàn văn. Có nguồn báo chí ghi người trình Tờ trình là Bộ trưởng Bộ Tư pháp Hoàng Thanh Tùng (VietnamPlus, Tạp chí Công Thương). Mức khoản thu tăng thêm, danh mục hợp đồng phải công chứng, xử lý tiền thuê đã nộp khi chuyển hình thức chờ nghị định. Ý kiến ghi “khi thảo luận” là về dự thảo; bản cuối có thể đã chỉnh lý."
+ },
+ "context": {
+  "text": "Đây là lần thay thế toàn diện Luật Đất đai chỉ khoảng hai năm sau khi Luật năm 2024 có hiệu lực (01/8/2024), do Bộ Nông nghiệp và Môi trường chủ trì soạn thảo, nhằm thể chế hóa Nghị quyết 21-NQ/TW ngày 28/7/2026 của Ban Chấp hành Trung ương và luật hóa các cơ chế tạm thời của Nghị quyết 254/2025/QH15. Dự án được trình cùng Luật Nhà ở và Luật Kinh doanh bất động sản ngày 22/10/2026; luật gồm 13 chương, 112 điều (giảm 3 chương, 148 điều), theo hướng luật khung, giao Chính phủ quy định chi tiết qua hai nghị định (đất đai và giá đất).",
+  "src": [
+   {
+    "t": "Chính phủ trình 3 dự án sửa đổi luật đất đai, nhà ở và kinh doanh bất động sản (22/10/2026) – VietnamPlus",
+    "u": "https://www.vietnamplus.vn/chinh-phu-trinh-3-du-an-sua-doi-luat-dat-dai-nha-o-va-kinh-doanh-bat-dong-san-post1143533.vnp"
+   },
+   {
+    "t": "Thông qua Luật Đất đai (sửa đổi) (21/11/2026) – Cổng Thông tin điện tử Chính phủ",
+    "u": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-dat-dai-sua-doi-119261121142923917.htm"
+   },
+   {
+    "t": "Bộ trưởng Trịnh Việt Hùng giải trình về các chính sách đất đai (29/10/2026) – Mekong ASEAN",
+    "u": "https://mekongasean.vn/bo-truong-trinh-viet-hung-giai-trinh-ve-cac-chinh-sach-dat-dai-61230.html"
+   },
+   {
+    "t": "Luật số 47/2026/QH16 của Quốc hội: Luật Đất đai – Hệ thống văn bản Chính phủ",
+    "u": "https://vanban.chinhphu.vn/?classid=1&docid=220660&orggroupid=1&pageid=27160"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "466/479",
+   "l": "đại biểu có mặt tán thành"
+  },
+  {
+   "v": "112 điều",
+   "l": "13 chương, giảm 148 điều so với Luật Đất đai 2024"
+  },
+  {
+   "v": "03 năm",
+   "l": "chu kỳ ban hành bảng giá đất, áp dụng từ 01/01/2028 (trước là hằng năm)"
+  },
+  {
+   "v": "trên 75%",
+   "l": "diện tích và số người đã thỏa thuận để Hội đồng nhân dân cấp tỉnh xem xét thu hồi phần còn lại"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "28/7/2026",
+   "l": "Nghị quyết 21-NQ/TW về định hướng sửa đổi Luật Đất đai"
+  },
+  {
+   "d": "22/10/2026",
+   "l": "Chính phủ trình Tờ trình, Ủy ban Kinh tế và Tài chính trình Báo cáo thẩm tra"
+  },
+  {
+   "d": "29/10/2026",
+   "l": "Thảo luận tại Hội trường, Bộ trưởng giải trình"
+  },
+  {
+   "d": "21/11/2026",
+   "l": "Quốc hội thông qua Luật số 47/2026/QH16"
+  },
+  {
+   "d": "01/01/2027",
+   "l": "Điều 108 (sửa Điều 3 Luật Công chứng) có hiệu lực"
+  },
+  {
+   "d": "01/7/2027",
+   "l": "Ngày hiệu lực chung; Luật Đất đai 2024 và Nghị quyết 254/2025/QH15 hết hiệu lực (trừ quy định chuyển tiếp)"
+  },
+  {
+   "d": "01/01/2028",
+   "l": "Áp dụng bảng giá đất và hệ số điều chỉnh giá đất theo luật mới"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Nhà đầu tư được tự chọn trả tiền thuê đất một lần hoặc hằng năm",
+   "article": "Khoản 2 Điều 53 Luật số 47/2026/QH16 (thay khoản 2, khoản 3 Điều 120 Luật số 31/2024/QH15)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Điều 120 Luật Đất đai 2024 liệt kê đóng các trường hợp được thuê đất trả tiền một lần (khoản 2): dự án nông nghiệp, lâm nghiệp, nuôi trồng thủy sản, làm muối; đất khu công nghiệp, cụm công nghiệp, khu công nghệ cao, nhà lưu trú công nhân; đất công cộng có mục đích kinh doanh; đất thương mại, dịch vụ để hoạt động du lịch, kinh doanh văn phòng; nhà ở xã hội cho thuê. Mọi trường hợp còn lại phải thuê trả tiền hằng năm (khoản 3). Dự án ngoài danh mục (ví dụ nhà máy ngoài khu công nghiệp, trung tâm thương mại không thuộc du lịch) không được chọn trả một lần.",
+   "new": "Điều 53 quy định Nhà nước cho thuê đất theo hình thức trả tiền một lần cho cả thời gian thuê hoặc trả hằng năm đối với các trường hợp không thuộc diện giao đất; người xin thuê đất được lựa chọn hình thức trả tiền. Ngoại lệ duy nhất: đơn vị sự nghiệp công lập dùng đất để sản xuất, kinh doanh, cung cấp dịch vụ chỉ được thuê trả tiền hằng năm. Danh mục đóng của Điều 120 Luật 2024 không còn.",
+   "reason": {
+    "text": "Tờ trình của Chính phủ (22/10/2026) nêu rõ chính sách cho người thuê đất được lựa chọn trả tiền một lần hoặc hằng năm, nhằm thể chế hóa Nghị quyết 21-NQ/TW ngày 28/7/2026 về sửa đổi Luật Đất đai và tháo gỡ vướng mắc do danh mục đóng của Luật 2024 (vốn mâu thuẫn với Luật Kinh doanh bất động sản 2023 theo phản ánh của giới luật sư).",
+    "src": [
+     {
+      "t": "Chính phủ trình 3 dự án sửa đổi luật đất đai, nhà ở và kinh doanh bất động sản (22/10/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/chinh-phu-trinh-3-du-an-sua-doi-luat-dat-dai-nha-o-va-kinh-doanh-bat-dong-san-post1143533.vnp"
+     },
+     {
+      "t": "Sửa Luật Đất đai: Nên để doanh nghiệp được chọn hình thức trả tiền (18/7/2025) – VietnamFinance",
+      "u": "https://vietnamfinance.vn/sua-luat-dat-dai-nen-de-doanh-nghiep-duoc-chon-hinh-thuc-tra-tien-su-dung-dat-d129827.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Luật sư Phạm Thanh Tuấn, Đoàn Luật sư Thành phố Hà Nội",
+     "text": "Khi bàn hướng sửa Luật Đất đai 2024 (7/2025), cho rằng việc chỉ cho ba nhóm dự án trả một lần gây mâu thuẫn với Luật Kinh doanh bất động sản 2023; để người thuê tự chọn là linh hoạt, hợp với doanh nghiệp vừa và nhỏ.",
+     "src": {
+      "t": "Sửa Luật Đất đai: Nên để doanh nghiệp được chọn hình thức trả tiền (18/7/2025) – VietnamFinance",
+      "u": "https://vietnamfinance.vn/sua-luat-dat-dai-nen-de-doanh-nghiep-duoc-chon-hinh-thuc-tra-tien-su-dung-dat-d129827.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Ngô Gia Cường, Giám đốc Công ty TNHH Thẩm định giá và Giám định Việt Nam",
+     "text": "Khi góp ý hướng sửa luật (7/2025), lưu ý trả một lần giúp ổn định chi phí dài hạn nhưng gây áp lực vốn; trả hằng năm nhẹ vốn ban đầu nhưng chịu rủi ro tiền thuê tăng khi bảng giá đất thay đổi.",
+     "src": {
+      "t": "Sửa Luật Đất đai: Nên để doanh nghiệp được chọn hình thức trả tiền (18/7/2025) – VietnamFinance",
+      "u": "https://vietnamfinance.vn/sua-luat-dat-dai-nen-de-doanh-nghiep-duoc-chon-hinh-thuc-tra-tien-su-dung-dat-d129827.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Ông Trịnh Xuân Đức, Phó Tổng giám đốc Tập đoàn Becamex",
+     "text": "Sau khi luật được thông qua, nhấn mạnh duy trì tính linh hoạt về hình thức trả tiền thuê đất là cần thiết, vì bắt buộc trả một lần làm tăng chi phí đầu tư ban đầu và ảnh hưởng cấu trúc vốn.",
+     "src": {
+      "t": "Doanh nghiệp bất động sản thêm lựa chọn khi tiếp cận đất đai (04/12/2026) – Bnews (Thông tấn xã Việt Nam)",
+      "u": "https://bnews.vn/doanh-nghiep-bat-dong-san-them-lua-chon-khi-tiep-can-dat-dai/465521.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Với doanh nghiệp có vốn đầu tư nước ngoài thuê đất ngoài khu công nghiệp, quyền chọn trả một lần mở ra quyền chuyển nhượng, góp vốn, thế chấp quyền sử dụng đất theo Điều 24 (thay vì chỉ bán tài sản gắn liền với đất theo Điều 25). Trong M&A, đây là biến số định giá lớn: cùng một nhà máy, giá trị tài sản đất khác hẳn tùy hình thức thuê.",
+     "src": {
+      "t": "Điều 24, Điều 25 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Khi thẩm định M&A, xác định rõ hình thức thuê đất của từng thửa (quyết định cho thuê, hợp đồng thuê) và quyền tương ứng theo Điều 24 hay Điều 25; đưa vào cam đoan, bảo đảm về tình trạng đất.",
+    "Với dự án mới xin thuê đất sau 01/7/2027, lập mô hình dòng tiền so sánh hai hình thức trước khi nộp hồ sơ, vì việc chuyển ngược về sau bị hạn chế (xem thay đổi c2)."
+   ],
+   "sources": [
+    {
+     "t": "Điều 120 Luật Đất đai số 31/2024/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2024-31-2024-QH15-523642.aspx?tab=1"
+    },
+    {
+     "t": "Điều 53 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+    },
+    {
+     "t": "Luật số 47/2026/QH16 của Quốc hội: Luật Đất đai – Hệ thống văn bản Chính phủ",
+     "u": "https://vanban.chinhphu.vn/?classid=1&docid=220660&orggroupid=1&pageid=27160"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Chuyển từ thuê trả một lần sang hằng năm phải được cho phép; khu công nghiệp cần đồng thuận của toàn bộ nhà đầu tư thứ cấp",
+   "article": "Khoản 15 Điều 27 Luật số 47/2026/QH16 (thay Điều 30 Luật số 31/2024/QH15)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 30 Luật Đất đai 2024: tổ chức kinh tế, cá nhân, người gốc Việt Nam định cư ở nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài đang thuê trả tiền hằng năm, nếu thuộc trường hợp được thuê trả một lần, được chuyển sang trả một lần cho thời gian còn lại, giá đất xác định lại tại thời điểm cho phép (khoản 1). Người đang thuê trả một lần được chuyển sang trả hằng năm, tiền thuê đã nộp được khấu trừ vào tiền thuê hằng năm phải nộp theo quy định của Chính phủ (khoản 2). Luật không đặt điều kiện đồng thuận của bên thuê lại.",
+   "new": "Điểm a khoản 15 Điều 27 cho chuyển hai chiều giữa thuê hằng năm và thuê một lần (không còn ràng buộc “thuộc trường hợp được trả một lần”). Điểm b: chuyển từ một lần sang hằng năm phải được cấp có thẩm quyền cho phép; việc xử lý tiền thuê đã nộp do Chính phủ quy định (không còn quy định khấu trừ trực tiếp ở tầm luật). Điểm c: chủ đầu tư kinh doanh kết cấu hạ tầng muốn chuyển từ một lần sang hằng năm phải có sự đồng thuận của toàn bộ nhà đầu tư thứ cấp đã thuê lại đất trả một lần trên phần diện tích đó. Đơn vị sự nghiệp công lập đang thuê hằng năm không được chuyển sang một lần; tổ chức tôn giáo không được chuyển hình thức.",
+   "reason": {
+    "text": "Khi giải trình ngày 29/10/2026, Bộ trưởng Bộ Nông nghiệp và Môi trường Trịnh Việt Hùng cho biết không chuyển hàng loạt sang trả hằng năm cho các dự án đã nộp một lần vì có thể gây mất cân đối ngân sách địa phương nếu nhiều nhà đầu tư đồng loạt yêu cầu hoàn trả; cơ chế bù trừ tiền đã nộp được giao Chính phủ vì pháp luật ngân sách chưa có quy định.",
+    "src": [
+     {
+      "t": "Bộ trưởng Trịnh Việt Hùng làm rõ cơ chế thu hồi đất, giá đất và công chứng (29/10/2026) – Báo Quảng Ninh",
+      "u": "https://baoquangninh.vn/bo-truong-trinh-viet-hung-lam-ro-co-che-thu-hoi-dat-gia-dat-va-cong-chung-post3425491.html"
+     },
+     {
+      "t": "Bộ trưởng Trịnh Việt Hùng giải trình về các chính sách đất đai (29/10/2026) – Mekong ASEAN",
+      "u": "https://mekongasean.vn/bo-truong-trinh-viet-hung-giai-trinh-ve-cac-chinh-sach-dat-dai-61230.html"
+     },
+     {
+      "t": "Thông qua Luật Đất đai (sửa đổi) (21/11/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-dat-dai-sua-doi-119261121142923917.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Trịnh Việt Hùng, Bộ trưởng Bộ Nông nghiệp và Môi trường",
+     "text": "Khi giải trình dự thảo (29/10/2026), nêu rủi ro mất cân đối ngân sách địa phương nếu nhiều nhà đầu tư đã nộp một lần đồng loạt đề nghị chuyển và hoàn trả; cơ quan soạn thảo sẽ tiếp tục lấy ý kiến các bộ, ngành.",
+     "src": {
+      "t": "Bộ trưởng Trịnh Việt Hùng giải trình về các chính sách đất đai (29/10/2026) – Mekong ASEAN",
+      "u": "https://mekongasean.vn/bo-truong-trinh-viet-hung-giai-trinh-ve-cac-chinh-sach-dat-dai-61230.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nhận xét của bản tin",
+     "text": "Bỏ quy định khấu trừ tiền đã nộp ở tầm luật và chuyển sang “do Chính phủ quy định” khiến quyền chuyển ngược trở nên bất định cho đến khi có nghị định; doanh nghiệp đã nộp một lần khó định lượng lợi ích của việc chuyển.",
+     "src": {
+      "t": "Điểm b khoản 15 Điều 27 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Điều kiện đồng thuận của toàn bộ nhà đầu tư thứ cấp bảo vệ bên thuê lại trong khu công nghiệp (thường là doanh nghiệp có vốn đầu tư nước ngoài) nhưng cũng trao cho mỗi bên thuê lại quyền phủ quyết; khi mua cổ phần chủ đầu tư hạ tầng khu công nghiệp, bên mua không thể giả định có thể tái cấu trúc hình thức thuê.",
+     "src": {
+      "t": "Điểm c khoản 15 Điều 27 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Khi mua lại doanh nghiệp hạ tầng khu công nghiệp, rà soát danh sách hợp đồng thuê lại đất trả một lần; đánh giá khả năng chuyển hình thức thuê nếu là một phần kế hoạch tài chính.",
+    "Bên thuê lại trong khu công nghiệp: ghi vào hợp đồng thuê lại điều khoản về việc chủ đầu tư hạ tầng xin đồng thuận chuyển hình thức thuê và cơ chế bồi hoàn."
+   ],
+   "sources": [
+    {
+     "t": "Điều 30 Luật Đất đai số 31/2024/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2024-31-2024-QH15-523642.aspx?tab=1"
+    },
+    {
+     "t": "Khoản 15 Điều 27 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+    },
+    {
+     "t": "Luật số 47/2026/QH16 của Quốc hội: Luật Đất đai – Hệ thống văn bản Chính phủ",
+     "u": "https://vanban.chinhphu.vn/?classid=1&docid=220660&orggroupid=1&pageid=27160"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Bỏ giá đất cụ thể: mọi nghĩa vụ tài chính về đất tính theo bảng giá đất và hệ số điều chỉnh, chu kỳ 3 năm",
+   "article": "Điều 75, Điều 76, khoản 4 Điều 109, Điều 111 Luật số 47/2026/QH16 (thay Điều 158, 159, 160 Luật số 31/2024/QH15 và quy định giá đất tại Nghị quyết số 254/2025/QH15)",
+   "kind": "Sửa đổi",
+   "effective": "01/01/2028 (bảng giá đất, hệ số điều chỉnh mới); đến hết 31/12/2027 áp dụng Luật 2024 và Nghị quyết 254/2025/QH15",
+   "verdict": "Lưu ý",
+   "old": "Luật Đất đai 2024 định giá theo nguyên tắc thị trường với bốn phương pháp: so sánh, thu nhập, thặng dư, hệ số điều chỉnh giá đất (Điều 158). Bảng giá đất do Hội đồng nhân dân cấp tỉnh ban hành, áp dụng lần đầu từ 01/01/2026 và điều chỉnh hằng năm, dùng cho tiền thuê đất hằng năm, thuế, phí, tiền phạt, giá khởi điểm đấu giá… (Điều 159). Giá đất cụ thể do Chủ tịch Ủy ban nhân dân quyết định được dùng cho tiền sử dụng đất khi giao đất không qua đấu giá, tiền thuê đất một lần, giá trị quyền sử dụng đất khi cổ phần hóa, bồi thường khi thu hồi (Điều 160). Nghị quyết 254/2025/QH15 (hiệu lực 01/01/2026) đã chuyển tiền bồi thường và tiền sử dụng đất tái định cư sang tính theo bảng giá đất và hệ số điều chỉnh.",
+   "new": "Luật mới bãi bỏ giá đất cụ thể và tổ chức tư vấn xác định giá đất. Giá đất do Nhà nước quyết định theo nguyên tắc, căn cứ tại Điều 75. Bảng giá đất (theo loại đất, khu vực, vị trí) và hệ số điều chỉnh giá đất (tỷ lệ tăng, giảm theo khu vực, vị trí, hạ tầng, quy hoạch) dùng để tính mọi khoản thu ngân sách từ đất, giá khởi điểm đấu giá, tiền bồi thường, giá trị quyền sử dụng đất khi chuyển đổi doanh nghiệp nhà nước (Điều 76). Hội đồng nhân dân cấp tỉnh quyết định định kỳ 3 năm/lần, có thể sửa đổi, tăng, giảm khi điều kiện thay đổi; cơ quan tài chính cấp tỉnh chủ trì lập. Áp dụng từ 01/01/2028; trường hợp có thời điểm định giá trước đó theo Luật 2024 và Nghị quyết 254 (Điều 111).",
+   "reason": {
+    "text": "Tờ trình nêu mục tiêu bỏ giá đất cụ thể, tập trung vào nguyên tắc, căn cứ, bảng giá và hệ số điều chỉnh, bổ sung tỷ lệ thu tiền sử dụng đất, tiền thuê đất và tỷ lệ bồi thường, để rút ngắn thời gian định giá vốn là điểm nghẽn của các dự án; chức năng quản lý giá đất chuyển sang ngành tài chính.",
+    "src": [
+     {
+      "t": "Chính phủ trình 3 dự án sửa đổi luật đất đai, nhà ở và kinh doanh bất động sản (22/10/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/chinh-phu-trinh-3-du-an-sua-doi-luat-dat-dai-nha-o-va-kinh-doanh-bat-dong-san-post1143533.vnp"
+     },
+     {
+      "t": "Bộ trưởng Trịnh Việt Hùng làm rõ cơ chế thu hồi đất, giá đất và công chứng (29/10/2026) – Báo Quảng Ninh",
+      "u": "https://baoquangninh.vn/bo-truong-trinh-viet-hung-lam-ro-co-che-thu-hoi-dat-gia-dat-va-cong-chung-post3425491.html"
+     },
+     {
+      "t": "Công bố Lệnh của Chủ tịch nước về 10 luật lĩnh vực kinh tế – tài chính – đầu tư (12/12/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Tạ Văn Hạ, đại biểu Quốc hội Thành phố Đà Nẵng",
+     "text": "Khi thảo luận định hướng sửa luật (8/2026), cảnh báo nếu chuyển sang bảng giá và hệ số mà chưa khắc phục được thiếu dữ liệu giao dịch, cơ chế giá hành chính có thể quay lại, làm giãn khoảng cách giá Nhà nước và giá thị trường.",
+     "src": {
+      "t": "Phải xây dựng được cơ sở dữ liệu giá đất (23/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/phai-xay-dung-duoc-co-so-du-lieu-gia-dat-10428347.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Hoàng Minh Hiếu, đại biểu Quốc hội tỉnh Nghệ An",
+     "text": "Khi thảo luận định hướng sửa luật (8/2026), đề nghị có nguyên tắc ràng buộc với hệ số điều chỉnh, rà soát định kỳ bắt buộc và cơ chế tự động xem xét lại khi giá thị trường biến động vượt ngưỡng.",
+     "src": {
+      "t": "Phải xây dựng được cơ sở dữ liệu giá đất (23/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/phai-xay-dung-duoc-co-so-du-lieu-gia-dat-10428347.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Bà Nguyễn Thị Thu Hà, đại biểu Quốc hội tỉnh Quảng Ninh",
+     "text": "Khi thảo luận dự thảo (29/10/2026), cho rằng quyền điều chỉnh bảng giá trong chu kỳ 3 năm quá rộng; đề nghị gắn với biến động giá kiểm chứng được và đánh giá tác động công khai.",
+     "src": {
+      "t": "Kiểm soát chặt chẽ cơ chế thu hồi phần đất còn lại, bảo đảm công bằng trong định giá đất (29/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/kiem-soat-chat-che-co-che-thu-hoi-phan-dat-con-lai-bao-dam-cong-bang-trong-dinh-gia-dat-10440985.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Hiệp hội Bất động sản Thành phố Hồ Chí Minh",
+     "text": "Khi góp ý dự thảo (29/9/2026), ước tính tiền sử dụng đất hoặc tiền thuê đất một lần có thể tăng 2–2,6 lần so với phương pháp thặng dư; đề nghị bổ sung biến động thị trường, quy hoạch vào hệ số điều chỉnh.",
+     "src": {
+      "t": "Doanh nghiệp muốn gỡ vướng quyền thuê, giá đất và dự án BT (29/9/2026) – Doanh nghiệp và Hội nhập",
+      "u": "https://doanhnghiephoinhap.vn/doanh-nghiep-muon-go-vuong-quyen-thue-gia-dat-va-du-an-bt-150188.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Với M&A, việc tính nghĩa vụ tài chính theo bảng giá công khai giúp bên mua ước tính trước khoản tiền sử dụng đất khi chuyển mục đích, gia hạn hay điều chỉnh dự án, thay cho chờ định giá cụ thể kéo dài; tuy nhiên giai đoạn đến 31/12/2027 vẫn theo cơ chế cũ, nên phải xác định đúng “thời điểm định giá” của từng hồ sơ.",
+     "src": {
+      "t": "Điều 76, Điều 111 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Trong thẩm định M&A, liệt kê các nghĩa vụ tài chính về đất chưa được xác định (chuyển mục đích, gia hạn, điều chỉnh quy hoạch) và thời điểm định giá dự kiến trước hay sau 01/01/2028; điều chỉnh giá mua hoặc cơ chế ký quỹ tương ứng.",
+    "Theo dõi bảng giá đất và hệ số điều chỉnh do Hội đồng nhân dân cấp tỉnh ban hành cho chu kỳ từ 2028 tại địa phương có dự án."
+   ],
+   "sources": [
+    {
+     "t": "Điều 158, 159, 160 Luật Đất đai số 31/2024/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2024-31-2024-QH15-523642.aspx?tab=1"
+    },
+    {
+     "t": "Điều 75, 76, 109, 111 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+    },
+    {
+     "t": "Nghị quyết 254/2025/QH15 của Quốc hội tháo gỡ nhiều vướng mắc về đất đai – Cổng thông tin xã Tiên Hoa, tỉnh Hưng Yên",
+     "u": "https://tienhoa.hungyen.gov.vn/nghi-quyet-2542025qh15-cua-quoc-hoi-thao-go-nhieu-vuong-mac-ve-dat-dai-c21463.html"
+    },
+    {
+     "t": "Luật số 47/2026/QH16 của Quốc hội: Luật Đất đai – Hệ thống văn bản Chính phủ",
+     "u": "https://vanban.chinhphu.vn/?classid=1&docid=220660&orggroupid=1&pageid=27160"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Dự án chậm tiến độ: chuyển từ thu hồi sang thu tiền sử dụng đất, tiền thuê đất tăng thêm",
+   "article": "Khoản 6 Điều 72, điểm a khoản 1 Điều 71 Luật số 47/2026/QH16 (thay khoản 8 Điều 81 Luật số 31/2024/QH15)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Khoản 8 Điều 81 Luật Đất đai 2024: đất giao, cho thuê để thực hiện dự án mà không sử dụng 12 tháng liên tục kể từ khi nhận bàn giao, hoặc tiến độ chậm 24 tháng so với dự án, thì được gia hạn tối đa 24 tháng và phải nộp khoản tiền tương ứng tiền sử dụng đất, tiền thuê đất cho thời gian gia hạn. Hết gia hạn mà chưa đưa đất vào sử dụng, Nhà nước thu hồi đất không bồi thường về đất, tài sản gắn liền với đất và chi phí đầu tư còn lại (trừ bất khả kháng – khoản 9).",
+   "new": "Khoản 6 Điều 72: khi đến thời hạn hoàn thành tiến độ ghi tại văn bản chấp thuận chủ trương đầu tư hoặc Giấy chứng nhận đăng ký đầu tư (kể cả bản điều chỉnh) mà dự án chưa hoàn thành, Nhà nước thu tiền sử dụng đất hoặc tiền thuê đất tăng thêm đối với diện tích chưa triển khai hoặc chậm tiến độ, cho đến khi dự án hoàn thành hoặc chấm dứt hoạt động; trừ bất khả kháng, trở ngại khách quan. Mức thu do Chính phủ quy định (Điều 71). Điều 36 (thu hồi do vi phạm) không còn trường hợp thu hồi riêng đối với dự án chậm tiến độ. Đất bỏ hoang chịu thuế sử dụng đất phi nông nghiệp 0,2% từ 01/7/2027.",
+   "reason": {
+    "text": "Bộ Nông nghiệp và Môi trường cho biết chính sách chuyển từ biện pháp thu hồi sang công cụ tài chính, gắn nghĩa vụ tài chính với diện tích chậm sử dụng để hạn chế đầu cơ, găm giữ đất; Tờ trình ban đầu đề xuất khoản thu lũy tiến theo thời gian vi phạm.",
+    "src": [
+     {
+      "t": "Luật Đất đai sửa đổi: Dùng công cụ tài chính để hạn chế đầu cơ, găm giữ đất (27/11/2026) – Tuổi Trẻ",
+      "u": "https://tuoitre.vn/luat-dat-dai-sua-doi-dung-cong-cu-tai-chinh-de-han-che-dau-co-gam-giu-dat-100261126220842736.htm"
+     },
+     {
+      "t": "Luật Đất đai 2026: Xử lý tình trạng bỏ hoang, chậm đưa đất vào sử dụng (25/11/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/luat-dat-dai-2026-xu-ly-tinh-trang-bo-hoang-cham-dua-dat-vao-su-dung-dau-co-gam-giu-dat.htm"
+     },
+     {
+      "t": "Chính phủ trình 3 dự án sửa đổi luật đất đai, nhà ở và kinh doanh bất động sản (22/10/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/chinh-phu-trinh-3-du-an-sua-doi-luat-dat-dai-nha-o-va-kinh-doanh-bat-dong-san-post1143533.vnp"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Trần Nhật Minh, đại biểu Quốc hội tỉnh Nghệ An",
+     "text": "Khi thảo luận định hướng sửa luật (21/8/2026), cho rằng thu hồi cả dự án đã xây 80–90% gây lãng phí lớn, nhưng quy định thu tiền lũy tiến trong dự thảo còn chung chung, khó áp dụng; đề nghị một điều riêng về xử lý dự án chậm sử dụng đất.",
+     "src": {
+      "t": "Đề xuất thiết kế một điều riêng về thu hồi đất đối với dự án không sử dụng hoặc chậm sử dụng đất (21/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/de-xuat-thiet-ke-mot-dieu-rieng-ve-thu-hoi-dat-doi-voi-du-an-khong-su-dung-hoac-cham-su-dung-dat-10428184.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Bỏ “án tử” thu hồi không bồi thường giảm đáng kể rủi ro mất trắng tài sản – rủi ro trước đây thường khiến bên mua dự án chậm tiến độ phải đòi cam đoan, bồi hoàn rất nặng.",
+     "src": {
+      "t": "Khoản 8 Điều 81 Luật Đất đai số 31/2024/QH15 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2024-31-2024-QH15-523642.aspx?tab=1"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nhận xét của bản tin",
+     "text": "Khoản thu tăng thêm kéo dài không giới hạn đến khi dự án hoàn thành, và mức thu hoàn toàn do nghị định quy định; đây là nghĩa vụ tiềm ẩn tích lũy theo thời gian mà báo cáo tài chính bên bán có thể chưa ghi nhận.",
+     "src": {
+      "t": "Khoản 6 Điều 72 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Khi thẩm định dự án hoặc doanh nghiệp sở hữu dự án, so sánh tiến độ thực tế với tiến độ trong chủ trương đầu tư hoặc Giấy chứng nhận đăng ký đầu tư; nếu sắp trễ, ước tính khoản thu tăng thêm và đưa vào điều khoản bồi hoàn.",
+    "Cân nhắc điều chỉnh tiến độ dự án theo Luật Đầu tư trước khi đến hạn, vì mốc tính là tiến độ ghi trong văn bản (kể cả bản điều chỉnh)."
+   ],
+   "sources": [
+    {
+     "t": "Khoản 8, 9 Điều 81 Luật Đất đai số 31/2024/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2024-31-2024-QH15-523642.aspx?tab=1"
+    },
+    {
+     "t": "Điều 36, 71, 72 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+    },
+    {
+     "t": "Luật số 47/2026/QH16 của Quốc hội: Luật Đất đai – Hệ thống văn bản Chính phủ",
+     "u": "https://vanban.chinhphu.vn/?classid=1&docid=220660&orggroupid=1&pageid=27160"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Danh mục hợp đồng về quyền sử dụng đất phải công chứng, chứng thực giao Chính phủ quy định",
+   "article": "Khoản 4 Điều 21, Điều 108, khoản 5 Điều 109 Luật số 47/2026/QH16 (thay khoản 3 Điều 27 Luật số 31/2024/QH15; thay Điều 3 Luật Công chứng số 46/2024/QH15)",
+   "kind": "Sửa đổi",
+   "effective": "01/01/2027 (Điều 108 sửa Luật Công chứng); 01/7/2027 (khoản 4 Điều 21)",
+   "verdict": "Chê",
+   "old": "Khoản 3 Điều 27 Luật Đất đai 2024: hợp đồng chuyển nhượng, tặng cho, thế chấp, góp vốn bằng quyền sử dụng đất (và tài sản gắn liền với đất) bắt buộc công chứng hoặc chứng thực; riêng hợp đồng cho thuê, cho thuê lại, chuyển đổi đất nông nghiệp và giao dịch có một bên là tổ chức kinh doanh bất động sản thì công chứng, chứng thực theo yêu cầu các bên. Văn bản thừa kế quyền sử dụng đất theo pháp luật dân sự.",
+   "new": "Khoản 4 Điều 21: Chính phủ quy định loại hợp đồng thực hiện quyền của người sử dụng đất phải công chứng hoặc chứng thực, phù hợp lộ trình chuyển đổi số, kết nối dữ liệu đất đai, bảo đảm an toàn pháp lý trong giao dịch. Điều 108 thay Điều 3 Luật Công chứng: giao dịch phải công chứng là giao dịch quan trọng, đòi hỏi mức bảo đảm pháp lý cao, do luật quy định hoặc luật giao Chính phủ quy định; Bộ Tư pháp đăng tải danh mục trên Cổng thông tin điện tử của Bộ. Điều 108 có hiệu lực sớm từ 01/01/2027.",
+   "reason": {
+    "text": "Bộ trưởng Trịnh Việt Hùng giải trình việc giao Chính phủ phù hợp chuyển đổi số, Nghị quyết 66-NQ/TW và giảm chi phí tuân thủ; chỉ khoảng 0,8% trong 360.144 ý kiến góp ý trên VNeID đề nghị ghi vào luật. Cơ quan thẩm tra đề nghị xác định rõ các trường hợp bắt buộc công chứng theo Kết luận 290/KL-UBTVQH16.",
+    "src": [
+     {
+      "t": "Đại biểu lo bỏ công chứng đất đai bắt buộc rất rủi ro, Bộ trưởng nói gì? (29/10/2026) – Thanh Niên",
+      "u": "https://thanhnien.vn/dai-bieu-lo-bo-cong-chung-dat-dai-bat-buoc-rat-rui-ro-bo-truong-nn-mt-noi-gi-185261029105807156.htm"
+     },
+     {
+      "t": "Bộ trưởng Trịnh Việt Hùng làm rõ cơ chế thu hồi đất, giá đất và công chứng (29/10/2026) – Báo Quảng Ninh",
+      "u": "https://baoquangninh.vn/bo-truong-trinh-viet-hung-lam-ro-co-che-thu-hoi-dat-gia-dat-va-cong-chung-post3425491.html"
+     },
+     {
+      "t": "Báo cáo thẩm tra dự án Luật Đất đai (sửa đổi) (22/10/2026) – Tạp chí Công Thương",
+      "u": "https://tapchicongthuong.vn/bao-cao-tham-tra-du-an-luat-dat-dai--sua-doi-de-nghi-ra-soat-ky-cac-quy-dinh-ve-quy-hoach--gia-dat-560116.htm"
+     },
+     {
+      "t": "Thông qua Luật Đất đai (sửa đổi) (21/11/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-dat-dai-sua-doi-119261121142923917.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Bà Nguyễn Thị Hồng Hạnh, Giám đốc Sở Tư pháp Thành phố Hồ Chí Minh, đại biểu Quốc hội Thành phố Hồ Chí Minh",
+     "text": "Khi thảo luận dự thảo (29/10/2026), cho biết 37 đại biểu trong tổ ủng hộ giữ quy định công chứng trong luật, chỉ 2 ủng hộ giao Chính phủ; cho rằng cách giao nghị định chưa phù hợp tính thống nhất của hệ thống pháp luật.",
+     "src": {
+      "t": "Đại biểu lo bỏ công chứng đất đai bắt buộc rất rủi ro, Bộ trưởng nói gì? (29/10/2026) – Thanh Niên",
+      "u": "https://thanhnien.vn/dai-bieu-lo-bo-cong-chung-dat-dai-bat-buoc-rat-rui-ro-bo-truong-nn-mt-noi-gi-185261029105807156.htm"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Bà Phan Thị Mỹ Dung, Giám đốc Sở Tư pháp tỉnh Tây Ninh, đại biểu Quốc hội",
+     "text": "Khi thảo luận dự thảo (29/10/2026), cho rằng công nghệ thông tin, trí tuệ nhân tạo hỗ trợ xác minh nhưng không thay thế hoàn toàn công chứng viên; đề nghị ghi ngay vào luật.",
+     "src": {
+      "t": "Đại biểu lo bỏ công chứng đất đai bắt buộc rất rủi ro, Bộ trưởng nói gì? (29/10/2026) – Thanh Niên",
+      "u": "https://thanhnien.vn/dai-bieu-lo-bo-cong-chung-dat-dai-bat-buoc-rat-rui-ro-bo-truong-nn-mt-noi-gi-185261029105807156.htm"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Ông Phạm Hùng Hưng, đại biểu Quốc hội tỉnh Phú Thọ",
+     "text": "Khi thảo luận dự thảo tại tổ (24/10/2026), cảnh báo nếu bỏ bắt buộc, đất trống không cần công chứng nhưng đất có nhà vẫn phải công chứng theo Luật Nhà ở, gây lúng túng; cơ quan đăng ký đất đai chưa đủ năng lực kiểm tra giao dịch.",
+     "src": {
+      "t": "Tiếp tục giữ quy định công chứng, chứng thực với các giao dịch chuyển quyền sử dụng đất (30/10/2026) – Báo Luật sư Việt Nam",
+      "u": "https://lsvn.vn/tiep-tuc-giu-quy-dinh-cong-chung-chung-thuc-voi-cac-giao-dich-ve-chuyen-quyen-su-dung-dat-a181811.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Trịnh Việt Hùng, Bộ trưởng Bộ Nông nghiệp và Môi trường",
+     "text": "Khi giải trình (29/10/2026), cho rằng giao Chính phủ không làm mất quyền mà giảm gánh nặng tuân thủ, và Luật Công chứng đã có cơ chế xác định trường hợp phải công chứng.",
+     "src": {
+      "t": "Đại biểu lo bỏ công chứng đất đai bắt buộc rất rủi ro, Bộ trưởng nói gì? (29/10/2026) – Thanh Niên",
+      "u": "https://thanhnien.vn/dai-bieu-lo-bo-cong-chung-dat-dai-bat-buoc-rat-rui-ro-bo-truong-nn-mt-noi-gi-185261029105807156.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với M&A tài sản (asset deal) và góp vốn bằng quyền sử dụng đất vào doanh nghiệp có vốn đầu tư nước ngoài, yêu cầu hình thức hợp đồng sẽ phụ thuộc nghị định và danh mục của Bộ Tư pháp; nên tiếp tục công chứng để bảo đảm hiệu lực và thuận lợi đăng ký biến động cho đến khi danh mục rõ ràng.",
+     "src": {
+      "t": "Khoản 4 Điều 21, Điều 108 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Theo dõi nghị định quy định loại hợp đồng phải công chứng và danh mục trên Cổng thông tin điện tử Bộ Tư pháp từ 01/01/2027; cập nhật mẫu hợp đồng chuyển nhượng, góp vốn, thế chấp.",
+    "Trong giao dịch tài sản liên quan đất, giữ điều kiện tiên quyết “hợp đồng được công chứng” trừ khi danh mục chính thức cho phép khác."
+   ],
+   "sources": [
+    {
+     "t": "Khoản 3 Điều 27 Luật Đất đai số 31/2024/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2024-31-2024-QH15-523642.aspx?tab=1"
+    },
+    {
+     "t": "Khoản 4 Điều 21, Điều 108, 109 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+    },
+    {
+     "t": "Luật số 47/2026/QH16 của Quốc hội: Luật Đất đai – Hệ thống văn bản Chính phủ",
+     "u": "https://vanban.chinhphu.vn/?classid=1&docid=220660&orggroupid=1&pageid=27160"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Thỏa thuận nhận quyền sử dụng đất làm dự án: đạt trên 75% thì Nhà nước thu hồi phần còn lại, người dân được bù chênh lệch",
+   "article": "Điểm i khoản 4 Điều 34, khoản 3 Điều 42, Điều 58 Luật số 47/2026/QH16 (thay Điều 127 Luật số 31/2024/QH15; luật hóa cơ chế của Nghị quyết số 254/2025/QH15)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Điều 127 Luật Đất đai 2024: dự án không thuộc diện thu hồi, hoặc dự án không dùng vốn ngân sách mà nhà đầu tư chọn tự thỏa thuận, phải có văn bản chấp thuận của Ủy ban nhân dân cấp tỉnh, phù hợp quy hoạch sử dụng đất cấp huyện; dự án nhà ở thương mại chỉ được thỏa thuận về đất ở. Luật 2024 không có cơ chế Nhà nước thu hồi phần đất còn lại khi nhà đầu tư không thỏa thuận được hết. Nghị quyết 254/2025/QH15 (hiệu lực 01/01/2026) bổ sung tạm thời cơ chế này khi đã thỏa thuận được trên 75% diện tích và trên 75% số người sử dụng đất.",
+   "new": "Điểm i khoản 4 Điều 34: hết thời hạn (kể cả gia hạn) nhận chuyển quyền mà đã thỏa thuận được trên 75% diện tích và trên 75% số người sử dụng đất, Hội đồng nhân dân cấp tỉnh xem xét, thông qua việc thu hồi phần còn lại để giao, cho thuê cho chủ đầu tư. Khoản 3 Điều 42: nếu tiền bồi thường tính trên đơn vị diện tích thấp hơn mức trung bình giá đã thỏa thuận, người bị thu hồi được nhận phần chênh lệch; chủ đầu tư ứng trước và được tính vào chi phí đầu tư. Điều 58 giữ yêu cầu chấp thuận của Ủy ban nhân dân cấp tỉnh, nhà ở thương mại chỉ nhận chuyển quyền đất ở; người đang có quyền sử dụng đất được tự đề xuất dự án mà Nhà nước không thu hồi (khoản 4); nhà đầu tư hết hạn thỏa thuận được tiếp tục làm thủ tục mà không cần gia hạn (khoản 3).",
+   "reason": {
+    "text": "Tờ trình xin ý kiến Quốc hội về hai phương án sử dụng đất cho dự án (thông qua nhận quyền sử dụng đất hoặc khi đang có quyền sử dụng đất); cơ quan thẩm tra đề nghị Chính phủ chọn một phương án. Cơ chế 75% nhằm xử lý tình trạng dự án “da báo” vì một số ít hộ không thỏa thuận, kế thừa Nghị quyết 254/2025/QH15.",
+    "src": [
+     {
+      "t": "Chính phủ trình 3 dự án sửa đổi luật đất đai, nhà ở và kinh doanh bất động sản (22/10/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/chinh-phu-trinh-3-du-an-sua-doi-luat-dat-dai-nha-o-va-kinh-doanh-bat-dong-san-post1143533.vnp"
+     },
+     {
+      "t": "Báo cáo thẩm tra dự án Luật Đất đai (sửa đổi) (22/10/2026) – Tạp chí Công Thương",
+      "u": "https://tapchicongthuong.vn/bao-cao-tham-tra-du-an-luat-dat-dai--sua-doi-de-nghi-ra-soat-ky-cac-quy-dinh-ve-quy-hoach--gia-dat-560116.htm"
+     },
+     {
+      "t": "Nghị quyết 254/2025/QH15 của Quốc hội tháo gỡ nhiều vướng mắc về đất đai – Cổng thông tin xã Tiên Hoa, tỉnh Hưng Yên",
+      "u": "https://tienhoa.hungyen.gov.vn/nghi-quyet-2542025qh15-cua-quoc-hoi-thao-go-nhieu-vuong-mac-ve-dat-dai-c21463.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Bà Nguyễn Thị Thu Hà, đại biểu Quốc hội tỉnh Quảng Ninh",
+     "text": "Khi thảo luận dự thảo (29/10/2026), đề nghị xác định ranh giới dự án trước khi tính tỷ lệ 75%, và hồ sơ trình Hội đồng nhân dân phải có kết quả thương lượng thiện chí cùng phương án tài chính.",
+     "src": {
+      "t": "Kiểm soát chặt chẽ cơ chế thu hồi phần đất còn lại, bảo đảm công bằng trong định giá đất (29/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/kiem-soat-chat-che-co-che-thu-hoi-phan-dat-con-lai-bao-dam-cong-bang-trong-dinh-gia-dat-10440985.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính của Quốc hội (Chủ nhiệm Phan Văn Mãi trình bày)",
+     "text": "Khi thẩm tra dự án (22/10/2026), nhận xét hồ sơ thiếu đánh giá tác động chi tiết hai phương án và đề nghị Chính phủ thống nhất một phương án cho nhà ở thương mại nhận chuyển quyền sử dụng đất.",
+     "src": {
+      "t": "Báo cáo thẩm tra dự án Luật Đất đai (sửa đổi) (22/10/2026) – Tạp chí Công Thương",
+      "u": "https://tapchicongthuong.vn/bao-cao-tham-tra-du-an-luat-dat-dai--sua-doi-de-nghi-ra-soat-ky-cac-quy-dinh-ve-quy-hoach--gia-dat-560116.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Trịnh Việt Hùng, Bộ trưởng Bộ Nông nghiệp và Môi trường",
+     "text": "Khi giải trình (29/10/2026), cho biết Chính phủ đề xuất tiếp tục thí điểm dự án nhà ở thương mại theo Nghị quyết 171 thay vì luật hóa ngay.",
+     "src": {
+      "t": "Bộ trưởng Trịnh Việt Hùng giải trình về các chính sách đất đai (29/10/2026) – Mekong ASEAN",
+      "u": "https://mekongasean.vn/bo-truong-trinh-viet-hung-giai-trinh-ve-cac-chinh-sach-dat-dai-61230.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Với nhà đầu tư nước ngoài vào dự án bất động sản, nhà máy ngoài khu công nghiệp qua M&A, rủi ro “kẹt” vài thửa đất giảm rõ; nhưng phần chênh lệch bồi thường do chủ đầu tư ứng trước làm tăng chi phí, cần đưa vào mô hình định giá.",
+     "src": {
+      "t": "Điểm i khoản 4 Điều 34, khoản 3 Điều 42 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Khi mua dự án đang trong giai đoạn thỏa thuận đất, kiểm tra tỷ lệ diện tích và số người đã thỏa thuận, thời hạn chấp thuận của Ủy ban nhân dân cấp tỉnh và giá thỏa thuận bình quân (căn cứ tính chênh lệch).",
+    "Đưa điều kiện “được Hội đồng nhân dân cấp tỉnh thông qua thu hồi phần còn lại” vào điều kiện tiên quyết hoặc cơ chế trả giá theo giai đoạn."
+   ],
+   "sources": [
+    {
+     "t": "Điều 127 Luật Đất đai số 31/2024/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2024-31-2024-QH15-523642.aspx?tab=1"
+    },
+    {
+     "t": "Điều 34, 42, 58 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+    },
+    {
+     "t": "Nghị quyết 254/2025/QH15 của Quốc hội tháo gỡ nhiều vướng mắc về đất đai – Cổng thông tin xã Tiên Hoa, tỉnh Hưng Yên",
+     "u": "https://tienhoa.hungyen.gov.vn/nghi-quyet-2542025qh15-cua-quoc-hoi-thao-go-nhieu-vuong-mac-ve-dat-dai-c21463.html"
+    },
+    {
+     "t": "Luật số 47/2026/QH16 của Quốc hội: Luật Đất đai – Hệ thống văn bản Chính phủ",
+     "u": "https://vanban.chinhphu.vn/?classid=1&docid=220660&orggroupid=1&pageid=27160"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Bỏ quy hoạch sử dụng đất cấp tỉnh và cấp xã; kế hoạch sử dụng đất cấp xã chỉ là công cụ thực hiện",
+   "article": "Điều 30, Điều 31, Điều 32 Luật số 47/2026/QH16 (thay Chương V Luật số 31/2024/QH15 về quy hoạch, kế hoạch sử dụng đất)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Luật Đất đai 2024 tổ chức hệ thống quy hoạch sử dụng đất nhiều cấp (quốc gia, tỉnh, huyện, quốc phòng, an ninh) kèm kế hoạch sử dụng đất; nhiều thủ tục (như chấp thuận thỏa thuận nhận quyền sử dụng đất tại Điều 127) đòi hỏi phù hợp quy hoạch sử dụng đất cấp huyện. Sau khi bỏ cấp huyện, Nghị quyết 254/2025/QH15 điều chỉnh tạm thời quy định về quy hoạch sử dụng đất (hiệu lực từ 11/12/2025).",
+   "new": "Chỉ còn ba loại quy hoạch sử dụng đất cấp quốc gia (quy hoạch sử dụng đất quốc gia, quốc phòng, an ninh – Điều 31). Không lập quy hoạch, kế hoạch sử dụng đất cấp tỉnh độc lập; phương án sử dụng đất là nội dung của quy hoạch tỉnh. Cấp xã không có quy hoạch riêng, chỉ có kế hoạch sử dụng đất (Điều 32) làm công cụ thực hiện quy hoạch chung. Điều 106 bãi bỏ một số quy định tương ứng của Luật Quy hoạch số 112/2025/QH15.",
+   "reason": {
+    "text": "Tờ trình đề xuất không quy định quy hoạch sử dụng đất riêng mà chỉ quy định nội dung sử dụng đất trong quy hoạch tỉnh, đơn giản hóa kế hoạch cấp xã để giảm chồng chéo quy hoạch, phù hợp mô hình chính quyền địa phương hai cấp; cơ quan thẩm tra đề nghị chỉ kiểm soát chặt đất lúa, đất rừng, đất quốc phòng, an ninh.",
+    "src": [
+     {
+      "t": "Chính phủ trình 3 dự án sửa đổi luật đất đai, nhà ở và kinh doanh bất động sản (22/10/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/chinh-phu-trinh-3-du-an-sua-doi-luat-dat-dai-nha-o-va-kinh-doanh-bat-dong-san-post1143533.vnp"
+     },
+     {
+      "t": "Báo cáo thẩm tra dự án Luật Đất đai (sửa đổi) (22/10/2026) – Tạp chí Công Thương",
+      "u": "https://tapchicongthuong.vn/bao-cao-tham-tra-du-an-luat-dat-dai--sua-doi-de-nghi-ra-soat-ky-cac-quy-dinh-ve-quy-hoach--gia-dat-560116.htm"
+     },
+     {
+      "t": "Thông qua Luật Đất đai (sửa đổi) (21/11/2026) – Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-dat-dai-sua-doi-119261121142923917.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Ông Tạ Lê Thanh, đại biểu Quốc hội tỉnh Cao Bằng",
+     "text": "Khi thảo luận định hướng sửa luật (19/8/2026), đề nghị giảm chỉ tiêu cứng, chỉ giới hạn chặt đất lúa, đất rừng, đất quốc phòng, an ninh.",
+     "src": {
+      "t": "Tháo gỡ điểm nghẽn, đưa đất đai thực sự trở thành nguồn lực phát triển (19/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/thao-go-diem-nghen-dua-dat-dai-thuc-su-tro-thanh-nguon-luc-phat-trien-10427977.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính của Quốc hội",
+     "text": "Khi thẩm tra (22/10/2026), đề nghị kế hoạch sử dụng đất cấp xã chỉ là dự kiến, không trở thành căn cứ triển khai dự án.",
+     "src": {
+      "t": "Chính phủ trình 3 dự án sửa đổi luật đất đai, nhà ở và kinh doanh bất động sản (22/10/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/chinh-phu-trinh-3-du-an-sua-doi-luat-dat-dai-nha-o-va-kinh-doanh-bat-dong-san-post1143533.vnp"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Trong thẩm định pháp lý dự án, căn cứ “phù hợp quy hoạch” sẽ chuyển từ quy hoạch sử dụng đất cấp huyện sang quy hoạch tỉnh và quy hoạch đô thị, nông thôn; các báo cáo thẩm định cũ dẫn chiếu quy hoạch cấp huyện cần cập nhật.",
+     "src": {
+      "t": "Điều 30–32 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Cập nhật danh mục tài liệu thẩm định pháp lý dự án: thay quy hoạch, kế hoạch sử dụng đất cấp huyện bằng phương án sử dụng đất trong quy hoạch tỉnh và kế hoạch sử dụng đất cấp xã."
+   ],
+   "sources": [
+    {
+     "t": "Điều 127 (căn cứ quy hoạch cấp huyện) Luật Đất đai số 31/2024/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2024-31-2024-QH15-523642.aspx?tab=1"
+    },
+    {
+     "t": "Điều 30, 31, 32, 106 Luật Đất đai số 47/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+    },
+    {
+     "t": "Luật số 47/2026/QH16 của Quốc hội: Luật Đất đai – Hệ thống văn bản Chính phủ",
+     "u": "https://vanban.chinhphu.vn/?classid=1&docid=220660&orggroupid=1&pageid=27160"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật số 47/2026/QH16: Luật Đất đai – thông tin văn bản và PDF ký số",
+   "o": "Hệ thống văn bản Chính phủ",
+   "u": "https://vanban.chinhphu.vn/?classid=1&docid=220660&orggroupid=1&pageid=27160"
+  },
+  {
+   "t": "Luật Đất đai số 47/2026/QH16 – toàn văn",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2026-so-47-2026-QH16-716280.aspx"
+  },
+  {
+   "t": "Luật Đất đai số 31/2024/QH15 – toàn văn",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Dat-dai-2024-31-2024-QH15-523642.aspx?tab=1"
+  },
+  {
+   "t": "Thông qua Luật Đất đai (sửa đổi)",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-dat-dai-sua-doi-119261121142923917.htm"
+  },
+  {
+   "t": "Công bố Lệnh của Chủ tịch nước về 10 luật lĩnh vực kinh tế – tài chính – đầu tư",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+  },
+  {
+   "t": "Chính phủ trình 3 dự án sửa đổi luật đất đai, nhà ở và kinh doanh bất động sản",
+   "o": "VietnamPlus",
+   "u": "https://www.vietnamplus.vn/chinh-phu-trinh-3-du-an-sua-doi-luat-dat-dai-nha-o-va-kinh-doanh-bat-dong-san-post1143533.vnp"
+  },
+  {
+   "t": "Báo cáo thẩm tra dự án Luật Đất đai (sửa đổi)",
+   "o": "Tạp chí Công Thương",
+   "u": "https://tapchicongthuong.vn/bao-cao-tham-tra-du-an-luat-dat-dai--sua-doi-de-nghi-ra-soat-ky-cac-quy-dinh-ve-quy-hoach--gia-dat-560116.htm"
+  },
+  {
+   "t": "Nghị quyết 254/2025/QH15 tháo gỡ vướng mắc về đất đai",
+   "o": "Cổng thông tin xã Tiên Hoa, tỉnh Hưng Yên",
+   "u": "https://tienhoa.hungyen.gov.vn/nghi-quyet-2542025qh15-cua-quoc-hoi-thao-go-nhieu-vuong-mac-ve-dat-dai-c21463.html"
+  },
+  {
+   "t": "Luật Đất đai 2026: 8 điểm mới và thời điểm áp dụng",
+   "o": "VietnamPlus",
+   "u": "https://www.vietnamplus.vn/tam-diem-moi-dang-chu-y-cua-luat-dat-dai-nam-2026-post1150448.vnp"
+  },
+  {
+   "t": "Quốc hội thông qua Luật Đất đai với nhiều thay đổi quan trọng",
+   "o": "Báo Đầu tư",
+   "u": "https://baodautu.vn/quoc-hoi-thong-qua-luat-dat-dai-voi-nhieu-thay-doi-quan-trong-d746546.html"
+  }
+ ]
+}
