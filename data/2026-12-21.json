@@ -1,0 +1,813 @@
+{
+ "date": "2026-12-21",
+ "headline": "Luật số 52/2026/QH16 bỏ giấy phép cho thuê lại lao động và dịch vụ việc làm, buộc bên thuê lại giám sát việc trả lương, thêm hai ngày nghỉ lễ 27/7 và 24/11, mở đường miễn giấy phép lao động cho người nước ngoài theo nghị quyết của Quốc hội",
+ "summary": "Một luật sửa năm luật (Bộ luật Lao động, Luật Việc làm, Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ) theo hướng cắt điều kiện kinh doanh và chuyển thẩm quyền về chính quyền hai cấp. Hiệu lực 01/3/2027; tổng ngày nghỉ lễ, tết hưởng nguyên lương tăng từ 11 lên 13 ngày.",
+ "labels": [
+  "Quy định hiện hành (Bộ luật Lao động 2019, Luật Việc làm 2025)",
+  "Luật số 52/2026/QH16"
+ ],
+ "law": {
+  "name": "Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động, Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ và Luật Việc làm",
+  "number": "52/2026/QH16",
+  "amends": "Sửa đổi, bổ sung Bộ luật Lao động số 45/2019/QH14, Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ và Luật Việc làm số 74/2025/QH15; bãi bỏ lệ phí cấp chứng chỉ hành nghề lưu trữ trong Luật Phí và lệ phí",
+  "passed": "21/11/2026 – Kỳ họp thứ hai, Quốc hội khóa XVI (461/463 đại biểu tán thành)",
+  "effective": "01/3/2027",
+  "status": "Đã thông qua, Chủ tịch Quốc hội Trần Thanh Mẫn ký; Lệnh công bố của Chủ tịch nước được công bố ngày 11/12/2026; sắp có hiệu lực",
+  "text_note": "Chưa tìm được toàn văn Luật số 52/2026/QH16 trên vanban.chinhphu.vn hoặc cổng chính thống trong lần soạn này; nội dung từng điều, khoản của luật mới được đối chiếu với toàn văn trên Thư viện Pháp luật và LuatVietnam (bản đầy đủ yêu cầu đăng nhập nên một số khoản chỉ đọc được dạng tóm tắt). Quy định cũ của Bộ luật Lao động 2019 đối chiếu với văn bản tiếng Việt trong bản song ngữ do JETRO đăng; Luật Việc làm 2025 đối chiếu trên Thư viện Pháp luật. Khoản 7, 8 Điều 57 mới được các nguồn tóm tắt hơi khác nhau; bản tin trình bày theo nội dung trùng khớp của LuatVietnam và Báo cáo giải trình (bên thuê lại giám sát, yêu cầu trả đủ lương, báo cáo cơ quan lao động cấp tỉnh). Các nội dung Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ và việc sửa Điều 73, 92, 119, 133 Bộ luật Lao động không đưa vào bảng vì ít tác động tới doanh nghiệp. Ý kiến ghi “khi thảo luận”, “khi thẩm tra” là về dự thảo; bản cuối có thể đã chỉnh lý."
+ },
+ "context": {
+  "text": "Đây là đợt sửa Bộ luật Lao động 2019 đầu tiên sau sắp xếp bộ máy, do Bộ Nội vụ chủ trì soạn thảo; Bộ trưởng Nguyễn Tiến Hải trình Quốc hội ngày 21/10/2026, Ủy ban Văn hóa và Xã hội thẩm tra. Mục tiêu là thể chế hóa chính quyền địa phương hai cấp, cắt giảm thủ tục hành chính và điều kiện kinh doanh, luật hóa các giải pháp tạm thời trong nghị định, nghị quyết năm 2025–2026 (hết hiệu lực 28/02/2027). Luật bãi bỏ ba ngành, nghề kinh doanh có điều kiện: cho thuê lại lao động, dịch vụ việc làm, dịch vụ lưu trữ.",
+  "src": [
+   {
+    "t": "Quốc hội nghe Tờ trình và Báo cáo thẩm tra dự án Luật sửa đổi 5 luật về lao động (21/10/2026) – Tạp chí Luật sư Việt Nam",
+    "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-5-luat-ve-lao-dong-va-cac-luat-lien-quan-a181246.html"
+   },
+   {
+    "t": "Bảo đảm quyền, lợi ích của người lao động (21/10/2026) – Báo Đại biểu Nhân dân",
+    "u": "https://daibieunhandan.vn/bao-dam-quyen-loi-ich-cua-nguoi-lao-dong-10435012.html"
+   },
+   {
+    "t": "Công bố Lệnh của Chủ tịch nước về 19 luật, trong đó có 04 luật lĩnh vực Nội vụ (11/12/2026) – Tạp chí Tổ chức nhà nước và Lao động (Bộ Nội vụ)",
+    "u": "https://tcnnld.vn/news/detail/75543/Cong-bo-lenh-cua-Chu-tich-nuoc-ve-19-Luat-trong-do-co-04-Luat-thuoc-linh-vuc-Noi-vu.html"
+   },
+   {
+    "t": "Chính thức bổ sung 2 ngày nghỉ lễ, tết hưởng nguyên lương (21/11/2026) – Báo Tin tức (Thông tấn xã Việt Nam)",
+    "u": "https://baotintuc.vn/ky-hop-thu-2-quoc-hoi-khoa-xvi-chinh-thuc-bo-sung-2-ngay-nghi-le-tet-huong-nguyen-luong-post1404870.html"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "461/463",
+   "l": "đại biểu tán thành khi thông qua ngày 21/11/2026"
+  },
+  {
+   "v": "13 ngày",
+   "l": "nghỉ lễ, tết hưởng nguyên lương mỗi năm (trước là 11 ngày; người nước ngoài 15 ngày)"
+  },
+  {
+   "v": "3",
+   "l": "ngành, nghề kinh doanh có điều kiện bị bãi bỏ: cho thuê lại lao động, dịch vụ việc làm, dịch vụ lưu trữ"
+  },
+  {
+   "v": "5 luật",
+   "l": "được sửa trong một luật, hiệu lực từ 01/3/2027"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "03/10/2026",
+   "l": "Ủy ban Văn hóa và Xã hội cho ý kiến dự thảo tại Phiên họp toàn thể lần thứ tư"
+  },
+  {
+   "d": "21/10/2026",
+   "l": "Chính phủ trình Tờ trình, Ủy ban Văn hóa và Xã hội trình Báo cáo thẩm tra; thảo luận tổ"
+  },
+  {
+   "d": "09/11/2026",
+   "l": "Thảo luận tại Hội trường"
+  },
+  {
+   "d": "21/11/2026",
+   "l": "Quốc hội thông qua Luật số 52/2026/QH16"
+  },
+  {
+   "d": "11/12/2026",
+   "l": "Công bố Lệnh của Chủ tịch nước"
+  },
+  {
+   "d": "28/02/2027",
+   "l": "Hết giai đoạn áp dụng các nghị định chuyển tiếp về phân định thẩm quyền (Nghị định 128/2025/NĐ-CP, 129/2025/NĐ-CP)"
+  },
+  {
+   "d": "01/3/2027",
+   "l": "Ngày hiệu lực chung; bỏ giấy phép cho thuê lại lao động và dịch vụ việc làm"
+  },
+  {
+   "d": "27/7/2027",
+   "l": "Ngày nghỉ lễ 27/7 hưởng nguyên lương lần đầu áp dụng"
+  },
+  {
+   "d": "30/9/2027",
+   "l": "Hạn đầu tiên Bộ trưởng Bộ Nội vụ thông báo lịch nghỉ lễ, tết năm 2028 theo khoản 3 Điều 112 mới"
+  },
+  {
+   "d": "24/11/2027",
+   "l": "Ngày Văn hóa Việt Nam – nghỉ hưởng nguyên lương lần đầu"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Cho thuê lại lao động: bỏ giấy phép, chuyển sang ký quỹ và thông báo",
+   "article": "Khoản 1, 2, 3 Điều 1 Luật số 52/2026/QH16 (sửa khoản 2 Điều 52, khoản 4 Điều 53, Điều 54 Bộ luật Lao động 2019); khoản 2 Điều 6 (chuyển tiếp)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Khoản 2 Điều 52 Bộ luật Lao động 2019 xác định cho thuê lại lao động là ngành, nghề kinh doanh có điều kiện, chỉ doanh nghiệp có Giấy phép hoạt động cho thuê lại lao động mới được thực hiện và chỉ với một số công việc nhất định. Khoản 1 Điều 54 buộc doanh nghiệp vừa ký quỹ vừa được cấp Giấy phép; Chính phủ quy định điều kiện, thủ tục cấp, gia hạn, thu hồi giấy phép. Khoản 4 Điều 53 cấm bên thuê lại dùng người lao động do doanh nghiệp không có giấy phép cung cấp.",
+   "new": "Hoạt động cho thuê lại lao động chỉ do doanh nghiệp đã ký quỹ và thông báo hoạt động với cơ quan nhà nước có thẩm quyền thực hiện, vẫn giới hạn trong danh mục công việc được phép. Điều 54 mới buộc doanh nghiệp ký quỹ, thông báo khi bắt đầu và khi chấm dứt hoạt động; Chính phủ quy định chi tiết việc ký quỹ, thông báo và danh mục công việc. Bên thuê lại không được sử dụng người lao động do tổ chức không phải doanh nghiệp cho thuê lại lao động cung cấp. Doanh nghiệp đã có giấy phép hoặc đã thông báo trước ngày 01/3/2027 không phải thông báo lại.",
+   "reason": {
+    "text": "Tờ trình do Bộ trưởng Bộ Nội vụ Nguyễn Tiến Hải trình Quốc hội ngày 21/10/2026 nêu mục tiêu cắt giảm thủ tục hành chính và điều kiện kinh doanh, đưa cho thuê lại lao động ra khỏi danh mục ngành, nghề kinh doanh có điều kiện; đồng thời luật hóa các giải pháp tạm thời trong nghị định, nghị quyết năm 2025–2026 để tránh khoảng trống pháp lý từ 01/3/2027. Ủy ban Văn hóa và Xã hội tán thành chuyển từ giấy phép sang thông báo.",
+    "src": [
+     {
+      "t": "Quốc hội nghe Tờ trình và Báo cáo thẩm tra dự án Luật sửa đổi 5 luật về lao động (21/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-5-luat-ve-lao-dong-va-cac-luat-lien-quan-a181246.html"
+     },
+     {
+      "t": "Bảo đảm quyền, lợi ích của người lao động (21/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/bao-dam-quyen-loi-ich-cua-nguoi-lao-dong-10435012.html"
+     },
+     {
+      "t": "Dự kiến bãi bỏ 2 loại giấy phép trong lĩnh vực lao động, việc làm (19/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/du-kien-bai-bo-2-loai-giay-phep-trong-linh-vuc-lao-dong-viec-lam.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Ủy ban Văn hóa và Xã hội (Chủ nhiệm Nguyễn Đắc Vinh trình bày Báo cáo thẩm tra)",
+     "text": "Ngày 21/10/2026, khi thẩm tra dự thảo, tán thành bỏ điều kiện kinh doanh và chuyển sang thông báo, nhưng đề nghị hoàn thiện hậu kiểm, xây dựng cơ sở dữ liệu điện tử về doanh nghiệp cho thuê lại và rà soát chuyển tiếp với giấy phép đã cấp, hợp đồng đang thực hiện, tiền ký quỹ.",
+     "src": {
+      "t": "Bảo đảm quyền, lợi ích của người lao động (21/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/bao-dam-quyen-loi-ich-cua-nguoi-lao-dong-10435012.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Lâm Văn Đoan, Đoàn đại biểu Quốc hội tỉnh Lâm Đồng",
+     "text": "Khi thảo luận dự thảo tại Hội trường ngày 09/11/2026, cho rằng chỉ dựa vào ký quỹ 2 tỷ đồng và hậu kiểm giao cho nghị định là chưa đủ kiểm soát rủi ro; đề nghị luật hóa cơ sở dữ liệu, nguyên tắc điều chỉnh mức ký quỹ theo quy mô, rủi ro và cơ chế bảo lãnh khi ký quỹ không đủ.",
+     "src": {
+      "t": "Quy định rõ cơ chế bảo vệ người lao động khi bỏ cấp phép cho thuê lại lao động (09/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/quy-dinh-ro-co-che-bao-ve-nguoi-lao-dong-khi-bo-cap-phep-cho-thue-lai-lao-dong-10442524.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Một số đại biểu tại Phiên họp toàn thể Ủy ban Văn hóa và Xã hội",
+     "text": "Ngày 03/10/2026, khi cho ý kiến dự thảo, đề nghị đánh giá tác động của việc bỏ điều kiện kinh doanh, lo ngại người lao động thuê lại bị xâm phạm quyền lợi về tiền lương, bảo hiểm.",
+     "src": {
+      "t": "Đề nghị hoàn thiện cơ chế hậu kiểm hoạt động cho thuê lại lao động (03/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/de-nghi-hoan-thien-co-che-hau-kiem-hoat-dong-cho-thue-lai-lao-dong-10432634.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Với doanh nghiệp có vốn đầu tư nước ngoài muốn tự lập hoặc mua lại doanh nghiệp cho thuê lại lao động, rào cản giấy phép biến mất; đổi lại, “giá trị giấy phép” của doanh nghiệp mục tiêu trong M&A giảm, trọng tâm định giá chuyển sang khách hàng, hệ thống tuân thủ và khoản ký quỹ. Điều kiện tiếp cận thị trường riêng đối với nhà đầu tư nước ngoài theo pháp luật đầu tư vẫn cần kiểm tra độc lập.",
+     "src": {
+      "t": "Luật số 52/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Luat-sua-doi-Bo-luat-Lao-dong-Luat-Luu-tru-Luat-Binh-dang-gioi-Luat-Hoat-dong-chu-thap-do-2026-so-52-2026-QH16-736662.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát nhà cung cấp lao động thuê lại hiện có: yêu cầu bản sao giấy phép hoặc văn bản thông báo để xác định có được hưởng quy định chuyển tiếp tại khoản 2 Điều 6 hay không.",
+    "Khi thẩm định M&A doanh nghiệp cho thuê lại lao động: kiểm tra tình trạng ký quỹ, văn bản thông báo, danh mục công việc đang cho thuê và các hợp đồng cho thuê lại còn hiệu lực sau 01/3/2027."
+   ],
+   "sources": [
+    {
+     "t": "Bộ luật Lao động số 45/2019/QH14 – văn bản tiếng Việt (bản song ngữ Việt–Nhật do JETRO đăng)",
+     "u": "https://www.jetro.go.jp/ext_images/world/asia/vn/business/pdf/45-2019-QH14-vnjp.pdf"
+    },
+    {
+     "t": "Luật số 52/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Luat-sua-doi-Bo-luat-Lao-dong-Luat-Luu-tru-Luat-Binh-dang-gioi-Luat-Hoat-dong-chu-thap-do-2026-so-52-2026-QH16-736662.aspx"
+    },
+    {
+     "t": "9 điểm mới của Bộ luật Lao động 2019 sau sửa đổi năm 2026 – LuatVietnam",
+     "u": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-cua-bo-luat-lao-dong-2019-sau-sua-doi-nam-2026-562-116719-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Siết trách nhiệm giám sát của bên thuê lại lao động và nghĩa vụ báo cáo hằng tháng",
+   "article": "Khoản 4, 5 Điều 1 Luật số 52/2026/QH16 (bổ sung khoản 7 Điều 56; bổ sung khoản 7, 8 Điều 57 Bộ luật Lao động 2019)",
+   "kind": "Bổ sung",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 56 liệt kê nghĩa vụ của doanh nghiệp cho thuê lại: bảo đảm người lao động có trình độ phù hợp, thông báo nội dung hợp đồng cho người lao động, trả lương không thấp hơn người lao động cùng vị trí của bên thuê lại. Điều 57 quy định bên thuê lại không được phân biệt đối xử với người lao động thuê lại và được trả lại người lao động không đạt yêu cầu hoặc vi phạm kỷ luật. Luật chưa có cơ chế để bên thuê lại theo dõi việc doanh nghiệp cho thuê lại trả lương, đóng bảo hiểm.",
+   "new": "Khoản 7 Điều 56 buộc doanh nghiệp cho thuê lại hằng tháng thông báo cho bên thuê lại việc thực hiện nghĩa vụ đối với người lao động theo hợp đồng cho thuê lại. Khoản 7, 8 Điều 57 giao bên thuê lại giám sát, yêu cầu doanh nghiệp cho thuê lại trả đủ tiền lương khi phát hiện vi phạm và báo cáo cơ quan chuyên môn về lao động cấp tỉnh khi doanh nghiệp cho thuê lại vi phạm nghĩa vụ về tiền lương, bảo hiểm xã hội hoặc chế độ khác. Luật không quy định bên thuê lại phải liên đới trả thay.",
+   "reason": {
+    "text": "Đây là phần tiếp thu ý kiến thẩm tra và đại biểu: khi bỏ giấy phép, cần cơ chế bảo vệ người lao động thuê lại. Báo cáo giải trình do Bộ trưởng Nguyễn Tiến Hải trình trước khi biểu quyết (21/11/2026) nêu bên thuê lại có trách nhiệm giám sát doanh nghiệp cho thuê lại và yêu cầu trả đủ lương khi có vi phạm.",
+    "src": [
+     {
+      "t": "Chính thức bổ sung 2 ngày nghỉ lễ, tết hưởng nguyên lương (21/11/2026) – Báo Tin tức (Thông tấn xã Việt Nam)",
+      "u": "https://baotintuc.vn/ky-hop-thu-2-quoc-hoi-khoa-xvi-chinh-thuc-bo-sung-2-ngay-nghi-le-tet-huong-nguyen-luong-post1404870.html"
+     },
+     {
+      "t": "Bảo đảm quyền, lợi ích của người lao động (21/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/bao-dam-quyen-loi-ich-cua-nguoi-lao-dong-10435012.html"
+     },
+     {
+      "t": "Quy định rõ cơ chế bảo vệ người lao động khi bỏ cấp phép cho thuê lại lao động (09/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/quy-dinh-ro-co-che-bao-ve-nguoi-lao-dong-khi-bo-cap-phep-cho-thue-lai-lao-dong-10442524.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Ủy ban Văn hóa và Xã hội",
+     "text": "Khi thẩm tra dự thảo (21/10/2026), đề nghị quy định trách nhiệm liên đới của bên thuê lại nếu doanh nghiệp cho thuê lại vi phạm hoặc không trả được lương, đóng bảo hiểm; bản thông qua chỉ dừng ở giám sát, yêu cầu và báo cáo.",
+     "src": {
+      "t": "Bảo đảm quyền, lợi ích của người lao động (21/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/bao-dam-quyen-loi-ich-cua-nguoi-lao-dong-10435012.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Lâm Văn Đoan, Đoàn đại biểu Quốc hội tỉnh Lâm Đồng",
+     "text": "Khi thảo luận dự thảo ngày 09/11/2026, chỉ ra dự thảo chưa làm rõ trách nhiệm của doanh nghiệp sử dụng lao động thuê lại khi bên cho thuê không trả được lương, bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp.",
+     "src": {
+      "t": "Quy định rõ cơ chế bảo vệ người lao động khi bỏ cấp phép cho thuê lại lao động (09/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/quy-dinh-ro-co-che-bao-ve-nguoi-lao-dong-khi-bo-cap-phep-cho-thue-lai-lao-dong-10442524.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Vietnam Briefing (Dezan Shira & Associates)",
+     "text": "Khuyến nghị trước 01/3/2027 kiểm tra hợp đồng cung ứng nhân sự có cho quyền tiếp cận hồ sơ trả lương hay không, đối chiếu giờ công, làm thêm giờ với bảng lương của nhà cung cấp và phân công nội bộ người xử lý chênh lệch.",
+     "src": {
+      "t": "Vietnam Labour Outsourcing and Recruitment Rules 2027 (25/11/2026) – Vietnam Briefing (Dezan Shira & Associates)",
+      "u": "https://www.vietnam-briefing.com/news/vietnam-labour-outsourcing-recruitment-rules-2027.html/"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Nghĩa vụ báo cáo vi phạm biến bên thuê lại (thường là nhà máy có vốn đầu tư nước ngoài, kho vận của sàn thương mại điện tử) thành chủ thể tuân thủ; không giám sát có thể bị xem là vi phạm của chính bên thuê lại. Trong M&A, đây là hạng mục mới trong danh mục thẩm định lao động.",
+     "src": {
+      "t": "9 điểm mới của Bộ luật Lao động 2019 sau sửa đổi năm 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-cua-bo-luat-lao-dong-2019-sau-sua-doi-nam-2026-562-116719-article.html"
+     }
+    }
+   ],
+   "todo": [
+    "Sửa hợp đồng cho thuê lại lao động: bổ sung nghĩa vụ gửi báo cáo hằng tháng kèm chứng từ trả lương, đóng bảo hiểm; quyền kiểm tra, tạm giữ thanh toán và bồi hoàn.",
+    "Thiết lập quy trình nội bộ ghi nhận, lưu chứng cứ và báo cáo cơ quan lao động cấp tỉnh khi phát hiện vi phạm.",
+    "Khi thẩm định M&A, yêu cầu doanh nghiệp mục tiêu cung cấp danh sách nhà cung cấp lao động thuê lại, báo cáo hằng tháng đã nhận và các vụ việc chậm lương."
+   ],
+   "sources": [
+    {
+     "t": "Bộ luật Lao động số 45/2019/QH14 – văn bản tiếng Việt (bản song ngữ Việt–Nhật do JETRO đăng)",
+     "u": "https://www.jetro.go.jp/ext_images/world/asia/vn/business/pdf/45-2019-QH14-vnjp.pdf"
+    },
+    {
+     "t": "Luật số 52/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Luat-sua-doi-Bo-luat-Lao-dong-Luat-Luu-tru-Luat-Binh-dang-gioi-Luat-Hoat-dong-chu-thap-do-2026-so-52-2026-QH16-736662.aspx"
+    },
+    {
+     "t": "9 điểm mới của Bộ luật Lao động 2019 sau sửa đổi năm 2026 – LuatVietnam",
+     "u": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-cua-bo-luat-lao-dong-2019-sau-sua-doi-nam-2026-562-116719-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Dịch vụ việc làm: bỏ giấy phép; tuyển dụng trực tuyến phải tuân thủ pháp luật thương mại điện tử và bảo vệ dữ liệu cá nhân",
+   "article": "Điều 5 Luật số 52/2026/QH16 (sửa khoản 4 Điều 27, Điều 28 Luật Việc làm số 74/2025/QH15); khoản 3 Điều 6 (chuyển tiếp)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Khoản 4 Điều 27 Luật Việc làm 2025 chỉ cho doanh nghiệp kinh doanh dịch vụ việc làm theo phương thức thương mại điện tử khi có giấy phép hoạt động dịch vụ việc làm và đáp ứng điều kiện của pháp luật thương mại điện tử. Điều 28 buộc doanh nghiệp được cơ quan nhà nước có thẩm quyền cấp giấy phép, phải có cơ sở vật chất, nhân sự đáp ứng yêu cầu, đã ký quỹ và duy trì điều kiện suốt quá trình hoạt động; chi nhánh phải thông báo trước khi hoạt động; Chính phủ quy định thủ tục cấp, gia hạn, thu hồi giấy phép.",
+   "new": "Kinh doanh dịch vụ việc làm theo phương thức thương mại điện tử phải do doanh nghiệp dịch vụ việc làm thực hiện và tuân thủ pháp luật về thương mại điện tử và pháp luật về bảo vệ dữ liệu cá nhân. Điều 28 mới bỏ giấy phép: doanh nghiệp thông báo hoạt động và chấm dứt hoạt động với cơ quan chuyên môn của Ủy ban nhân dân cấp tỉnh nơi đặt trụ sở chính; chi nhánh thông báo tại nơi đặt chi nhánh; doanh nghiệp tự định giá, niêm yết giá theo pháp luật về giá. Doanh nghiệp đã có giấy phép hoặc đã thông báo trước 01/3/2027 không phải thông báo lại.",
+   "reason": {
+    "text": "Tờ trình của Chính phủ đề xuất bỏ giấy phép hoạt động dịch vụ việc làm, doanh nghiệp chỉ cần thông báo trước khi hoạt động, nhằm cắt giảm thủ tục và điều kiện kinh doanh. Ủy ban Văn hóa và Xã hội nhất trí, đề nghị thống nhất giữa dự thảo luật và dự thảo nghị định về cơ quan tiếp nhận thông báo của chi nhánh.",
+    "src": [
+     {
+      "t": "Bảo đảm quyền, lợi ích của người lao động (21/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/bao-dam-quyen-loi-ich-cua-nguoi-lao-dong-10435012.html"
+     },
+     {
+      "t": "Dự kiến bãi bỏ 2 loại giấy phép trong lĩnh vực lao động, việc làm (19/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/du-kien-bai-bo-2-loai-giay-phep-trong-linh-vuc-lao-dong-viec-lam.htm"
+     },
+     {
+      "t": "Công bố Lệnh của Chủ tịch nước về 19 luật, trong đó có 04 luật lĩnh vực Nội vụ (11/12/2026) – Tạp chí Tổ chức nhà nước và Lao động (Bộ Nội vụ)",
+      "u": "https://tcnnld.vn/news/detail/75543/Cong-bo-lenh-cua-Chu-tich-nuoc-ve-19-Luat-trong-do-co-04-Luat-thuoc-linh-vuc-Noi-vu.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Thứ trưởng Bộ Nội vụ Nguyễn Mạnh Khương",
+     "text": "Tại họp báo công bố Lệnh của Chủ tịch nước ngày 11/12/2026, giới thiệu luật bãi bỏ ba ngành, nghề kinh doanh có điều kiện: cho thuê lại lao động, dịch vụ lưu trữ và dịch vụ việc làm.",
+     "src": {
+      "t": "Công bố Lệnh của Chủ tịch nước về 19 luật, trong đó có 04 luật lĩnh vực Nội vụ (11/12/2026) – Tạp chí Tổ chức nhà nước và Lao động (Bộ Nội vụ)",
+      "u": "https://tcnnld.vn/news/detail/75543/Cong-bo-lenh-cua-Chu-tich-nuoc-ve-19-Luat-trong-do-co-04-Luat-thuoc-linh-vuc-Noi-vu.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Tạp chí Luật sư Việt Nam (Ban biên tập)",
+     "text": "Nhấn mạnh từ 01/3/2027 doanh nghiệp dịch vụ việc làm trực tuyến phải đồng thời tuân thủ pháp luật thương mại điện tử và pháp luật bảo vệ dữ liệu cá nhân, ngoài nghĩa vụ thông báo hoạt động.",
+     "src": {
+      "t": "Kinh doanh dịch vụ việc làm trực tuyến phải tuân thủ pháp luật về bảo vệ dữ liệu cá nhân (05/12/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/kinh-doanh-dich-vu-viec-lam-truc-tuyen-phai-tuan-thu-phap-luat-ve-bao-ve-du-lieu-ca-nhan-a183717.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Vietnam Briefing (Dezan Shira & Associates)",
+     "text": "Khuyến nghị doanh nghiệp dùng dịch vụ tuyển dụng trực tuyến xác định rõ pháp nhân cung cấp dịch vụ, cách kiểm soát truy cập hồ sơ ứng viên và thời hạn lưu trữ dữ liệu.",
+     "src": {
+      "t": "Vietnam Labour Outsourcing and Recruitment Rules 2027 (25/11/2026) – Vietnam Briefing (Dezan Shira & Associates)",
+      "u": "https://www.vietnam-briefing.com/news/vietnam-labour-outsourcing-recruitment-rules-2027.html/"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với sàn tuyển dụng trực tuyến, nền tảng việc làm và sàn thương mại điện tử có chuyên mục việc làm: hoạt động môi giới việc làm phải do doanh nghiệp dịch vụ việc làm (đã thông báo) thực hiện. Khi mua lại doanh nghiệp công nghệ tuyển dụng, cần thẩm định cả tư cách doanh nghiệp dịch vụ việc làm lẫn hồ sơ tuân thủ dữ liệu cá nhân của ứng viên.",
+     "src": {
+      "t": "Luật số 52/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Luat-sua-doi-Bo-luat-Lao-dong-Luat-Luu-tru-Luat-Binh-dang-gioi-Luat-Hoat-dong-chu-thap-do-2026-so-52-2026-QH16-736662.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Nếu doanh nghiệp vận hành nền tảng tuyển dụng: xác định pháp nhân thực hiện dịch vụ việc làm, nộp thông báo hoạt động (và cho từng chi nhánh), cập nhật chính sách xử lý dữ liệu cá nhân ứng viên.",
+    "Trong M&A doanh nghiệp tuyển dụng trực tuyến: kiểm tra giấy phép cũ hoặc văn bản thông báo, đánh giá tác động xử lý dữ liệu cá nhân và luồng dữ liệu ứng viên."
+   ],
+   "sources": [
+    {
+     "t": "Luật Việc làm số 74/2025/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Luat-Viec-lam-2025-so-74-2025-QH15-530912.aspx?tab=1"
+    },
+    {
+     "t": "Luật số 52/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Luat-sua-doi-Bo-luat-Lao-dong-Luat-Luu-tru-Luat-Binh-dang-gioi-Luat-Hoat-dong-chu-thap-do-2026-so-52-2026-QH16-736662.aspx"
+    },
+    {
+     "t": "Luật số 52/2026/QH16 – toàn văn và tóm tắt trên LuatVietnam",
+     "u": "https://luatvietnam.vn/lao-dong/luat-so-52-2026-qh16-sua-doi-bo-luat-lao-dong-luat-luu-tru-luat-binh-dang-gioi-luat-chu-thap-do-luat-viec-lam-459088-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Thêm hai ngày nghỉ lễ hưởng nguyên lương: 27/7 và 24/11",
+   "article": "Khoản 8 Điều 1 Luật số 52/2026/QH16 (sửa khoản 1, khoản 2 Điều 112 Bộ luật Lao động 2019)",
+   "kind": "Bổ sung",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Khoản 1 Điều 112 cho người lao động nghỉ hưởng nguyên lương 11 ngày/năm: Tết Dương lịch 1 ngày, Tết Âm lịch 5 ngày, Ngày Chiến thắng 30/4 1 ngày, Quốc tế Lao động 1/5 1 ngày, Quốc khánh 2 ngày, Giỗ Tổ Hùng Vương 1 ngày. Khoản 2 cho người lao động là công dân nước ngoài nghỉ thêm 1 ngày Tết cổ truyền dân tộc và 1 ngày Quốc khánh của nước họ.",
+   "new": "Bổ sung điểm g (Ngày Tổ quốc tri ân – Ngày Thương binh, liệt sĩ 27/7: 1 ngày) và điểm h (Ngày Văn hóa Việt Nam 24/11: 1 ngày), nâng tổng số ngày nghỉ lễ, tết hưởng nguyên lương lên 13 ngày/năm. Người lao động nước ngoài tiếp tục được nghỉ thêm 2 ngày theo khoản 2 (tổng 15 ngày). Đi kèm là chi phí: người làm việc vào ngày lễ được trả ít nhất 300% theo Điều 98, chưa kể tiền lương ngày lễ.",
+   "reason": {
+    "text": "Dự thảo Chính phủ trình (21/10/2026) chỉ bổ sung Ngày Văn hóa Việt Nam 24/11. Ngày 27/7 được thêm trong quá trình tiếp thu, chỉnh lý theo đề nghị của nhiều đại biểu và một số ý kiến trong Báo cáo thẩm tra, dựa trên kiến nghị của cử tri, gia đình người có công.",
+    "src": [
+     {
+      "t": "Quốc hội nghe Tờ trình và Báo cáo thẩm tra dự án Luật sửa đổi 5 luật về lao động (21/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-5-luat-ve-lao-dong-va-cac-luat-lien-quan-a181246.html"
+     },
+     {
+      "t": "Quy định rõ cơ chế bảo vệ người lao động khi bỏ cấp phép cho thuê lại lao động (09/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/quy-dinh-ro-co-che-bao-ve-nguoi-lao-dong-khi-bo-cap-phep-cho-thue-lai-lao-dong-10442524.html"
+     },
+     {
+      "t": "Quốc hội đồng ý bổ sung thêm 2 ngày nghỉ lễ cho người lao động (21/11/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/chinh-thuc-bo-sung-them-2-ngay-nghi-le-duoc-huong-nguyen-luong.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Nguyễn Thị Kim Thoa, Đoàn đại biểu Quốc hội tỉnh Vĩnh Long",
+     "text": "Khi thảo luận tổ ngày 21/10/2026 về dự thảo, ủng hộ nghỉ ngày 27/7, cho rằng tổng 13 ngày không phải mức quá cao so với một số quốc gia.",
+     "src": {
+      "t": "Đề xuất nghỉ ngày 27/7 hưởng nguyên lương: 13 ngày nghỉ lễ, Tết không quá nhiều (21/10/2026) – CafeF",
+      "u": "https://cafef.vn/de-xuat-nghi-ngay-27-7-huong-nguyen-luong-13-ngay-nghi-le-tet-khong-qua-nhieu-18826102120240464.chn"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Nguyễn Sỹ Hội, Đoàn đại biểu Quốc hội tỉnh Nghệ An",
+     "text": "Khi thảo luận dự thảo tại Hội trường ngày 09/11/2026, đề nghị bổ sung 27/7 bên cạnh 24/11, dẫn phản ánh của gia đình người có công, cựu chiến binh và cử tri.",
+     "src": {
+      "t": "Quy định rõ cơ chế bảo vệ người lao động khi bỏ cấp phép cho thuê lại lao động (09/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/quy-dinh-ro-co-che-bao-ve-nguoi-lao-dong-khi-bo-cap-phep-cho-thue-lai-lao-dong-10442524.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Doanh nghiệp Hội nhập (Hiệp hội Doanh nghiệp nhỏ và vừa Việt Nam)",
+     "text": "Phân tích sau khi luật thông qua: chi phí làm thêm giờ, phụ cấp ca, nhân sự thay thế có thể tăng; sản xuất liên tục, chế biến, logistics chịu tác động lớn nhất nếu không chuẩn bị trước.",
+     "src": {
+      "t": "Quốc hội bổ sung hai ngày nghỉ lễ, doanh nghiệp tính lại nhân sự (22/11/2026) – Doanh nghiệp Hội nhập",
+      "u": "https://doanhnghiephoinhap.vn/quoc-hoi-bo-sung-hai-ngay-nghi-le-doanh-nghiep-tinh-lai-nhan-su-154857.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Forvis Mazars Việt Nam",
+     "text": "Khuyến nghị đưa ngày 27/7 vào lịch chốt lương, quản lý ngày phép và quy tắc tính làm thêm giờ từ năm 2027.",
+     "src": {
+      "t": "Payroll Alert: Key regulatory updates for payroll processing in 2027 (03/12/2026) – Forvis Mazars Việt Nam",
+      "u": "https://www.forvismazars.com/vn/en/insights/vietnam-updates/newsletters-alerts/vietnam-tax-legal-updates/key-updates-for-payroll-processing-in-2027"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với nhà máy có vốn đầu tư nước ngoài chạy ca liên tục, hai ngày lễ mới làm tăng quỹ lương (mức 300% theo Điều 98) và ảnh hưởng kế hoạch giao hàng; trong mô hình định giá M&A cần điều chỉnh chi phí nhân công từ năm 2027.",
+     "src": {
+      "t": "Bộ luật Lao động số 45/2019/QH14 – văn bản tiếng Việt (bản song ngữ Việt–Nhật do JETRO đăng)",
+      "u": "https://www.jetro.go.jp/ext_images/world/asia/vn/business/pdf/45-2019-QH14-vnjp.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Cập nhật nội quy lao động, thỏa ước lao động tập thể, hệ thống tính lương và kế hoạch sản xuất năm 2027 cho hai ngày 27/7 và 24/11.",
+    "Rà soát hợp đồng giao hàng, cam kết mức dịch vụ (SLA) với khách hàng để tính tới hai ngày nghỉ mới."
+   ],
+   "sources": [
+    {
+     "t": "Bộ luật Lao động số 45/2019/QH14 – văn bản tiếng Việt (bản song ngữ Việt–Nhật do JETRO đăng)",
+     "u": "https://www.jetro.go.jp/ext_images/world/asia/vn/business/pdf/45-2019-QH14-vnjp.pdf"
+    },
+    {
+     "t": "Luật số 52/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Luat-sua-doi-Bo-luat-Lao-dong-Luat-Luu-tru-Luat-Binh-dang-gioi-Luat-Hoat-dong-chu-thap-do-2026-so-52-2026-QH16-736662.aspx"
+    },
+    {
+     "t": "9 điểm mới của Bộ luật Lao động 2019 sau sửa đổi năm 2026 – LuatVietnam",
+     "u": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-cua-bo-luat-lao-dong-2019-sau-sua-doi-nam-2026-562-116719-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Lịch nghỉ lễ, tết năm sau phải công bố trước 30/9",
+   "article": "Khoản 8 Điều 1 Luật số 52/2026/QH16 (sửa khoản 3 Điều 112 Bộ luật Lao động 2019)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Khoản 3 Điều 112 chỉ quy định hằng năm Thủ tướng Chính phủ quyết định cụ thể ngày nghỉ Tết Âm lịch và ngày nghỉ liền kề Quốc khánh, không có thời hạn công bố. Giai đoạn 01/7/2025 – 28/02/2027, Bộ trưởng Bộ Nội vụ thông báo theo Nghị định 128/2025/NĐ-CP. Thực tế lịch hoán đổi ngày nghỉ thường được công bố sát ngày.",
+   "new": "Thủ tướng Chính phủ vẫn quyết định cụ thể các ngày nghỉ được điều chỉnh hằng năm; Bộ trưởng Bộ Nội vụ phải thông báo lịch nghỉ lễ, tết của năm sau trước ngày 30/9 hằng năm. Luật không quy định nguyên tắc hoán đổi ngày nghỉ cố định như một số đại biểu đề xuất.",
+   "reason": {
+    "text": "Nhiều đại biểu phản ánh việc công bố lịch nghỉ hoán đổi quá sát gây khó cho doanh nghiệp, người lao động và cơ quan nhà nước; luật bổ sung mốc thời hạn để bảo đảm tính dự báo, đồng thời luật hóa thẩm quyền thông báo của Bộ trưởng Bộ Nội vụ đang có ở nghị định.",
+    "src": [
+     {
+      "t": "Đại biểu Quốc hội đề xuất luật hóa việc hoán đổi ngày nghỉ lễ, nghỉ thêm ngày 27/7 (21/10/2026) – VOV",
+      "u": "https://vov.gov.vn/dbqh-de-xuat-luat-hoa-viec-hoan-doi-ngay-nghi-le-de-xuat-nghi-them-ngay-277-dtnew-1170807?keyDevice=true"
+     },
+     {
+      "t": "9 điểm mới của Bộ luật Lao động 2019 sau sửa đổi năm 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-cua-bo-luat-lao-dong-2019-sau-sua-doi-nam-2026-562-116719-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Nguyễn Thị Kim Thoa, Đoàn đại biểu Quốc hội tỉnh Vĩnh Long",
+     "text": "Khi thảo luận dự thảo ngày 21/10/2026, cho rằng việc chờ quyết định lịch nghỉ hằng năm làm giảm khả năng chủ động kế hoạch của người lao động, doanh nghiệp và đơn vị dịch vụ.",
+     "src": {
+      "t": "Đề xuất nghỉ ngày 27/7 hưởng nguyên lương: 13 ngày nghỉ lễ, Tết không quá nhiều (21/10/2026) – CafeF",
+      "u": "https://cafef.vn/de-xuat-nghi-ngay-27-7-huong-nguyen-luong-13-ngay-nghi-le-tet-khong-qua-nhieu-18826102120240464.chn"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Lê Trung Quân, Đoàn đại biểu Quốc hội tỉnh Đồng Tháp",
+     "text": "Khi thảo luận tổ ngày 21/10/2026, đề nghị luật hóa nguyên tắc hoán đổi để lịch tự áp dụng nhiều năm và công bố trước 30/6 để có ít nhất 6 tháng chuẩn bị; mốc 30/9 trong luật muộn hơn đề xuất này.",
+     "src": {
+      "t": "Đại biểu Quốc hội đề xuất luật hóa việc hoán đổi ngày nghỉ lễ, nghỉ thêm ngày 27/7 (21/10/2026) – VOV",
+      "u": "https://vov.gov.vn/dbqh-de-xuat-luat-hoa-viec-hoan-doi-ngay-nghi-le-de-xuat-nghi-them-ngay-277-dtnew-1170807?keyDevice=true"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Hoàng Minh Hiếu, Đoàn đại biểu Quốc hội tỉnh Nghệ An",
+     "text": "Khi thảo luận dự thảo ngày 21/10/2026, đề nghị đưa nguyên tắc hoán đổi vào Bộ luật Lao động và công bố lịch từ dịp 30/4 năm trước, nhất là cho doanh nghiệp du lịch.",
+     "src": {
+      "t": "Đại biểu Quốc hội đề xuất luật hóa việc hoán đổi ngày nghỉ lễ, nghỉ thêm ngày 27/7 (21/10/2026) – VOV",
+      "u": "https://vov.gov.vn/dbqh-de-xuat-luat-hoa-viec-hoan-doi-ngay-nghi-le-de-xuat-nghi-them-ngay-277-dtnew-1170807?keyDevice=true"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Mốc 30/9 giúp doanh nghiệp có vốn đầu tư nước ngoài, sàn thương mại điện tử chốt kế hoạch sản xuất, chiến dịch bán hàng cao điểm cuối năm và Tết của năm sau sớm khoảng 3–4 tháng.",
+     "src": {
+      "t": "9 điểm mới của Bộ luật Lao động 2019 sau sửa đổi năm 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-cua-bo-luat-lao-dong-2019-sau-sua-doi-nam-2026-562-116719-article.html"
+     }
+    }
+   ],
+   "todo": [
+    "Đưa mốc 30/9 vào lịch lập kế hoạch nhân sự, ngân sách và vận hành năm sau; cập nhật ngay sau khi Bộ Nội vụ thông báo."
+   ],
+   "sources": [
+    {
+     "t": "Bộ luật Lao động số 45/2019/QH14 – văn bản tiếng Việt (bản song ngữ Việt–Nhật do JETRO đăng)",
+     "u": "https://www.jetro.go.jp/ext_images/world/asia/vn/business/pdf/45-2019-QH14-vnjp.pdf"
+    },
+    {
+     "t": "Luật số 52/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Luat-sua-doi-Bo-luat-Lao-dong-Luat-Luu-tru-Luat-Binh-dang-gioi-Luat-Hoat-dong-chu-thap-do-2026-so-52-2026-QH16-736662.aspx"
+    },
+    {
+     "t": "9 điểm mới của Bộ luật Lao động 2019 sau sửa đổi năm 2026 – LuatVietnam",
+     "u": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-cua-bo-luat-lao-dong-2019-sau-sua-doi-nam-2026-562-116719-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Lao động nước ngoài: chuẩn sức khỏe linh hoạt và mở đường miễn giấy phép lao động theo nghị quyết của Quốc hội",
+   "article": "Khoản 11 Điều 1 Luật số 52/2026/QH16 (sửa điểm b, điểm d khoản 1 Điều 151 Bộ luật Lao động 2019)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Điểm b khoản 1 Điều 151 yêu cầu người lao động nước ngoài có trình độ chuyên môn, kỹ thuật, tay nghề, kinh nghiệm và đủ sức khỏe theo quy định của Bộ trưởng Bộ Y tế. Điểm d yêu cầu có giấy phép lao động do cơ quan nhà nước có thẩm quyền của Việt Nam cấp, trừ trường hợp không thuộc diện cấp giấy phép tại Điều 154. Các cơ chế miễn giấy phép đặc thù (như tại Trung tâm tài chính quốc tế theo Nghị quyết 222/2025/QH15) nằm ngoài Bộ luật.",
+   "new": "Người lao động nước ngoài phải có trình độ, tay nghề, kinh nghiệm và đủ sức khỏe làm việc theo quy định của pháp luật nước ngoài hoặc pháp luật Việt Nam. Vẫn phải có giấy phép lao động do Việt Nam cấp, trừ trường hợp tại Điều 154 hoặc theo nghị quyết của Quốc hội; Bộ luật chính thức thừa nhận ngoại lệ do Quốc hội quy định trong các nghị quyết cơ chế đặc thù.",
+   "reason": {
+    "text": "Tờ trình nêu việc điều chỉnh điều kiện làm việc của người lao động nước ngoài nằm trong chủ trương cắt giảm thủ tục; Báo cáo thẩm tra cảnh báo khái niệm “sức khỏe làm việc” còn chung chung và đề nghị không mở rộng ngoại lệ chung chung thay cho dẫn chiếu cụ thể. Bản thông qua dẫn chiếu tới nghị quyết của Quốc hội, đồng bộ với cơ chế miễn giấy phép tại Trung tâm tài chính quốc tế.",
+    "src": [
+     {
+      "t": "Quốc hội nghe Tờ trình và Báo cáo thẩm tra dự án Luật sửa đổi 5 luật về lao động (21/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-5-luat-ve-lao-dong-va-cac-luat-lien-quan-a181246.html"
+     },
+     {
+      "t": "Đề nghị hoàn thiện cơ chế hậu kiểm hoạt động cho thuê lại lao động (03/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/de-nghi-hoan-thien-co-che-hau-kiem-hoat-dong-cho-thue-lai-lao-dong-10432634.html"
+     },
+     {
+      "t": "Lao động nước ngoài được miễn giấy phép lao động tại Trung tâm tài chính quốc tế (20/12/2025) – Báo Đầu tư",
+      "u": "https://baodautu.vn/lao-dong-nuoc-ngoai-duoc-mien-giay-phep-lao-dong-tai-trung-tam-tai-chinh-quoc-te-d464376.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Văn hóa và Xã hội",
+     "text": "Khi thẩm tra dự thảo (21/10/2026), cho rằng quy định “sức khỏe làm việc” còn chung chung và đề nghị không dùng cách mở rộng “trừ trường hợp khác” thay cho dẫn chiếu cụ thể.",
+     "src": {
+      "t": "Quốc hội nghe Tờ trình và Báo cáo thẩm tra dự án Luật sửa đổi 5 luật về lao động (21/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-5-luat-ve-lao-dong-va-cac-luat-lien-quan-a181246.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Một số đại biểu tại Phiên họp toàn thể Ủy ban Văn hóa và Xã hội",
+     "text": "Ngày 03/10/2026, khi cho ý kiến dự thảo, đề nghị làm rõ tiêu chí “sức khỏe làm việc” với người lao động nước ngoài.",
+     "src": {
+      "t": "Đề nghị hoàn thiện cơ chế hậu kiểm hoạt động cho thuê lại lao động (03/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/de-nghi-hoan-thien-co-che-hau-kiem-hoat-dong-cho-thue-lai-lao-dong-10432634.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Cho phép dùng giấy khám sức khỏe theo pháp luật nước ngoài giảm thủ tục khám lại tại Việt Nam cho chuyên gia, nhà quản lý được doanh nghiệp có vốn đầu tư nước ngoài điều chuyển; ngoại lệ “theo nghị quyết của Quốc hội” giúp cơ chế miễn giấy phép tại Trung tâm tài chính quốc tế (Nghị định 325/2025/NĐ-CP hướng dẫn Nghị quyết 222/2025/QH15) có căn cứ rõ ở tầm Bộ luật.",
+     "src": {
+      "t": "Lao động nước ngoài được miễn giấy phép lao động tại Trung tâm tài chính quốc tế (20/12/2025) – Báo Đầu tư",
+      "u": "https://baodautu.vn/lao-dong-nuoc-ngoai-duoc-mien-giay-phep-lao-dong-tai-trung-tam-tai-chinh-quoc-te-d464376.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Trong M&A có điều chuyển nhân sự nước ngoài sau giao dịch, giấy phép lao động gắn với người sử dụng lao động cụ thể; việc thay đổi pháp nhân hoặc vị trí vẫn phải xử lý thủ tục giấy phép, trừ khi rơi vào trường hợp miễn.",
+     "src": {
+      "t": "Luật số 52/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Luat-sua-doi-Bo-luat-Lao-dong-Luat-Luu-tru-Luat-Binh-dang-gioi-Luat-Hoat-dong-chu-thap-do-2026-so-52-2026-QH16-736662.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát hồ sơ nhân sự nước ngoài: giấy khám sức khỏe, giấy phép lao động hoặc xác nhận miễn, thời hạn còn lại; theo dõi nghị định hướng dẫn tiêu chí sức khỏe.",
+    "Với doanh nghiệp đặt tại Trung tâm tài chính quốc tế (Thành phố Hồ Chí Minh, Đà Nẵng), áp dụng quy trình thông báo thay cho xin giấy phép theo Nghị định 325/2025/NĐ-CP."
+   ],
+   "sources": [
+    {
+     "t": "Bộ luật Lao động số 45/2019/QH14 – văn bản tiếng Việt (bản song ngữ Việt–Nhật do JETRO đăng)",
+     "u": "https://www.jetro.go.jp/ext_images/world/asia/vn/business/pdf/45-2019-QH14-vnjp.pdf"
+    },
+    {
+     "t": "Luật số 52/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Luat-sua-doi-Bo-luat-Lao-dong-Luat-Luu-tru-Luat-Binh-dang-gioi-Luat-Hoat-dong-chu-thap-do-2026-so-52-2026-QH16-736662.aspx"
+    },
+    {
+     "t": "9 điểm mới của Bộ luật Lao động 2019 sau sửa đổi năm 2026 – LuatVietnam",
+     "u": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-cua-bo-luat-lao-dong-2019-sau-sua-doi-nam-2026-562-116719-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Đình công, đóng cửa tạm thời nơi làm việc: chuyển thẩm quyền từ cấp huyện về Ủy ban nhân dân cấp xã",
+   "article": "Khoản 12, 13, 14 Điều 1 Luật số 52/2026/QH16 (sửa khoản 3 Điều 202, khoản 3 Điều 205, Điều 211 Bộ luật Lao động 2019)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Ít nhất 05 ngày làm việc trước ngày đình công, tổ chức đại diện người lao động gửi quyết định đình công cho người sử dụng lao động, Ủy ban nhân dân cấp huyện và cơ quan chuyên môn về lao động cấp tỉnh. Người sử dụng lao động đóng cửa tạm thời phải niêm yết và thông báo ít nhất 03 ngày làm việc trước, gửi cả Ủy ban nhân dân cấp tỉnh, cấp huyện. Trong 12 giờ kể từ khi nhận thông báo về đình công không đúng trình tự, Chủ tịch Ủy ban nhân dân cấp huyện chủ trì gặp các bên, hỗ trợ giải quyết, lập biên bản nếu có vi phạm.",
+   "new": "Thời hạn 05 ngày làm việc và 03 ngày làm việc giữ nguyên, nhưng nơi nhận thông báo cấp huyện được thay bằng Ủy ban nhân dân cấp xã nơi dự kiến đình công hoặc nơi có nơi làm việc dự kiến đóng cửa. Chủ tịch Ủy ban nhân dân cấp xã nơi dự kiến hoặc đang diễn ra đình công chủ trì xử lý cuộc đình công không đúng trình tự trong 12 giờ, lập biên bản nếu có vi phạm và hướng dẫn thủ tục giải quyết tranh chấp lao động.",
+   "reason": {
+    "text": "Thể chế hóa mô hình chính quyền địa phương hai cấp (không còn cấp huyện), luật hóa giải pháp tạm thời tại Điều 70 Nghị định 129/2025/NĐ-CP đến hết 28/02/2027.",
+    "src": [
+     {
+      "t": "Quốc hội nghe Tờ trình và Báo cáo thẩm tra dự án Luật sửa đổi 5 luật về lao động (21/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-5-luat-ve-lao-dong-va-cac-luat-lien-quan-a181246.html"
+     },
+     {
+      "t": "9 điểm mới của Bộ luật Lao động 2019 sau sửa đổi năm 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-cua-bo-luat-lao-dong-2019-sau-sua-doi-nam-2026-562-116719-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Văn hóa và Xã hội",
+     "text": "Khi thẩm tra dự thảo (21/10/2026), đề nghị làm rõ Ủy ban nhân dân cấp xã nào chủ trì khi doanh nghiệp có nhiều cơ sở ở nhiều xã, và vai trò của cơ quan lao động cấp tỉnh.",
+     "src": {
+      "t": "Quốc hội nghe Tờ trình và Báo cáo thẩm tra dự án Luật sửa đổi 5 luật về lao động (21/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-5-luat-ve-lao-dong-va-cac-luat-lien-quan-a181246.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Luật chọn tiêu chí nơi dự kiến hoặc diễn ra đình công (không phải nơi đặt trụ sở chính như Nghị định 129/2025/NĐ-CP). Doanh nghiệp có vốn đầu tư nước ngoài có nhiều nhà máy phải xây dựng đầu mối làm việc với từng Ủy ban nhân dân cấp xã nơi đặt nhà máy.",
+     "src": {
+      "t": "9 điểm mới của Bộ luật Lao động 2019 sau sửa đổi năm 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-cua-bo-luat-lao-dong-2019-sau-sua-doi-nam-2026-562-116719-article.html"
+     }
+    }
+   ],
+   "todo": [
+    "Cập nhật quy trình ứng phó đình công: danh sách Ủy ban nhân dân cấp xã nơi có từng cơ sở sản xuất, mẫu thông báo đóng cửa tạm thời gửi đúng cơ quan mới.",
+    "Khi thẩm định M&A doanh nghiệp sản xuất, kiểm tra lịch sử đình công, ngừng việc tập thể và biên bản làm việc với chính quyền địa phương."
+   ],
+   "sources": [
+    {
+     "t": "Bộ luật Lao động số 45/2019/QH14 – văn bản tiếng Việt (bản song ngữ Việt–Nhật do JETRO đăng)",
+     "u": "https://www.jetro.go.jp/ext_images/world/asia/vn/business/pdf/45-2019-QH14-vnjp.pdf"
+    },
+    {
+     "t": "Luật số 52/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Luat-sua-doi-Bo-luat-Lao-dong-Luat-Luu-tru-Luat-Binh-dang-gioi-Luat-Hoat-dong-chu-thap-do-2026-so-52-2026-QH16-736662.aspx"
+    },
+    {
+     "t": "9 điểm mới của Bộ luật Lao động 2019 sau sửa đổi năm 2026 – LuatVietnam",
+     "u": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-cua-bo-luat-lao-dong-2019-sau-sua-doi-nam-2026-562-116719-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Tách bạch thanh tra và kiểm tra lao động; bãi bỏ quy định riêng về thanh tra lao động",
+   "article": "Khoản 15, 16 Điều 1 Luật số 52/2026/QH16 (sửa Điều 214, tên Chương XVI; bãi bỏ Điều 215, Điều 216 Bộ luật Lao động 2019)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Chương XVI “Thanh tra lao động”: Điều 214 liệt kê nội dung thanh tra (chấp hành pháp luật lao động, điều tra tai nạn lao động, giải quyết khiếu nại, tố cáo, xử lý vi phạm). Điều 215 quy định thanh tra chuyên ngành lao động theo Luật Thanh tra và Luật An toàn, vệ sinh lao động. Điều 216 cho thanh tra lao động quyền thanh tra đột xuất không báo trước khi có nguy cơ đe dọa an toàn, tính mạng, sức khỏe, danh dự, nhân phẩm người lao động.",
+   "new": "Chương XVI đổi tên thành “Thanh tra, kiểm tra”. Điều 214 mới: cơ quan thanh tra theo Luật Thanh tra thực hiện thanh tra việc chấp hành pháp luật lao động; cơ quan quản lý nhà nước về lao động tổ chức kiểm tra. Điều 215 và Điều 216 bị bãi bỏ; thẩm quyền thanh tra chuyển hẳn sang khung chung của Luật Thanh tra sau khi bỏ thanh tra chuyên ngành.",
+   "reason": {
+    "text": "Đồng bộ với Luật Thanh tra sửa đổi (bỏ thanh tra chuyên ngành, sắp xếp lại hệ thống cơ quan thanh tra) và phân định rõ giữa thanh tra và kiểm tra để không chồng chéo, không bỏ sót nhiệm vụ, theo Tờ trình và Báo cáo giải trình của Chính phủ.",
+    "src": [
+     {
+      "t": "Quốc hội nghe Tờ trình và Báo cáo thẩm tra dự án Luật sửa đổi 5 luật về lao động (21/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-5-luat-ve-lao-dong-va-cac-luat-lien-quan-a181246.html"
+     },
+     {
+      "t": "Chính thức bổ sung 2 ngày nghỉ lễ, tết hưởng nguyên lương (21/11/2026) – Báo Tin tức (Thông tấn xã Việt Nam)",
+      "u": "https://baotintuc.vn/ky-hop-thu-2-quoc-hoi-khoa-xvi-chinh-thuc-bo-sung-2-ngay-nghi-le-tet-huong-nguyen-luong-post1404870.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Văn hóa và Xã hội",
+     "text": "Khi thẩm tra dự thảo (21/10/2026), đề nghị làm rõ thẩm quyền, nội hàm và phân định giữa thanh tra và kiểm tra trong lĩnh vực lao động, an toàn, vệ sinh lao động.",
+     "src": {
+      "t": "Quốc hội nghe Tờ trình và Báo cáo thẩm tra dự án Luật sửa đổi 5 luật về lao động (21/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-5-luat-ve-lao-dong-va-cac-luat-lien-quan-a181246.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Quyền thanh tra đột xuất không báo trước tại Điều 216 không còn nằm trong Bộ luật; doanh nghiệp nên chuẩn bị cho cả hai kênh: đoàn thanh tra theo Luật Thanh tra và đợt kiểm tra của cơ quan quản lý lao động, vốn có thể diễn ra thường xuyên hơn.",
+     "src": {
+      "t": "9 điểm mới của Bộ luật Lao động 2019 sau sửa đổi năm 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-cua-bo-luat-lao-dong-2019-sau-sua-doi-nam-2026-562-116719-article.html"
+     }
+    }
+   ],
+   "todo": [
+    "Chuẩn hóa bộ hồ sơ tuân thủ lao động (hợp đồng, bảng lương, đóng bảo hiểm, nội quy, an toàn lao động) sẵn sàng cho cả thanh tra và kiểm tra.",
+    "Trong M&A, yêu cầu cung cấp kết luận thanh tra, biên bản kiểm tra và quyết định xử phạt về lao động trong 3 năm gần nhất."
+   ],
+   "sources": [
+    {
+     "t": "Bộ luật Lao động số 45/2019/QH14 – văn bản tiếng Việt (bản song ngữ Việt–Nhật do JETRO đăng)",
+     "u": "https://www.jetro.go.jp/ext_images/world/asia/vn/business/pdf/45-2019-QH14-vnjp.pdf"
+    },
+    {
+     "t": "Luật số 52/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Luat-sua-doi-Bo-luat-Lao-dong-Luat-Luu-tru-Luat-Binh-dang-gioi-Luat-Hoat-dong-chu-thap-do-2026-so-52-2026-QH16-736662.aspx"
+    },
+    {
+     "t": "9 điểm mới của Bộ luật Lao động 2019 sau sửa đổi năm 2026 – LuatVietnam",
+     "u": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-cua-bo-luat-lao-dong-2019-sau-sua-doi-nam-2026-562-116719-article.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật số 52/2026/QH16 – toàn văn",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Luat-sua-doi-Bo-luat-Lao-dong-Luat-Luu-tru-Luat-Binh-dang-gioi-Luat-Hoat-dong-chu-thap-do-2026-so-52-2026-QH16-736662.aspx"
+  },
+  {
+   "t": "Luật số 52/2026/QH16 – toàn văn và tóm tắt",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/lao-dong/luat-so-52-2026-qh16-sua-doi-bo-luat-lao-dong-luat-luu-tru-luat-binh-dang-gioi-luat-chu-thap-do-luat-viec-lam-459088-d1.html"
+  },
+  {
+   "t": "Danh sách 38 luật được thông qua tại Kỳ họp thứ 2, Quốc hội khóa XVI",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/tin-van-ban-moi/danh-sach-cac-luat-duoc-thong-qua-tai-ky-hop-thu-2-quoc-hoi-xvi-186-115980-article.html"
+  },
+  {
+   "t": "Bộ luật Lao động số 45/2019/QH14 – văn bản tiếng Việt (song ngữ Việt–Nhật)",
+   "o": "JETRO",
+   "u": "https://www.jetro.go.jp/ext_images/world/asia/vn/business/pdf/45-2019-QH14-vnjp.pdf"
+  },
+  {
+   "t": "Luật Việc làm số 74/2025/QH15 – toàn văn",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Luat-Viec-lam-2025-so-74-2025-QH15-530912.aspx?tab=1"
+  },
+  {
+   "t": "Dự thảo Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động, Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ và Luật Việc làm",
+   "o": "Cổng góp ý dự thảo của Quốc hội",
+   "u": "https://duthaoonline.quochoi.vn/dt/luat-sua-doi-bo-sung-mot-so-dieu-cua-bo-luat-lao-dong-luat-luu-tru-luat-binh-dang-gioi-luat-hoat-dong-chu-thap-do-va-luat-viec-lam/260925164531449847"
+  },
+  {
+   "t": "Quốc hội nghe Tờ trình và Báo cáo thẩm tra (21/10/2026)",
+   "o": "Tạp chí Luật sư Việt Nam",
+   "u": "https://lsvn.vn/quoc-hoi-nghe-to-trinh-va-bao-cao-tham-tra-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-5-luat-ve-lao-dong-va-cac-luat-lien-quan-a181246.html"
+  },
+  {
+   "t": "Bảo đảm quyền, lợi ích của người lao động (21/10/2026)",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/bao-dam-quyen-loi-ich-cua-nguoi-lao-dong-10435012.html"
+  },
+  {
+   "t": "Đề nghị hoàn thiện cơ chế hậu kiểm hoạt động cho thuê lại lao động (03/10/2026)",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/de-nghi-hoan-thien-co-che-hau-kiem-hoat-dong-cho-thue-lai-lao-dong-10432634.html"
+  },
+  {
+   "t": "Quy định rõ cơ chế bảo vệ người lao động khi bỏ cấp phép cho thuê lại lao động (09/11/2026)",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/quy-dinh-ro-co-che-bao-ve-nguoi-lao-dong-khi-bo-cap-phep-cho-thue-lai-lao-dong-10442524.html"
+  },
+  {
+   "t": "Chính thức bổ sung 2 ngày nghỉ lễ, tết hưởng nguyên lương (21/11/2026)",
+   "o": "Báo Tin tức – Thông tấn xã Việt Nam",
+   "u": "https://baotintuc.vn/ky-hop-thu-2-quoc-hoi-khoa-xvi-chinh-thuc-bo-sung-2-ngay-nghi-le-tet-huong-nguyen-luong-post1404870.html"
+  },
+  {
+   "t": "Quốc hội đồng ý bổ sung thêm 2 ngày nghỉ lễ cho người lao động (21/11/2026)",
+   "o": "VnEconomy",
+   "u": "https://vneconomy.vn/chinh-thuc-bo-sung-them-2-ngay-nghi-le-duoc-huong-nguyen-luong.htm"
+  },
+  {
+   "t": "Công bố Lệnh của Chủ tịch nước về 19 luật (11/12/2026)",
+   "o": "Tạp chí Tổ chức nhà nước và Lao động – Bộ Nội vụ",
+   "u": "https://tcnnld.vn/news/detail/75543/Cong-bo-lenh-cua-Chu-tich-nuoc-ve-19-Luat-trong-do-co-04-Luat-thuoc-linh-vuc-Noi-vu.html"
+  },
+  {
+   "t": "Đại biểu Quốc hội đề xuất luật hóa hoán đổi ngày nghỉ lễ (21/10/2026)",
+   "o": "VOV",
+   "u": "https://vov.gov.vn/dbqh-de-xuat-luat-hoa-viec-hoan-doi-ngay-nghi-le-de-xuat-nghi-them-ngay-277-dtnew-1170807?keyDevice=true"
+  },
+  {
+   "t": "Vietnam Labour Outsourcing and Recruitment Rules 2027 (25/11/2026)",
+   "o": "Vietnam Briefing – Dezan Shira & Associates",
+   "u": "https://www.vietnam-briefing.com/news/vietnam-labour-outsourcing-recruitment-rules-2027.html/"
+  },
+  {
+   "t": "Payroll Alert: Key regulatory updates for payroll processing in 2027 (03/12/2026)",
+   "o": "Forvis Mazars Việt Nam",
+   "u": "https://www.forvismazars.com/vn/en/insights/vietnam-updates/newsletters-alerts/vietnam-tax-legal-updates/key-updates-for-payroll-processing-in-2027"
+  },
+  {
+   "t": "Kinh doanh dịch vụ việc làm trực tuyến phải tuân thủ pháp luật về bảo vệ dữ liệu cá nhân (05/12/2026)",
+   "o": "Tạp chí Luật sư Việt Nam",
+   "u": "https://lsvn.vn/kinh-doanh-dich-vu-viec-lam-truc-tuyen-phai-tuan-thu-phap-luat-ve-bao-ve-du-lieu-ca-nhan-a183717.html"
+  }
+ ]
+}
