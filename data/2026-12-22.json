@@ -1,0 +1,776 @@
+{
+ "date": "2026-12-22",
+ "headline": "Luật Nhà ở 2026 (56/2026/QH16) chỉ cho người nước ngoài mua căn hộ chung cư (bỏ nhà riêng lẻ), cho phép căn hộ chung cư cho thuê lưu trú, buộc dự án thương mại dành đất cả cho nhà ở cho thuê và khóa thị trường thứ cấp nhà ở xã hội vào người đủ điều kiện",
+ "summary": "Luật thay thế toàn diện Luật Nhà ở 2023 và luật hóa Nghị quyết 201/2025/QH15, có hiệu lực 01/7/2027. Trọng tâm với doanh nghiệp có vốn đầu tư nước ngoài là việc thu hẹp loại nhà được sở hữu và chương mới về nhà ở cho thuê.",
+ "labels": [
+  "Quy định hiện hành (Luật Nhà ở 2023)",
+  "Luật Nhà ở số 56/2026/QH16"
+ ],
+ "law": {
+  "name": "Luật Nhà ở",
+  "number": "56/2026/QH16",
+  "amends": "Thay thế Luật Nhà ở số 27/2023/QH15; Nghị quyết số 201/2025/QH15 về thí điểm cơ chế đặc thù phát triển nhà ở xã hội hết hiệu lực cùng thời điểm (trừ chuyển tiếp tại Điều 129)",
+  "passed": "21/11/2026 – Kỳ họp thứ hai, Quốc hội khóa XVI (467/485 đại biểu tán thành)",
+  "effective": "01/7/2027",
+  "status": "Đã thông qua, Chủ tịch Quốc hội Trần Thanh Mẫn ký; Lệnh công bố của Chủ tịch nước được công bố ngày 11/12/2026; Bộ Xây dựng đang soạn văn bản hướng dẫn; sắp có hiệu lực",
+  "text_note": "Chưa tìm được toàn văn Luật số 56/2026/QH16 trên vanban.chinhphu.vn, congbao.chinhphu.vn hoặc vbpl.vn trong lần soạn này; nội dung từng điều, khoản của luật mới được đối chiếu với toàn văn trên LuatVietnam (đọc được tới Điều 129) và bản tóm tắt điểm mới của LuatVietnam. Quy định cũ đối chiếu với Luật Nhà ở 27/2023/QH15 bản Công báo trên datafiles.chinhphu.vn; riêng khoản 8 Điều 3 Luật 2023 đối chiếu qua trả lời của Bộ Xây dựng trên Báo Chính phủ. Luật có 13 chương, 129 điều. Tỷ lệ cụ thể quỹ đất nhà ở xã hội, nhà ở cho thuê và tỷ lệ diện tích thương mại trong dự án nhà ở xã hội do nghị định quy định, chưa có. Các nội dung nhà ở công vụ, nhà ở lực lượng vũ trang, chỗ để xe, Ban quản trị nhà chung cư không đưa vào bảng. Ý kiến ghi “khi thảo luận”, “khi thẩm tra” là về dự thảo; bản cuối có thể đã chỉnh lý."
+ },
+ "context": {
+  "text": "Đây là lần sửa đổi toàn diện thứ hai trong ba năm, thay Luật Nhà ở 2023 vừa có hiệu lực từ 01/8/2024. Bộ Xây dựng chủ trì soạn thảo; Bộ trưởng Bộ Tư pháp Hoàng Thanh Tùng thừa ủy quyền Thủ tướng trình Tờ trình ngày 22/10/2026, Ủy ban Pháp luật và Tư pháp thẩm tra. Mục tiêu là thể chế hóa Nghị quyết 21-NQ/TW (28/7/2026) và chủ trương ưu tiên nhà ở cho thuê, luật hóa Nghị quyết 201/2025/QH15 về nhà ở xã hội, cắt giảm 68 điều so với luật cũ và phân cấp 20/21 thủ tục cho địa phương.",
+  "src": [
+   {
+    "t": "Sửa Luật Nhà ở: Phát triển nhà ở cho thuê; miễn tiền thuê nhà ở công vụ (22/10/2026) – Cổng Xây dựng chính sách, Chinhphu.vn",
+    "u": "https://xaydungchinhsach.chinhphu.vn/sua-luat-nha-o-phat-trien-nha-o-cho-thue-mien-tien-thue-nha-o-cong-vu-119261022111112855.htm"
+   },
+   {
+    "t": "Đề xuất phát triển nhà ở cho thuê (22/10/2026) – Tin nhanh chứng khoán (Báo Đầu tư)",
+    "u": "https://www.tinnhanhchungkhoan.vn/de-xuat-phat-trien-manh-nha-o-cho-thue-post400002.html"
+   },
+   {
+    "t": "Thường trực Ủy ban Pháp luật và Tư pháp thẩm tra sơ bộ dự án Luật Nhà ở (sửa đổi) (01/10/2026) – Tạp chí Luật sư Việt Nam",
+    "u": "https://lsvn.vn/thuong-truc-uy-ban-phap-luat-va-tu-phap-cua-quoc-hoi-tham-tra-so-bo-du-an-luat-nha-o-sua-doi-a180098.html"
+   },
+   {
+    "t": "Công bố lệnh của Chủ tịch nước về 19 luật được Quốc hội thông qua (11/12/2026) – Báo Nhân Dân",
+    "u": "https://nhandan.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-19-luat-duoc-quoc-hoi-thong-qua-post1009400.html"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "467/485",
+   "l": "đại biểu tán thành khi thông qua ngày 21/11/2026"
+  },
+  {
+   "v": "30%",
+   "l": "trần số căn hộ người nước ngoài được sở hữu trong mỗi tòa chung cư; trần 250 nhà riêng lẻ bị bỏ cùng quyền sở hữu nhà riêng lẻ"
+  },
+  {
+   "v": "50 năm",
+   "l": "thời hạn sở hữu tối đa của cá nhân nước ngoài, gia hạn một lần"
+  },
+  {
+   "v": "129 điều",
+   "l": "13 chương, thay thế toàn bộ Luật Nhà ở 2023, hiệu lực 01/7/2027"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "19/8/2026",
+   "l": "Quốc hội thảo luận tại Tổ dự thảo Luật Nhà ở (sửa đổi)"
+  },
+  {
+   "d": "30/9/2026",
+   "l": "Thường trực Ủy ban Pháp luật và Tư pháp thẩm tra sơ bộ"
+  },
+  {
+   "d": "22/10/2026",
+   "l": "Tờ trình của Chính phủ, Báo cáo thẩm tra; thảo luận tổ tại Kỳ họp thứ hai"
+  },
+  {
+   "d": "21/11/2026",
+   "l": "Quốc hội thông qua Luật số 56/2026/QH16"
+  },
+  {
+   "d": "11/12/2026",
+   "l": "Công bố Lệnh của Chủ tịch nước"
+  },
+  {
+   "d": "01/7/2027",
+   "l": "Ngày hiệu lực chung; Luật Nhà ở 2023 và Nghị quyết 201/2025/QH15 hết hiệu lực (trừ chuyển tiếp)"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Người nước ngoài chỉ còn được sở hữu căn hộ chung cư; bỏ quyền sở hữu nhà ở riêng lẻ",
+   "article": "Điều 18, 19, 20, 21, 22, 24 và điểm a, b khoản 2 Điều 129 Luật số 56/2026/QH16 (thay Điều 17–20 Luật Nhà ở 2023)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 17 Luật Nhà ở 2023 cho tổ chức kinh tế có vốn đầu tư nước ngoài, tổ chức nước ngoài (chi nhánh, văn phòng đại diện, quỹ đầu tư, chi nhánh ngân hàng nước ngoài) và cá nhân nước ngoài được nhập cảnh sở hữu nhà ở thương mại trong dự án qua mua, thuê mua, nhận tặng cho, thừa kế, gồm cả căn hộ chung cư và nhà ở riêng lẻ. Khoản 1 Điều 19 giới hạn không quá 30% số căn hộ trong một tòa nhà chung cư và không quá 250 căn nhà ở riêng lẻ (biệt thự, nhà liền kề) trên một khu vực có dân số tương đương một phường. Điều 20: cá nhân nước ngoài sở hữu tối đa 50 năm, gia hạn một lần; tổ chức theo thời hạn giấy chứng nhận đầu tư; người nước ngoài kết hôn với công dân Việt Nam sống tại Việt Nam có quyền như công dân Việt Nam.",
+   "new": "Điều 19 mới chỉ cho tổ chức, cá nhân nước ngoài mua, thuê mua, nhận tặng cho, thừa kế nhà ở thương mại là căn hộ chung cư trong dự án, ở khu vực không thuộc diện bảo đảm quốc phòng, an ninh (Điều 18); dự án phải thuộc danh mục do Ủy ban nhân dân cấp tỉnh công bố sau khi lấy ý kiến Bộ Quốc phòng, Bộ Công an. Điều 21 giữ trần 30% số căn hộ, tính riêng từng tòa với dự án nhiều tòa; con số 250 căn nhà riêng lẻ không còn. Điều 22 giữ thời hạn 50 năm, gia hạn một lần (với cá nhân không vượt thời hạn còn lại của nhà chung cư). Người nước ngoài đã sở hữu nhà ở riêng lẻ trước ngày 01/7/2027 tiếp tục sở hữu theo Luật Nhà ở 2023 (điểm a khoản 2 Điều 129).",
+   "reason": {
+    "text": "Cơ quan soạn thảo bỏ nhà ở riêng lẻ để thực hiện Nghị quyết 21-NQ/TW ngày 28/7/2026, theo đó người nước ngoài không được nhận chuyển quyền sử dụng đất dưới mọi hình thức (trừ một số trường hợp người Việt Nam định cư ở nước ngoài); nhà ở riêng lẻ gắn với một thửa đất ở riêng nên khó tách quyền sở hữu nhà khỏi quyền sử dụng đất. Mục tiêu là vừa thu hút đầu tư vừa bảo đảm quốc phòng, an ninh.",
+    "src": [
+     {
+      "t": "Bỏ quy định cho phép tổ chức, cá nhân nước ngoài sở hữu nhà ở riêng lẻ (17/9/2026) – Tuổi Trẻ",
+      "u": "https://tuoitre.vn/bo-quy-dinh-cho-phep-to-chuc-ca-nhan-nuoc-ngoai-so-huu-nha-o-rieng-le-100260916160416223.htm"
+     },
+     {
+      "t": "Người nước ngoài không được mua biệt thự, liền kề: luật sư đề xuất cho sở hữu nhà, không có quyền sử dụng đất (24/9/2026) – CafeF",
+      "u": "https://cafef.vn/nguoi-nuoc-ngoai-khong-duoc-mua-biet-thu-lien-ke-luat-su-de-xuat-cho-so-huu-nha-khong-co-quyen-su-dung-dat-188260924152414706.chn"
+     },
+     {
+      "t": "Luật Nhà ở sửa đổi phân định rõ quyền sở hữu chung cư và giới hạn mua nhà của người nước ngoài (23/11/2026) – Báo Pháp luật Việt Nam",
+      "u": "https://baophapluat.vn/luat-nha-o-sua-doi-phan-dinh-ro-quyen-so-huu-chung-cu-va-gioi-han-mua-nha-cua-nguoi-nuoc-ngoai.html"
+     },
+     {
+      "t": "Thường trực Ủy ban Pháp luật và Tư pháp thẩm tra sơ bộ dự án Luật Nhà ở (sửa đổi) (01/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/thuong-truc-uy-ban-phap-luat-va-tu-phap-cua-quoc-hoi-tham-tra-so-bo-du-an-luat-nha-o-sua-doi-a180098.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Thạc sĩ, Luật sư Nguyễn Văn Đỉnh, Đoàn Luật sư Thành phố Hà Nội",
+     "text": "Ngày 24/9/2026, khi góp ý dự thảo ngày 9/9/2026, cho rằng cấm nhà riêng lẻ nhưng vẫn cho mua căn hộ là chưa nhất quán vì chủ căn hộ cũng có quyền sử dụng đất chung; đề xuất cho sở hữu nhà riêng lẻ nhưng không ghi quyền sử dụng đất trên Giấy chứng nhận, tham chiếu khoản 5 Điều 148 Luật Đất đai 2024.",
+     "src": {
+      "t": "Người nước ngoài không được mua biệt thự, liền kề: luật sư đề xuất cho sở hữu nhà, không có quyền sử dụng đất (24/9/2026) – CafeF",
+      "u": "https://cafef.vn/nguoi-nuoc-ngoai-khong-duoc-mua-biet-thu-lien-ke-luat-su-de-xuat-cho-so-huu-nha-khong-co-quyen-su-dung-dat-188260924152414706.chn"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Ông Nguyễn Duy Thành, Phó Chủ tịch Hiệp hội Quản lý vận hành nhà chung cư Thành phố Hồ Chí Minh",
+     "text": "Ngày 21/9/2026, khi bình luận dự thảo, coi đây là điều chỉnh chiến lược về quản lý đất đai, ít tác động tới thanh khoản và giá vì lượng nhà riêng lẻ người nước ngoài nắm giữ không đáng kể và họ vẫn mua được căn hộ.",
+     "src": {
+      "t": "Cắt quyền mua nhà ở riêng lẻ với tổ chức, cá nhân nước ngoài: sẽ không gây tác động lớn đến thị trường? (21/9/2026) – Tuổi Trẻ",
+      "u": "https://tuoitre.vn/cat-quyen-mua-nha-o-rieng-le-voi-to-chuc-ca-nhan-nuoc-ngoai-se-khong-gay-tac-dong-lon-den-thi-truong-100260921135921861.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Võ Thành Đặng, Phó Chủ tịch Hội Doanh nhân Việt kiều Thành phố Hồ Chí Minh",
+     "text": "Ngày 21/9/2026, khi bình luận dự thảo, cho rằng đây không phải “đóng cửa” mà là vạch lại ranh giới giữa sở hữu nhà và quyền sử dụng đất; đề nghị bảo vệ quyền của người đã có Giấy chứng nhận và cho nhà đầu tư chiến lược thuê dài hạn linh hoạt.",
+     "src": {
+      "t": "Cắt quyền mua nhà ở riêng lẻ với tổ chức, cá nhân nước ngoài: sẽ không gây tác động lớn đến thị trường? (21/9/2026) – Tuổi Trẻ",
+      "u": "https://tuoitre.vn/cat-quyen-mua-nha-o-rieng-le-voi-to-chuc-ca-nhan-nuoc-ngoai-se-khong-gay-tac-dong-lon-den-thi-truong-100260921135921861.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Tiến Hải (Bộ trưởng Bộ Nội vụ), Đoàn đại biểu Quốc hội tỉnh An Giang",
+     "text": "Khi thảo luận dự thảo tại Tổ ngày 19/8/2026, cảnh báo quy định chung chung sẽ để người nước ngoài mua, thuê dài hạn nhiều nhà; đề nghị tính kỹ trần 30% (dự án 1.000 căn có thể tới 300 căn của người nước ngoài) và đặt quốc phòng, an ninh lên hàng đầu.",
+     "src": {
+      "t": "Bộ trưởng Bộ Nội vụ cảnh báo kẽ hở trong quy định người nước ngoài mua nhà (19/8/2026) – Dân trí",
+      "u": "https://dantri.com.vn/noi-vu/bo-truong-bo-noi-vu-canh-bao-ke-ho-trong-quy-dinh-nguoi-nuoc-ngoai-mua-nha-20260819164715735.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Trần Vũ Khiêm, Đoàn đại biểu Quốc hội tỉnh Quảng Trị",
+     "text": "Khi thảo luận dự thảo ngày 19/8/2026, đề nghị phân tầng: lao động nước ngoài ngắn hạn chỉ được thuê, quyền mua dành cho người cư trú dài hạn, chuyên gia trình độ cao; luật cuối cùng vẫn giữ điều kiện “được nhập cảnh”.",
+     "src": {
+      "t": "Đề xuất chỉ người nước ngoài cư trú dài hạn được mua nhà tại Việt Nam (19/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/de-xuat-chi-nguoi-nuoc-ngoai-cu-tru-dai-han-duoc-mua-nha-tai-viet-nam-10427981.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với doanh nghiệp có vốn đầu tư nước ngoài, phương án mua biệt thự, nhà liền kề làm nhà ở cho chuyên gia không còn từ 01/7/2027; chỉ có thể mua căn hộ trong dự án thuộc danh mục cấp tỉnh hoặc đi thuê. Trong M&A, nhà riêng lẻ do bên mục tiêu có vốn nước ngoài sở hữu trước ngày này được giữ theo Luật 2023, nhưng cần kiểm tra Giấy chứng nhận, thời hạn sở hữu và khả năng chuyển nhượng lại (chỉ bán cho đối tượng được sở hữu).",
+     "src": {
+      "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát danh mục bất động sản nhà ở của doanh nghiệp có vốn đầu tư nước ngoài: phân loại căn hộ và nhà riêng lẻ, thời hạn sở hữu ghi trên Giấy chứng nhận, để xác định tài sản được hưởng chuyển tiếp theo khoản 2 Điều 129.",
+    "Ký hoặc hoàn tất các giao dịch mua nhà riêng lẻ của người nước ngoài trước 01/7/2027 nếu còn nhu cầu; sau mốc này chuyển sang phương án thuê dài hạn.",
+    "Khi thẩm định M&A dự án chung cư: kiểm tra dự án có thuộc danh mục cho người nước ngoài sở hữu và tỷ lệ căn đã bán cho người nước ngoài so với trần 30% từng tòa."
+   ],
+   "sources": [
+    {
+     "t": "Luật Nhà ở số 27/2023/QH15 – Công báo (phần 1, datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27.pdf"
+    },
+    {
+     "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+    },
+    {
+     "t": "Luật Nhà ở sửa đổi phân định rõ quyền sở hữu chung cư và giới hạn mua nhà của người nước ngoài (23/11/2026) – Báo Pháp luật Việt Nam",
+     "u": "https://baophapluat.vn/luat-nha-o-sua-doi-phan-dinh-ro-quyen-so-huu-chung-cu-va-gioi-han-mua-nha-cua-nguoi-nuoc-ngoai.html"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Căn hộ chung cư được cho thuê lưu trú",
+   "article": "Điểm c khoản 5 Điều 3; điểm b khoản 1 Điều 12; điểm a khoản 1 Điều 13 Luật số 56/2026/QH16",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Khoản 8 Điều 3 Luật Nhà ở 2023 nghiêm cấm sử dụng căn hộ chung cư vào mục đích không phải để ở. Việc cho khách thuê qua đêm, theo ngày qua các nền tảng trực tuyến vì vậy nằm trong vùng xám và có thể bị coi là sử dụng nhà ở sai mục đích; Nghị định 339/2026/NĐ-CP (Điều 54) đặt mức phạt 20–30 triệu đồng đối với cá nhân chủ sở hữu sử dụng nhà ở không đúng mục đích.",
+   "new": "Khoản 5 Điều 3 mới vẫn cấm dùng căn hộ chung cư vào mục đích không để ở, nhưng loại trừ trường hợp cho thuê để ở hoặc lưu trú; Điều 12 bổ sung quyền cho thuê lưu trú của chủ sở hữu. Việc cho thuê phải đáp ứng điều kiện an ninh, trật tự và Quy chế quản lý, sử dụng nhà chung cư do Bộ trưởng Bộ Xây dựng ban hành. Bản cuối đã bỏ chữ “ngắn hạn”, nên phạm vi bao gồm cả thuê một đêm đến vài tháng (lưu trú theo Luật Cư trú là ở dưới 30 ngày ngoài nơi thường trú, tạm trú).",
+   "reason": {
+    "text": "Hợp thức hóa mô hình cho thuê căn hộ qua nền tảng kinh tế chia sẻ đang phổ biến nhưng trái quy định cấm, đưa hoạt động này vào quản lý về an ninh, phòng cháy chữa cháy và thuế; khi thẩm tra sơ bộ, Thường trực Ủy ban Pháp luật và Tư pháp đề nghị xem xét quy định việc cho thuê căn hộ lưu trú.",
+    "src": [
+     {
+      "t": "Thường trực Ủy ban Pháp luật và Tư pháp thẩm tra sơ bộ dự án Luật Nhà ở (sửa đổi) (01/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/thuong-truc-uy-ban-phap-luat-va-tu-phap-cua-quoc-hoi-tham-tra-so-bo-du-an-luat-nha-o-sua-doi-a180098.html"
+     },
+     {
+      "t": "Kinh doanh lưu trú ngắn ngày tại nhà ở có vi phạm quy định? – Bộ Xây dựng trả lời (14/12/2026) – Báo Chính phủ",
+      "u": "https://baochinhphu.vn/kinh-doanh-luu-tru-ngan-ngay-tai-nha-o-co-vi-pham-quy-dinh-102261212192904989.htm"
+     },
+     {
+      "t": "Luật Nhà ở sửa đổi chính thức cho phép sử dụng căn hộ chung cư để cho thuê lưu trú (22/11/2026) – Tuổi Trẻ",
+      "u": "https://tuoitre.vn/luat-nha-o-sua-doi-chinh-thuc-cho-phep-su-dung-can-ho-chung-cu-de-cho-thue-luu-tru-100261122102130507.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Ông Lê Hoàng Châu, Chủ tịch Hiệp hội Bất động sản Thành phố Hồ Chí Minh",
+     "text": "Ngày 22/11/2026 đánh giá ranh giới pháp lý đã rõ, việc bỏ chữ “ngắn hạn” giúp bao quát mọi thời hạn thuê; đề xuất thu phí quản lý vận hành cao hơn với căn hộ cho thuê lưu trú, bắt buộc khai báo tạm trú, bảo hiểm cháy nổ, bình chữa cháy.",
+     "src": {
+      "t": "Luật Nhà ở sửa đổi: mở rộng thị trường lưu trú, thúc đẩy kinh tế chia sẻ (22/11/2026) – Báo Nhân Dân",
+      "u": "https://nhandan.vn/luat-nha-o-sua-doi-mo-rong-thi-truong-luu-tru-thuc-day-kinh-te-chia-se-post1004654.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Nguyễn Duy Thành, Phó Chủ tịch Hiệp hội Quản lý vận hành nhà chung cư Thành phố Hồ Chí Minh",
+     "text": "Tác động lớn nhất rơi vào vận hành tòa nhà: kiểm soát ra vào, đăng ký lưu trú, phòng cháy chữa cháy, xung đột với cư dân; luật không cấm hẳn nhưng cần nghị định về điều kiện, phòng cháy và quản lý khách.",
+     "src": {
+      "t": "Luật Nhà ở sửa đổi: mở rộng thị trường lưu trú, thúc đẩy kinh tế chia sẻ (22/11/2026) – Báo Nhân Dân",
+      "u": "https://nhandan.vn/luat-nha-o-sua-doi-mo-rong-thi-truong-luu-tru-thuc-day-kinh-te-chia-se-post1004654.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Nguyễn Chí Thanh, Phó Chủ tịch Hội Môi giới Bất động sản Việt Nam",
+     "text": "Ngày 24/11/2026 đề nghị cơ quan quản lý sớm ban hành hướng dẫn thống nhất để triển khai, tránh mỗi tòa nhà áp dụng một kiểu.",
+     "src": {
+      "t": "Căn hộ chung cư được cho thuê lưu trú (24/11/2026) – Tạp chí Diễn đàn Doanh nghiệp",
+      "u": "https://diendandoanhnghiep.vn/can-ho-chung-cu-duoc-cho-thue-luu-tru-10187918.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Tô Huy Vũ, Đoàn đại biểu Quốc hội Thành phố Hà Nội",
+     "text": "Khi thảo luận dự thảo tại Tổ ngày 22/10/2026, đề nghị giữ hình thức lưu trú ngắn hạn nhưng kèm điều kiện; luật cuối cùng giao điều kiện cho Quy chế của Bộ Xây dựng thay vì quy định ngay trong luật.",
+     "src": {
+      "t": "Bảo đảm đồng bộ giữa các luật về đất đai, nhà ở (22/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/bao-dam-dong-bo-giua-cac-luat-ve-dat-dai-nha-o-10439497.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với sàn thương mại điện tử, ứng dụng đặt phòng và doanh nghiệp vận hành căn hộ dịch vụ có vốn nước ngoài, nguồn cung căn hộ chung cư sẽ hợp pháp từ 01/7/2027, nhưng điều kiện cụ thể nằm ở Quy chế của Bộ Xây dựng và quy chế từng tòa nhà; trước mốc này hoạt động vẫn chịu khoản 8 Điều 3 Luật 2023 và chế tài của Nghị định 339/2026/NĐ-CP.",
+     "src": {
+      "t": "Kinh doanh lưu trú ngắn ngày tại nhà ở có vi phạm quy định? – Bộ Xây dựng trả lời (14/12/2026) – Báo Chính phủ",
+      "u": "https://baochinhphu.vn/kinh-doanh-luu-tru-ngan-ngay-tai-nha-o-co-vi-pham-quy-dinh-102261212192904989.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Sàn, ứng dụng đặt phòng: chuẩn bị quy trình xác minh căn hộ niêm yết đáp ứng Quy chế quản lý, sử dụng nhà chung cư và nghĩa vụ khai báo lưu trú, khai thuế thay cho chủ nhà theo pháp luật thuế.",
+    "Doanh nghiệp vận hành căn hộ dịch vụ hoặc nhà đầu tư mua danh mục căn hộ: theo dõi Quy chế của Bộ Xây dựng và nội quy tòa nhà trước khi định giá dòng tiền cho thuê lưu trú."
+   ],
+   "sources": [
+    {
+     "t": "Luật Nhà ở số 27/2023/QH15 – Công báo (phần 1, datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27.pdf"
+    },
+    {
+     "t": "8 điểm mới của Luật Nhà ở 2026, số 56/2026/QH16 – LuatVietnam",
+     "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-nha-o-2026-so-56-2026-qh16-883-116849-article.html"
+    },
+    {
+     "t": "Kinh doanh lưu trú ngắn ngày tại nhà ở có vi phạm quy định? – Bộ Xây dựng trả lời (14/12/2026) – Báo Chính phủ",
+     "u": "https://baochinhphu.vn/kinh-doanh-luu-tru-ngan-ngay-tai-nha-o-co-vi-pham-quy-dinh-102261212192904989.htm"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Chung cư hết thời hạn sử dụng không làm mất quyền sở hữu, quyền sử dụng đất",
+   "article": "Điều 106, 107, 112, 113 Luật số 56/2026/QH16 (thay Điều 58, 59 Luật Nhà ở 2023)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Điều 58 Luật Nhà ở 2023 xác định thời hạn sử dụng nhà chung cư căn cứ hồ sơ thiết kế và kết luận kiểm định, tính từ khi nghiệm thu đưa vào sử dụng; khoản 2 Điều 59 liệt kê các trường hợp phải phá dỡ (hư hỏng do cháy, nổ, thiên tai; kết cấu chịu lực nguy hiểm; hạ tầng không bảo đảm). Luật không nói rõ quyền của chủ sở hữu đối với đất khi nhà hết niên hạn, khiến người mua lo mất quyền sở hữu.",
+   "new": "Khoản 1 Điều 106 xác định thời hạn sử dụng căn hộ, nhà chung cư theo thời hạn sử dụng công trình xây dựng; hết thời hạn theo thiết kế thì kiểm định, nếu còn an toàn thì tiếp tục sử dụng. Khi phải phá dỡ, chủ sở hữu được sử dụng đất để cải tạo, xây dựng lại và đóng góp kinh phí, không tự động mất quyền đối với diện tích đất (khoản 4 Điều 106). Chủ đầu tư cải tạo được chọn qua Hội nghị nhà chung cư, nếu không chọn được thì Ủy ban nhân dân cấp tỉnh giao (khoản 2 Điều 112); phương án bồi thường chỉ phê duyệt sau khi có quy hoạch (Điều 113).",
+   "reason": {
+    "text": "Nhiều người mua nhà lo mất quyền sở hữu khi chung cư hết niên hạn; luật bổ sung nguyên tắc cải tạo, xây dựng lại gắn với tái thiết đô thị và bảo đảm quyền tài sản khi phá dỡ.",
+    "src": [
+     {
+      "t": "Luật Nhà ở sửa đổi phân định rõ quyền sở hữu chung cư và giới hạn mua nhà của người nước ngoài (23/11/2026) – Báo Pháp luật Việt Nam",
+      "u": "https://baophapluat.vn/luat-nha-o-sua-doi-phan-dinh-ro-quyen-so-huu-chung-cu-va-gioi-han-mua-nha-cua-nguoi-nuoc-ngoai.html"
+     },
+     {
+      "t": "Sửa Luật Nhà ở: Phát triển nhà ở cho thuê; miễn tiền thuê nhà ở công vụ (22/10/2026) – Cổng Xây dựng chính sách, Chinhphu.vn",
+      "u": "https://xaydungchinhsach.chinhphu.vn/sua-luat-nha-o-phat-trien-nha-o-cho-thue-mien-tien-thue-nha-o-cong-vu-119261022111112855.htm"
+     },
+     {
+      "t": "Thường trực Ủy ban Pháp luật và Tư pháp thẩm tra sơ bộ dự án Luật Nhà ở (sửa đổi) (01/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/thuong-truc-uy-ban-phap-luat-va-tu-phap-cua-quoc-hoi-tham-tra-so-bo-du-an-luat-nha-o-sua-doi-a180098.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Thị Việt Nga, Đoàn đại biểu Quốc hội Thành phố Hải Phòng",
+     "text": "Khi thảo luận dự thảo tại Tổ ngày 22/10/2026, đề nghị ghi rõ phá dỡ không tự động chấm dứt quyền sử dụng đất của chủ căn hộ; không đóng góp được kinh phí là vấn đề tài chính, không phải căn cứ mất quyền; cần xử lý riêng nhà tái định cư, nhà ở xã hội.",
+     "src": {
+      "t": "Bảo vệ quyền tài sản, chỗ ở của người dân trong cải tạo chung cư (22/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/bao-ve-quyen-tai-san-cho-o-cua-nguoi-dan-trong-cai-tao-chung-cu-10439558.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Khoản 4 Điều 106 cơ bản tiếp thu ý kiến trên, giảm rủi ro pháp lý cho người mua căn hộ cũ và cho nhà đầu tư tham gia cải tạo chung cư.",
+     "src": {
+      "t": "8 điểm mới của Luật Nhà ở 2026, số 56/2026/QH16 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-nha-o-2026-so-56-2026-qh16-883-116849-article.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với nhà đầu tư (kể cả có vốn nước ngoài) muốn mua lại hoặc liên doanh dự án cải tạo chung cư, quyền lựa chọn chủ đầu tư thuộc Hội nghị nhà chung cư; thỏa thuận với chủ đầu tư cũ hay với chính quyền chưa đủ, cần kiểm tra nghị quyết Hội nghị nhà chung cư và phương án bồi thường đã được phê duyệt.",
+     "src": {
+      "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Khi thẩm định M&A dự án cải tạo chung cư: thu thập kết luận kiểm định, nghị quyết Hội nghị nhà chung cư lựa chọn chủ đầu tư và quyết định phê duyệt phương án bồi thường theo Điều 112, 113.",
+    "Theo dõi nghị định hướng dẫn về tỷ lệ đồng thuận và cưỡng chế di dời để đánh giá tiến độ dự án."
+   ],
+   "sources": [
+    {
+     "t": "Luật Nhà ở số 27/2023/QH15 – Công báo (phần 2, datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27_tiep.pdf"
+    },
+    {
+     "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+    },
+    {
+     "t": "8 điểm mới của Luật Nhà ở 2026, số 56/2026/QH16 – LuatVietnam",
+     "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-nha-o-2026-so-56-2026-qh16-883-116849-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Chủ đầu tư nhà ở thương mại phải dành đất cho cả nhà ở cho thuê và nhà ở xã hội",
+   "article": "Khoản 1, 2 Điều 25; điểm a khoản 3 Điều 129 Luật số 56/2026/QH16 (thay khoản 2, 3 Điều 83 Luật Nhà ở 2023)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Khoản 2, 3 Điều 83 Luật Nhà ở 2023: tại đô thị loại đặc biệt đến loại III, chủ đầu tư dự án nhà ở thương mại phải dành một phần quỹ đất ở đã đầu tư hạ tầng để xây nhà ở xã hội, hoặc bố trí quỹ đất khác, hoặc nộp tiền tương đương giá trị quỹ đất đó; tỷ lệ cụ thể (20% quỹ đất ở) do văn bản hướng dẫn ấn định. Nghĩa vụ chỉ liên quan đến nhà ở xã hội.",
+   "new": "Điều 25 buộc dự án nhà ở thương mại thực hiện nghĩa vụ về cả nhà ở cho thuê và nhà ở xã hội; Ủy ban nhân dân cấp tỉnh quyết định phần đất ở phải dành cho các loại nhà này, còn quy mô, tỷ lệ do Chính phủ quy định. Dự thảo trình Quốc hội đã lược bỏ yêu cầu đầu tư hạ tầng kỹ thuật khi bố trí quỹ đất hoặc nộp tiền. Dự án đã được chấp thuận trước ngày 01/7/2027 tiếp tục thực hiện nghĩa vụ nhà ở xã hội theo văn bản đã được chấp thuận (điểm a khoản 3 Điều 129).",
+   "reason": {
+    "text": "Chuyển định hướng từ phát triển nhà để bán sang ưu tiên nhà ở cho thuê theo chủ trương của Đảng, đồng thời giao địa phương chủ động quỹ đất theo nhu cầu thực tế.",
+    "src": [
+     {
+      "t": "Đề xuất phát triển nhà ở cho thuê (22/10/2026) – Tin nhanh chứng khoán (Báo Đầu tư)",
+      "u": "https://www.tinnhanhchungkhoan.vn/de-xuat-phat-trien-manh-nha-o-cho-thue-post400002.html"
+     },
+     {
+      "t": "Sửa Luật Nhà ở: Phát triển nhà ở cho thuê; miễn tiền thuê nhà ở công vụ (22/10/2026) – Cổng Xây dựng chính sách, Chinhphu.vn",
+      "u": "https://xaydungchinhsach.chinhphu.vn/sua-luat-nha-o-phat-trien-nha-o-cho-thue-mien-tien-thue-nha-o-cong-vu-119261022111112855.htm"
+     },
+     {
+      "t": "8 điểm mới của Luật Nhà ở 2026, số 56/2026/QH16 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-nha-o-2026-so-56-2026-qh16-883-116849-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Tô Huy Vũ, Đoàn đại biểu Quốc hội Thành phố Hà Nội",
+     "text": "Khi thảo luận dự thảo tại Tổ ngày 22/10/2026, phê phán việc bỏ tỷ lệ cụ thể 20% quỹ đất nhà ở xã hội khỏi luật và cho nộp tiền thay thế mà không có tiêu chí rõ; đề nghị luật hóa tỷ lệ và ưu tiên bố trí đất ngay trong dự án.",
+     "src": {
+      "t": "Bảo đảm đồng bộ giữa các luật về đất đai, nhà ở (22/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/bao-dam-dong-bo-giua-cac-luat-ve-dat-dai-nha-o-10439497.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Pháp luật và Tư pháp của Quốc hội (Chủ nhiệm Phan Chí Hiếu trình bày Báo cáo thẩm tra)",
+     "text": "Ngày 22/10/2026, khi thẩm tra dự thảo, đề nghị cân nhắc kỹ việc lược bỏ nghĩa vụ đầu tư hạ tầng để bảo đảm trách nhiệm xã hội của chủ đầu tư, và rà soát trùng lặp giữa nhà ở xã hội và nhà ở cho thuê.",
+     "src": {
+      "t": "Đề xuất phát triển nhà ở cho thuê (22/10/2026) – Tin nhanh chứng khoán (Báo Đầu tư)",
+      "u": "https://www.tinnhanhchungkhoan.vn/de-xuat-phat-trien-manh-nha-o-cho-thue-post400002.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Khi tỷ lệ do Chính phủ quy định và Ủy ban nhân dân cấp tỉnh quyết định từng dự án, chi phí nghĩa vụ của một dự án thương mại chỉ chốt được khi có văn bản cấp tỉnh; trong M&A, đây là biến số định giá cần đưa vào điều kiện tiên quyết hoặc cơ chế điều chỉnh giá.",
+     "src": {
+      "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Khi mua dự án nhà ở thương mại: xác định dự án đã có văn bản chấp thuận nghĩa vụ nhà ở xã hội trước 01/7/2027 chưa (để hưởng chuyển tiếp) và nghĩa vụ đã thực hiện tới đâu (giao đất, nộp tiền).",
+    "Với dự án mới: đưa vào mô hình tài chính kịch bản phải dành đất cho nhà ở cho thuê, chờ nghị định về tỷ lệ."
+   ],
+   "sources": [
+    {
+     "t": "Luật Nhà ở số 27/2023/QH15 – Công báo (phần 2, datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27_tiep.pdf"
+    },
+    {
+     "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+    },
+    {
+     "t": "8 điểm mới của Luật Nhà ở 2026, số 56/2026/QH16 – LuatVietnam",
+     "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-nha-o-2026-so-56-2026-qh16-883-116849-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Chương riêng về nhà ở cho thuê; giao chủ đầu tư không qua đấu giá, đấu thầu",
+   "article": "Chương IV (Điều 31–41), đặc biệt Điều 41 Luật số 56/2026/QH16",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Luật Nhà ở 2023 chủ yếu chia thành nhà ở thương mại, nhà ở xã hội, nhà ở công vụ; nhà ở để cho thuê do doanh nghiệp đầu tư không có chương riêng, không có cơ chế lựa chọn chủ đầu tư và ưu đãi riêng ngoài nhà ở xã hội cho thuê. Dự án nhà ở cho thuê vẫn đi theo thủ tục chọn nhà đầu tư chung của pháp luật đầu tư, đất đai.",
+   "new": "Chương IV phân hai nhánh: nhà ở cho thuê bằng vốn Nhà nước qua Quỹ nhà ở (Điều 31–37, có đối tượng và thứ tự ưu tiên, trong đó có người có từ 2 con đẻ trở lên sinh từ 01/7/2026 và người độc thân nuôi con nhỏ) và nhà ở cho thuê không bằng vốn Nhà nước (Điều 38–41). Điều 41 cho Ủy ban nhân dân cấp tỉnh giao chủ đầu tư dự án nhà ở cho thuê mà không đấu giá quyền sử dụng đất, không đấu thầu lựa chọn nhà đầu tư; nếu có từ hai nhà đầu tư đăng ký thì ưu tiên theo năng lực tài chính, kinh nghiệm. Tại phường thuộc đô thị loại đặc biệt, I, II, nhà cho thuê bằng vốn Nhà nước phải là nhà chung cư.",
+   "reason": {
+    "text": "Thể chế hóa chủ trương ưu tiên phát triển nhà ở cho thuê, chuyển từ mô hình sở hữu sang thuê để người dân có chỗ ở ổn định với chi phí phù hợp; khi thẩm tra sơ bộ, dự thảo còn đề xuất miễn tiền sử dụng đất cho dự án nhà ở cho thuê không dùng vốn Nhà nước.",
+    "src": [
+     {
+      "t": "Thường trực Ủy ban Pháp luật và Tư pháp thẩm tra sơ bộ dự án Luật Nhà ở (sửa đổi) (01/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/thuong-truc-uy-ban-phap-luat-va-tu-phap-cua-quoc-hoi-tham-tra-so-bo-du-an-luat-nha-o-sua-doi-a180098.html"
+     },
+     {
+      "t": "Sửa Luật Nhà ở: Phát triển nhà ở cho thuê; miễn tiền thuê nhà ở công vụ (22/10/2026) – Cổng Xây dựng chính sách, Chinhphu.vn",
+      "u": "https://xaydungchinhsach.chinhphu.vn/sua-luat-nha-o-phat-trien-nha-o-cho-thue-mien-tien-thue-nha-o-cong-vu-119261022111112855.htm"
+     },
+     {
+      "t": "Đề xuất phát triển nhà ở cho thuê (22/10/2026) – Tin nhanh chứng khoán (Báo Đầu tư)",
+      "u": "https://www.tinnhanhchungkhoan.vn/de-xuat-phat-trien-manh-nha-o-cho-thue-post400002.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Pháp luật và Tư pháp của Quốc hội",
+     "text": "Ngày 22/10/2026, khi thẩm tra dự thảo, đề nghị làm rõ đối tượng thuê và thứ tự ưu tiên, nhất là với dự án dùng vốn Nhà nước, và có cơ chế ưu đãi để giá thuê phù hợp.",
+     "src": {
+      "t": "Sửa Luật Nhà ở: Phát triển nhà ở cho thuê; miễn tiền thuê nhà ở công vụ (22/10/2026) – Cổng Xây dựng chính sách, Chinhphu.vn",
+      "u": "https://xaydungchinhsach.chinhphu.vn/sua-luat-nha-o-phat-trien-nha-o-cho-thue-mien-tien-thue-nha-o-cong-vu-119261022111112855.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Thường trực Ủy ban Pháp luật và Tư pháp",
+     "text": "Ngày 30/9/2026, khi thẩm tra sơ bộ, đề nghị bảo đảm ưu đãi thực sự đến được người thuê, tránh trục lợi chính sách.",
+     "src": {
+      "t": "Thường trực Ủy ban Pháp luật và Tư pháp thẩm tra sơ bộ dự án Luật Nhà ở (sửa đổi) (01/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/thuong-truc-uy-ban-phap-luat-va-tu-phap-cua-quoc-hoi-tham-tra-so-bo-du-an-luat-nha-o-sua-doi-a180098.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Cơ chế giao chủ đầu tư không qua đấu giá, đấu thầu (Điều 41) rút ngắn đáng kể thời gian tiếp cận đất, mở ra mô hình “xây để cho thuê” cho quỹ đầu tư bất động sản và doanh nghiệp có vốn nước ngoài; tuy nhiên ưu đãi cụ thể và giá thuê phụ thuộc nghị định hướng dẫn.",
+     "src": {
+      "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Nhà đầu tư có vốn nước ngoài quan tâm mô hình xây để cho thuê: chuẩn bị hồ sơ năng lực tài chính, kinh nghiệm để cạnh tranh khi có từ hai nhà đầu tư đăng ký theo Điều 41.",
+    "Theo dõi dự thảo nghị định về ưu đãi, giá thuê nhà ở cho thuê không bằng vốn Nhà nước trước khi cam kết vốn."
+   ],
+   "sources": [
+    {
+     "t": "Luật Nhà ở số 27/2023/QH15 – Công báo (phần 2, datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27_tiep.pdf"
+    },
+    {
+     "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+    },
+    {
+     "t": "8 điểm mới của Luật Nhà ở 2026, số 56/2026/QH16 – LuatVietnam",
+     "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-nha-o-2026-so-56-2026-qh16-883-116849-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Nhà ở xã hội: sau 5 năm chỉ được bán lại cho người đủ điều kiện",
+   "article": "Điểm e khoản 1 Điều 68 Luật số 56/2026/QH16 (thay điểm d, đ, e khoản 1 Điều 89 Luật Nhà ở 2023)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Điều 89 Luật Nhà ở 2023: trong 5 năm kể từ khi thanh toán đủ tiền, người mua nhà ở xã hội chỉ được bán lại cho chủ đầu tư hoặc đối tượng đủ điều kiện mua nhà ở xã hội với giá không cao hơn giá bán ban đầu; sau 5 năm được bán theo cơ chế thị trường cho người có nhu cầu (kèm nghĩa vụ nộp tiền sử dụng đất theo quy định).",
+   "new": "Mỗi đối tượng chỉ được mua hoặc thuê mua một căn. Trong 5 năm kể từ khi thanh toán đủ tiền, chỉ được bán cho chủ đầu tư hoặc người đủ điều kiện, giá không vượt giá hợp đồng. Sau 5 năm và đã có Giấy chứng nhận, vẫn chỉ được bán cho người đủ điều kiện mua nhà ở xã hội; giá do các bên thỏa thuận; bên bán nộp thuế thu nhập cá nhân nhưng không nộp tiền sử dụng đất.",
+   "reason": {
+    "text": "Giữ quỹ nhà ở xã hội không bị thu hẹp sau 5 năm và hạn chế đầu cơ; dự thảo được chỉnh lý quy định bán lại sau 5 năm theo ý kiến thẩm tra và đại biểu.",
+    "src": [
+     {
+      "t": "Sửa Luật Nhà ở: Phát triển nhà ở cho thuê; miễn tiền thuê nhà ở công vụ (22/10/2026) – Cổng Xây dựng chính sách, Chinhphu.vn",
+      "u": "https://xaydungchinhsach.chinhphu.vn/sua-luat-nha-o-phat-trien-nha-o-cho-thue-mien-tien-thue-nha-o-cong-vu-119261022111112855.htm"
+     },
+     {
+      "t": "Luật Nhà ở sửa đổi phân định rõ quyền sở hữu chung cư và giới hạn mua nhà của người nước ngoài (23/11/2026) – Báo Pháp luật Việt Nam",
+      "u": "https://baophapluat.vn/luat-nha-o-sua-doi-phan-dinh-ro-quyen-so-huu-chung-cu-va-gioi-han-mua-nha-cua-nguoi-nuoc-ngoai.html"
+     },
+     {
+      "t": "8 điểm mới của Luật Nhà ở 2026, số 56/2026/QH16 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-nha-o-2026-so-56-2026-qh16-883-116849-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Ông Tô Anh Hùng, Giám đốc REFI",
+     "text": "Ngày 08/12/2026 cho rằng quy định giúp bảo tồn và tăng dần quỹ nhà ở xã hội thay vì để thất thoát ra thị trường thương mại, tương tự mô hình Vương quốc Anh.",
+     "src": {
+      "t": "Nhà ở xã hội không được bán lại tự do sau 5 năm theo Luật Nhà ở 2026 (08/12/2026) – Người Quan sát",
+      "u": "https://nguoiquansat.vn/nha-o-xa-hoi-khong-duoc-ban-lai-tu-do-sau-5-nam-theo-luat-nha-o-2026-gioi-dau-co-het-cua-kiem-loi-332262.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Ông Long Phan, Tổng giám đốc AFA Group",
+     "text": "Ngày 08/12/2026 nhận định người mua để ở không bị ảnh hưởng, giới đầu tư sẽ rời phân khúc, mở cơ hội cho nhóm ưu tiên.",
+     "src": {
+      "t": "Nhà ở xã hội không được bán lại tự do sau 5 năm theo Luật Nhà ở 2026 (08/12/2026) – Người Quan sát",
+      "u": "https://nguoiquansat.vn/nha-o-xa-hoi-khong-duoc-ban-lai-tu-do-sau-5-nam-theo-luat-nha-o-2026-gioi-dau-co-het-cua-kiem-loi-332262.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Tô Huy Vũ, Đoàn đại biểu Quốc hội Thành phố Hà Nội",
+     "text": "Khi thảo luận dự thảo ngày 22/10/2026, đề nghị nghĩa vụ ở thực 5 năm và kiểm soát giá bán lại sau thời hạn này; luật cuối cùng chỉ giới hạn người mua, không giới hạn giá sau 5 năm.",
+     "src": {
+      "t": "Bảo đảm đồng bộ giữa các luật về đất đai, nhà ở (22/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/bao-dam-dong-bo-giua-cac-luat-ve-dat-dai-nha-o-10439497.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Thanh khoản thứ cấp của nhà ở xã hội giảm, có thể ảnh hưởng nhu cầu mua và khả năng cho vay thế chấp; với chủ đầu tư nhà ở xã hội và ngân hàng tài trợ, cần đánh giá lại tốc độ bán hàng và giá trị tài sản bảo đảm.",
+     "src": {
+      "t": "8 điểm mới của Luật Nhà ở 2026, số 56/2026/QH16 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-nha-o-2026-so-56-2026-qh16-883-116849-article.html"
+     }
+    }
+   ],
+   "todo": [
+    "Chủ đầu tư nhà ở xã hội: cập nhật hợp đồng mua bán mẫu, điều khoản bán lại theo Điều 68 cho hợp đồng ký từ 01/7/2027.",
+    "Ngân hàng, bên cho vay trong giao dịch M&A dự án nhà ở xã hội: điều chỉnh giả định định giá tài sản bảo đảm do thị trường thứ cấp bị giới hạn đối tượng."
+   ],
+   "sources": [
+    {
+     "t": "Luật Nhà ở số 27/2023/QH15 – Công báo (phần 2, datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27_tiep.pdf"
+    },
+    {
+     "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+    },
+    {
+     "t": "8 điểm mới của Luật Nhà ở 2026, số 56/2026/QH16 – LuatVietnam",
+     "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-nha-o-2026-so-56-2026-qh16-883-116849-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Nhà ở xã hội: giao chủ đầu tư không qua chấp thuận chủ trương, giá quyết toán phải hoàn trả chênh lệch",
+   "article": "Điều 63, 64, 67 Luật số 56/2026/QH16 (thay Điều 84, 85, 87 Luật Nhà ở 2023; luật hóa Nghị quyết 201/2025/QH15)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Luật Nhà ở 2023 lựa chọn chủ đầu tư nhà ở xã hội theo Điều 84 (với đất do Nhà nước bố trí thì qua đấu thầu lựa chọn nhà đầu tư). Điều 85 cho chủ đầu tư hưởng lợi nhuận định mức tối đa 10% chi phí xây dựng phần nhà ở xã hội và dành tối đa 20% diện tích đất ở trong dự án để kinh doanh thương mại. Điều 87 tính giá bán đủ chi phí thu hồi vốn và lợi nhuận định mức, không tính ưu đãi. Nghị quyết 201/2025/QH15 thí điểm cơ chế đặc thù (giao chủ đầu tư không đấu thầu, chủ đầu tư tự xác định giá).",
+   "new": "Điều 63 cho Ủy ban nhân dân cấp tỉnh giao chủ đầu tư và không phải làm thủ tục chấp thuận chủ trương đầu tư theo Luật Đầu tư; nếu dự án thương mại dành quỹ đất cho nhà ở xã hội thì chủ đầu tư dự án thương mại thường được giao làm phần này. Điều 64 miễn tiền sử dụng đất, tiền thuê đất cho toàn bộ diện tích dự án (trừ một số trường hợp), cho dành một phần diện tích kinh doanh thương mại, dịch vụ hoặc nhà ở thương mại và hưởng toàn bộ lợi nhuận phần này. Điều 67: sau nghiệm thu, nếu giá quyết toán cao hơn giá hợp đồng thì không được thu thêm, thấp hơn thì phải hoàn lại phần chênh lệch cho người mua. Nghị quyết 201/2025/QH15 hết hiệu lực từ 01/7/2027, trừ chuyển tiếp tại Điều 129.",
+   "reason": {
+    "text": "Luật hóa cơ chế thí điểm của Nghị quyết 201/2025/QH15 và nghị quyết của Chính phủ về nhà ở xã hội, tháo điểm nghẽn thủ tục khiến tiến độ chậm (mới hoàn thành khoảng 18% mục tiêu 1 triệu căn theo số liệu nêu tại phiên thảo luận).",
+    "src": [
+     {
+      "t": "Sửa Luật Nhà ở: Phát triển nhà ở cho thuê; miễn tiền thuê nhà ở công vụ (22/10/2026) – Cổng Xây dựng chính sách, Chinhphu.vn",
+      "u": "https://xaydungchinhsach.chinhphu.vn/sua-luat-nha-o-phat-trien-nha-o-cho-thue-mien-tien-thue-nha-o-cong-vu-119261022111112855.htm"
+     },
+     {
+      "t": "Bảo đảm đồng bộ giữa các luật về đất đai, nhà ở (22/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/bao-dam-dong-bo-giua-cac-luat-ve-dat-dai-nha-o-10439497.html"
+     },
+     {
+      "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Khánh Vũ, Đoàn đại biểu Quốc hội tỉnh Quảng Trị",
+     "text": "Khi thảo luận dự thảo ngày 19/8/2026, đồng tình để chủ đầu tư tự phê duyệt giá như Nghị quyết 201 nhưng đề nghị bổ sung hậu kiểm, kiểm toán, quyết toán và nghĩa vụ hoàn trả chênh lệch cho người mua; Điều 67 luật cuối cùng đã có nghĩa vụ hoàn trả.",
+     "src": {
+      "t": "Đề xuất chỉ người nước ngoài cư trú dài hạn được mua nhà tại Việt Nam (19/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/de-xuat-chi-nguoi-nuoc-ngoai-cu-tru-dai-han-duoc-mua-nha-tai-viet-nam-10427981.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Trần Vũ Khiêm, Đoàn đại biểu Quốc hội tỉnh Quảng Trị",
+     "text": "Khi thảo luận dự thảo ngày 19/8/2026, cảnh báo giá tính theo chi phí thu hồi vốn có thể vượt khả năng chi trả của người thu nhập thấp; đề nghị cơ quan nhà nước được thanh tra, kiểm toán khi giá bất thường.",
+     "src": {
+      "t": "Đề xuất chỉ người nước ngoài cư trú dài hạn được mua nhà tại Việt Nam (19/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/de-xuat-chi-nguoi-nuoc-ngoai-cu-tru-dai-han-duoc-mua-nha-tai-viet-nam-10427981.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Bỏ bước chấp thuận chủ trương đầu tư và bỏ trần 20% diện tích thương mại cụ thể trong luật giúp dự án nhà ở xã hội hấp dẫn hơn với nhà đầu tư tư nhân; trong M&A, giá trị phần thương mại trong dự án nhà ở xã hội trở thành yếu tố định giá quan trọng, nhưng phải đối chiếu nghị định về tỷ lệ cụ thể.",
+     "src": {
+      "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Khi mua cổ phần hoặc dự án nhà ở xã hội: kiểm tra dự án đang áp dụng Nghị quyết 201/2025/QH15 hay Luật 2023 và cơ chế chuyển tiếp tại Điều 129 sau 01/7/2027.",
+    "Dự phòng rủi ro hoàn trả chênh lệch giá quyết toán theo Điều 67 trong mô hình tài chính và điều khoản bồi hoàn của hợp đồng M&A."
+   ],
+   "sources": [
+    {
+     "t": "Luật Nhà ở số 27/2023/QH15 – Công báo (phần 2, datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27_tiep.pdf"
+    },
+    {
+     "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Cá nhân xây chung cư để bán phải thành lập doanh nghiệp, hợp tác xã",
+   "article": "Khoản 1, 2 Điều 30 Luật số 56/2026/QH16 (thay Điều 57 Luật Nhà ở 2023)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 57 Luật Nhà ở 2023: cá nhân xây nhà ở từ 2 tầng trở lên mà mỗi tầng có căn hộ để bán, cho thuê mua, cho thuê phải đáp ứng điều kiện làm chủ đầu tư dự án; căn hộ được cấp Giấy chứng nhận. Nhà dưới 20 căn hộ chỉ để cho thuê chỉ phải đáp ứng yêu cầu xây dựng, phòng cháy chữa cháy và đường cho xe chữa cháy.",
+   "new": "Khoản 2 Điều 30 buộc cá nhân xây nhà chung cư để bán phải thành lập doanh nghiệp hoặc hợp tác xã, liên hiệp hợp tác xã và lập dự án theo pháp luật xây dựng, trừ trường hợp kinh doanh bất động sản quy mô nhỏ. Nếu chỉ xây để cho thuê, chỉ cần đáp ứng yêu cầu phòng cháy, chữa cháy và điều kiện đường giao thông (khoản 1).",
+   "reason": {
+    "text": "Đồng bộ với pháp luật kinh doanh bất động sản (tổ chức kinh doanh phải là doanh nghiệp, trừ quy mô nhỏ) và siết mô hình “chung cư mini” tự phát bán căn hộ.",
+    "src": [
+     {
+      "t": "Công bố lệnh của Chủ tịch nước về 19 luật được Quốc hội thông qua (11/12/2026) – Báo Nhân Dân",
+      "u": "https://nhandan.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-19-luat-duoc-quoc-hoi-thong-qua-post1009400.html"
+     },
+     {
+      "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Phân biệt rõ xây để bán (phải lập doanh nghiệp, lập dự án) và xây để cho thuê (chỉ điều kiện phòng cháy, giao thông) giúp minh bạch nguồn cung căn hộ; người mua căn hộ từ cá nhân có thêm bảo đảm về chủ thể bán.",
+     "src": {
+      "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Doanh nghiệp hoặc quỹ mua lại danh mục nhà trọ, chung cư mini cần phân biệt tài sản được xây để cho thuê hay để bán, vì điều kiện pháp lý và khả năng cấp Giấy chứng nhận cho từng căn khác nhau; ngưỡng “quy mô nhỏ” còn chờ hướng dẫn.",
+     "src": {
+      "t": "Công bố lệnh của Chủ tịch nước về 19 luật được Quốc hội thông qua (11/12/2026) – Báo Nhân Dân",
+      "u": "https://nhandan.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-19-luat-duoc-quoc-hoi-thong-qua-post1009400.html"
+     }
+    }
+   ],
+   "todo": [
+    "Khi thẩm định tài sản là chung cư mini hoặc nhà cho thuê nhiều căn: kiểm tra giấy phép xây dựng, mục đích (bán hay cho thuê) và điều kiện phòng cháy chữa cháy theo Điều 30."
+   ],
+   "sources": [
+    {
+     "t": "Luật Nhà ở số 27/2023/QH15 – Công báo (phần 2, datafiles.chinhphu.vn)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27_tiep.pdf"
+    },
+    {
+     "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật Nhà ở số 56/2026/QH16 – toàn văn",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+  },
+  {
+   "t": "8 điểm mới của Luật Nhà ở 2026",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-nha-o-2026-so-56-2026-qh16-883-116849-article.html"
+  },
+  {
+   "t": "Luật Nhà ở số 27/2023/QH15 – Công báo phần 1",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27.pdf"
+  },
+  {
+   "t": "Luật Nhà ở số 27/2023/QH15 – Công báo phần 2",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27_tiep.pdf"
+  },
+  {
+   "t": "Tờ trình và Báo cáo thẩm tra dự án Luật Nhà ở (sửa đổi), 22/10/2026",
+   "o": "Cổng Xây dựng chính sách, Chinhphu.vn",
+   "u": "https://xaydungchinhsach.chinhphu.vn/sua-luat-nha-o-phat-trien-nha-o-cho-thue-mien-tien-thue-nha-o-cong-vu-119261022111112855.htm"
+  },
+  {
+   "t": "Thẩm tra sơ bộ dự án Luật Nhà ở (sửa đổi), 30/9/2026",
+   "o": "Tạp chí Luật sư Việt Nam",
+   "u": "https://lsvn.vn/thuong-truc-uy-ban-phap-luat-va-tu-phap-cua-quoc-hoi-tham-tra-so-bo-du-an-luat-nha-o-sua-doi-a180098.html"
+  },
+  {
+   "t": "Bộ Xây dựng trả lời về kinh doanh lưu trú tại nhà ở, 14/12/2026",
+   "o": "Báo Chính phủ",
+   "u": "https://baochinhphu.vn/kinh-doanh-luu-tru-ngan-ngay-tai-nha-o-co-vi-pham-quy-dinh-102261212192904989.htm"
+  },
+  {
+   "t": "Các văn bản hướng dẫn Luật Nhà ở (sửa đổi) đang được xây dựng, 03/12/2026",
+   "o": "Báo Chính phủ",
+   "u": "https://baochinhphu.vn/cac-van-ban-huong-dan-luat-nha-o-sua-doi-dang-duoc-xay-dung-102261203092901172.htm"
+  },
+  {
+   "t": "Công bố lệnh của Chủ tịch nước về 19 luật",
+   "o": "Báo Nhân Dân",
+   "u": "https://nhandan.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-19-luat-duoc-quoc-hoi-thong-qua-post1009400.html"
+  },
+  {
+   "t": "Luật Nhà ở sửa đổi phân định rõ quyền sở hữu chung cư và giới hạn mua nhà của người nước ngoài",
+   "o": "Báo Pháp luật Việt Nam",
+   "u": "https://baophapluat.vn/luat-nha-o-sua-doi-phan-dinh-ro-quyen-so-huu-chung-cu-va-gioi-han-mua-nha-cua-nguoi-nuoc-ngoai.html"
+  },
+  {
+   "t": "Thảo luận tổ về người nước ngoài mua nhà, 19/8/2026",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/de-xuat-chi-nguoi-nuoc-ngoai-cu-tru-dai-han-duoc-mua-nha-tai-viet-nam-10427981.html"
+  },
+  {
+   "t": "Ý kiến đại biểu Tô Huy Vũ, 22/10/2026",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/bao-dam-dong-bo-giua-cac-luat-ve-dat-dai-nha-o-10439497.html"
+  }
+ ]
+}
