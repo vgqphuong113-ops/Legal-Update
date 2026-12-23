@@ -1,0 +1,815 @@
+{
+ "date": "2026-12-23",
+ "headline": "Luật An ninh dữ liệu 2026 (39/2026/QH16) chia dữ liệu thành 5 cấp độ rủi ro, chỉ buộc xin chấp thuận khi chuyển dữ liệu cấp 4, 5 ra nước ngoài (bãi bỏ Điều 23 Luật Dữ liệu), và bắt buộc lấy ý kiến cơ quan chuyên trách khi M&A làm thay đổi quyền kiểm soát dữ liệu cấp 4, 5",
+ "summary": "Luật mới gồm 6 chương, 28 điều, có hiệu lực 01/7/2027, đặt khung an ninh dữ liệu riêng bên cạnh Luật Dữ liệu, Luật An ninh mạng và Luật Bảo vệ dữ liệu cá nhân. Với doanh nghiệp có vốn đầu tư nước ngoài và M&A, điểm then chốt là cơ chế chuyển dữ liệu xuyên biên giới theo cấp độ và Điều 20 về giao dịch thay đổi quyền kiểm soát dữ liệu.",
+ "labels": [
+  "Quy định hiện hành (Luật Dữ liệu 2024, Nghị định 165/2025/NĐ-CP)",
+  "Luật An ninh dữ liệu số 39/2026/QH16"
+ ],
+ "law": {
+  "name": "Luật An ninh dữ liệu",
+  "number": "39/2026/QH16",
+  "amends": "Luật mới; sửa đổi Luật An ninh mạng số 116/2025/QH15 (bãi bỏ khoản 3 Điều 2, sửa Điều 26, bổ sung Điều 28), Luật Dữ liệu số 60/2024/QH15 (sửa điểm c khoản 1 Điều 8, khoản 1 Điều 22, Điều 25, Điều 27; bãi bỏ Điều 23) và Luật Cơ yếu số 05/2011/QH13 (Điều 9, Điều 11)",
+  "passed": "20/11/2026 – Kỳ họp thứ hai, Quốc hội khóa XVI (468 đại biểu tán thành)",
+  "effective": "01/7/2027",
+  "status": "Đã thông qua; Lệnh công bố của Chủ tịch nước được công bố ngày 11/12/2026; Chính phủ sẽ quy định chi tiết (chu kỳ kiểm toán, thời hạn báo cáo sự cố, hồ sơ chuyển dữ liệu cấp 4, 5); sắp có hiệu lực",
+  "text_note": "Chưa tìm được toàn văn Luật số 39/2026/QH16 trên vanban.chinhphu.vn, congbao.chinhphu.vn hoặc vbpl.vn trong lần soạn này; nội dung từng điều, khoản của luật mới được đối chiếu với toàn văn trên LuatVietnam (đọc được tới Điều 27, chưa đọc được Điều 28) và bài 12 điểm mới của LuatVietnam. Quy định cũ đối chiếu với Luật Dữ liệu số 60/2024/QH15 bản Công báo (đăng trên cổng angiang.gov.vn) và Nghị định 165/2025/NĐ-CP toàn văn trên Thư viện Pháp luật. Đây là luật mới nên cột “Quy định hiện hành” là khung pháp lý về dữ liệu đang áp dụng, không phải luật cùng tên. Luật cũng có các quy định về mật mã an ninh, mật mã kháng lượng tử, nguồn lực và quản lý nhà nước, không đưa vào bảng. Chưa đối chiếu được nội dung cụ thể về quan hệ với Luật Bảo vệ dữ liệu cá nhân 2025 ngoài Điều 3. Ý kiến ghi “khi thảo luận dự thảo” là về dự thảo (bản trình có 29 điều); bản cuối có thể đã chỉnh lý."
+ },
+ "context": {
+  "text": "Đây là đạo luật đầu tiên chuyên về an ninh dữ liệu, do Bộ Công an chủ trì soạn thảo; Bộ trưởng Lương Tam Quang thừa ủy quyền Thủ tướng trình Quốc hội ngày 26/10/2026, Ủy ban Quốc phòng, An ninh và Đối ngoại thẩm tra. Mục tiêu là thể chế hóa chủ trương về an ninh mạng, an ninh dữ liệu và chủ quyền số, gom các quy định đang phân tán, quản lý theo rủi ro với hậu kiểm là chính, đồng thời tạo thuận lợi cho lưu thông dữ liệu hợp pháp và kinh tế dữ liệu. Quốc hội thông qua ngày 20/11/2026 với 468 đại biểu tán thành.",
+  "src": [
+   {
+    "t": "Bộ trưởng Bộ Công an trình Quốc hội dự án Luật An ninh dữ liệu (26/10/2026) – Báo Công lý",
+    "u": "https://congly.vn/bo-truong-bo-cong-an-trinh-quoc-hoi-du-an-luat-an-ninh-du-lieu-544731.html"
+   },
+   {
+    "t": "Quốc hội thông qua Luật An ninh dữ liệu (20/11/2026) – Cổng thông tin Bộ Công an",
+    "u": "https://bocongan.gov.vn/chinh-sach-phap-luat/bai-viet/quoc-hoi-thong-qua-luat-an-ninh-du-lieu-1795173003"
+   },
+   {
+    "t": "Công bố lệnh của Chủ tịch nước về 19 luật, bộ luật được Quốc hội thông qua (11/12/2026) – VietnamPlus",
+    "u": "https://www.vietnamplus.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-19-luat-bo-luat-duoc-quoc-hoi-thong-qua-post1153976.vnp"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "5",
+   "l": "cấp độ rủi ro an ninh dữ liệu (Điều 9)"
+  },
+  {
+   "v": "28",
+   "l": "điều, 6 chương"
+  },
+  {
+   "v": "24/36 tháng",
+   "l": "chuyển tiếp cho hệ thống từ cấp 3 đang vận hành (doanh nghiệp nhỏ và vừa 36 tháng)"
+  },
+  {
+   "v": "30 + 2×15 ngày",
+   "l": "thời hạn tối đa biện pháp kỹ thuật khẩn cấp"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "26/10/2026",
+   "l": "Chính phủ trình dự án luật tại Kỳ họp thứ hai"
+  },
+  {
+   "d": "20/11/2026",
+   "l": "Quốc hội thông qua"
+  },
+  {
+   "d": "11/12/2026",
+   "l": "Công bố Lệnh của Chủ tịch nước"
+  },
+  {
+   "d": "01/7/2027",
+   "l": "Hiệu lực chung"
+  },
+  {
+   "d": "01/7/2029",
+   "l": "Hạn hệ thống từ cấp 3 đang vận hành hoàn thành xác định cấp độ, đánh giá rủi ro; hệ thống cấp 4, 5 kiểm toán lần đầu (24 tháng)"
+  },
+  {
+   "d": "01/7/2030",
+   "l": "Hạn cho doanh nghiệp nhỏ và vừa (36 tháng)"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Phạm vi áp dụng: với tới tổ chức nước ngoài ở ngoài lãnh thổ xử lý dữ liệu thuộc quyền tài phán Việt Nam",
+   "article": "Điều 1, Điều 3 Luật số 39/2026/QH16 (so với Điều 2 Luật Dữ liệu 2024)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 2 Luật Dữ liệu 2024 áp dụng với tổ chức, cá nhân Việt Nam; tổ chức, cá nhân nước ngoài tại Việt Nam; và tổ chức, cá nhân nước ngoài trực tiếp tham gia hoặc có liên quan đến hoạt động dữ liệu số tại Việt Nam. Luật Dữ liệu điều chỉnh việc xây dựng, quản trị, xử lý, sử dụng dữ liệu số nói chung; các yêu cầu an ninh nằm rải rác ở Luật Dữ liệu, Luật An ninh mạng và pháp luật bảo vệ dữ liệu cá nhân, không có một đạo luật riêng về an ninh dữ liệu.",
+   "new": "Điều 1 áp dụng với tổ chức, cá nhân Việt Nam, tổ chức nước ngoài tại Việt Nam và cả tổ chức nước ngoài ngoài lãnh thổ nếu xử lý dữ liệu thuộc quyền tài phán của Việt Nam hoặc xâm phạm an ninh dữ liệu Việt Nam; loại trừ cá nhân xử lý dữ liệu chỉ cho mục đích cá nhân, gia đình. Điều 3 đặt thứ tự áp dụng: phần bảo vệ dữ liệu cá nhân theo luật về bảo vệ dữ liệu cá nhân, còn bảo vệ theo cấp độ và theo vòng đời dữ liệu theo Luật An ninh dữ liệu; an ninh mạng, dữ liệu, trí tuệ nhân tạo, giao dịch điện tử theo luật chuyên ngành tương ứng.",
+   "reason": {
+    "text": "Tờ trình của Chính phủ nêu quy định về an ninh dữ liệu đang phân tán ở nhiều luật chuyên ngành, trong khi nguy cơ tấn công, lộ lọt dữ liệu trong tài chính, năng lượng, viễn thông tăng; cần cơ sở để Nhà nước quản lý, bảo vệ dữ liệu thuộc quyền tài phán của Việt Nam và thể chế hóa chủ trương về chủ quyền số.",
+    "src": [
+     {
+      "t": "Bộ trưởng Bộ Công an trình Quốc hội dự án Luật An ninh dữ liệu (26/10/2026) – Báo Công lý",
+      "u": "https://congly.vn/bo-truong-bo-cong-an-trinh-quoc-hoi-du-an-luat-an-ninh-du-lieu-544731.html"
+     },
+     {
+      "t": "Giải trình, làm rõ của Bộ Công an về dự án Luật An ninh dữ liệu (18/11/2026) – Công an tỉnh Thái Nguyên",
+      "u": "https://congan.thainguyen.gov.vn/index.php/tin-tuc/pho-bien-giao-duc-phap-luat/giai-trinh-lam-ro-cua-bo-cong-an-ve-cac-du-an-luat-do-bo-cong-an-chu-tri-xay-dung-trinh-quoc-hoi-khoa-xvi-tai-ky-hop-thu-2-lien-quan-den-luat-an-ninh-du-lieu-7982.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Lê Nhật Thành, Đoàn đại biểu Quốc hội thành phố Hà Nội",
+     "text": "Khi thảo luận dự thảo tại Tổ ngày 26/10/2026, đề nghị quy định nghĩa vụ theo từng nhóm chủ thể, bảo đảm công bằng giữa doanh nghiệp trong nước và nước ngoài, và bổ sung nguyên tắc tránh thủ tục song hành với Luật An ninh mạng, Luật Dữ liệu, pháp luật bảo vệ dữ liệu cá nhân.",
+     "src": {
+      "t": "Giảm chi phí tuân thủ cho doanh nghiệp trong Luật An ninh dữ liệu (26/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/tranh-trung-lap-thu-tuc-giam-thuc-chat-chi-phi-cho-doanh-nghiep-tai-du-an-luat-an-ninh-du-lieu.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Bộ Công an (cơ quan chủ trì soạn thảo)",
+     "text": "Trong giải trình tại Kỳ họp thứ hai, cho biết mỗi luật có phạm vi riêng, dự thảo chỉ quy định phần đặc thù về an ninh dữ liệu; chủ thể được dùng lại kết quả đánh giá hợp pháp đã có và thanh tra an ninh dữ liệu, an ninh mạng được gộp một đợt.",
+     "src": {
+      "t": "Giải trình, làm rõ của Bộ Công an về dự án Luật An ninh dữ liệu (18/11/2026) – Công an tỉnh Thái Nguyên",
+      "u": "https://congan.thainguyen.gov.vn/index.php/tin-tuc/pho-bien-giao-duc-phap-luat/giai-trinh-lam-ro-cua-bo-cong-an-ve-cac-du-an-luat-do-bo-cong-an-chu-tri-xay-dung-trinh-quoc-hoi-khoa-xvi-tai-ky-hop-thu-2-lien-quan-den-luat-an-ninh-du-lieu-7982.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Hung Pham, IPSIP Vietnam",
+     "text": "Bản tin ngày 21/11/2026 khuyến nghị doanh nghiệp có vốn đầu tư nước ngoài lập bản đồ các nền tảng khu vực, toàn cầu đang lưu dữ liệu Việt Nam vì luật với tới cả tổ chức nước ngoài xử lý dữ liệu thuộc quyền tài phán Việt Nam.",
+     "src": {
+      "t": "Vietnam Data Security Law Passed: Key Points for Businesses (21/11/2026) – IPSIP Vietnam",
+      "u": "https://www.ipsip.vn/en/post/vietnam-passes-data-security-law-what-businesses-need-to-know-before-july-2027"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với tập đoàn nước ngoài có hệ thống dùng chung (ERP, CRM, nền tảng thương mại điện tử khu vực), công ty mẹ ở nước ngoài có thể là chủ thể trực tiếp chịu luật nếu xử lý dữ liệu thuộc quyền tài phán Việt Nam; khi M&A cần xác định rõ ai là chủ quản dữ liệu của từng hệ thống.",
+     "src": {
+      "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Lập bản đồ hệ thống: hệ thống nào đặt ở nước ngoài, ai là chủ quản dữ liệu, dữ liệu Việt Nam nào được xử lý ngoài lãnh thổ.",
+    "Rà soát thỏa thuận dịch vụ nội bộ tập đoàn để phân định trách nhiệm chủ quản và bên cung cấp dịch vụ theo Luật An ninh dữ liệu."
+   ],
+   "sources": [
+    {
+     "t": "Luật Dữ liệu số 60/2024/QH15 – bản Công báo số 1523+1524 (29/12/2024), đăng trên cổng angiang.gov.vn",
+     "u": "https://hoilhpn.angiang.gov.vn/wp-content/uploads/2025/03/luat60-DU-LIEU.pdf"
+    },
+    {
+     "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Phân loại dữ liệu theo 5 cấp độ rủi ro an ninh, song song với dữ liệu cốt lõi, quan trọng",
+   "article": "Điều 2, Điều 4, Điều 9 Luật số 39/2026/QH16 (so với khoản 6, 7 Điều 3 và Điều 13 Luật Dữ liệu 2024)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Luật Dữ liệu 2024 phân loại theo mức độ quan trọng thành dữ liệu cốt lõi, dữ liệu quan trọng và dữ liệu khác (Điều 13). Dữ liệu quan trọng là dữ liệu có thể tác động tới quốc phòng, an ninh, đối ngoại và các lĩnh vực tương tự; dữ liệu cốt lõi là dữ liệu quan trọng tác động trực tiếp; cả hai thuộc danh mục do Thủ tướng ban hành (khoản 6, 7 Điều 3). Chủ thể ngoài khu vực nhà nước cũng phải phân loại theo mức độ quan trọng.",
+   "new": "Điều 9 chia dữ liệu thành 5 cấp độ theo mức tổn hại nếu xảy ra sự cố: cấp 1 không hoặc gần như không gây hại; cấp 2 có thể gián đoạn hoạt động, gây hại quyền lợi; cấp 3 hại nghiêm trọng quyền lợi hoặc gây hại trật tự xã hội, lợi ích công cộng, an ninh quốc gia; cấp 4 hại đặc biệt nghiêm trọng trật tự xã hội, lợi ích công cộng hoặc hại nghiêm trọng an ninh quốc gia; cấp 5 hại đặc biệt nghiêm trọng an ninh quốc gia. Tập dữ liệu hỗn hợp chịu cấp cao nhất, trừ khi được phân vùng kỹ thuật và quản trị truy cập độc lập. Chủ quản tự xác định cấp độ, tự áp dụng biện pháp; Nhà nước chủ yếu hậu kiểm (Điều 4); không đánh giá lặp lại cùng đối tượng, cùng rủi ro trừ khi cấp độ thay đổi.",
+   "reason": {
+    "text": "Tờ trình chọn quản lý theo mức độ rủi ro, không áp nghĩa vụ đồng loạt cho mọi loại dữ liệu. Bộ trưởng Bộ Công an giải trình 5 cấp độ tương thích với 5 cấp độ hệ thống thông tin theo Luật An ninh mạng, dùng lại kết quả đã có, và không thay thế phân loại dữ liệu cốt lõi, quan trọng theo Luật Dữ liệu.",
+    "src": [
+     {
+      "t": "Bộ trưởng Bộ Công an trình Quốc hội dự án Luật An ninh dữ liệu (26/10/2026) – Báo Công lý",
+      "u": "https://congly.vn/bo-truong-bo-cong-an-trinh-quoc-hoi-du-an-luat-an-ninh-du-lieu-544731.html"
+     },
+     {
+      "t": "Hoàn thiện pháp luật về bảo vệ an ninh dữ liệu theo cấp độ rủi ro (04/11/2026) – Báo Tin tức và Dân tộc (TTXVN)",
+      "u": "https://baotintuc.vn/hoan-thien-phap-luat-ve-bao-ve-an-ninh-du-lieu-theo-cap-rui-ro-post1399825.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Đoàn Hùng Vũ, Đoàn đại biểu Quốc hội tỉnh Đồng Tháp",
+     "text": "Khi thảo luận dự thảo tại hội trường ngày 04/11/2026, đánh giá cao cách tiếp cận quản lý theo cấp độ rủi ro.",
+     "src": {
+      "t": "Hoàn thiện pháp luật về bảo vệ an ninh dữ liệu theo cấp độ rủi ro (04/11/2026) – Báo Tin tức và Dân tộc (TTXVN)",
+      "u": "https://baotintuc.vn/hoan-thien-phap-luat-ve-bao-ve-an-ninh-du-lieu-theo-cap-rui-ro-post1399825.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Đỗ Đức Hồng Hà, Đoàn đại biểu Quốc hội thành phố Hà Nội",
+     "text": "Khi thảo luận dự thảo tại Tổ ngày 26/10/2026, cảnh báo nguy cơ xung đột với Luật Dữ liệu khi dữ liệu cốt lõi theo danh mục của Thủ tướng có thể bị xếp vào cấp 3, 4 hoặc 5; đề nghị dữ liệu cốt lõi phải từ cấp 4 trở lên và có thủ tục khi cơ quan chuyên trách đơn phương nâng cấp độ.",
+     "src": {
+      "t": "Giảm chi phí tuân thủ cho doanh nghiệp trong Luật An ninh dữ liệu (26/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/tranh-trung-lap-thu-tuc-giam-thuc-chat-chi-phi-cho-doanh-nghiep-tai-du-an-luat-an-ninh-du-lieu.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Thị Việt Nga, Đoàn đại biểu Quốc hội thành phố Hải Phòng",
+     "text": "Khi thảo luận dự thảo ngày 04/11/2026, đề nghị tách tiêu chí rủi ro của dữ liệu khỏi yêu cầu bảo vệ hệ thống, giao Chính phủ hướng dẫn phương pháp, ngưỡng đánh giá và quy định nguyên tắc kế thừa kết quả phân loại dữ liệu cốt lõi, quan trọng.",
+     "src": {
+      "t": "Dự án Luật An ninh dữ liệu: Phân loại đúng rủi ro, tạo thuận lợi cho lưu chuyển dữ liệu xuyên biên giới (04/11/2026) – Báo Công luận",
+      "u": "https://congluan.vn/du-an-luat-an-ninh-du-lieu-phan-loai-dung-rui-ro-tao-thuan-loi-cho-luu-chuyen-du-lieu-xuyen-bien-gioi-post366233.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Phó Chủ tịch Quốc hội Nguyễn Hồng Diên",
+     "text": "Khi thảo luận dự thảo tại Tổ ngày 26/10/2026, đề nghị cụ thể hóa tiêu chí cấp độ và quy định cơ chế xử lý khi kết quả phân cấp của doanh nghiệp khác với đánh giá của cơ quan có thẩm quyền.",
+     "src": {
+      "t": "Giảm chi phí tuân thủ cho doanh nghiệp trong Luật An ninh dữ liệu (26/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/tranh-trung-lap-thu-tuc-giam-thuc-chat-chi-phi-cho-doanh-nghiep-tai-du-an-luat-an-ninh-du-lieu.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Doanh nghiệp sẽ chạy song song hai hệ phân loại (cốt lõi, quan trọng theo Luật Dữ liệu và 5 cấp độ theo luật mới); quy tắc tập dữ liệu hỗn hợp chịu cấp cao nhất khiến một hệ thống thương mại điện tử gộp dữ liệu khách hàng, thanh toán, vận chuyển dễ bị kéo lên cấp 3 nếu không phân vùng.",
+     "src": {
+      "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Lập danh mục dữ liệu và xác định sơ bộ cấp độ cho từng hệ thống; cân nhắc phân vùng kỹ thuật để tránh cả hệ thống bị kéo lên cấp cao nhất.",
+    "Khi thẩm định M&A: yêu cầu bên mục tiêu cung cấp kết quả phân loại dữ liệu theo Luật Dữ liệu và kế hoạch xác định cấp độ theo Luật An ninh dữ liệu."
+   ],
+   "sources": [
+    {
+     "t": "Luật Dữ liệu số 60/2024/QH15 – bản Công báo số 1523+1524 (29/12/2024), đăng trên cổng angiang.gov.vn",
+     "u": "https://hoilhpn.angiang.gov.vn/wp-content/uploads/2025/03/luat60-DU-LIEU.pdf"
+    },
+    {
+     "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Nghĩa vụ đánh giá, kiểm toán và thẩm định theo cấp độ; miễn cho doanh nghiệp nhỏ ở cấp 2",
+   "article": "Điều 10, Điều 11, Điều 12 Luật số 39/2026/QH16 (so với khoản 4 Điều 25 Luật Dữ liệu 2024 và khoản 11 Điều 17 Nghị định 165/2025/NĐ-CP)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Khoản 4 Điều 25 Luật Dữ liệu 2024 buộc chủ quản dữ liệu cốt lõi, dữ liệu quan trọng đánh giá rủi ro định kỳ và thông báo cho đơn vị chuyên trách về an ninh mạng thuộc Bộ Công an, Bộ Quốc phòng; chủ quản khác tự đánh giá, tự áp dụng biện pháp (khoản 3). Nghị định 165/2025/NĐ-CP cụ thể hóa: đánh giá rủi ro hằng năm theo Mẫu số 06, lưu để kiểm tra, không phải làm nếu đã có hồ sơ đánh giá tác động chuyển dữ liệu xuyên biên giới. Không có thủ tục thẩm định thiết kế hệ thống theo tiêu chí an ninh dữ liệu.",
+   "new": "Cấp 1 không lập hồ sơ; cấp 2 tự lập phương án bảo vệ rút gọn và lưu, riêng hộ kinh doanh, doanh nghiệp siêu nhỏ, nhỏ, khởi nghiệp sáng tạo được miễn nhưng vẫn áp dụng biện pháp cơ bản theo hướng dẫn của Bộ Công an; từ cấp 3 lập danh mục dữ liệu, đánh giá tác động rủi ro và kiểm toán định kỳ (chu kỳ do Chính phủ quy định); cấp 4, 5 còn phải gửi báo cáo kiểm toán cho cơ quan chuyên trách (Điều 11). Hệ thống cấp 1–3 tự thẩm định; hệ thống cấp 4, 5 phải được thẩm định hồ sơ thiết kế trước khi xây dựng và chỉ vận hành khi có văn bản đạt yêu cầu, do Bộ Công an (hoặc Bộ Quốc phòng, Ban Cơ yếu Chính phủ theo lĩnh vực) thực hiện cùng thẩm định an ninh mạng (Điều 12). Từ cấp 3, mọi giai đoạn vòng đời dữ liệu phải có biện pháp cụ thể (Điều 10).",
+   "reason": {
+    "text": "Tờ trình xác định chỉ giữ hai thủ tục hành chính (thẩm định thiết kế hệ thống cấp 4, 5 và chấp thuận chuyển dữ liệu cấp 4, 5 ra nước ngoài), cấp thấp tự đánh giá; giải trình của Bộ Công an cho biết doanh nghiệp nhỏ chỉ được miễn phương án cấp 2, còn nghĩa vụ đánh giá và kiểm toán từ cấp 3 được giữ.",
+    "src": [
+     {
+      "t": "Bộ trưởng Bộ Công an trình Quốc hội dự án Luật An ninh dữ liệu (26/10/2026) – Báo Công lý",
+      "u": "https://congly.vn/bo-truong-bo-cong-an-trinh-quoc-hoi-du-an-luat-an-ninh-du-lieu-544731.html"
+     },
+     {
+      "t": "Giải trình, làm rõ của Bộ Công an về dự án Luật An ninh dữ liệu (18/11/2026) – Công an tỉnh Thái Nguyên",
+      "u": "https://congan.thainguyen.gov.vn/index.php/tin-tuc/pho-bien-giao-duc-phap-luat/giai-trinh-lam-ro-cua-bo-cong-an-ve-cac-du-an-luat-do-bo-cong-an-chu-tri-xay-dung-trinh-quoc-hoi-khoa-xvi-tai-ky-hop-thu-2-lien-quan-den-luat-an-ninh-du-lieu-7982.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Lê Nhật Thành, Đoàn đại biểu Quốc hội thành phố Hà Nội",
+     "text": "Khi thảo luận dự thảo tại Tổ ngày 26/10/2026, đánh giá phần lớn doanh nghiệp không phải thêm thủ tục mới vì nghĩa vụ chặt hơn chỉ áp dụng từ cấp 4.",
+     "src": {
+      "t": "Giảm chi phí tuân thủ cho doanh nghiệp trong Luật An ninh dữ liệu (26/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/tranh-trung-lap-thu-tuc-giam-thuc-chat-chi-phi-cho-doanh-nghiep-tai-du-an-luat-an-ninh-du-lieu.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Thị Bích Đào, Đoàn đại biểu Quốc hội tỉnh Ninh Bình",
+     "text": "Khi thảo luận dự thảo tại Tổ ngày 26/10/2026, đề nghị tránh đặt nghĩa vụ vượt mức cần thiết với dữ liệu rủi ro thấp và xét hậu quả khi bất kỳ thuộc tính bảo mật, toàn vẹn, khả dụng nào bị xâm phạm.",
+     "src": {
+      "t": "Giảm chi phí tuân thủ cho doanh nghiệp trong Luật An ninh dữ liệu (26/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/tranh-trung-lap-thu-tuc-giam-thuc-chat-chi-phi-cho-doanh-nghiep-tai-du-an-luat-an-ninh-du-lieu.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Đoàn Hùng Vũ, Đoàn đại biểu Quốc hội tỉnh Đồng Tháp",
+     "text": "Khi thảo luận dự thảo ngày 04/11/2026, đề nghị nhân sự an ninh dữ liệu ở hệ thống cấp 5 phải chuyên trách, có chứng chỉ phù hợp và diễn tập hằng năm cả kịch bản sự cố do con người.",
+     "src": {
+      "t": "Hoàn thiện pháp luật về bảo vệ an ninh dữ liệu theo cấp độ rủi ro (04/11/2026) – Báo Tin tức và Dân tộc (TTXVN)",
+      "u": "https://baotintuc.vn/hoan-thien-phap-luat-ve-bao-ve-an-ninh-du-lieu-theo-cap-rui-ro-post1399825.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nhận xét của bản tin",
+     "text": "Chu kỳ kiểm toán từ cấp 3 và thời hạn thẩm định thiết kế cấp 4, 5 chưa có trong luật mà giao Chính phủ; trước khi có nghị định, doanh nghiệp khó dự toán chi phí tuân thủ cho dự án hệ thống mới.",
+     "src": {
+      "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với dự án đầu tư hạ tầng số (trung tâm dữ liệu, nền tảng thanh toán) của nhà đầu tư nước ngoài, nếu hệ thống thuộc cấp 4, 5 thì thẩm định thiết kế trở thành điều kiện tiên quyết trước khi xây dựng; cần đưa vào tiến độ dự án và điều kiện tiên quyết của giao dịch.",
+     "src": {
+      "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Dự trù ngân sách kiểm toán an ninh dữ liệu định kỳ cho hệ thống từ cấp 3; tận dụng chứng nhận theo tiêu chuẩn đã có để thay thế một phần nội dung kiểm toán.",
+    "Với hệ thống mới dự kiến cấp 4, 5: nộp hồ sơ thẩm định thiết kế gộp với thẩm định an ninh mạng trước khi xây dựng."
+   ],
+   "sources": [
+    {
+     "t": "Luật Dữ liệu số 60/2024/QH15 – bản Công báo số 1523+1524 (29/12/2024), đăng trên cổng angiang.gov.vn",
+     "u": "https://hoilhpn.angiang.gov.vn/wp-content/uploads/2025/03/luat60-DU-LIEU.pdf"
+    },
+    {
+     "t": "Nghị định số 165/2025/NĐ-CP quy định chi tiết Luật Dữ liệu – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-165-2025-ND-CP-huong-dan-Luat-Du-lieu-663547.aspx"
+    },
+    {
+     "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Chuyển dữ liệu ra nước ngoài theo cấp độ: thay cơ chế dữ liệu cốt lõi, quan trọng của Luật Dữ liệu",
+   "article": "Điều 19 và khoản 2 Điều 26 (bãi bỏ Điều 23 Luật Dữ liệu 2024) Luật số 39/2026/QH16",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 23 Luật Dữ liệu 2024 cho tự do chuyển dữ liệu từ nước ngoài vào Việt Nam; với dữ liệu cốt lõi, quan trọng, ba hoạt động bị coi là xuyên biên giới: chuyển dữ liệu đang lưu ở Việt Nam sang hệ thống ở nước ngoài, chuyển cho tổ chức nước ngoài, và dùng nền tảng ngoài lãnh thổ để xử lý. Nghị định 165/2025/NĐ-CP: chuyển dữ liệu cốt lõi phải có báo cáo đánh giá tác động gửi Bộ Công an (hoặc Bộ Quốc phòng) và chỉ chuyển sau khi có kết quả đạt, thời hạn xử lý 10 ngày, phức tạp không quá 15 ngày; dữ liệu quan trọng không cần chấp thuận nhưng phải gửi hồ sơ trước ít nhất 15 ngày; đánh giá thường làm một lần, cập nhật khi thay đổi mục đích, loại dữ liệu, bên nhận.",
+   "new": "Điều 19 giữ ba hoạt động bị coi là chuyển xuyên biên giới nhưng phân tầng theo cấp độ: cấp 1, 2 theo luật chuyên ngành; cấp 3 chủ quản tự đánh giá và lưu hồ sơ; cấp 4, 5 phải có văn bản chấp thuận của cơ quan có thẩm quyền, do cơ quan chuyên trách chủ trì thẩm định; dữ liệu cấp 5 đặc biệt quan trọng về quốc phòng, an ninh, chủ quyền không được chuyển, trừ khi Thủ tướng cho phép. Không coi là chuyển xuyên biên giới: truyền qua hệ thống mà bên nước ngoài không có quyền truy cập, và lưu dữ liệu cấp 3 ở nước ngoài đã mã hóa với khóa giải mã do chủ quản tại Việt Nam nắm giữ. Người đứng đầu cơ quan chuyên trách được dừng, tạm dừng khi có nguy cơ trực tiếp. Văn bản chấp thuận đã cấp trước 01/7/2027 còn giá trị đến hết hạn, trừ khi thay đổi mục đích, loại dữ liệu, bên nhận, quốc gia hoặc biện pháp bảo vệ (Điều 27).",
+   "reason": {
+    "text": "Chính phủ đặt chấp thuận chuyển dữ liệu cấp 4, 5 là một trong hai thủ tục hành chính duy nhất, áp dụng nguyên tắc một hồ sơ, một thủ tục cho dữ liệu cá nhân từ cấp 3; sau thảo luận, cơ quan soạn thảo bổ sung trường hợp lưu trữ mã hóa ở nước ngoài và giới hạn phạm vi tạm dừng chuyển dữ liệu.",
+    "src": [
+     {
+      "t": "Bộ trưởng Bộ Công an trình Quốc hội dự án Luật An ninh dữ liệu (26/10/2026) – Báo Công lý",
+      "u": "https://congly.vn/bo-truong-bo-cong-an-trinh-quoc-hoi-du-an-luat-an-ninh-du-lieu-544731.html"
+     },
+     {
+      "t": "Giải trình, làm rõ của Bộ Công an về dự án Luật An ninh dữ liệu (18/11/2026) – Công an tỉnh Thái Nguyên",
+      "u": "https://congan.thainguyen.gov.vn/index.php/tin-tuc/pho-bien-giao-duc-phap-luat/giai-trinh-lam-ro-cua-bo-cong-an-ve-cac-du-an-luat-do-bo-cong-an-chu-tri-xay-dung-trinh-quoc-hoi-khoa-xvi-tai-ky-hop-thu-2-lien-quan-den-luat-an-ninh-du-lieu-7982.html"
+     },
+     {
+      "t": "Công bố lệnh của Chủ tịch nước về 19 luật, bộ luật được Quốc hội thông qua (11/12/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-19-luat-bo-luat-duoc-quoc-hoi-thong-qua-post1153976.vnp"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Doanh nghiệp dùng điện toán đám mây nước ngoài có lối thoát rõ: dữ liệu cấp 3 lưu ở nước ngoài, mã hóa và giữ khóa tại Việt Nam không bị coi là chuyển xuyên biên giới; dữ liệu cấp 3 chỉ cần tự đánh giá, nhẹ hơn chế độ chấp thuận trước cho dữ liệu cốt lõi theo Nghị định 165/2025/NĐ-CP.",
+     "src": {
+      "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Vũ Trung, Đoàn đại biểu Quốc hội Thành phố Hồ Chí Minh",
+     "text": "Khi thảo luận dự thảo ngày 04/11/2026, đề nghị luật hóa ba cơ chế theo rủi ro, không xin lại chấp thuận cho luồng chuyển định kỳ không đổi, và quy định thời hạn xử lý, nghĩa vụ nêu lý do khi từ chối; luật cuối vẫn chưa ghi thời hạn xử lý.",
+     "src": {
+      "t": "Cần luật hóa cơ chế chuyển và xử lý dữ liệu xuyên biên giới (04/11/2026) – Báo Đầu tư",
+      "u": "https://baodautu.vn/can-luat-hoa-co-che-chuyen-va-xu-ly-du-lieu-xuyen-bien-gioi-d737056.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Nguyễn Thị Việt Nga, Đoàn đại biểu Quốc hội thành phố Hải Phòng",
+     "text": "Khi thảo luận dự thảo ngày 04/11/2026, cho rằng dự thảo chưa chỉ rõ nhóm dữ liệu cấp 5 bị cấm chuyển và ngoại lệ không nên dựa trên tên gọi hoạt động mà phải dựa vào quyền tiếp cận của bên nước ngoài, khả năng kiểm soát của chủ quản.",
+     "src": {
+      "t": "Dự án Luật An ninh dữ liệu: Phân loại đúng rủi ro, tạo thuận lợi cho lưu chuyển dữ liệu xuyên biên giới (04/11/2026) – Báo Công luận",
+      "u": "https://congluan.vn/du-an-luat-an-ninh-du-lieu-phan-loai-dung-rui-ro-tao-thuan-loi-cho-luu-chuyen-du-lieu-xuyen-bien-gioi-post366233.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Phó Chủ tịch Quốc hội Nguyễn Hồng Diên",
+     "text": "Khi thảo luận dự thảo tại Tổ ngày 26/10/2026, đề nghị phân biệt lưu trữ, khai thác ở nước ngoài với truy cập kỹ thuật từ xa có kiểm soát.",
+     "src": {
+      "t": "Giảm chi phí tuân thủ cho doanh nghiệp trong Luật An ninh dữ liệu (26/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/tranh-trung-lap-thu-tuc-giam-thuc-chat-chi-phi-cho-doanh-nghiep-tai-du-an-luat-an-ninh-du-lieu.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Rödl & Partner (Hanh Pham, Michael Wekezer)",
+     "text": "Bản tin ngày 30/10/2026 về dự thảo nhận định quy định chuyển dữ liệu ra nước ngoài có thể tác động tới doanh nghiệp đa quốc gia dùng máy chủ, đám mây, cơ sở dữ liệu khu vực ở nước ngoài.",
+     "src": {
+      "t": "Vietnam: Draft law on data security – What enterprises must prepare for (30/10/2026) – Rödl & Partner",
+      "u": "https://www.roedl.com/en/insights/vietnam-draft-law-data-security/"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Trong M&A có bên mua nước ngoài, việc chia sẻ dữ liệu của bên mục tiêu vào phòng dữ liệu (data room) hoặc tích hợp hệ thống sau giao dịch có thể là chuyển dữ liệu cho tổ chức nước ngoài; với dữ liệu cấp 4, 5 phải có chấp thuận trước, nên cần ẩn danh hoặc giữ dữ liệu trong nước khi thẩm định.",
+     "src": {
+      "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát toàn bộ luồng dữ liệu ra nước ngoài (đám mây, hỗ trợ kỹ thuật từ xa, báo cáo tập đoàn) và gắn cấp độ; với cấp 3 lập hồ sơ tự đánh giá trước 01/7/2027.",
+    "Cân nhắc kiến trúc mã hóa với khóa giải mã quản lý tại Việt Nam cho dữ liệu cấp 3 lưu ở nước ngoài.",
+    "Kiểm tra thời hạn và phạm vi các văn bản chấp thuận theo Nghị định 165/2025/NĐ-CP đã có; nếu thay đổi bên nhận, quốc gia, mục đích phải làm hồ sơ mới."
+   ],
+   "sources": [
+    {
+     "t": "Luật Dữ liệu số 60/2024/QH15 – bản Công báo số 1523+1524 (29/12/2024), đăng trên cổng angiang.gov.vn",
+     "u": "https://hoilhpn.angiang.gov.vn/wp-content/uploads/2025/03/luat60-DU-LIEU.pdf"
+    },
+    {
+     "t": "Nghị định số 165/2025/NĐ-CP quy định chi tiết Luật Dữ liệu – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-165-2025-ND-CP-huong-dan-Luat-Du-lieu-663547.aspx"
+    },
+    {
+     "t": "Hướng dẫn thủ tục đánh giá tác động chuyển, xử lý dữ liệu xuyên biên giới (26/11/2025) – HM&P Law",
+     "u": "https://hmplaw.vn/vi/huong-dan-thu-tuc-danh-gia-tac-dong-chuyen-xu-ly-du-lieu-xuyen-bien-gioi"
+    },
+    {
+     "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "An ninh dữ liệu trong đầu tư, M&A, chuyển nhượng vốn: lấy ý kiến bắt buộc khi đổi quyền kiểm soát dữ liệu cấp 4, 5",
+   "article": "Điều 20 Luật số 39/2026/QH16",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Luật Dữ liệu 2024 không có quy định riêng về dữ liệu khi doanh nghiệp hợp nhất, sáp nhập hoặc chuyển nhượng vốn; Nghị định 165/2025/NĐ-CP cũng không đặt yêu cầu lấy ý kiến về an ninh dữ liệu trong giao dịch. Yếu tố dữ liệu chỉ được xem xét gián tiếp qua các thủ tục đầu tư, doanh nghiệp, cạnh tranh hiện hành (như đăng ký góp vốn, mua cổ phần của nhà đầu tư nước ngoài, thông báo tập trung kinh tế).",
+   "new": "Điều 20 không lập giấy phép riêng: yếu tố an ninh dữ liệu được lồng vào thủ tục đầu tư, doanh nghiệp, cạnh tranh hiện có. Khi giao dịch đầu tư, M&A, chuyển nhượng vốn hoặc chuyển giao công nghệ làm thay đổi quyền kiểm soát dữ liệu cấp 4, 5 hoặc hệ thống trọng yếu, cơ quan giải quyết thủ tục phải lấy ý kiến cơ quan chuyên trách; ý kiến bằng văn bản là căn cứ bắt buộc. Nếu cơ quan ra quyết định không theo kết luận có nguy cơ thì phải báo cáo Thủ tướng. Các bên được giải trình, trừ phần thuộc bí mật nhà nước. Ngoài ra, điểm đ khoản 3 Điều 10 buộc có phương án bảo vệ dữ liệu khi chia, tách, sáp nhập, tổ chức lại, chấm dứt hoạt động, dữ liệu phải được chuyển giao hoặc tiêu hủy.",
+   "reason": {
+    "text": "Cơ quan soạn thảo chọn không tạo thẩm định an ninh dữ liệu độc lập khi M&A mà tích hợp vào thủ tục hiện hành, phù hợp chủ trương cắt giảm thủ tục; đại biểu đề nghị làm rõ trường hợp doanh nghiệp chấm dứt do chia, tách, hợp nhất, sáp nhập, và Bộ Công an cam kết bổ sung quy định bàn giao dữ liệu trong giai đoạn chuyển tiếp.",
+    "src": [
+     {
+      "t": "12 điểm mới, nội dung đáng chú ý của Luật An ninh dữ liệu 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-noi-dung-dang-chu-y-cua-luat-an-ninh-du-lieu-2026-883-117315-article.html"
+     },
+     {
+      "t": "Giảm chi phí tuân thủ cho doanh nghiệp trong Luật An ninh dữ liệu (26/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/tranh-trung-lap-thu-tuc-giam-thuc-chat-chi-phi-cho-doanh-nghiep-tai-du-an-luat-an-ninh-du-lieu.htm"
+     },
+     {
+      "t": "Giải trình, làm rõ của Bộ Công an về dự án Luật An ninh dữ liệu (18/11/2026) – Công an tỉnh Thái Nguyên",
+      "u": "https://congan.thainguyen.gov.vn/index.php/tin-tuc/pho-bien-giao-duc-phap-luat/giai-trinh-lam-ro-cua-bo-cong-an-ve-cac-du-an-luat-do-bo-cong-an-chu-tri-xay-dung-trinh-quoc-hoi-khoa-xvi-tai-ky-hop-thu-2-lien-quan-den-luat-an-ninh-du-lieu-7982.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Không có thêm một giấy phép riêng giúp tránh kéo dài lịch trình giao dịch; với phần lớn thương vụ (dữ liệu dưới cấp 4) không phát sinh bước mới.",
+     "src": {
+      "t": "12 điểm mới, nội dung đáng chú ý của Luật An ninh dữ liệu 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-noi-dung-dang-chu-y-cua-luat-an-ninh-du-lieu-2026-883-117315-article.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Hải Dũng, Đoàn đại biểu Quốc hội tỉnh Ninh Bình",
+     "text": "Khi thảo luận dự thảo tại Tổ ngày 26/10/2026, đề nghị làm rõ việc bảo vệ dữ liệu khi doanh nghiệp chấm dứt do chia, tách, hợp nhất, sáp nhập và dẫn chiếu pháp luật doanh nghiệp, phá sản.",
+     "src": {
+      "t": "Giảm chi phí tuân thủ cho doanh nghiệp trong Luật An ninh dữ liệu (26/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/tranh-trung-lap-thu-tuc-giam-thuc-chat-chi-phi-cho-doanh-nghiep-tai-du-an-luat-an-ninh-du-lieu.htm"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nhận xét của bản tin",
+     "text": "Luật chưa định nghĩa “thay đổi quyền kiểm soát dữ liệu” (ngưỡng sở hữu, quyền chỉ định quản lý hay quyền truy cập) và chưa có thời hạn cho ý kiến của cơ quan chuyên trách; ý kiến lại mang tính bắt buộc, nên có thể trở thành nút thắt của lịch trình hoàn tất giao dịch.",
+     "src": {
+      "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với bên mua nước ngoài nhắm tới doanh nghiệp công nghệ tài chính, viễn thông, nền tảng thương mại điện tử quy mô lớn hoặc trung tâm dữ liệu, cần đánh giá sớm bên mục tiêu có giữ dữ liệu cấp 4, 5 không, vì kết luận có nguy cơ có thể dẫn tới từ chối thủ tục đầu tư hoặc cạnh tranh.",
+     "src": {
+      "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Bổ sung mục an ninh dữ liệu vào danh mục thẩm định M&A: cấp độ dữ liệu, hệ thống trọng yếu, kết quả thẩm định, kiểm toán và sự cố đã báo cáo.",
+    "Đưa ý kiến chấp thuận của cơ quan chuyên trách (nếu áp dụng) thành điều kiện tiên quyết, kèm điều khoản ngày dừng dài hơn trong hợp đồng mua bán cổ phần, phần vốn góp.",
+    "Lập phương án bàn giao hoặc tiêu hủy dữ liệu khi sáp nhập, chia, tách theo điểm đ khoản 3 Điều 10."
+   ],
+   "sources": [
+    {
+     "t": "Luật Dữ liệu số 60/2024/QH15 – bản Công báo số 1523+1524 (29/12/2024), đăng trên cổng angiang.gov.vn",
+     "u": "https://hoilhpn.angiang.gov.vn/wp-content/uploads/2025/03/luat60-DU-LIEU.pdf"
+    },
+    {
+     "t": "Nghị định số 165/2025/NĐ-CP quy định chi tiết Luật Dữ liệu – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-165-2025-ND-CP-huong-dan-Luat-Du-lieu-663547.aspx"
+    },
+    {
+     "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+    },
+    {
+     "t": "12 điểm mới, nội dung đáng chú ý của Luật An ninh dữ liệu 2026 – LuatVietnam",
+     "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-noi-dung-dang-chu-y-cua-luat-an-ninh-du-lieu-2026-883-117315-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Giao dữ liệu cho bên cung cấp dịch vụ: cấm giữ bản sao, ủy quyền lại cần đồng ý bằng văn bản",
+   "article": "Điều 18 Luật số 39/2026/QH16 (so với khoản 3 Điều 16, khoản 9 Điều 17 Nghị định 165/2025/NĐ-CP)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Nghị định 165/2025/NĐ-CP chỉ cho cung cấp, thuê ngoài xử lý dữ liệu cốt lõi, quan trọng theo hợp đồng xác định mục đích, phạm vi, nghĩa vụ bảo mật; chủ quản phải kiểm tra năng lực bảo vệ dữ liệu của bên xử lý và lưu hồ sơ chia sẻ dữ liệu quan trọng ít nhất 3 năm. Không có quy định chung về nghĩa vụ trả, hủy dữ liệu khi chấm dứt hợp đồng hay giới hạn ủy quyền lại cho mọi loại dữ liệu theo mức rủi ro.",
+   "new": "Chủ quản vẫn chịu trách nhiệm khi giao bên thứ ba xử lý. Bên cung cấp dịch vụ chỉ xử lý trong phạm vi được giao, phải bàn giao hoặc tiêu hủy dữ liệu và không được giữ bản sao khi kết thúc hợp đồng (trừ khi luật khác quy định), phải báo ngay khi có nguy cơ lộ dữ liệu. Với dữ liệu từ cấp 3, việc ủy quyền lại cho bên thứ ba khác cần chủ quản đồng ý bằng văn bản và bên nhận phải chịu nghĩa vụ không thấp hơn.",
+   "reason": {
+    "text": "Nhiều sự cố bắt nguồn từ nhân viên bên thứ ba không được giám sát và quyền quản trị quá rộng; luật đưa trách nhiệm chuỗi cung ứng thành quy định chung để bảo vệ dữ liệu suốt vòng đời.",
+    "src": [
+     {
+      "t": "Hoàn thiện pháp luật về bảo vệ an ninh dữ liệu theo cấp độ rủi ro (04/11/2026) – Báo Tin tức và Dân tộc (TTXVN)",
+      "u": "https://baotintuc.vn/hoan-thien-phap-luat-ve-bao-ve-an-ninh-du-lieu-theo-cap-rui-ro-post1399825.html"
+     },
+     {
+      "t": "12 điểm mới, nội dung đáng chú ý của Luật An ninh dữ liệu 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-noi-dung-dang-chu-y-cua-luat-an-ninh-du-lieu-2026-883-117315-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Đoàn Hùng Vũ, Đoàn đại biểu Quốc hội tỉnh Đồng Tháp",
+     "text": "Khi thảo luận dự thảo ngày 04/11/2026, chỉ ra nhiều sự cố bắt đầu từ nhân viên bên thứ ba không được giám sát, đề nghị luật quy định rõ yếu tố con người.",
+     "src": {
+      "t": "Hoàn thiện pháp luật về bảo vệ an ninh dữ liệu theo cấp độ rủi ro (04/11/2026) – Báo Tin tức và Dân tộc (TTXVN)",
+      "u": "https://baotintuc.vn/hoan-thien-phap-luat-ve-bao-ve-an-ninh-du-lieu-theo-cap-rui-ro-post1399825.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Hung Pham, IPSIP Vietnam",
+     "text": "Bản tin ngày 21/11/2026 khuyến nghị ghi rõ ranh giới kiểm soát kỹ thuật vào hợp đồng mẫu với nhà cung cấp đám mây và chuẩn hóa biên bản bàn giao, xóa dữ liệu khi kết thúc hợp đồng.",
+     "src": {
+      "t": "Vietnam Data Security Law Passed: Key Points for Businesses (21/11/2026) – IPSIP Vietnam",
+      "u": "https://www.ipsip.vn/en/post/vietnam-passes-data-security-law-what-businesses-need-to-know-before-july-2027"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với sàn thương mại điện tử dùng nhiều nhà cung cấp (thanh toán, vận chuyển, chăm sóc khách hàng thuê ngoài), chuỗi ủy quyền lại dữ liệu cấp 3 phải có đồng ý bằng văn bản; hợp đồng hiện hành cho phép nhà cung cấp tự thuê bên phụ cần được sửa.",
+     "src": {
+      "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát, sửa hợp đồng xử lý dữ liệu với nhà cung cấp: điều khoản trả hoặc hủy dữ liệu, cấm giữ bản sao, báo cáo nguy cơ lộ lọt, hạn chế ủy quyền lại.",
+    "Trong M&A, kiểm tra hợp đồng thuê ngoài trọng yếu của bên mục tiêu có đáp ứng Điều 18 không."
+   ],
+   "sources": [
+    {
+     "t": "Nghị định số 165/2025/NĐ-CP quy định chi tiết Luật Dữ liệu – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-165-2025-ND-CP-huong-dan-Luat-Du-lieu-663547.aspx"
+    },
+    {
+     "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Báo cáo sự cố, thông báo người bị ảnh hưởng và biện pháp kỹ thuật khẩn cấp",
+   "article": "Khoản 4 Điều 6, Điều 21, Điều 22 Luật số 39/2026/QH16 (so với khoản 3 Điều 22 Luật Dữ liệu 2024 và Điều 19 Nghị định 165/2025/NĐ-CP)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Nghị định 165/2025/NĐ-CP buộc chủ quản thông báo kịp thời cho chủ sở hữu dữ liệu khi sự cố có thể gây hại, báo cáo sự cố liên quan dữ liệu cốt lõi, quan trọng cho Bộ Công an hoặc Bộ Quốc phòng sớm nhất có thể và diễn tập 6 tháng một lần. Luật Dữ liệu 2024 cho cơ quan có thẩm quyền giải mã dữ liệu không cần đồng ý trong tình trạng khẩn cấp, nguy cơ đe dọa an ninh quốc gia, thảm họa, phòng chống bạo loạn, khủng bố.",
+   "new": "Sự cố cấp 1, 2 tự xử lý, không phải báo cáo theo luật này; từ cấp 3 phải báo cáo cơ quan chuyên trách trong thời hạn Chính phủ quy định; cấp 4, 5 và hạ tầng trọng yếu phải giám sát thường xuyên và chia sẻ chỉ báo tấn công. Khi sự cố ảnh hưởng trực tiếp người khác phải thông báo cho họ; sau khắc phục phải kiểm tra an ninh trước khi vận hành lại. Che giấu sự cố phải báo cáo là hành vi bị cấm. Biện pháp kỹ thuật khẩn cấp (chặn dữ liệu, vô hiệu hóa truy cập, chặn luồng truyền, tạm dừng hệ thống, dịch vụ hoặc mô hình trí tuệ nhân tạo) chỉ áp dụng khi lộ dữ liệu cấp 4, 5 hoặc xâm phạm đang diễn ra với dữ liệu từ cấp 3 mà chủ quản không ngăn được; tối đa 30 ngày, gia hạn tối đa 2 lần, mỗi lần 15 ngày; quyết định bằng lời nói phải ra văn bản trong 24 giờ.",
+   "reason": {
+    "text": "Báo cáo thẩm tra của Ủy ban Quốc phòng, An ninh và Đối ngoại đề nghị quy định rõ điều kiện, phạm vi, thẩm quyền áp dụng biện pháp có thể hạn chế quyền; Chính phủ chỉnh lý bổ sung thông tin cho người bị ảnh hưởng và kiểm soát chặt biện pháp kỹ thuật khẩn cấp.",
+    "src": [
+     {
+      "t": "Bộ trưởng Bộ Công an trình Quốc hội dự án Luật An ninh dữ liệu (26/10/2026) – Báo Công lý",
+      "u": "https://congly.vn/bo-truong-bo-cong-an-trinh-quoc-hoi-du-an-luat-an-ninh-du-lieu-544731.html"
+     },
+     {
+      "t": "Công bố lệnh của Chủ tịch nước về 19 luật, bộ luật được Quốc hội thông qua (11/12/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-19-luat-bo-luat-duoc-quoc-hoi-thong-qua-post1153976.vnp"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Vũ Trung, Đoàn đại biểu Quốc hội Thành phố Hồ Chí Minh",
+     "text": "Khi thảo luận dự thảo ngày 04/11/2026, đề nghị báo cáo sự cố từ cấp 3 chậm nhất 24 giờ và thông báo cho người bị ảnh hưởng dữ liệu nào bị lộ, cần làm gì; luật cuối giao Chính phủ quy định thời hạn.",
+     "src": {
+      "t": "Hoàn thiện pháp luật về bảo vệ an ninh dữ liệu theo cấp độ rủi ro (04/11/2026) – Báo Tin tức và Dân tộc (TTXVN)",
+      "u": "https://baotintuc.vn/hoan-thien-phap-luat-ve-bao-ve-an-ninh-du-lieu-theo-cap-rui-ro-post1399825.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Phó Chủ tịch Quốc hội Nguyễn Hồng Diên",
+     "text": "Khi thảo luận dự thảo tại Tổ ngày 26/10/2026, đề nghị làm rõ tiêu chí “đặc biệt nghiêm trọng” và căn cứ gia hạn biện pháp khẩn cấp (dự thảo cho tới 90 ngày); luật cuối giới hạn tổng tối đa 60 ngày.",
+     "src": {
+      "t": "Giảm chi phí tuân thủ cho doanh nghiệp trong Luật An ninh dữ liệu (26/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/tranh-trung-lap-thu-tuc-giam-thuc-chat-chi-phi-cho-doanh-nghiep-tai-du-an-luat-an-ninh-du-lieu.htm"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Thời hạn tối đa và yêu cầu văn bản trong 24 giờ giúp doanh nghiệp có căn cứ khiếu nại khi bị tạm dừng hệ thống; so với dự thảo, thời gian tạm dừng tối đa đã được rút ngắn.",
+     "src": {
+      "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với sàn thương mại điện tử, biện pháp tạm dừng dịch vụ hoặc chặn luồng dữ liệu có thể làm gián đoạn kinh doanh tới 60 ngày; nên đưa rủi ro này vào điều khoản bất khả kháng, cam kết dịch vụ và bảo hiểm rủi ro mạng.",
+     "src": {
+      "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Cập nhật quy trình ứng phó sự cố: phân loại theo cấp độ, đầu mối báo cáo cơ quan chuyên trách, mẫu thông báo người bị ảnh hưởng (phối hợp nghĩa vụ thông báo theo pháp luật bảo vệ dữ liệu cá nhân).",
+    "Khi thẩm định M&A: yêu cầu nhật ký sự cố và chứng cứ đã báo cáo; đưa cam đoan về việc không che giấu sự cố vào hợp đồng."
+   ],
+   "sources": [
+    {
+     "t": "Luật Dữ liệu số 60/2024/QH15 – bản Công báo số 1523+1524 (29/12/2024), đăng trên cổng angiang.gov.vn",
+     "u": "https://hoilhpn.angiang.gov.vn/wp-content/uploads/2025/03/luat60-DU-LIEU.pdf"
+    },
+    {
+     "t": "Nghị định số 165/2025/NĐ-CP quy định chi tiết Luật Dữ liệu – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-165-2025-ND-CP-huong-dan-Luat-Du-lieu-663547.aspx"
+    },
+    {
+     "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Trí tuệ nhân tạo và công nghệ mới: cấm đầu độc dữ liệu, an ninh từ khâu thiết kế, cơ chế ngắt khẩn cấp",
+   "article": "Khoản 2, khoản 8 Điều 6; Điều 15 Luật số 39/2026/QH16",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Luật Dữ liệu 2024 cấm làm giả, làm sai lệch dữ liệu trong cơ sở dữ liệu của cơ quan Đảng, Nhà nước, tổ chức chính trị – xã hội và cố ý cung cấp dữ liệu sai lệch (Điều 10), nhưng không có quy định riêng về dữ liệu huấn luyện trí tuệ nhân tạo, hành vi đầu độc dữ liệu hay nghĩa vụ an ninh đối với hệ thống trí tuệ nhân tạo.",
+   "new": "Luật định nghĩa và cấm đầu độc dữ liệu (đưa dữ liệu sai lệch vào tập huấn luyện trí tuệ nhân tạo hoặc cơ sở dữ liệu nhằm thao túng kết quả) và cấm dùng trái phép dữ liệu quốc phòng, an ninh từ cấp 3 để huấn luyện trí tuệ nhân tạo. Tổ chức phát triển, triển khai công nghệ mới, trí tuệ nhân tạo phải tích hợp an ninh từ khâu thiết kế, loại bỏ dữ liệu huấn luyện bị đầu độc, độc hại; hệ thống xử lý dữ liệu từ cấp 3 phải có cơ chế can thiệp, tạm dừng khi phát hiện sự cố. Bộ Công an đánh giá hệ thống trí tuệ nhân tạo xử lý dữ liệu từ cấp 3 (trừ hệ thống quân sự, Ban Cơ yếu).",
+   "reason": {
+    "text": "Tờ trình nêu nhu cầu ứng phó thách thức từ công nghệ mới; dự án luật bao gồm nội dung về trí tuệ nhân tạo và hợp tác quốc tế trong bảo vệ an ninh dữ liệu.",
+    "src": [
+     {
+      "t": "Bộ trưởng Bộ Công an trình Quốc hội dự án Luật An ninh dữ liệu (26/10/2026) – Báo Công lý",
+      "u": "https://congly.vn/bo-truong-bo-cong-an-trinh-quoc-hoi-du-an-luat-an-ninh-du-lieu-544731.html"
+     },
+     {
+      "t": "12 điểm mới, nội dung đáng chú ý của Luật An ninh dữ liệu 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-noi-dung-dang-chu-y-cua-luat-an-ninh-du-lieu-2026-883-117315-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Doanh nghiệp dùng dữ liệu khách hàng để huấn luyện mô hình gợi ý, chấm điểm tín dụng, phát hiện gian lận cần chứng minh kiểm soát chất lượng dữ liệu huấn luyện và có cơ chế tạm dừng; nếu xử lý dữ liệu từ cấp 3 có thể bị Bộ Công an đánh giá.",
+     "src": {
+      "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nhận xét của bản tin",
+     "text": "Phạm vi “đánh giá hệ thống trí tuệ nhân tạo xử lý dữ liệu từ cấp 3” chưa rõ là thủ tục trước hay hậu kiểm và có trùng với nghĩa vụ theo pháp luật về trí tuệ nhân tạo hay không; Điều 3 chỉ nói mỗi luật điều chỉnh lĩnh vực của mình.",
+     "src": {
+      "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Khi mua lại doanh nghiệp công nghệ có tài sản là mô hình trí tuệ nhân tạo, cần thẩm định nguồn gốc, quyền sử dụng dữ liệu huấn luyện và cơ chế ngắt khẩn cấp như một phần giá trị tài sản.",
+     "src": {
+      "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Lập hồ sơ quản trị dữ liệu huấn luyện (nguồn, kiểm tra sai lệch, nhật ký) cho các mô hình trí tuệ nhân tạo đang vận hành.",
+    "Thiết kế cơ chế can thiệp, tạm dừng cho hệ thống trí tuệ nhân tạo xử lý dữ liệu từ cấp 3."
+   ],
+   "sources": [
+    {
+     "t": "Luật Dữ liệu số 60/2024/QH15 – bản Công báo số 1523+1524 (29/12/2024), đăng trên cổng angiang.gov.vn",
+     "u": "https://hoilhpn.angiang.gov.vn/wp-content/uploads/2025/03/luat60-DU-LIEU.pdf"
+    },
+    {
+     "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật An ninh dữ liệu số 39/2026/QH16 – toàn văn trên LuatVietnam",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/khoa-hoc/luat-an-ninh-du-lieu-2026-so-39-2026-qh16-460241-d1.html"
+  },
+  {
+   "t": "12 điểm mới, nội dung đáng chú ý của Luật An ninh dữ liệu 2026 – LuatVietnam",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-noi-dung-dang-chu-y-cua-luat-an-ninh-du-lieu-2026-883-117315-article.html"
+  },
+  {
+   "t": "Luật Dữ liệu số 60/2024/QH15 – bản Công báo số 1523+1524 (29/12/2024), đăng trên cổng angiang.gov.vn",
+   "o": "Quốc hội (Công báo)",
+   "u": "https://hoilhpn.angiang.gov.vn/wp-content/uploads/2025/03/luat60-DU-LIEU.pdf"
+  },
+  {
+   "t": "Nghị định số 165/2025/NĐ-CP quy định chi tiết Luật Dữ liệu – toàn văn trên Thư viện Pháp luật",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-165-2025-ND-CP-huong-dan-Luat-Du-lieu-663547.aspx"
+  },
+  {
+   "t": "Bộ trưởng Bộ Công an trình Quốc hội dự án Luật An ninh dữ liệu (26/10/2026) – Báo Công lý",
+   "o": "Báo Công lý",
+   "u": "https://congly.vn/bo-truong-bo-cong-an-trinh-quoc-hoi-du-an-luat-an-ninh-du-lieu-544731.html"
+  },
+  {
+   "t": "Giải trình, làm rõ của Bộ Công an về dự án Luật An ninh dữ liệu (18/11/2026) – Công an tỉnh Thái Nguyên",
+   "o": "Công an tỉnh Thái Nguyên",
+   "u": "https://congan.thainguyen.gov.vn/index.php/tin-tuc/pho-bien-giao-duc-phap-luat/giai-trinh-lam-ro-cua-bo-cong-an-ve-cac-du-an-luat-do-bo-cong-an-chu-tri-xay-dung-trinh-quoc-hoi-khoa-xvi-tai-ky-hop-thu-2-lien-quan-den-luat-an-ninh-du-lieu-7982.html"
+  },
+  {
+   "t": "Quốc hội thông qua Luật An ninh dữ liệu (20/11/2026) – Cổng thông tin Bộ Công an",
+   "o": "Bộ Công an",
+   "u": "https://bocongan.gov.vn/chinh-sach-phap-luat/bai-viet/quoc-hoi-thong-qua-luat-an-ninh-du-lieu-1795173003"
+  },
+  {
+   "t": "Công bố lệnh của Chủ tịch nước về 19 luật, bộ luật được Quốc hội thông qua (11/12/2026) – VietnamPlus",
+   "o": "VietnamPlus",
+   "u": "https://www.vietnamplus.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-19-luat-bo-luat-duoc-quoc-hoi-thong-qua-post1153976.vnp"
+  },
+  {
+   "t": "Giảm chi phí tuân thủ cho doanh nghiệp trong Luật An ninh dữ liệu (26/10/2026) – VnEconomy",
+   "o": "VnEconomy",
+   "u": "https://vneconomy.vn/tranh-trung-lap-thu-tuc-giam-thuc-chat-chi-phi-cho-doanh-nghiep-tai-du-an-luat-an-ninh-du-lieu.htm"
+  },
+  {
+   "t": "Cần luật hóa cơ chế chuyển và xử lý dữ liệu xuyên biên giới (04/11/2026) – Báo Đầu tư",
+   "o": "Báo Đầu tư",
+   "u": "https://baodautu.vn/can-luat-hoa-co-che-chuyen-va-xu-ly-du-lieu-xuyen-bien-gioi-d737056.html"
+  },
+  {
+   "t": "Dự án Luật An ninh dữ liệu: Phân loại đúng rủi ro, tạo thuận lợi cho lưu chuyển dữ liệu xuyên biên giới (04/11/2026) – Báo Công luận",
+   "o": "Báo Công luận",
+   "u": "https://congluan.vn/du-an-luat-an-ninh-du-lieu-phan-loai-dung-rui-ro-tao-thuan-loi-cho-luu-chuyen-du-lieu-xuyen-bien-gioi-post366233.html"
+  },
+  {
+   "t": "Hoàn thiện pháp luật về bảo vệ an ninh dữ liệu theo cấp độ rủi ro (04/11/2026) – Báo Tin tức và Dân tộc (TTXVN)",
+   "o": "Báo Tin tức và Dân tộc",
+   "u": "https://baotintuc.vn/hoan-thien-phap-luat-ve-bao-ve-an-ninh-du-lieu-theo-cap-rui-ro-post1399825.html"
+  },
+  {
+   "t": "Hướng dẫn thủ tục đánh giá tác động chuyển, xử lý dữ liệu xuyên biên giới (26/11/2025) – HM&P Law",
+   "o": "HM&P Law",
+   "u": "https://hmplaw.vn/vi/huong-dan-thu-tuc-danh-gia-tac-dong-chuyen-xu-ly-du-lieu-xuyen-bien-gioi"
+  },
+  {
+   "t": "Vietnam Data Security Law Passed: Key Points for Businesses (21/11/2026) – IPSIP Vietnam",
+   "o": "IPSIP Vietnam",
+   "u": "https://www.ipsip.vn/en/post/vietnam-passes-data-security-law-what-businesses-need-to-know-before-july-2027"
+  },
+  {
+   "t": "Vietnam: Draft law on data security – What enterprises must prepare for (30/10/2026) – Rödl & Partner",
+   "o": "Rödl & Partner",
+   "u": "https://www.roedl.com/en/insights/vietnam-draft-law-data-security/"
+  },
+  {
+   "t": "Danh sách 38 Luật được thông qua tại Kỳ họp thứ 2, Quốc hội khóa XVI – LuatVietnam",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/tin-van-ban-moi/danh-sach-cac-luat-duoc-thong-qua-tai-ky-hop-thu-2-quoc-hoi-xvi-186-115980-article.html"
+  }
+ ]
+}
