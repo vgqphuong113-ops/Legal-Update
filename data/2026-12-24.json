@@ -1,0 +1,888 @@
+{
+ "date": "2026-12-24",
+ "headline": "Luật Phát triển doanh nghiệp nhỏ và vừa 2026 (28/2026/QH16) thay Luật Hỗ trợ doanh nghiệp nhỏ và vừa 2017: nâng ngưỡng lên 300 lao động, 150 tỷ đồng nguồn vốn hoặc 400 tỷ đồng doanh thu, dành gói thầu đến 20 tỷ đồng và tối thiểu 20% mua sắm công, giảm tối thiểu 30% tiền thuê lại đất và bỏ câu loại trừ doanh nghiệp có vốn đầu tư nước ngoài khỏi hỗ trợ mặt bằng",
+ "summary": "Luật gồm 4 chương, 32 điều, được 485/485 đại biểu tán thành ngày 20/11/2026, có hiệu lực 01/7/2027 (tiêu chí quy mô để xác định ưu đãi thuế áp dụng từ 01/01/2027). Với M&A và doanh nghiệp có vốn đầu tư nước ngoài, điểm cần chú ý là ngưỡng quy mô mới, rủi ro “lợi dụng quan hệ sở hữu, kiểm soát”, ưu đãi thuế chuyển nhượng vốn vào doanh nghiệp khởi nghiệp sáng tạo và việc rà soát các quỹ hỗ trợ.",
+ "labels": [
+  "Quy định hiện hành (Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14)",
+  "Luật Phát triển doanh nghiệp nhỏ và vừa số 28/2026/QH16"
+ ],
+ "law": {
+  "name": "Luật Phát triển doanh nghiệp nhỏ và vừa",
+  "number": "28/2026/QH16",
+  "amends": "Thay thế Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14 (riêng Điều 9, Điều 20 của Luật 2017 hết hiệu lực khi hoàn thành rà soát các quỹ)",
+  "passed": "20/11/2026 – Kỳ họp thứ hai, Quốc hội khóa XVI (485/485 đại biểu tán thành)",
+  "effective": "01/7/2027 (tiêu chí xác định doanh nghiệp nhỏ và vừa để hưởng ưu đãi thuế: 01/01/2027)",
+  "status": "Đã thông qua; Lệnh công bố của Chủ tịch nước được công bố ngày 11/12/2026; Chính phủ sẽ quy định chi tiết tiêu chí, phiếu hỗ trợ, mặt bằng, mua sắm công; sắp có hiệu lực",
+  "text_note": "Chưa tìm được toàn văn Luật số 28/2026/QH16 trên vanban.chinhphu.vn, congbao.chinhphu.vn hoặc vbpl.vn trong lần soạn này; nội dung từng điều, khoản của luật mới được đối chiếu với toàn văn trên Thư viện Pháp luật (đọc được phần lớn văn bản, có đoạn chưa đọc hết) và bài 12 điểm mới của LuatVietnam. Các nhận định “không còn loại trừ doanh nghiệp có vốn đầu tư nước ngoài” (Điều 10), “không có tiêu chí doanh nghiệp độc lập”, “Điều 19 không định nghĩa doanh nghiệp khởi nghiệp sáng tạo” và “bỏ điều kiện hộ kinh doanh hoạt động 1 năm” dựa trên phần toàn văn đã đọc, cần kiểm tra lại khi có bản Công báo. Quy định cũ đối chiếu với Luật số 04/2017/QH14 bản đăng trên cổng Sở Giao thông vận tải Thanh Hóa. Ưu đãi thuế cụ thể (miễn thuế 3 năm, chọn phương pháp tính thuế) nằm ở Luật số 33/2026/QH16. Ý kiến ghi “khi thảo luận dự thảo” là về dự thảo; bản cuối có thể đã chỉnh lý. Chưa tìm được ý kiến hiệp hội doanh nghiệp hoặc hãng luật trên báo chính thống về bản luật cuối cùng."
+ },
+ "context": {
+  "text": "Đây là luật thay thế toàn diện Luật Hỗ trợ doanh nghiệp nhỏ và vừa 2017 sau gần 10 năm thi hành, do Bộ Tài chính chủ trì soạn thảo; Bộ trưởng Bộ Tài chính Ngô Văn Tuấn thừa ủy quyền Thủ tướng trình Quốc hội ngày 17/10/2026, Ủy ban Kinh tế và Tài chính thẩm tra. Mục tiêu là thể chế hóa chủ trương của Đảng về phát triển kinh tế tư nhân, chuyển từ “hỗ trợ” sang “phát triển”, lấy nhu cầu và kết quả của doanh nghiệp làm thước đo, trong bối cảnh chỉ khoảng 9% doanh nghiệp nhỏ và vừa cho biết đã tiếp cận được chính sách hỗ trợ. Quốc hội thông qua ngày 20/11/2026 với 485/485 đại biểu tán thành; Lệnh công bố được công bố ngày 11/12/2026.",
+  "src": [
+   {
+    "t": "Trình Quốc hội dự án luật mới cho doanh nghiệp nhỏ và vừa (17/10/2026) – Znews",
+    "u": "https://znews.vn/trinh-quoc-hoi-du-an-luat-moi-cho-doanh-nghiep-nho-va-vua-post1690235.html"
+   },
+   {
+    "t": "Dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa: cần bảo đảm phân loại đúng quy mô (30/10/2026) – VnEconomy",
+    "u": "https://vneconomy.vn/du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-can-bao-dam-phan-loai-dung-quy-mo-va-khoi-thong-kenh-dan-von.htm"
+   },
+   {
+    "t": "Thông qua Luật Phát triển doanh nghiệp nhỏ và vừa (20/11/2026) – Báo Tin tức",
+    "u": "https://baotintuc.vn/thong-qua-luat-phat-trien-doanh-nghiep-nho-va-vua-luat-dau-gia-tai-san-sua-doi-post1404523.html"
+   },
+   {
+    "t": "Công bố Lệnh của Chủ tịch nước về 19 luật vừa được thông qua (11/12/2026) – VTV",
+    "u": "https://vtv.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-19-luat-vua-duoc-thong-qua-100261211140757641.htm"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "300 / 150 / 400",
+   "l": "ngưỡng mới: lao động bình quân; tỷ đồng nguồn vốn; tỷ đồng doanh thu (cũ: 200 / 100 / 300)"
+  },
+  {
+   "v": "20 tỷ đồng – 20%",
+   "l": "gói thầu dành cho doanh nghiệp nhỏ và vừa; tỷ lệ tối thiểu giá trị mua sắm công hằng năm"
+  },
+  {
+   "v": "≥30% trong 5 năm",
+   "l": "mức giảm tiền thuê lại đất trong khu, cụm công nghiệp"
+  },
+  {
+   "v": "485/485",
+   "l": "đại biểu tán thành; 4 chương, 32 điều"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "17/10/2026",
+   "l": "Chính phủ trình dự án luật tại Kỳ họp thứ hai"
+  },
+  {
+   "d": "29/10/2026",
+   "l": "Quốc hội thảo luận tại hội trường"
+  },
+  {
+   "d": "10/11/2026",
+   "l": "Ủy ban Thường vụ Quốc hội cho ý kiến về giải trình, chỉnh lý"
+  },
+  {
+   "d": "20/11/2026",
+   "l": "Quốc hội thông qua"
+  },
+  {
+   "d": "11/12/2026",
+   "l": "Công bố Lệnh của Chủ tịch nước"
+  },
+  {
+   "d": "01/01/2027",
+   "l": "Áp dụng tiêu chí doanh nghiệp nhỏ và vừa để xác định ưu đãi thuế"
+  },
+  {
+   "d": "01/7/2027",
+   "l": "Hiệu lực chung; Luật 04/2017/QH14 hết hiệu lực"
+  },
+  {
+   "d": "01/7/2028",
+   "l": "Hạn Chính phủ hoàn thành rà soát, sáp nhập hoặc giải thể Quỹ Phát triển doanh nghiệp nhỏ và vừa (01 năm)"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Tiêu chí doanh nghiệp nhỏ và vừa: nâng ngưỡng và đổi cách đếm lao động",
+   "article": "Điều 4 Luật số 28/2026/QH16 (so với Điều 4 Luật số 04/2017/QH14)",
+   "kind": "Sửa đổi",
+   "effective": "01/01/2027 (riêng để xác định ưu đãi thuế); 01/7/2027 (chung)",
+   "verdict": "Lưu ý",
+   "old": "Doanh nghiệp nhỏ và vừa (gồm siêu nhỏ, nhỏ, vừa) là doanh nghiệp có số lao động tham gia bảo hiểm xã hội bình quân năm không quá 200 người và đáp ứng một trong hai điều kiện: tổng nguồn vốn không quá 100 tỷ đồng hoặc tổng doanh thu năm trước liền kề không quá 300 tỷ đồng. Việc phân loại siêu nhỏ, nhỏ, vừa theo ba nhóm ngành (nông, lâm, thủy sản; công nghiệp và xây dựng; thương mại và dịch vụ), Chính phủ quy định chi tiết (Nghị định 80/2021/NĐ-CP).",
+   "new": "Ngưỡng trần được nâng: số lao động sử dụng bình quân năm trước liền kề không quá 300 người, và một trong hai điều kiện: tổng nguồn vốn không quá 150 tỷ đồng hoặc tổng doanh thu không quá 400 tỷ đồng. Tiêu chí lao động không còn gắn với việc tham gia bảo hiểm xã hội mà tính theo lao động sử dụng thực tế. Vẫn phân loại theo ba nhóm ngành, ngưỡng chi tiết cho từng loại do Chính phủ quy định; cách xác định đối với doanh nghiệp mới thành lập, đa ngành, dùng lao động thời vụ hoặc thay đổi quy mô sẽ do nghị định hướng dẫn. Tiêu chí này áp dụng sớm từ 01/01/2027 để xác định ưu đãi thuế.",
+   "reason": {
+    "text": "Cơ quan soạn thảo (Bộ Tài chính) cho rằng sau gần 10 năm, nhiều cơ chế của Luật 2017 không còn phù hợp; cần mở rộng diện thụ hưởng cho doanh nghiệp đang tăng trưởng và chuyển tiêu chí lao động sang lao động sử dụng bình quân. Theo giải trình trước khi thông qua, Chính phủ bảo đảm tính khả thi, ổn định của tiêu chí và sẽ quy định các trường hợp đặc thù trong nghị định.",
+    "src": [
+     {
+      "t": "Trình Quốc hội dự án luật mới cho doanh nghiệp nhỏ và vừa (17/10/2026) – Znews",
+      "u": "https://znews.vn/trinh-quoc-hoi-du-an-luat-moi-cho-doanh-nghiep-nho-va-vua-post1690235.html"
+     },
+     {
+      "t": "Thông qua Luật Phát triển doanh nghiệp nhỏ và vừa (20/11/2026) – Báo Tin tức",
+      "u": "https://baotintuc.vn/thong-qua-luat-phat-trien-doanh-nghiep-nho-va-vua-luat-dau-gia-tai-san-sua-doi-post1404523.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Nguyễn Danh Tú (Đoàn An Giang), khi thảo luận dự thảo tại Tổ 16 ngày 17/10/2026",
+     "text": "Lo ngại bỏ điều kiện đóng bảo hiểm xã hội khiến doanh nghiệp dễ khai số lao động dưới ngưỡng để hưởng ưu đãi; đề nghị đối chiếu dữ liệu bảo hiểm xã hội và hợp đồng lao động.",
+     "src": {
+      "t": "Hoàn thiện tiêu chí xác định doanh nghiệp nhỏ và vừa (Tổ 16, 17/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hoan-thien-tieu-chi-xac-dinh-doanh-nghiep-nho-va-vua-bao-dam-dung-doi-tuong-ho-tro-10434402.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Vương Quốc Thắng (Đoàn Đà Nẵng), khi thảo luận dự thảo tại hội trường ngày 29/10/2026",
+     "text": "Tiêu chí lao động bình quân dễ bị lách qua hợp đồng dịch vụ, thời vụ; doanh nghiệp công nghệ ít lao động nhưng doanh thu lớn. Đề nghị luật chỉ đặt tiêu chí khung để Chính phủ điều chỉnh ngưỡng.",
+     "src": {
+      "t": "Ngăn chặn tình trạng doanh nghiệp lớn “núp bóng” doanh nghiệp nhỏ (29/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/ngan-chan-tinh-trang-doanh-nghiep-lon-nup-bong-doanh-nghiep-nho-10441067.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Nguyễn Hữu Toàn (Đoàn Lai Châu), khi thảo luận dự thảo ngày 29/10/2026",
+     "text": "Đề nghị bỏ điều kiện số lao động và đổi ngưỡng 150 tỷ đồng thành vốn chủ sở hữu thay vì tổng nguồn vốn, vì doanh nghiệp thương mại có dòng vốn lưu chuyển lớn; bản thông qua vẫn giữ tổng nguồn vốn.",
+     "src": {
+      "t": "Ngăn chặn tình trạng doanh nghiệp lớn “núp bóng” doanh nghiệp nhỏ (29/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/ngan-chan-tinh-trang-doanh-nghiep-lon-nup-bong-doanh-nghiep-nho-10441067.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với M&A, tình trạng “doanh nghiệp nhỏ và vừa” của công ty mục tiêu là điều kiện của nhiều ưu đãi (thuế, thuê đất, mua sắm công). Nâng ngưỡng làm nhiều công ty mục tiêu tầm trung (doanh thu 300–400 tỷ đồng) lần đầu đủ điều kiện, nhưng sau giao dịch, nếu hợp nhất báo cáo hoặc tăng quy mô vượt ngưỡng thì ưu đãi có thể chấm dứt; cần mô hình hóa trong định giá.",
+     "src": {
+      "t": "Điều 4 Luật số 28/2026/QH16 – Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát lại phân loại quy mô của doanh nghiệp và các công ty con theo ngưỡng mới (lao động sử dụng bình quân, không chỉ lao động đóng bảo hiểm xã hội) trước 01/01/2027.",
+    "Khi thẩm định M&A: yêu cầu bên bán chứng minh căn cứ phân loại doanh nghiệp nhỏ và vừa trong các năm hưởng ưu đãi và đưa cam đoan, bảo đảm về tính đúng đắn của số liệu lao động, nguồn vốn, doanh thu."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14 – bản đăng trên cổng Sở Giao thông vận tải Thanh Hóa",
+     "u": "https://sgtvt.thanhhoa.gov.vn/userfiles/files/04_2017_QH14_320905.pdf"
+    },
+    {
+     "t": "Luật số 28/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Chống “núp bóng” doanh nghiệp nhỏ: chỉ cấm hành vi, chưa có tiêu chí “doanh nghiệp độc lập”",
+   "article": "Điều 2, khoản 5 Điều 7 Luật số 28/2026/QH16 (so với Điều 2, Điều 7 Luật số 04/2017/QH14)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Luật 2017 áp dụng cho doanh nghiệp thành lập theo pháp luật doanh nghiệp đáp ứng tiêu chí tại Điều 4, không phân biệt cơ cấu sở hữu. Điều 7 cấm hỗ trợ sai đối tượng, lạm dụng chức vụ, báo cáo sai sự thật và sử dụng kinh phí hỗ trợ sai mục đích; không có quy định riêng về việc dùng quan hệ sở hữu để hưởng hỗ trợ.",
+   "new": "Đối tượng vẫn là doanh nghiệp thành lập theo pháp luật doanh nghiệp đáp ứng tiêu chí Điều 4; theo phần toàn văn đã đọc, luật không đặt tiêu chí “doanh nghiệp độc lập” (loại trừ công ty con do doanh nghiệp lớn sở hữu trên 50% vốn) như một số đại biểu đề nghị. Thay vào đó, khoản 5 Điều 7 bổ sung hành vi bị cấm: lợi dụng quan hệ sở hữu, kiểm soát doanh nghiệp để hưởng chính sách hỗ trợ. Việc chia tách doanh nghiệp nhằm hưởng chính sách được giao Chính phủ kiểm soát qua quy định chi tiết về tiêu chí.",
+   "reason": {
+    "text": "Ủy ban Kinh tế và Tài chính đề nghị Chính phủ quy định cụ thể tiêu chí tại nghị định để tránh việc chia tách doanh nghiệp nhằm hưởng chính sách; cơ quan soạn thảo chọn cách cấm hành vi lợi dụng quan hệ sở hữu, kiểm soát thay vì loại trừ theo cơ cấu vốn.",
+    "src": [
+     {
+      "t": "Ủy ban Thường vụ Quốc hội cho ý kiến về dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (10/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/uy-ban-thuong-vu-quoc-hoi-cho-y-kien-ve-du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-480670.html"
+     },
+     {
+      "t": "Luật số 28/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Vương Quốc Thắng (Đoàn Đà Nẵng), khi thảo luận dự thảo ngày 29/10/2026",
+     "text": "Đề xuất bổ sung tiêu chí “doanh nghiệp độc lập”, loại trừ công ty con do doanh nghiệp lớn sở hữu trên 50% vốn, để ngăn doanh nghiệp lớn núp bóng doanh nghiệp nhỏ.",
+     "src": {
+      "t": "Dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa: cần bảo đảm phân loại đúng quy mô (30/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-can-bao-dam-phan-loai-dung-quy-mo-va-khoi-thong-kenh-dan-von.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Phan Văn Mãi, Chủ nhiệm Ủy ban Kinh tế và Tài chính, phiên họp Ủy ban Thường vụ Quốc hội ngày 10/11/2026",
+     "text": "Đề nghị Chính phủ quy định cụ thể tiêu chí trong nghị định để địa phương xác định đúng quy mô và tránh chia tách doanh nghiệp để hưởng chính sách.",
+     "src": {
+      "t": "Ủy ban Thường vụ Quốc hội cho ý kiến về dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (10/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/uy-ban-thuong-vu-quoc-hoi-cho-y-kien-ve-du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-480670.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với doanh nghiệp có vốn đầu tư nước ngoài và các tập đoàn: công ty con nhỏ của tập đoàn lớn về câu chữ vẫn có thể đáp ứng Điều 4, nhưng rủi ro bị coi là “lợi dụng quan hệ sở hữu, kiểm soát” theo khoản 5 Điều 7 là có thật, nhất là khi tập đoàn tái cấu trúc thành nhiều pháp nhân nhỏ. Cần chờ nghị định hướng dẫn trước khi xây dựng cấu trúc dựa vào ưu đãi.",
+     "src": {
+      "t": "Khoản 5 Điều 7 Luật số 28/2026/QH16 – Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Không thiết kế cấu trúc tách pháp nhân trong tập đoàn chỉ nhằm hưởng chính sách doanh nghiệp nhỏ và vừa; lưu hồ sơ lý do kinh doanh của từng pháp nhân.",
+    "Theo dõi dự thảo nghị định hướng dẫn Điều 4 về cách tính quy mô đối với doanh nghiệp có quan hệ sở hữu, kiểm soát."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14 – bản đăng trên cổng Sở Giao thông vận tải Thanh Hóa",
+     "u": "https://sgtvt.thanhhoa.gov.vn/userfiles/files/04_2017_QH14_320905.pdf"
+    },
+    {
+     "t": "Luật số 28/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Mặt bằng sản xuất: giảm tối thiểu 30% tiền thuê lại đất trong 5 năm, khấu trừ trực tiếp; không còn loại trừ doanh nghiệp có vốn đầu tư nước ngoài",
+   "article": "Điều 10 Luật số 28/2026/QH16 (so với Điều 11 Luật số 04/2017/QH14)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân bố trí quỹ đất cho cụm công nghiệp, khu chế biến tập trung và có thể hỗ trợ giá thuê mặt bằng cho doanh nghiệp nhỏ và vừa, thời gian tối đa 5 năm; không quy định mức tối thiểu. Hỗ trợ này không áp dụng đối với doanh nghiệp có vốn đầu tư nước ngoài và doanh nghiệp có vốn nhà nước.",
+   "new": "Chủ đầu tư hạ tầng khu, cụm công nghiệp phải dành một phần diện tích cho doanh nghiệp nhỏ và vừa (bình quân 20 ha hoặc 5% diện tích đối với khu mới), ưu tiên doanh nghiệp khởi nghiệp sáng tạo và công nghiệp hỗ trợ. Doanh nghiệp nhỏ và vừa thuê lại đất trong khu, cụm công nghiệp hoặc cơ sở ươm tạo được giảm tối thiểu 30% tiền thuê lại đất trong 5 năm; khoản hỗ trợ được khấu trừ trực tiếp vào tiền thuê phải trả; được ưu tiên thuê tài sản công chưa sử dụng. Địa phương phải công khai quỹ đất, mặt bằng và giá thuê trước và sau hỗ trợ. Theo phần toàn văn đã đọc, Điều 10 không còn câu loại trừ doanh nghiệp có vốn đầu tư nước ngoài hoặc vốn nhà nước.",
+   "reason": {
+    "text": "Ủy ban Kinh tế và Tài chính yêu cầu làm rõ cách bố trí quỹ đất, kinh phí, mức hỗ trợ và không để chủ đầu tư tăng giá thuê; Chính phủ tiếp thu bằng yêu cầu công khai giá thuê và cơ chế khấu trừ trực tiếp, giao nghị định quy định mức hỗ trợ tối đa, tiêu chí định giá thuê và thủ tục hoàn trả.",
+    "src": [
+     {
+      "t": "Ủy ban Thường vụ Quốc hội cho ý kiến về dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (10/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/uy-ban-thuong-vu-quoc-hoi-cho-y-kien-ve-du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-480670.html"
+     },
+     {
+      "t": "Doanh nghiệp nhỏ và vừa được khấu trừ tiền hỗ trợ vào chi phí thuê mặt bằng – Báo Công lý",
+      "u": "https://congly.vn/doanh-nghiep-nho-va-vua-duoc-khau-tru-tien-ho-tro-vao-chi-phi-thue-mat-bang-548430.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Cơ chế khấu trừ trực tiếp vào tiền thuê thay vì xin cấp lại kinh phí giảm đáng kể thủ tục, phù hợp mục tiêu bỏ cơ chế “xin – cho”.",
+     "src": {
+      "t": "Doanh nghiệp nhỏ và vừa được khấu trừ tiền hỗ trợ vào chi phí thuê mặt bằng – Báo Công lý",
+      "u": "https://congly.vn/doanh-nghiep-nho-va-vua-duoc-khau-tru-tien-ho-tro-vao-chi-phi-thue-mat-bang-548430.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Nguyễn Đức Chi, Thứ trưởng Bộ Tài chính, báo cáo tại phiên họp Ủy ban Thường vụ Quốc hội ngày 10/11/2026",
+     "text": "Thừa nhận còn phải giải trình tính khả thi của yêu cầu dành quỹ đất bình quân 20 ha hoặc 5% diện tích khu, cụm công nghiệp.",
+     "src": {
+      "t": "Ủy ban Thường vụ Quốc hội cho ý kiến về dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (10/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/uy-ban-thuong-vu-quoc-hoi-cho-y-kien-ve-du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-480670.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Điểm đáng chú ý cho doanh nghiệp có vốn đầu tư nước ngoài: Luật 2017 loại trừ rõ khỏi hỗ trợ mặt bằng, còn Điều 10 luật mới không nhắc lại loại trừ này. Doanh nghiệp nhỏ và vừa có vốn đầu tư nước ngoài thuê lại đất khu công nghiệp có thể được hưởng, nhưng cần chờ nghị định xác nhận đối tượng.",
+     "src": {
+      "t": "Điều 11 Luật số 04/2017/QH14 (bản đăng cổng Sở Giao thông vận tải Thanh Hóa)",
+      "u": "https://sgtvt.thanhhoa.gov.vn/userfiles/files/04_2017_QH14_320905.pdf"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với chủ đầu tư hạ tầng khu công nghiệp (thường là mục tiêu M&A bất động sản công nghiệp), nghĩa vụ dành diện tích và giảm giá thuê cho doanh nghiệp nhỏ và vừa có thể ảnh hưởng doanh thu cho thuê và định giá; cần xem nguồn bù đắp do nghị định quy định.",
+     "src": {
+      "t": "Điều 10 Luật số 28/2026/QH16 – Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Doanh nghiệp nhỏ và vừa (kể cả có vốn đầu tư nước ngoài) đang thuê lại đất khu công nghiệp: chuẩn bị hồ sơ để đề nghị giảm tiền thuê từ 01/7/2027 và rà soát điều khoản giá thuê trong hợp đồng thuê lại.",
+    "Khi thẩm định M&A chủ đầu tư hạ tầng khu công nghiệp: đánh giá nghĩa vụ dành quỹ đất cho doanh nghiệp nhỏ và vừa và tác động tới dòng tiền cho thuê."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14 – bản đăng trên cổng Sở Giao thông vận tải Thanh Hóa",
+     "u": "https://sgtvt.thanhhoa.gov.vn/userfiles/files/04_2017_QH14_320905.pdf"
+    },
+    {
+     "t": "Luật số 28/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Ưu đãi thuế: luật chỉ đặt nguyên tắc, chi tiết chuyển sang luật thuế",
+   "article": "Điều 9 Luật số 28/2026/QH16 (so với Điều 10 Luật số 04/2017/QH14); khoản 14b Điều 4, Điều 11 Luật Thuế thu nhập doanh nghiệp sửa đổi bởi Luật số 33/2026/QH16",
+   "kind": "Sửa đổi",
+   "effective": "01/01/2027 (tiêu chí xác định ưu đãi thuế); 01/7/2027",
+   "verdict": "Khen",
+   "old": "Doanh nghiệp nhỏ và vừa được áp dụng có thời hạn mức thuế suất thuế thu nhập doanh nghiệp thấp hơn mức thông thường theo pháp luật thuế. Doanh nghiệp siêu nhỏ được áp dụng thủ tục hành chính thuế và chế độ kế toán đơn giản. Luật không quy định miễn thuế cho doanh nghiệp mới thành lập hay quyền chọn phương pháp tính thuế.",
+   "new": "Điều 9 liệt kê các nguyên tắc: thuế suất thuế thu nhập doanh nghiệp thấp hơn cho doanh nghiệp siêu nhỏ và nhỏ; miễn thuế thu nhập doanh nghiệp trong thời gian đầu mới thành lập; doanh nghiệp doanh thu năm không quá 10 tỷ đồng (hoặc mức Chính phủ điều chỉnh) được lựa chọn phương pháp tính thuế; doanh nghiệp siêu nhỏ được kế toán và thủ tục thuế đơn giản. Mức, thời hạn và điều kiện cụ thể được dẫn chiếu sang pháp luật thuế; Luật số 33/2026/QH16 đã đưa miễn thuế 3 năm kể từ khi cấp đăng ký doanh nghiệp lần đầu và quyền chọn phương pháp tính thuế vào Luật Thuế thu nhập doanh nghiệp.",
+   "reason": {
+    "text": "Báo cáo thẩm tra đề nghị không quy định ưu đãi thuế cụ thể trong luật này mà đưa vào các luật thuế sửa đổi trình cùng kỳ họp; Chính phủ tiếp thu, luật chỉ nêu nguyên tắc và dẫn chiếu.",
+    "src": [
+     {
+      "t": "Trình Quốc hội dự án luật mới cho doanh nghiệp nhỏ và vừa (17/10/2026) – Znews",
+      "u": "https://znews.vn/trinh-quoc-hoi-du-an-luat-moi-cho-doanh-nghiep-nho-va-vua-post1690235.html"
+     },
+     {
+      "t": "Thông qua Luật Phát triển doanh nghiệp nhỏ và vừa (20/11/2026) – Báo Tin tức",
+      "u": "https://baotintuc.vn/thong-qua-luat-phat-trien-doanh-nghiep-nho-va-vua-luat-dau-gia-tai-san-sua-doi-post1404523.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Tách chi tiết thuế về luật thuế tránh xung đột giữa hai luật và giúp doanh nghiệp tra cứu ưu đãi tại một chỗ.",
+     "src": {
+      "t": "Thông qua Luật Phát triển doanh nghiệp nhỏ và vừa (20/11/2026) – Báo Tin tức",
+      "u": "https://baotintuc.vn/thong-qua-luat-phat-trien-doanh-nghiep-nho-va-vua-luat-dau-gia-tai-san-sua-doi-post1404523.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Trịnh Trung Tín (Đoàn An Giang), khi thảo luận dự thảo tại Tổ 16 ngày 17/10/2026",
+     "text": "Đề nghị làm rõ mâu thuẫn giữa khoản 1 (thuế suất thấp hơn) và khoản 2 (miễn thuế 3 năm) của Điều 9 dự thảo và quy định cụ thể thời gian miễn thuế.",
+     "src": {
+      "t": "Hoàn thiện tiêu chí xác định doanh nghiệp nhỏ và vừa (Tổ 16, 17/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hoan-thien-tieu-chi-xac-dinh-doanh-nghiep-nho-va-vua-bao-dam-dung-doi-tuong-ho-tro-10434402.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Nguyễn Hữu Toàn (Đoàn Lai Châu), khi thảo luận dự thảo ngày 29/10/2026",
+     "text": "Đề nghị miễn thuế 3 năm tính từ năm đầu có lợi nhuận thay vì từ khi đăng ký, vì doanh nghiệp mới thường lỗ những năm đầu.",
+     "src": {
+      "t": "Nhiều đóng góp để chính sách hỗ trợ doanh nghiệp nhỏ đi vào thực chất (29/10/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/nhieu-dong-gop-de-chinh-sach-ho-tro-doanh-nghiep-nho-di-vao-thuc-chat-479081.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Trong M&A và tái cấu trúc: Luật số 33/2026/QH16 giao Chính phủ loại trừ miễn thuế 3 năm cho doanh nghiệp thành lập do sáp nhập, hợp nhất, chia, tách, chuyển đổi; không nên giả định công ty mới lập để nhận tài sản (carve-out) sẽ được miễn thuế.",
+     "src": {
+      "t": "Thông qua Luật sửa đổi, bổ sung 3 luật thuế – Cổng Thông tin điện tử Chính phủ (xaydungchinhsach.chinhphu.vn)",
+      "u": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thue-thu-nhap-doanh-nghiep-luat-thue-su-dung-dat-phi-nong-nghiep-luat-thue-thu-nhap-ca-nhan-119261120172604828.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Xác định doanh nghiệp có đủ điều kiện miễn thuế 3 năm hoặc quyền chọn phương pháp tính thuế theo Luật Thuế thu nhập doanh nghiệp sửa đổi, đối chiếu tiêu chí quy mô mới từ kỳ tính thuế 2027.",
+    "Trong giao dịch tách doanh nghiệp, thành lập pháp nhân mới: kiểm tra trường hợp loại trừ ưu đãi trong nghị định hướng dẫn trước khi đưa ưu đãi vào định giá."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14 – bản đăng trên cổng Sở Giao thông vận tải Thanh Hóa",
+     "u": "https://sgtvt.thanhhoa.gov.vn/userfiles/files/04_2017_QH14_320905.pdf"
+    },
+    {
+     "t": "Luật số 28/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+    },
+    {
+     "t": "Luật số 33/2026/QH16 sửa đổi Luật Thuế thu nhập doanh nghiệp – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Luat-sua-doi-Luat-Thue-thu-nhap-doanh-nghiep-Luat-Thue-su-dung-dat-phi-nong-nghiep-so-33-2026-QH16-737155.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Mua sắm công: dành gói thầu đến 20 tỷ đồng và tối thiểu 20% giá trị mua sắm hằng năm cho doanh nghiệp nhỏ và vừa",
+   "article": "Điều 12 Luật số 28/2026/QH16 (so với khoản 3 Điều 13 Luật số 04/2017/QH14)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Luật 2017 chỉ quy định doanh nghiệp siêu nhỏ và nhỏ được ưu đãi trong lựa chọn nhà thầu theo pháp luật về đấu thầu; không có cơ chế dành riêng gói thầu hay tỷ lệ tối thiểu.",
+   "new": "Gói thầu xây lắp, mua sắm hàng hóa, hỗn hợp sử dụng vốn ngân sách nhà nước có giá không quá 20 tỷ đồng được dành cho doanh nghiệp nhỏ và vừa. Cơ quan mua sắm phải dành tối thiểu 20% tổng giá trị gói thầu mua sắm từ ngân sách hằng năm cho doanh nghiệp nhỏ và vừa, trừ gói thầu đấu thầu quốc tế (điểm b khoản 1 được chỉnh lý để không trái điều ước quốc tế). Kết quả phải công khai trên Hệ thống mạng đấu thầu quốc gia. Chính phủ quy định cách tính tỷ lệ, cơ chế xử lý khi không đạt tỷ lệ hoặc không có gói dưới 20 tỷ đồng, và việc kiểm tra chia nhỏ gói thầu.",
+   "reason": {
+    "text": "Chính phủ muốn mở thị trường mua sắm công cho doanh nghiệp nhỏ và vừa; khi giải trình, Chính phủ nêu cần bảo đảm linh hoạt theo biến động giá, quy mô mua sắm và năng lực, đồng thời loại trừ đấu thầu quốc tế để phù hợp cam kết quốc tế.",
+    "src": [
+     {
+      "t": "Trình Quốc hội dự án luật mới cho doanh nghiệp nhỏ và vừa (17/10/2026) – Znews",
+      "u": "https://znews.vn/trinh-quoc-hoi-du-an-luat-moi-cho-doanh-nghiep-nho-va-vua-post1690235.html"
+     },
+     {
+      "t": "Tạo điều kiện để doanh nghiệp nhỏ và vừa tham gia mua sắm công – Báo Công an nhân dân",
+      "u": "https://cand.vn/tao-dieu-kien-de-doanh-nghiep-nho-va-vua-tham-gia-mua-sam-cong-post828236.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Báo cáo thẩm tra của Ủy ban Kinh tế và Tài chính (trình ngày 17/10/2026)",
+     "text": "Nhất trí về hướng nhưng yêu cầu không tạo cơ chế lựa chọn nhà thầu song song với Luật Đấu thầu; nhiều thành viên hỏi căn cứ ngưỡng 20 tỷ đồng, tỷ lệ 20% và biện pháp chống chia nhỏ gói thầu, doanh nghiệp “bình phong”.",
+     "src": {
+      "t": "Trình Quốc hội dự án luật mới cho doanh nghiệp nhỏ và vừa (17/10/2026) – Znews",
+      "u": "https://znews.vn/trinh-quoc-hoi-du-an-luat-moi-cho-doanh-nghiep-nho-va-vua-post1690235.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Lần đầu có chỉ tiêu định lượng về mua sắm công cho doanh nghiệp nhỏ và vừa, kèm nghĩa vụ công khai trên Hệ thống mạng đấu thầu quốc gia, tạo thị trường đầu ra thực chất.",
+     "src": {
+      "t": "Tạo điều kiện để doanh nghiệp nhỏ và vừa tham gia mua sắm công – Báo Công an nhân dân",
+      "u": "https://cand.vn/tao-dieu-kien-de-doanh-nghiep-nho-va-vua-tham-gia-mua-sam-cong-post828236.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Doanh nghiệp nhỏ và vừa có vốn đầu tư nước ngoài, theo câu chữ Điều 2, không bị loại khỏi diện được dành gói thầu; tuy nhiên điều kiện tham dự thầu còn phụ thuộc Luật Đấu thầu 2026 và nghị định hướng dẫn. Với M&A, hợp đồng mua sắm công của công ty mục tiêu có được nhờ diện dành riêng có thể không duy trì được nếu sau giao dịch công ty vượt ngưỡng quy mô.",
+     "src": {
+      "t": "Điều 2, Điều 12 Luật số 28/2026/QH16 – Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Doanh nghiệp nhỏ và vừa cung cấp hàng hóa, dịch vụ cho khu vực công: đăng ký, cập nhật hồ sơ năng lực trên Hệ thống mạng đấu thầu quốc gia để tận dụng diện dành riêng từ 01/7/2027.",
+    "Khi thẩm định M&A: thống kê doanh thu từ gói thầu dành riêng cho doanh nghiệp nhỏ và vừa và đánh giá rủi ro mất diện ưu đãi sau giao dịch."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14 – bản đăng trên cổng Sở Giao thông vận tải Thanh Hóa",
+     "u": "https://sgtvt.thanhhoa.gov.vn/userfiles/files/04_2017_QH14_320905.pdf"
+    },
+    {
+     "t": "Luật số 28/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Phiếu hỗ trợ (voucher) và thứ tự ưu tiên khi ngân sách có hạn",
+   "article": "Khoản 7 Điều 3, Điều 5, Điều 6 Luật số 28/2026/QH16 (so với Điều 5 Luật số 04/2017/QH14)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Hỗ trợ phải tôn trọng quy luật thị trường, công khai, minh bạch, có trọng tâm và có thời hạn; doanh nghiệp đủ điều kiện nhiều mức hỗ trợ được chọn mức có lợi nhất. Khi nhiều doanh nghiệp cùng đủ điều kiện, ưu tiên doanh nghiệp do phụ nữ làm chủ hoặc sử dụng nhiều lao động nữ. Chưa có hình thức phiếu hỗ trợ.",
+   "new": "Bổ sung hình thức phiếu hỗ trợ: Nhà nước phát hành phiếu để doanh nghiệp tự chọn hàng hóa, dịch vụ hỗ trợ; phiếu không được chuyển nhượng, thanh toán theo kết quả, không phát sinh thủ tục hành chính; gian lận thì bị thu hồi và phải hoàn trả. Không hỗ trợ trùng lặp; doanh nghiệp được chọn chính sách có lợi nhất; tài sản hình thành từ kinh phí hỗ trợ thuộc sở hữu doanh nghiệp. Khi ngân sách có hạn: ưu tiên doanh nghiệp do phụ nữ, người khuyết tật, người dân tộc thiểu số làm chủ hoặc ở vùng khó khăn, sau đó đến hồ sơ hợp lệ nộp trước.",
+   "reason": {
+    "text": "Cơ quan soạn thảo cho rằng phương thức hỗ trợ của Luật 2017 chưa xuất phát từ nhu cầu doanh nghiệp, giám sát chưa đồng bộ; theo báo cáo tổng kết, chỉ khoảng 9% doanh nghiệp nhỏ và vừa phản hồi đã tiếp cận được chính sách hỗ trợ.",
+    "src": [
+     {
+      "t": "Trình Quốc hội dự án luật mới cho doanh nghiệp nhỏ và vừa (17/10/2026) – Znews",
+      "u": "https://znews.vn/trinh-quoc-hoi-du-an-luat-moi-cho-doanh-nghiep-nho-va-vua-post1690235.html"
+     },
+     {
+      "t": "Dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa: cần bảo đảm phân loại đúng quy mô (30/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-can-bao-dam-phan-loai-dung-quy-mo-va-khoi-thong-kenh-dan-von.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Trần Đức Thuận (Đoàn Nghệ An), khi thảo luận dự thảo ngày 29/10/2026",
+     "text": "Ưu tiên theo thời điểm nộp hồ sơ chỉ nên là tiêu chí phụ; thứ tự nên căn cứ mục tiêu chương trình, mức độ đáp ứng và hiệu quả dự kiến, kèm công khai lý do không được hỗ trợ.",
+     "src": {
+      "t": "Ngăn chặn tình trạng doanh nghiệp lớn “núp bóng” doanh nghiệp nhỏ (29/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/ngan-chan-tinh-trang-doanh-nghiep-lon-nup-bong-doanh-nghiep-nho-10441067.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Vũ Minh Đạo (Đoàn Lai Châu), khi thảo luận dự thảo tại Tổ 16 ngày 17/10/2026",
+     "text": "Không đồng tình ưu tiên theo thời điểm nộp hồ sơ, đề nghị căn cứ vào hiệu quả và tiềm năng phát triển.",
+     "src": {
+      "t": "Hoàn thiện tiêu chí xác định doanh nghiệp nhỏ và vừa (Tổ 16, 17/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hoan-thien-tieu-chi-xac-dinh-doanh-nghiep-nho-va-vua-bao-dam-dung-doi-tuong-ho-tro-10434402.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính, phiên họp Ủy ban Thường vụ Quốc hội ngày 10/11/2026",
+     "text": "Đề nghị quy định rõ việc cấp, sử dụng và quyết toán phiếu hỗ trợ.",
+     "src": {
+      "t": "Ủy ban Thường vụ Quốc hội cho ý kiến về dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (10/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/uy-ban-thuong-vu-quoc-hoi-cho-y-kien-ve-du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-480670.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Phiếu hỗ trợ thanh toán theo kết quả mở thị trường cho nhà cung cấp dịch vụ tư vấn, phần mềm, nền tảng thương mại điện tử phục vụ doanh nghiệp nhỏ; đây là cơ hội cho doanh nghiệp cung cấp dịch vụ số, kể cả có vốn đầu tư nước ngoài, nếu được đưa vào danh mục.",
+     "src": {
+      "t": "Khoản 7 Điều 3, Điều 6 Luật số 28/2026/QH16 – Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Nhà cung cấp dịch vụ cho doanh nghiệp nhỏ (tư vấn, kế toán, phần mềm, sàn thương mại điện tử): theo dõi nghị định về danh mục, tiêu chí nhà cung cấp nhận thanh toán bằng phiếu hỗ trợ.",
+    "Doanh nghiệp nhận hỗ trợ: lưu chứng từ kết quả sử dụng phiếu để tránh bị thu hồi, hoàn trả."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14 – bản đăng trên cổng Sở Giao thông vận tải Thanh Hóa",
+     "u": "https://sgtvt.thanhhoa.gov.vn/userfiles/files/04_2017_QH14_320905.pdf"
+    },
+    {
+     "t": "Luật số 28/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+    },
+    {
+     "t": "12 điểm mới của Luật Phát triển doanh nghiệp nhỏ và vừa 2026 – LuatVietnam",
+     "u": "https://luatvietnam.vn/doanh-nghiep/12-diem-moi-cua-luat-phat-trien-doanh-nghiep-nho-va-vua-2026-561-116892-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Hộ kinh doanh chuyển đổi thành doanh nghiệp: cấp đăng ký trong 1 ngày, 36 tháng chế độ siêu nhỏ",
+   "article": "Điều 20 Luật số 28/2026/QH16 (so với Điều 16 Luật số 04/2017/QH14)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Hộ kinh doanh đã đăng ký và hoạt động liên tục ít nhất 1 năm được hỗ trợ khi chuyển đổi: tư vấn, hướng dẫn miễn phí thủ tục; miễn lệ phí đăng ký doanh nghiệp lần đầu; miễn lệ phí môn bài 3 năm; tư vấn miễn phí về thuế, kế toán 3 năm; miễn, giảm thuế thu nhập doanh nghiệp và tiền sử dụng đất có thời hạn. Nếu chuyển thành công ty trách nhiệm hữu hạn hoặc cổ phần, chủ hộ chịu trách nhiệm bằng toàn bộ tài sản với nợ chưa thanh toán, trừ khi có thỏa thuận khác.",
+   "new": "Doanh nghiệp chuyển đổi từ hộ kinh doanh kế thừa quyền, nghĩa vụ của hộ; được cấp Giấy chứng nhận đăng ký doanh nghiệp trong 01 ngày làm việc; miễn lệ phí đăng ký lần đầu; tiếp tục dùng giấy phép còn hiệu lực nếu điều kiện kinh doanh không đổi. Trong 36 tháng: áp dụng chế độ kê khai, nộp thuế, kế toán như doanh nghiệp siêu nhỏ, được hướng dẫn miễn phí và hỗ trợ chi phí dịch vụ kế toán. Trong 12 tháng: giảm đóng bảo hiểm thất nghiệp, bảo hiểm tai nạn lao động từ kết dư quỹ. Công ty trách nhiệm hữu hạn một thành viên do cá nhân làm chủ, quy mô siêu nhỏ không bắt buộc có Chủ tịch công ty và kế toán trưởng. Theo phần toàn văn đã đọc, không còn điều kiện hoạt động tối thiểu 1 năm; chủ hộ vẫn chịu trách nhiệm bằng toàn bộ tài sản với nợ cũ, trừ khi có thỏa thuận khác.",
+   "reason": {
+    "text": "Chính sách ưu tiên hộ kinh doanh chuyển lên doanh nghiệp, thể chế hóa chủ trương phát triển kinh tế tư nhân; Ủy ban Kinh tế và Tài chính đề nghị đồng thời bảo vệ người lao động và chủ nợ của hộ kinh doanh khi chuyển đổi.",
+    "src": [
+     {
+      "t": "Trình Quốc hội dự án luật mới cho doanh nghiệp nhỏ và vừa (17/10/2026) – Znews",
+      "u": "https://znews.vn/trinh-quoc-hoi-du-an-luat-moi-cho-doanh-nghiep-nho-va-vua-post1690235.html"
+     },
+     {
+      "t": "Ủy ban Thường vụ Quốc hội cho ý kiến về dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (10/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/uy-ban-thuong-vu-quoc-hoi-cho-y-kien-ve-du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-480670.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Rút thời gian cấp đăng ký xuống 01 ngày làm việc và cho tiếp tục dùng giấy phép cũ giảm mạnh chi phí chuyển đổi, nhất là với người bán hàng trên sàn thương mại điện tử đang hoạt động dưới dạng hộ kinh doanh.",
+     "src": {
+      "t": "12 điểm mới của Luật Phát triển doanh nghiệp nhỏ và vừa 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/doanh-nghiep/12-diem-moi-cua-luat-phat-trien-doanh-nghiep-nho-va-vua-2026-561-116892-article.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Vũ Minh Đạo (Đoàn Lai Châu), khi thảo luận dự thảo tại Tổ 16 ngày 17/10/2026",
+     "text": "Đề nghị làm rõ cơ chế đóng bảo hiểm linh hoạt, nguồn bù đắp và tác động tới quyền lợi người lao động.",
+     "src": {
+      "t": "Hoàn thiện tiêu chí xác định doanh nghiệp nhỏ và vừa (Tổ 16, 17/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hoan-thien-tieu-chi-xac-dinh-doanh-nghiep-nho-va-vua-bao-dam-dung-doi-tuong-ho-tro-10434402.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với sàn thương mại điện tử và M&A: người bán là hộ kinh doanh chuyển đổi có thể trở thành đối tác hoặc mục tiêu mua lại dễ hơn (có pháp nhân, sổ sách), nhưng nợ của hộ trước chuyển đổi vẫn do chủ hộ chịu bằng toàn bộ tài sản nếu không có thỏa thuận khác, cần xử lý trong hợp đồng mua bán.",
+     "src": {
+      "t": "Khoản 1 Điều 20 Luật số 28/2026/QH16 – Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Sàn thương mại điện tử: rà soát chính sách người bán, chuẩn bị luồng xác minh khi người bán chuyển từ hộ kinh doanh sang doanh nghiệp (thay đổi mã số thuế, hóa đơn).",
+    "Khi mua lại doanh nghiệp chuyển đổi từ hộ kinh doanh: yêu cầu danh mục nợ, giấy phép kế thừa và thỏa thuận rõ trách nhiệm với nợ trước chuyển đổi."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14 – bản đăng trên cổng Sở Giao thông vận tải Thanh Hóa",
+     "u": "https://sgtvt.thanhhoa.gov.vn/userfiles/files/04_2017_QH14_320905.pdf"
+    },
+    {
+     "t": "Luật số 28/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Doanh nghiệp khởi nghiệp sáng tạo và quỹ đầu tư mạo hiểm: ưu đãi thuế cho chuyển nhượng vốn",
+   "article": "Điều 19 Luật số 28/2026/QH16 (so với Điều 17, Điều 18 Luật số 04/2017/QH14)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Doanh nghiệp khởi nghiệp sáng tạo (hoạt động không quá 5 năm, công ty cổ phần chưa chào bán chứng khoán ra công chúng) được hỗ trợ ứng dụng công nghệ, đào tạo, xúc tiến thương mại, thương mại hóa kết quả nghiên cứu, cấp bù lãi suất. Quỹ đầu tư khởi nghiệp sáng tạo tư nhân được góp tối đa 50% vốn điều lệ doanh nghiệp được đầu tư; nhà đầu tư được miễn, giảm thuế thu nhập doanh nghiệp có thời hạn với thu nhập từ khoản đầu tư; Nhà nước cấp tỉnh được đồng đầu tư tối đa 30% và phải chuyển nhượng phần vốn cho nhà đầu tư tư nhân trong 5 năm.",
+   "new": "Điều 19 liệt kê chính sách cho doanh nghiệp nhỏ và vừa khởi nghiệp sáng tạo: miễn, giảm thuế thu nhập doanh nghiệp từ hoạt động đổi mới sáng tạo; miễn thuế thu nhập cá nhân và thuế thu nhập doanh nghiệp đối với thu nhập từ chuyển nhượng vốn góp, quyền mua cổ phần, phần vốn góp vào doanh nghiệp khởi nghiệp sáng tạo; miễn, giảm thuế thu nhập cá nhân cho chuyên gia, nhà khoa học; thử nghiệm có kiểm soát; khấu hao nhanh; quỹ đầu tư mạo hiểm tư nhân đầu tư vào doanh nghiệp này không thuộc diện nộp thuế thu nhập doanh nghiệp ở cấp quỹ. Theo phần toàn văn đã đọc, Điều 19 không tự định nghĩa tiêu chí doanh nghiệp khởi nghiệp sáng tạo (số năm hoạt động) và không ghi thời hạn miễn thuế; mức và điều kiện theo pháp luật thuế và văn bản hướng dẫn.",
+   "reason": {
+    "text": "Thể chế hóa chủ trương phát triển kinh tế tư nhân và đổi mới sáng tạo, đa dạng kênh vốn cho doanh nghiệp nhỏ và vừa ngoài tín dụng (quỹ ngoài ngân sách, thị trường vốn); ưu đãi thuế chi tiết được dẫn chiếu sang các luật thuế sửa đổi.",
+    "src": [
+     {
+      "t": "Trình Quốc hội dự án luật mới cho doanh nghiệp nhỏ và vừa (17/10/2026) – Znews",
+      "u": "https://znews.vn/trinh-quoc-hoi-du-an-luat-moi-cho-doanh-nghiep-nho-va-vua-post1690235.html"
+     },
+     {
+      "t": "Thông qua Luật Phát triển doanh nghiệp nhỏ và vừa (20/11/2026) – Báo Tin tức",
+      "u": "https://baotintuc.vn/thong-qua-luat-phat-trien-doanh-nghiep-nho-va-vua-luat-dau-gia-tai-san-sua-doi-post1404523.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Miễn thuế cho thu nhập từ chuyển nhượng vốn vào doanh nghiệp khởi nghiệp sáng tạo và không đánh thuế ở cấp quỹ đầu tư mạo hiểm tư nhân là tín hiệu tốt cho các vòng gọi vốn và thoái vốn (exit) qua M&A.",
+     "src": {
+      "t": "12 điểm mới của Luật Phát triển doanh nghiệp nhỏ và vừa 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/doanh-nghiep/12-diem-moi-cua-luat-phat-trien-doanh-nghiep-nho-va-vua-2026-561-116892-article.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Vương Quốc Thắng (Đoàn Đà Nẵng), khi thảo luận dự thảo ngày 29/10/2026",
+     "text": "Đề nghị bổ sung tiêu chí giá trị gia tăng hoặc tỷ lệ chi phí nghiên cứu và phát triển trên doanh thu cho doanh nghiệp công nghệ và khởi nghiệp sáng tạo.",
+     "src": {
+      "t": "Ngăn chặn tình trạng doanh nghiệp lớn “núp bóng” doanh nghiệp nhỏ (29/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/ngan-chan-tinh-trang-doanh-nghiep-lon-nup-bong-doanh-nghiep-nho-10441067.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Do Điều 19 không tự định nghĩa doanh nghiệp khởi nghiệp sáng tạo và thời hạn ưu đãi, nhà đầu tư nước ngoài mua cổ phần startup Việt Nam chưa thể chắc chắn khoản lãi khi thoái vốn được miễn thuế; cần đối chiếu luật thuế và nghị định trước khi đưa vào điều khoản giá hoặc phân bổ thuế trong hợp đồng.",
+     "src": {
+      "t": "Điều 19 Luật số 28/2026/QH16 – Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Với giao dịch đầu tư vào startup: kiểm tra công ty mục tiêu có giấy xác nhận doanh nghiệp khởi nghiệp sáng tạo theo tiêu chí hướng dẫn và ghi điều kiện tiên quyết về việc duy trì tư cách này.",
+    "Quỹ đầu tư mạo hiểm: rà soát cấu trúc pháp lý của quỹ để đáp ứng điều kiện không nộp thuế thu nhập doanh nghiệp ở cấp quỹ khi nghị định ban hành."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14 – bản đăng trên cổng Sở Giao thông vận tải Thanh Hóa",
+     "u": "https://sgtvt.thanhhoa.gov.vn/userfiles/files/04_2017_QH14_320905.pdf"
+    },
+    {
+     "t": "Luật số 28/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "topic": "Tiếp cận tài chính: cấp vốn dựa trên dòng tiền, dữ liệu giao dịch; mở rộng tài sản bảo đảm",
+   "article": "Điều 8 Luật số 28/2026/QH16 (so với Điều 8, Điều 9 Luật số 04/2017/QH14)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Chính phủ có chính sách để tổ chức tín dụng tăng dư nợ cho doanh nghiệp nhỏ và vừa; khuyến khích cho vay dựa trên xếp hạng tín nhiệm và phát triển tư vấn xếp hạng độc lập; doanh nghiệp được hỗ trợ xây dựng phương án kinh doanh, quản trị, minh bạch tài chính và được bảo lãnh tín dụng qua quỹ bảo lãnh do Ủy ban nhân dân cấp tỉnh thành lập.",
+   "new": "Khoản 3 Điều 8 cho phép xem xét cấp vốn cho doanh nghiệp nhỏ và vừa dựa trên doanh thu, dòng tiền, dữ liệu giao dịch và dữ liệu hợp pháp khác, không chỉ tài sản thế chấp; đa dạng tài sản bảo đảm gồm quyền tài sản, quyền sở hữu trí tuệ, khoản phải thu, hàng tồn kho và tài sản hình thành trong tương lai. Nguồn vốn mở rộng ra tín dụng chính sách, quỹ tài chính nhà nước ngoài ngân sách và thị trường vốn. Quỹ bảo lãnh tín dụng địa phương được rà soát theo Điều 31.",
+   "reason": {
+    "text": "Cơ quan soạn thảo đề xuất mở rộng nguồn vốn ngoài tín dụng truyền thống; đại biểu ủng hộ hướng cấp tín dụng dựa trên phương án kinh doanh và dòng tiền nhưng yêu cầu cơ chế triển khai cụ thể.",
+    "src": [
+     {
+      "t": "Trình Quốc hội dự án luật mới cho doanh nghiệp nhỏ và vừa (17/10/2026) – Znews",
+      "u": "https://znews.vn/trinh-quoc-hoi-du-an-luat-moi-cho-doanh-nghiep-nho-va-vua-post1690235.html"
+     },
+     {
+      "t": "Dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa: cần bảo đảm phân loại đúng quy mô (30/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-can-bao-dam-phan-loai-dung-quy-mo-va-khoi-thong-kenh-dan-von.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Quốc hội Nguyễn Văn Thân (Đoàn Thành phố Hồ Chí Minh), khi thảo luận dự thảo ngày 29/10/2026",
+     "text": "Đánh giá cao hướng cấp tín dụng dựa trên phương án kinh doanh và dòng tiền thay vì chỉ dựa vào tài sản thế chấp.",
+     "src": {
+      "t": "Dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa: cần bảo đảm phân loại đúng quy mô (30/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-can-bao-dam-phan-loai-dung-quy-mo-va-khoi-thong-kenh-dan-von.htm"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Quốc hội Nguyễn Văn Thân (Đoàn Thành phố Hồ Chí Minh), khi thảo luận dự thảo ngày 29/10/2026",
+     "text": "Cho rằng Điều 8 còn nặng tính nguyên tắc; đề nghị Ngân hàng Nhà nước chủ trì cơ chế triển khai và xác định trách nhiệm của tổ chức tín dụng.",
+     "src": {
+      "t": "Dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa: cần bảo đảm phân loại đúng quy mô (30/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-can-bao-dam-phan-loai-dung-quy-mo-va-khoi-thong-kenh-dan-von.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Trịnh Thị Tú Anh (Đoàn Lâm Đồng), khi thảo luận dự thảo ngày 29/10/2026",
+     "text": "Muốn cấp vốn bằng tài sản vô hình, quyền sở hữu trí tuệ, khoản phải thu cần khung pháp lý về định giá, đăng ký, xử lý tài sản và chia sẻ dữ liệu cho ngân hàng.",
+     "src": {
+      "t": "Dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa: cần bảo đảm phân loại đúng quy mô (30/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-can-bao-dam-phan-loai-dung-quy-mo-va-khoi-thong-kenh-dan-von.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với sàn thương mại điện tử: dữ liệu giao dịch của người bán trở thành căn cứ cấp vốn, mở cơ hội hợp tác cho vay dựa trên dữ liệu (embedded finance) nhưng việc chia sẻ dữ liệu phải tuân thủ pháp luật bảo vệ dữ liệu cá nhân và an ninh dữ liệu.",
+     "src": {
+      "t": "Khoản 3 Điều 8 Luật số 28/2026/QH16 – Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Sàn thương mại điện tử dự định hợp tác cho vay dựa trên dữ liệu người bán: rà soát cơ sở pháp lý chia sẻ dữ liệu và cơ chế đồng ý của người bán.",
+    "Khi thẩm định M&A: kiểm tra các biện pháp bảo đảm bằng khoản phải thu, quyền sở hữu trí tuệ, hàng tồn kho mà công ty mục tiêu đã ký."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14 – bản đăng trên cổng Sở Giao thông vận tải Thanh Hóa",
+     "u": "https://sgtvt.thanhhoa.gov.vn/userfiles/files/04_2017_QH14_320905.pdf"
+    },
+    {
+     "t": "Luật số 28/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "topic": "Quỹ Phát triển doanh nghiệp nhỏ và vừa, quỹ bảo lãnh tín dụng và quy định chuyển tiếp",
+   "article": "Điều 31, Điều 32 Luật số 28/2026/QH16 (so với Điều 20, Điều 34, Điều 35 Luật số 04/2017/QH14)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027; rà soát quỹ trong 01 năm (đến 01/7/2028)",
+   "verdict": "Lưu ý",
+   "old": "Quỹ Phát triển doanh nghiệp nhỏ và vừa là quỹ tài chính nhà nước ngoài ngân sách do Thủ tướng thành lập, cho vay, tài trợ doanh nghiệp khởi nghiệp sáng tạo và doanh nghiệp tham gia cụm liên kết ngành, chuỗi giá trị. Hoạt động hỗ trợ đã phê duyệt trước khi Luật 2017 có hiệu lực được tiếp tục; cam kết của Quỹ được thực hiện trừ khi các bên thỏa thuận khác.",
+   "new": "Luật số 04/2017/QH14 hết hiệu lực từ 01/7/2027; riêng Điều 9 (quỹ bảo lãnh tín dụng) và Điều 20 (Quỹ Phát triển doanh nghiệp nhỏ và vừa) của Luật 2017 hết hiệu lực khi Chính phủ hoàn thành việc đánh giá, rà soát, sáp nhập hoặc giải thể các quỹ, trong 01 năm kể từ ngày luật mới có hiệu lực. Chương trình hỗ trợ đang thực hiện được tiếp tục đến hết thời hạn đã phê duyệt; doanh nghiệp được chọn áp dụng luật mới nếu có lợi hơn; hồ sơ đã nộp nhưng chưa phê duyệt trước ngày có hiệu lực xử lý theo luật mới. Thời hạn một số chính sách được điều chỉnh để thống nhất với Nghị quyết 198/2025/QH15.",
+   "reason": {
+    "text": "Ủy ban Kinh tế và Tài chính đề nghị rà soát các quỹ phát triển doanh nghiệp nhỏ và vừa để bảo đảm an toàn vốn nhà nước; Chính phủ điều chỉnh thời hạn chính sách để tránh song song hai cơ chế với Nghị quyết 198/2025/QH15.",
+    "src": [
+     {
+      "t": "Ủy ban Thường vụ Quốc hội cho ý kiến về dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa (10/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/uy-ban-thuong-vu-quoc-hoi-cho-y-kien-ve-du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-480670.html"
+     },
+     {
+      "t": "Doanh nghiệp nhỏ và vừa được khấu trừ tiền hỗ trợ vào chi phí thuê mặt bằng – Báo Công lý",
+      "u": "https://congly.vn/doanh-nghiep-nho-va-vua-duoc-khau-tru-tien-ho-tro-vao-chi-phi-thue-mat-bang-548430.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Quốc hội Trần Đức Thuận (Đoàn Nghệ An), khi thảo luận dự thảo ngày 29/10/2026",
+     "text": "Khi sáp nhập, giải thể Quỹ Phát triển doanh nghiệp nhỏ và vừa và các quỹ bảo lãnh tín dụng địa phương, cần xác định rõ trách nhiệm kế thừa cam kết và nguyên tắc chuyển tiếp cho hợp đồng vay, bảo lãnh đang thực hiện.",
+     "src": {
+      "t": "Dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa: cần bảo đảm phân loại đúng quy mô (30/10/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-can-bao-dam-phan-loai-dung-quy-mo-va-khoi-thong-kenh-dan-von.htm"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Cho doanh nghiệp chọn áp dụng luật mới nếu có lợi hơn và giữ chương trình đang chạy đến hết hạn là cách chuyển tiếp thân thiện, hạn chế xáo trộn quyền lợi đã có.",
+     "src": {
+      "t": "Điều 32 Luật số 28/2026/QH16 – Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Trong M&A, khoản vay, bảo lãnh của công ty mục tiêu từ Quỹ Phát triển doanh nghiệp nhỏ và vừa hoặc quỹ bảo lãnh địa phương có thể đổi chủ thể kế thừa trong giai đoạn 2027–2028; điều khoản thay đổi quyền kiểm soát trong các hợp đồng này cần rà soát.",
+     "src": {
+      "t": "Khoản 4, khoản 5 Điều 31 Luật số 28/2026/QH16 – Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Lập danh mục các khoản vay, bảo lãnh, tài trợ từ quỹ nhà nước dành cho doanh nghiệp nhỏ và vừa, kiểm tra điều khoản thay đổi chủ sở hữu và kế thừa.",
+    "Với hồ sơ hỗ trợ đang chờ phê duyệt: so sánh lợi ích giữa luật cũ và luật mới để lựa chọn theo Điều 32."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14 – bản đăng trên cổng Sở Giao thông vận tải Thanh Hóa",
+     "u": "https://sgtvt.thanhhoa.gov.vn/userfiles/files/04_2017_QH14_320905.pdf"
+    },
+    {
+     "t": "Luật số 28/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật Phát triển doanh nghiệp nhỏ và vừa số 28/2026/QH16 – toàn văn (nguồn thứ cấp, cổng chính thống chưa đăng toàn văn)",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Doanh-nghiep/Luat-Phat-trien-doanh-nghiep-nho-va-vua-2026-so-28-2026-QH16-727275.aspx"
+  },
+  {
+   "t": "Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14",
+   "o": "Cổng Sở Giao thông vận tải Thanh Hóa",
+   "u": "https://sgtvt.thanhhoa.gov.vn/userfiles/files/04_2017_QH14_320905.pdf"
+  },
+  {
+   "t": "Luật Hỗ trợ doanh nghiệp nhỏ và vừa số 04/2017/QH14 (bản Word)",
+   "o": "Cơ sở dữ liệu quốc gia về văn bản pháp luật (vbpl.moj.gov.vn)",
+   "u": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/128706/Luat%2004.2017.QH14%20(word).doc"
+  },
+  {
+   "t": "12 điểm mới của Luật Phát triển doanh nghiệp nhỏ và vừa 2026",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/doanh-nghiep/12-diem-moi-cua-luat-phat-trien-doanh-nghiep-nho-va-vua-2026-561-116892-article.html"
+  },
+  {
+   "t": "Trình Quốc hội dự án luật mới cho doanh nghiệp nhỏ và vừa",
+   "o": "Znews",
+   "u": "https://znews.vn/trinh-quoc-hoi-du-an-luat-moi-cho-doanh-nghiep-nho-va-vua-post1690235.html"
+  },
+  {
+   "t": "Thông qua Luật Phát triển doanh nghiệp nhỏ và vừa",
+   "o": "Báo Tin tức (Thông tấn xã Việt Nam)",
+   "u": "https://baotintuc.vn/thong-qua-luat-phat-trien-doanh-nghiep-nho-va-vua-luat-dau-gia-tai-san-sua-doi-post1404523.html"
+  },
+  {
+   "t": "Ủy ban Thường vụ Quốc hội cho ý kiến về dự thảo",
+   "o": "Báo Công Thương",
+   "u": "https://congthuong.vn/uy-ban-thuong-vu-quoc-hoi-cho-y-kien-ve-du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-480670.html"
+  },
+  {
+   "t": "Ngăn chặn tình trạng doanh nghiệp lớn núp bóng doanh nghiệp nhỏ",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/ngan-chan-tinh-trang-doanh-nghiep-lon-nup-bong-doanh-nghiep-nho-10441067.html"
+  },
+  {
+   "t": "Hoàn thiện tiêu chí xác định doanh nghiệp nhỏ và vừa (Tổ 16)",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/hoan-thien-tieu-chi-xac-dinh-doanh-nghiep-nho-va-vua-bao-dam-dung-doi-tuong-ho-tro-10434402.html"
+  },
+  {
+   "t": "Dự thảo Luật Phát triển doanh nghiệp nhỏ và vừa: cần bảo đảm phân loại đúng quy mô",
+   "o": "VnEconomy",
+   "u": "https://vneconomy.vn/du-thao-luat-phat-trien-doanh-nghiep-nho-va-vua-can-bao-dam-phan-loai-dung-quy-mo-va-khoi-thong-kenh-dan-von.htm"
+  },
+  {
+   "t": "Nhiều đóng góp để chính sách hỗ trợ doanh nghiệp nhỏ đi vào thực chất",
+   "o": "Báo Công Thương",
+   "u": "https://congthuong.vn/nhieu-dong-gop-de-chinh-sach-ho-tro-doanh-nghiep-nho-di-vao-thuc-chat-479081.html"
+  },
+  {
+   "t": "Doanh nghiệp nhỏ và vừa được khấu trừ tiền hỗ trợ vào chi phí thuê mặt bằng",
+   "o": "Báo Công lý",
+   "u": "https://congly.vn/doanh-nghiep-nho-va-vua-duoc-khau-tru-tien-ho-tro-vao-chi-phi-thue-mat-bang-548430.html"
+  },
+  {
+   "t": "Tạo điều kiện để doanh nghiệp nhỏ và vừa tham gia mua sắm công",
+   "o": "Báo Công an nhân dân",
+   "u": "https://cand.vn/tao-dieu-kien-de-doanh-nghiep-nho-va-vua-tham-gia-mua-sam-cong-post828236.html"
+  },
+  {
+   "t": "Luật số 33/2026/QH16 sửa đổi Luật Thuế thu nhập doanh nghiệp – toàn văn",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Luat-sua-doi-Luat-Thue-thu-nhap-doanh-nghiep-Luat-Thue-su-dung-dat-phi-nong-nghiep-so-33-2026-QH16-737155.aspx"
+  },
+  {
+   "t": "Thông qua Luật sửa đổi, bổ sung 3 luật thuế",
+   "o": "Cổng Thông tin điện tử Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-thue-thu-nhap-doanh-nghiep-luat-thue-su-dung-dat-phi-nong-nghiep-luat-thue-thu-nhap-ca-nhan-119261120172604828.htm"
+  },
+  {
+   "t": "Công bố 19 luật được Quốc hội thông qua tại Kỳ họp thứ Hai",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/cong-bo-19-luat-duoc-quoc-hoi-thong-qua-tai-ky-hop-thu-hai-10447359.html"
+  }
+ ]
+}
