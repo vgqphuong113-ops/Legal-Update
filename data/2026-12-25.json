@@ -1,0 +1,555 @@
+{
+  "date": "2026-12-25",
+  "headline": "Luật số 23/2026/QH16 (hiệu lực 01/12/2026) mở rộng khái niệm chủ sở hữu hưởng lợi tới mọi tầng kiểm soát, buộc pháp nhân và cơ quan đăng ký kinh doanh lưu thông tin chủ sở hữu hưởng lợi, đưa dịch vụ tài sản mã hóa vào diện báo cáo với 15 dấu hiệu đáng ngờ, nâng hạn chế sử dụng ngoại hối lên tầm luật và cho Ngân hàng Nhà nước áp tỷ lệ an toàn “khác mức quy định” cho từng tổ chức tín dụng",
+  "summary": "Luật sửa ba luật (Ngân hàng Nhà nước Việt Nam, Phòng, chống rửa tiền, Các tổ chức tín dụng), được 473/476 đại biểu có mặt tán thành ngày 24/8/2026 và có hiệu lực từ 01/12/2026, cùng ngày với Nghị định 427/2026/NĐ-CP sửa Nghị định 19/2023/NĐ-CP (ngưỡng 25% xác định chủ sở hữu hưởng lợi). Với M&A và doanh nghiệp có vốn đầu tư nước ngoài, điểm cần chú ý là nghĩa vụ minh bạch chủ sở hữu hưởng lợi qua nhiều tầng sở hữu và thỏa thuận ủy thác, hạn chế định giá, thanh toán bằng ngoại hối và cơ chế tỷ lệ an toàn riêng khi thẩm định ngân hàng mục tiêu.",
+  "labels": [
+    "Quy định hiện hành (Luật Phòng, chống rửa tiền 14/2022/QH15, Luật Ngân hàng Nhà nước 46/2010/QH12, Luật Các tổ chức tín dụng 32/2024/QH15, Pháp lệnh Ngoại hối)",
+    "Luật số 23/2026/QH16"
+  ],
+  "law": {
+    "name": "Luật sửa đổi, bổ sung một số điều của Luật Ngân hàng Nhà nước Việt Nam, Luật Phòng, chống rửa tiền và Luật Các tổ chức tín dụng",
+    "number": "23/2026/QH16",
+    "amends": "Luật Ngân hàng Nhà nước Việt Nam số 46/2010/QH12 (Điều 1, 12 khoản, 15 điều); Luật Phòng, chống rửa tiền số 14/2022/QH15 (Điều 2, 19 khoản, 20 điều); khoản 2 Điều 114 Luật Các tổ chức tín dụng số 32/2024/QH15 (Điều 3); bãi bỏ Điều 22 và khoản 2 Điều 34 Pháp lệnh Ngoại hối số 28/2005/PL-UBTVQH11 (đã sửa đổi năm 2013)",
+    "passed": "24/8/2026 – Kỳ họp không thường lệ thứ Nhất, Quốc hội khóa XVI (473/476 đại biểu có mặt tán thành)",
+    "effective": "01/12/2026",
+    "status": "Đã có hiệu lực từ 01/12/2026; Lệnh công bố số 22/2026/L-CTN ngày 26/8/2026, họp báo công bố ngày 10/9/2026; Nghị định 427/2026/NĐ-CP (ban hành 30/11/2026) sửa Nghị định 19/2023/NĐ-CP hướng dẫn Luật Phòng, chống rửa tiền, hiệu lực cùng ngày",
+    "text_note": "Chưa tìm được toàn văn Luật số 23/2026/QH16 trên vanban.chinhphu.vn hoặc congbao.chinhphu.vn trong lần soạn này; từng khoản của luật mới được đối chiếu với toàn văn trên Thư viện Pháp luật và với bản hợp nhất Luật Phòng, chống rửa tiền của Văn phòng Quốc hội đăng trên datafiles.chinhphu.vn (bản hợp nhất chưa ghi số, ngày). Ngưỡng 25% và các tiêu chí kiểm soát lấy từ văn bản hợp nhất Nghị định 19/2023/NĐ-CP (sửa đổi bởi Nghị định 427/2026/NĐ-CP) của Ngân hàng Nhà nước trên datafiles.chinhphu.vn; bản hợp nhất không in câu chữ cũ nên chưa đối chiếu được từng chữ trước và sau sửa. Quy định cũ của Luật Phòng, chống rửa tiền đối chiếu với toàn văn Luật 14/2022/QH15 trên Thư viện Pháp luật và bản đăng trên cổng Thành phố Hồ Chí Minh; Luật Ngân hàng Nhà nước 2010 đối chiếu qua bản đăng lại trên trang Kế toán An Pha (cổng chính thống chưa mở được); Luật Các tổ chức tín dụng 2024 đối chiếu bản PDF trên cổng Bảo hiểm tiền gửi Việt Nam. Nội dung Điều 22 Pháp lệnh Ngoại hối bị bãi bỏ dựa trên thông cáo công bố luật (nêu luật “luật hóa” Điều 22), chưa đối chiếu được toàn văn pháp lệnh. Ý kiến ghi “khi thảo luận dự thảo” là về dự thảo; bản cuối có thể đã chỉnh lý."
+  },
+  "context": {
+    "text": "Đây là luật “gộp” sửa ba luật tài chính – ngân hàng do Ngân hàng Nhà nước chủ trì soạn thảo; Thống đốc Phạm Đức Ấn thừa ủy quyền Thủ tướng trình Quốc hội sáng 05/8/2026, Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi) thẩm tra. Mục tiêu chính là đáp ứng khuyến nghị của Lực lượng đặc nhiệm tài chính về chống rửa tiền (FATF), Nhóm châu Á – Thái Bình Dương về chống rửa tiền (APG) và OECD trước các đợt đánh giá tháng 9 và 10/2026, xử lý vướng mắc sau sắp xếp tổ chức bộ máy, cơ chế tài chính của Ngân hàng Nhà nước và nghĩa vụ thành viên Quỹ Tiền tệ Quốc tế (IMF). Quốc hội thông qua ngày 24/8/2026 với 473/476 đại biểu có mặt tán thành; luật có hiệu lực từ 01/12/2026, cùng ngày với Nghị định 427/2026/NĐ-CP sửa nghị định hướng dẫn Luật Phòng, chống rửa tiền.",
+    "src": [
+      {
+        "t": "Hoàn thiện khuôn khổ pháp lý về ngân hàng và phòng, chống rửa tiền (05/8/2026) – Vietnam+ (TTXVN)",
+        "u": "https://www.vietnamplus.vn/hoan-thien-khuon-kho-phap-ly-ve-ngan-hang-va-phong-chong-rua-tien-post1128212.vnp"
+      },
+      {
+        "t": "Quốc hội thông qua Luật sửa đổi, bổ sung 3 luật về ngân hàng; phòng, chống rửa tiền; tổ chức tín dụng (24/8/2026) – Báo Chính phủ",
+        "u": "https://baochinhphu.vn/quoc-hoi-thong-luat-sua-doi-bo-sung-mot-so-dieu-cua-3-luat-ve-ngan-hang-phong-chong-rua-tien-cac-to-chuc-tin-dung-102260824143321215.htm"
+      },
+      {
+        "t": "Công bố Luật sửa đổi, bổ sung một số điều của Luật Ngân hàng Nhà nước Việt Nam, Luật Phòng, chống rửa tiền và Luật Các tổ chức tín dụng – Bảo hiểm tiền gửi Việt Nam",
+        "u": "https://div.gov.vn/cong-bo-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-ngan-hang-nha-nuoc-viet-nam-luat-phong-chong-rua-tien-va-luat-cac-to-chuc-tin-dung"
+      },
+      {
+        "t": "Văn bản hợp nhất Nghị định 19/2023/NĐ-CP (sửa đổi bởi Nghị định 427/2026/NĐ-CP) – Ngân hàng Nhà nước, datafiles.chinhphu.vn",
+        "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/120-vbhn-nhnn.signed.pdf"
+      }
+    ]
+  },
+  "figures": [
+    { "v": "473/476", "l": "đại biểu có mặt tán thành ngày 24/8/2026; hiệu lực 01/12/2026" },
+    { "v": "25%", "l": "ngưỡng sở hữu trực tiếp, gián tiếp vốn điều lệ hoặc cổ phần có quyền biểu quyết để xác định chủ sở hữu hưởng lợi (Nghị định 427/2026/NĐ-CP)" },
+    { "v": "15", "l": "dấu hiệu đáng ngờ mới đối với giao dịch tài sản mã hóa (Điều 33a Luật Phòng, chống rửa tiền)" },
+    { "v": "1.000 USD/ngày", "l": "ngưỡng giao dịch phải nhận biết khách hàng đối với tài khoản, ví tài sản mã hóa (Nghị định 427/2026/NĐ-CP)" }
+  ],
+  "timeline": [
+    { "d": "14/7/2026", "l": "Ủy ban Thường vụ Quốc hội cho ý kiến về dự án luật" },
+    { "d": "05/8/2026", "l": "Thống đốc Ngân hàng Nhà nước trình dự án luật tại Kỳ họp không thường lệ thứ Nhất" },
+    { "d": "06/8 và 09/8/2026", "l": "Quốc hội thảo luận ở tổ và tại hội trường" },
+    { "d": "17/8/2026", "l": "Ủy ban Thường vụ Quốc hội cho ý kiến về giải trình, tiếp thu, chỉnh lý" },
+    { "d": "24/8/2026", "l": "Quốc hội thông qua" },
+    { "d": "26/8/2026", "l": "Chủ tịch nước ký Lệnh công bố số 22/2026/L-CTN (họp báo công bố 10/9/2026)" },
+    { "d": "30/11/2026", "l": "Ban hành Nghị định 427/2026/NĐ-CP sửa Nghị định 19/2023/NĐ-CP" },
+    { "d": "01/12/2026", "l": "Hiệu lực chung của Luật số 23/2026/QH16 và Nghị định 427/2026/NĐ-CP; bãi bỏ Điều 22, khoản 2 Điều 34 Pháp lệnh Ngoại hối" }
+  ],
+  "changes": [
+    {
+      "id": "c1",
+      "topic": "Chủ sở hữu hưởng lợi: mở rộng tới mọi tầng sở hữu, kiểm soát và thỏa thuận pháp lý",
+      "article": "Khoản 7 Điều 3 Luật Phòng, chống rửa tiền (khoản 1 Điều 2 Luật số 23/2026/QH16); Điều 7 Nghị định 19/2023/NĐ-CP sửa bởi Nghị định 427/2026/NĐ-CP",
+      "kind": "Sửa đổi",
+      "effective": "01/12/2026",
+      "verdict": "Lưu ý",
+      "old": "Chủ sở hữu hưởng lợi là cá nhân có quyền sở hữu thực tế một hoặc nhiều tài sản và có quyền chi phối khách hàng trong giao dịch liên quan đến tài sản đó, hoặc cá nhân có quyền chi phối một pháp nhân hay một thỏa thuận pháp lý. Định nghĩa gắn với “sở hữu tài sản” và “quyền chi phối”, không nêu rõ sở hữu gián tiếp qua nhiều tầng, cũng không nêu trường hợp khách hàng giao dịch nhân danh người khác. Tiêu chí cụ thể do Nghị định 19/2023/NĐ-CP quy định.",
+      "new": "Chủ sở hữu hưởng lợi là một hoặc nhiều cá nhân trực tiếp hoặc gián tiếp sở hữu, hoặc kiểm soát cuối cùng trên thực tế khách hàng, kể cả thông qua thỏa thuận pháp lý, hoặc cá nhân mà khách hàng thực hiện giao dịch thay mặt. Nghị định 427/2026/NĐ-CP lượng hóa: với khách hàng là tổ chức, xét ngưỡng từ 25% vốn điều lệ hoặc cổ phần có quyền biểu quyết (trực tiếp, gián tiếp hoặc kết hợp, rà soát từng tầng; cộng gộp nhóm có quan hệ gia đình hoặc thỏa thuận); nếu không xác định được thì xét quyền bổ nhiệm, miễn nhiệm đa số thành viên hội đồng quản trị hoặc Tổng giám đốc, quyền sửa điều lệ, quyết định chính sách tài chính, đầu tư, tổ chức lại, giải thể; cuối cùng mới lấy người quản lý cấp cao có quyền lớn nhất. Doanh nghiệp niêm yết được dùng thông tin đã công bố.",
+      "reason": {
+        "text": "Đáp ứng khuyến nghị của FATF/APG/OECD về minh bạch chủ sở hữu hưởng lợi, lấp khoảng trống khi định nghĩa cũ không bao quát sở hữu gián tiếp và kiểm soát qua thỏa thuận pháp lý. Khi giải trình trước khi thông qua, Chính phủ cam kết nghị định sẽ quy định tiêu chí cụ thể, lượng hóa tiêu chí “kiểm soát thực tế” và rà soát khái niệm chủ sở hữu hưởng lợi trong Luật Doanh nghiệp cho thống nhất.",
+        "src": [
+          { "t": "Hoàn thiện khuôn khổ pháp lý về ngân hàng và phòng, chống rửa tiền (05/8/2026) – Vietnam+", "u": "https://www.vietnamplus.vn/hoan-thien-khuon-kho-phap-ly-ve-ngan-hang-va-phong-chong-rua-tien-post1128212.vnp" },
+          { "t": "Quốc hội thông qua Luật sửa đổi 3 luật (24/8/2026) – Báo Chính phủ", "u": "https://baochinhphu.vn/quoc-hoi-thong-luat-sua-doi-bo-sung-mot-so-dieu-cua-3-luat-ve-ngan-hang-phong-chong-rua-tien-cac-to-chuc-tin-dung-102260824143321215.htm" }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Lưu ý",
+          "who": "Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi), báo cáo thẩm tra dự thảo ngày 05/8/2026",
+          "text": "Đề nghị rà soát định nghĩa và tiêu chí xác định chủ sở hữu hưởng lợi, tính khả thi của việc thu thập, xác minh thông tin và chi phí tuân thủ phát sinh cho đối tượng báo cáo.",
+          "src": { "t": "Hoàn thiện khuôn khổ pháp lý về ngân hàng và phòng, chống rửa tiền (05/8/2026) – Vietnam+", "u": "https://www.vietnamplus.vn/hoan-thien-khuon-kho-phap-ly-ve-ngan-hang-va-phong-chong-rua-tien-post1128212.vnp" }
+        },
+        {
+          "tag": "Khen",
+          "who": "Thống đốc Ngân hàng Nhà nước Phạm Đức Ấn, báo cáo giải trình trước khi thông qua ngày 24/8/2026",
+          "text": "Cho biết nghị định sẽ lượng hóa tiêu chí “kiểm soát thực tế” và khái niệm trong Luật Doanh nghiệp sẽ được sửa cho thống nhất, giảm nguy cơ hai chuẩn chủ sở hữu hưởng lợi song song.",
+          "src": { "t": "Sẽ hoàn thiện quy định về ngân hàng làm đại lý quản lý tài sản bảo đảm của trái phiếu doanh nghiệp (24/8/2026) – Vietnambiz", "u": "https://vietnambiz.vn/se-hoan-thien-quy-dinh-ve-ngan-hang-lam-dai-ly-quan-ly-tai-san-bao-dam-cua-tpdn-2026824195924981.htm" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Ông Nguyễn Quang Huyền, Phó Cục trưởng Cục Quản lý, giám sát bảo hiểm (Bộ Tài chính), hội nghị ngày 27/10/2026",
+          "text": "Nhấn mạnh quy định chủ sở hữu hưởng lợi không chỉ tác động doanh nghiệp bảo hiểm nhân thọ mà cả doanh nghiệp bảo hiểm phi nhân thọ, môi giới bảo hiểm và nhà đầu tư.",
+          "src": { "t": "Doanh nghiệp bảo hiểm nhân thọ trước quy định mới về phòng, chống rửa tiền (27/10/2026) – Thời báo Tài chính Việt Nam", "u": "https://thoibaotaichinhvietnam.vn/doanh-nghiep-bao-hiem-nhan-tho-truoc-quy-dinh-moi-ve-phong-chong-rua-tien-205967.html" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Với M&A và doanh nghiệp có vốn đầu tư nước ngoài, ngân hàng nhận tiền chuyển nhượng hoặc góp vốn sẽ phải truy tới cá nhân cuối cùng qua từng tầng công ty mẹ ở nước ngoài và cộng gộp nhóm gia đình, thỏa thuận; giao dịch thanh toán có thể bị chậm nếu hồ sơ cơ cấu sở hữu của bên mua hoặc bên bán không sẵn sàng.",
+          "src": { "t": "Văn bản hợp nhất Nghị định 19/2023/NĐ-CP, Điều 7 (sửa bởi Nghị định 427/2026/NĐ-CP) – datafiles.chinhphu.vn", "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/120-vbhn-nhnn.signed.pdf" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Doanh nghiệp vẫn phải kê khai chủ sở hữu hưởng lợi theo Luật Doanh nghiệp sửa đổi 2025 và Nghị định 168/2025/NĐ-CP; hai bộ tiêu chí cùng dùng ngưỡng 25% nhưng khác nguồn, nên cần đối chiếu để hồ sơ kê khai và hồ sơ ngân hàng không mâu thuẫn.",
+          "src": { "t": "Beneficial Ownership Declaration in Vietnam: New Obligations under the Amended Law on Enterprises – I-GLOCAL", "u": "https://www.i-glocal.com/en/report/261216/" }
+        }
+      ],
+      "todo": [
+        "Lập sơ đồ sở hữu đến cá nhân cuối cùng (kể cả quỹ, ủy thác, thỏa thuận cổ đông) cho doanh nghiệp và công ty mẹ ở nước ngoài, cập nhật hồ sơ chủ sở hữu hưởng lợi với ngân hàng mở tài khoản.",
+        "Khi thẩm định M&A: đối chiếu chủ sở hữu hưởng lợi đã kê khai với cơ quan đăng ký kinh doanh, với ngân hàng và với hồ sơ thực tế; đưa cam đoan về tính chính xác và nghĩa vụ hợp tác cung cấp thông tin nhận biết khách hàng vào hợp đồng mua bán."
+      ],
+      "sources": [
+        { "t": "Luật Phòng, chống rửa tiền số 14/2022/QH15 – bản đăng trên cổng Thành phố Hồ Chí Minh", "u": "https://file-quan3.hochiminhcity.gov.vn/data/documents/0/2023/04/21/host/luat-phong-chong-rua-tien-nam-2022.pdf" },
+        { "t": "Văn bản hợp nhất Luật Phòng, chống rửa tiền (cập nhật Luật số 23/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn", "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/159-vbhn-vpqh.signed.pdf" },
+        { "t": "Luật số 23/2026/QH16 – toàn văn trên Thư viện Pháp luật", "u": "https://thuvienphapluat.vn/van-ban/Tien-te-Ngan-hang/Luat-sua-doi-Ngan-hang-Nha-nuoc-Viet-Nam-Luat-Phong-chong-rua-tien-2026-so-23-2026-QH16-709712.aspx" }
+      ]
+    },
+    {
+      "id": "c2",
+      "topic": "Minh bạch thông tin pháp nhân: bổ sung chủ sở hữu hưởng lợi vào thông tin cơ bản phải lưu",
+      "article": "Điều 21 Luật Phòng, chống rửa tiền (Điều 2 Luật số 23/2026/QH16)",
+      "kind": "Sửa đổi",
+      "effective": "01/12/2026",
+      "verdict": "Lưu ý",
+      "old": "Cơ quan đăng ký kinh doanh và pháp nhân phải cập nhật, lưu trữ thông tin cơ bản về pháp nhân (tên, hình thức pháp lý, địa chỉ, người đại diện theo pháp luật…) và cung cấp cho cơ quan có thẩm quyền khi được yêu cầu; thời hạn lưu tối thiểu 05 năm kể từ khi pháp nhân chấm dứt hoạt động. Luật Phòng, chống rửa tiền chưa đưa chủ sở hữu hưởng lợi vào danh mục thông tin cơ bản của pháp nhân.",
+      "new": "Danh mục thông tin cơ bản mà cơ quan đăng ký kinh doanh và chính pháp nhân phải cập nhật, lưu trữ được bổ sung “chủ sở hữu hưởng lợi của pháp nhân (nếu có)”. Thời hạn lưu trữ tối thiểu vẫn là 05 năm sau khi pháp nhân chấm dứt hoạt động. Quy định này gắn nghĩa vụ kê khai chủ sở hữu hưởng lợi theo pháp luật doanh nghiệp với khung phòng, chống rửa tiền.",
+      "reason": {
+        "text": "Đáp ứng chuẩn mực quốc tế về minh bạch pháp nhân (khuyến nghị của FATF), bảo đảm cơ quan có thẩm quyền tiếp cận được thông tin chủ sở hữu hưởng lợi kịp thời; đồng bộ với nghĩa vụ kê khai đã có trong Luật Doanh nghiệp sửa đổi 2025.",
+        "src": [
+          { "t": "Hoàn thiện khuôn khổ pháp lý về ngân hàng và phòng, chống rửa tiền (05/8/2026) – Vietnam+", "u": "https://www.vietnamplus.vn/hoan-thien-khuon-kho-phap-ly-ve-ngan-hang-va-phong-chong-rua-tien-post1128212.vnp" },
+          { "t": "Văn bản hợp nhất Luật Phòng, chống rửa tiền – datafiles.chinhphu.vn", "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/159-vbhn-vpqh.signed.pdf" }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Khen",
+          "who": "KPMG Việt Nam, bản tin pháp lý tháng 10/2026",
+          "text": "Đánh giá luật siết quy định về chủ sở hữu hưởng lợi, bao gồm sở hữu gián tiếp và thỏa thuận pháp lý, và khuyến nghị doanh nghiệp rà soát quy trình nhận biết khách hàng, chủ sở hữu hưởng lợi.",
+          "src": { "t": "New Regulations on The Law on Anti-Money Laundering – KPMG Việt Nam", "u": "https://kpmg.com/vn/en/insights/2026/10/new-regulations-on-law-on-anti-money-laundering.html" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Theo tổng hợp của I-GLOCAL, doanh nghiệp phải thông báo thay đổi chủ sở hữu hưởng lợi trong 10 ngày và có thể bị phạt đến 100 triệu đồng; sau mỗi giao dịch M&A làm đổi chủ sở hữu cuối cùng, nghĩa vụ cập nhật phát sinh ngay.",
+          "src": { "t": "Beneficial Ownership Declaration in Vietnam – I-GLOCAL", "u": "https://www.i-glocal.com/en/report/261216/" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Văn phòng đại diện, chi nhánh của công ty nước ngoài đăng ký chủ sở hữu hưởng lợi của công ty mẹ với cơ quan thuế; theo I-GLOCAL, định nghĩa mới của Luật Phòng, chống rửa tiền áp dụng cho hồ sơ nộp từ 01/12/2026.",
+          "src": { "t": "Beneficial Ownership Declaration in Vietnam – I-GLOCAL", "u": "https://www.i-glocal.com/en/report/261216/" }
+        }
+      ],
+      "todo": [
+        "Kiểm tra thông tin chủ sở hữu hưởng lợi đã kê khai trên Cổng thông tin quốc gia về đăng ký doanh nghiệp còn đúng sau các thay đổi cơ cấu; lưu hồ sơ căn cứ ít nhất 05 năm.",
+        "Trong hợp đồng M&A, phân định trách nhiệm và thời hạn nộp thông báo thay đổi chủ sở hữu hưởng lợi sau ngày hoàn tất giao dịch."
+      ],
+      "sources": [
+        { "t": "Văn bản hợp nhất Luật Phòng, chống rửa tiền, Điều 21 – datafiles.chinhphu.vn", "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/159-vbhn-vpqh.signed.pdf" },
+        { "t": "Luật Phòng, chống rửa tiền số 14/2022/QH15 – toàn văn trên Thư viện Pháp luật", "u": "https://thuvienphapluat.vn/van-ban/Tien-te-Ngan-hang/Luat-14-2022-QH15-Phong-chong-rua-tien-519327.aspx?tab=1" }
+      ]
+    },
+    {
+      "id": "c3",
+      "topic": "Minh bạch thỏa thuận pháp lý (ủy thác và hình thức tương tự)",
+      "article": "Điều 22 và khoản 4 Điều 10 Luật Phòng, chống rửa tiền (Điều 2 Luật số 23/2026/QH16)",
+      "kind": "Sửa đổi",
+      "effective": "01/12/2026",
+      "verdict": "Lưu ý",
+      "old": "Bên nhận ủy thác phải thu thập, cập nhật thông tin nhận dạng của bên ủy thác, bên nhận ủy thác, người thụ hưởng và người kiểm soát cuối cùng; lưu tối thiểu 05 năm kể từ khi chấm dứt tham gia thỏa thuận; cung cấp cho cơ quan có thẩm quyền và tổ chức tài chính khi được yêu cầu. Tổ chức tài chính được quyền yêu cầu bên nhận ủy thác cung cấp thông tin và văn bản ủy thác.",
+      "new": "Điều 22 được viết lại: bên nhận ủy thác (hoặc bên giữ vai trò tương đương trong hình thức tương tự ủy thác) phải thu thập, cập nhật thông tin của bên ủy thác, bên nhận ủy thác, người thụ hưởng hoặc nhóm người thụ hưởng, người thụ hưởng tiềm năng, người giám sát (nếu có) và mọi cá nhân kiểm soát cuối cùng; nếu một bên là pháp nhân hoặc thỏa thuận pháp lý khác thì phải có cả thông tin chủ sở hữu hưởng lợi của bên đó; thu thập thông tin cơ bản về đại lý, nhà cung cấp dịch vụ của thỏa thuận. Lưu tối thiểu 05 năm kể từ khi bên nhận ủy thác ngừng tham gia. Khoản 4 Điều 10 buộc đối tượng báo cáo thu thập các thông tin này khi khách hàng là bên của thỏa thuận ủy thác.",
+      "reason": {
+        "text": "Thực hiện khuyến nghị quốc tế về minh bạch thỏa thuận pháp lý (khuyến nghị của FATF), bịt kẽ hở dùng cấu trúc ủy thác, đứng tên hộ để che giấu chủ sở hữu thực.",
+        "src": [
+          { "t": "Công bố Luật sửa đổi 3 luật – Bảo hiểm tiền gửi Việt Nam", "u": "https://div.gov.vn/cong-bo-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-ngan-hang-nha-nuoc-viet-nam-luat-phong-chong-rua-tien-va-luat-cac-to-chuc-tin-dung" }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Khen",
+          "who": "KPMG Việt Nam, bản tin pháp lý tháng 10/2026",
+          "text": "Ghi nhận thỏa thuận pháp lý chịu yêu cầu mới về minh bạch và lưu trữ thông tin bên kiểm soát, người thụ hưởng.",
+          "src": { "t": "New Regulations on The Law on Anti-Money Laundering – KPMG Việt Nam", "u": "https://kpmg.com/vn/en/insights/2026/10/new-regulations-on-law-on-anti-money-laundering.html" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Nhà đầu tư nước ngoài nắm vốn qua quỹ dạng ủy thác hoặc thỏa thuận đứng tên hộ phải chuẩn bị công khai cả người thụ hưởng tiềm năng và người giám sát; đây là thông tin thường nhạy cảm, nên cần tính trước trong cấu trúc đầu tư.",
+          "src": { "t": "Văn bản hợp nhất Luật Phòng, chống rửa tiền, Điều 22 – datafiles.chinhphu.vn", "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/159-vbhn-vpqh.signed.pdf" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Luật vẫn giữ thời hạn lưu 05 năm (Điều 22, Điều 38), không theo đề xuất khi thảo luận dự thảo ngày 06/8/2026 của đại biểu Trần Thị Vân là lưu hồ sơ khách hàng, chủ sở hữu hưởng lợi tối thiểu 10 năm sau khi kết thúc quan hệ; doanh nghiệp nên lưu đủ văn bản xác lập ủy thác vì đây cũng là tài liệu xác minh theo khoản 1 Điều 12 mới.",
+          "src": { "t": "Nâng cao mức độ an toàn, minh bạch và uy tín của hệ thống tài chính, ngân hàng (06/8/2026) – Vietnam+", "u": "https://www.vietnamplus.vn/nang-cao-muc-do-an-toan-minh-bach-va-uy-tin-cua-he-thong-tai-chinh-ngan-hang-post1128584.vnp" }
+        }
+      ],
+      "todo": [
+        "Rà soát các thỏa thuận đứng tên hộ, ủy thác đầu tư hoặc quỹ trong chuỗi sở hữu; chuẩn bị bộ thông tin bên ủy thác, người thụ hưởng, người giám sát để cung cấp cho ngân hàng.",
+        "Khi thẩm định M&A: yêu cầu bên bán công bố mọi thỏa thuận đứng tên hộ; coi thỏa thuận chưa công bố là rủi ro cần cam đoan và bồi hoàn riêng."
+      ],
+      "sources": [
+        { "t": "Luật Phòng, chống rửa tiền số 14/2022/QH15 – toàn văn trên Thư viện Pháp luật", "u": "https://thuvienphapluat.vn/van-ban/Tien-te-Ngan-hang/Luat-14-2022-QH15-Phong-chong-rua-tien-519327.aspx?tab=1" },
+        { "t": "Văn bản hợp nhất Luật Phòng, chống rửa tiền – datafiles.chinhphu.vn", "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/159-vbhn-vpqh.signed.pdf" }
+      ]
+    },
+    {
+      "id": "c4",
+      "topic": "Dịch vụ tài sản mã hóa trở thành đối tượng báo cáo, thêm 15 dấu hiệu đáng ngờ",
+      "article": "Điểm n khoản 1 Điều 4, Điều 33a (mới), Điều 51 Luật Phòng, chống rửa tiền (Điều 2 Luật số 23/2026/QH16); điểm đ khoản 1 Điều 6 Nghị định 19/2023/NĐ-CP sửa bởi Nghị định 427/2026/NĐ-CP",
+      "kind": "Bổ sung",
+      "effective": "01/12/2026",
+      "verdict": "Khen",
+      "old": "Đối tượng báo cáo là tổ chức tài chính gồm tổ chức nhận tiền gửi, cho vay, thanh toán, trung gian thanh toán, ngoại hối, chứng khoán, bảo hiểm nhân thọ, đổi tiền… cùng một số ngành nghề phi tài chính; dịch vụ tài sản mã hóa không có trong danh mục. Các nhóm dấu hiệu đáng ngờ quy định từ Điều 27 đến Điều 33, không có nhóm riêng cho tài sản mã hóa; Bộ Tài chính phụ trách bảo hiểm nhân thọ, chứng khoán, kế toán, trò chơi có thưởng, casino, xổ số, đặt cược.",
+      "new": "Bổ sung dịch vụ tài sản mã hóa vào danh mục đối tượng báo cáo (điểm n khoản 1 Điều 4). Điều 33a mới liệt kê 15 dấu hiệu đáng ngờ, như chia nhỏ giao dịch dưới ngưỡng, nạp – rút nhanh không phù hợp hồ sơ khách hàng, chuyển tới khu vực rủi ro cao, dùng công cụ ẩn danh hoặc trộn tiền, ví liên quan hoạt động bất hợp pháp, từ chối cung cấp tài liệu nhận biết, giao dịch với nhà cung cấp không phép hoặc bị trừng phạt. Bộ Tài chính chủ trì lĩnh vực tài sản mã hóa và thanh tra khi được Chính phủ giao. Nghị định 427/2026/NĐ-CP buộc nhận biết khách hàng với tài khoản, ví tài sản mã hóa khi giao dịch từ 1.000 USD quy đổi trở lên trong một ngày.",
+      "reason": {
+        "text": "Thực hiện khuyến nghị của FATF về tài sản ảo, phục vụ mục tiêu sớm đưa Việt Nam ra khỏi “danh sách xám”, đồng thời tạo khung giám sát cho thị trường tài sản mã hóa đang thí điểm.",
+        "src": [
+          { "t": "Hoàn thiện khuôn khổ pháp lý về ngân hàng và phòng, chống rửa tiền (05/8/2026) – Vietnam+", "u": "https://www.vietnamplus.vn/hoan-thien-khuon-kho-phap-ly-ve-ngan-hang-va-phong-chong-rua-tien-post1128212.vnp" },
+          { "t": "Giám sát tài sản mã hóa để sớm đưa Việt Nam ra khỏi “danh sách xám” của FATF – VOV", "u": "https://vov.vn/kinh-te/giam-sat-tai-san-ma-hoa-de-som-dua-viet-nam-ra-khoi-danh-sach-xam-cua-fatf-post1321789.vov" }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Lưu ý",
+          "who": "Đại biểu Quốc hội Trần Thị Vân, khi thảo luận dự thảo tại tổ ngày 06/8/2026",
+          "text": "Cho rằng 15 dấu hiệu trong dự thảo quá thiên về công nghệ cụ thể; đề nghị gom nhóm, nói rõ một dấu hiệu đơn lẻ chưa mặc nhiên là đáng ngờ và giao Thống đốc ban hành, cập nhật danh mục kỹ thuật.",
+          "src": { "t": "Nâng cao mức độ an toàn, minh bạch và uy tín của hệ thống tài chính, ngân hàng (06/8/2026) – Vietnam+", "u": "https://www.vietnamplus.vn/nang-cao-muc-do-an-toan-minh-bach-va-uy-tin-cua-he-thong-tai-chinh-ngan-hang-post1128584.vnp" }
+        },
+        {
+          "tag": "Khen",
+          "who": "Đại biểu Quốc hội Trịnh Thị Tú Anh (Đoàn Lâm Đồng), khi thảo luận dự thảo tại hội trường ngày 09/8/2026",
+          "text": "Hoan nghênh việc bổ sung dấu hiệu đáng ngờ cho tài sản mã hóa nhưng lưu ý phương pháp truyền thống không đủ; cần năng lực phân tích chuỗi khối, giám định số và chuyên gia trình độ cao.",
+          "src": { "t": "Quốc hội thảo luận nhiều quy định quan trọng về phòng chống rửa tiền, tài sản mã hóa (09/8/2026) – An ninh Thủ đô", "u": "https://anninhthudo.vn/quoc-hoi-thao-luan-nhieu-quy-dinh-quan-trong-ve-phong-chong-rua-tien-va-cac-to-chuc-tin-dung-post662460.antd" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Bà Nguyễn Thị Minh Thơ, Phó Cục trưởng Cục Phòng, chống rửa tiền (Ngân hàng Nhà nước), hội nghị ngày 27/10/2026",
+          "text": "Nhấn mạnh rửa tiền có thể qua mọi loại tài sản, kể cả quyền theo hợp đồng bảo hiểm, và nhà cung cấp dịch vụ tài sản mã hóa nay là đối tượng báo cáo.",
+          "src": { "t": "Doanh nghiệp bảo hiểm nhân thọ trước quy định mới về phòng, chống rửa tiền (27/10/2026) – Thời báo Tài chính Việt Nam", "u": "https://thoibaotaichinhvietnam.vn/doanh-nghiep-bao-hiem-nhan-tho-truoc-quy-dinh-moi-ve-phong-chong-rua-tien-205967.html" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Sàn thương mại điện tử, ví điện tử hoặc doanh nghiệp fintech có kế hoạch tích hợp thanh toán bằng tài sản mã hóa sẽ phải dựng hệ thống nhận biết khách hàng từ ngưỡng 1.000 USD/ngày và giám sát 15 dấu hiệu; khi M&A một nhà cung cấp dịch vụ tài sản mã hóa, chương trình tuân thủ chống rửa tiền là hạng mục thẩm định bắt buộc.",
+          "src": { "t": "Văn bản hợp nhất Nghị định 19/2023/NĐ-CP, Điều 6 – datafiles.chinhphu.vn", "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/120-vbhn-nhnn.signed.pdf" }
+        }
+      ],
+      "todo": [
+        "Doanh nghiệp cung cấp dịch vụ tài sản mã hóa: ban hành quy định nội bộ phòng, chống rửa tiền, quy trình nhận biết khách hàng từ ngưỡng 1.000 USD/ngày và kịch bản cảnh báo theo 15 dấu hiệu của Điều 33a.",
+        "Khi thẩm định M&A mục tiêu có hoạt động tài sản mã hóa: kiểm tra giấy phép thí điểm, công cụ phân tích chuỗi khối, lịch sử báo cáo giao dịch đáng ngờ."
+      ],
+      "sources": [
+        { "t": "Luật Phòng, chống rửa tiền số 14/2022/QH15, Điều 4 – bản đăng trên cổng Thành phố Hồ Chí Minh", "u": "https://file-quan3.hochiminhcity.gov.vn/data/documents/0/2023/04/21/host/luat-phong-chong-rua-tien-nam-2022.pdf" },
+        { "t": "Văn bản hợp nhất Luật Phòng, chống rửa tiền, Điều 4, 33a, 51 – datafiles.chinhphu.vn", "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/159-vbhn-vpqh.signed.pdf" }
+      ]
+    },
+    {
+      "id": "c5",
+      "topic": "Nhận biết khách hàng: khai thác cơ sở dữ liệu quốc gia, định danh điện tử, đánh giá rủi ro sản phẩm mới",
+      "article": "Điểm c khoản 2 Điều 9; điểm a, e khoản 1 và khoản 5 Điều 10; khoản 1 Điều 12; khoản 1 Điều 19 Luật Phòng, chống rửa tiền (Điều 2 Luật số 23/2026/QH16)",
+      "kind": "Sửa đổi",
+      "effective": "01/12/2026",
+      "verdict": "Khen",
+      "old": "Tổ chức tài chính nhận biết khách hàng khi mở tài khoản, giao dịch không thường xuyên đạt ngưỡng, chuyển tiền điện tử thiếu thông tin, nghi ngờ rửa tiền hoặc nghi ngờ thông tin trước đó. Thông tin cá nhân gồm họ tên, ngày sinh, quốc tịch, nghề nghiệp, liên lạc, giấy tờ tùy thân, địa chỉ; tổ chức gồm tên, trụ sở, số đăng ký, lĩnh vực, người đại diện. Tài liệu xác minh là chứng minh nhân dân, căn cước công dân hoặc hộ chiếu; với tổ chức là giấy phép, giấy chứng nhận đăng ký, điều lệ, quyết định bổ nhiệm. Trước khi triển khai sản phẩm hoặc công nghệ mới phải có chính sách đánh giá rủi ro.",
+      "new": "Phải nhận biết khách hàng cả khi giao dịch đáng ngờ chưa hoàn thành (khách tự bỏ dở khi bị hỏi mục đích). Thông tin cá nhân dùng số định danh cá nhân; thông tin tổ chức mở rộng tới hình thức pháp lý, mã số thuế, số định danh, người đại diện theo ủy quyền, giám đốc và kế toán trưởng. Tài liệu xác minh gồm căn cước, căn cước điện tử, tài khoản định danh điện tử của tổ chức và các nguồn dữ liệu đáng tin cậy khác. Khoản 5 Điều 10 mới: nếu đối tượng báo cáo kết nối được cơ sở dữ liệu quốc gia hoặc chuyên ngành thì không yêu cầu khách hàng cung cấp lại thông tin đã có. Nghị định 427/2026/NĐ-CP cho khách hàng rủi ro thấp được xác minh sau khi cung cấp sản phẩm, trong không quá 15 ngày làm việc.",
+      "reason": {
+        "text": "Tăng cường nhận biết khách hàng theo khuyến nghị quốc tế, đồng thời tận dụng hạ tầng dữ liệu dân cư, định danh điện tử để giảm thủ tục cho người dân, doanh nghiệp.",
+        "src": [
+          { "t": "Công bố Luật sửa đổi 3 luật – Bảo hiểm tiền gửi Việt Nam", "u": "https://div.gov.vn/cong-bo-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-ngan-hang-nha-nuoc-viet-nam-luat-phong-chong-rua-tien-va-luat-cac-to-chuc-tin-dung" }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Lưu ý",
+          "who": "Ủy ban Kinh tế và Tài chính, báo cáo thẩm tra dự thảo ngày 05/8/2026",
+          "text": "Đề nghị đánh giá tính hợp lý của thông tin khách hàng phải thu thập và khả năng tiếp cận các nguồn dữ liệu dùng để xác minh.",
+          "src": { "t": "Hoàn thiện khuôn khổ pháp lý về ngân hàng và phòng, chống rửa tiền (05/8/2026) – Vietnam+", "u": "https://www.vietnamplus.vn/hoan-thien-khuon-kho-phap-ly-ve-ngan-hang-va-phong-chong-rua-tien-post1128212.vnp" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Chủ tịch Quốc hội Trần Thanh Mẫn, khi Ủy ban Thường vụ Quốc hội cho ý kiến về dự thảo ngày 17/8/2026",
+          "text": "Yêu cầu khi tiếp thu chuẩn mực quốc tế phải hướng dẫn chi tiết, định lượng việc thu thập, sử dụng dữ liệu, tránh cách hiểu không thống nhất và chi phí tuân thủ quá mức.",
+          "src": { "t": "Thiết lập cơ chế giám sát và kiểm soát rủi ro hiệu quả (17/8/2026) – Báo Đại biểu Nhân dân", "u": "https://daibieunhandan.vn/thiet-lap-co-che-giam-sat-va-kiem-soat-rui-ro-hieu-qua-10427704.html" }
+        },
+        {
+          "tag": "Khen",
+          "who": "Nhận xét của bản tin",
+          "text": "Khoản 5 Điều 10 và cơ chế xác minh sau 15 ngày làm việc giúp sàn thương mại điện tử, ví điện tử mở tài khoản cho người bán, người mua nhanh hơn; nhưng nếu khách bỏ dở giao dịch khi bị hỏi mục đích, đơn vị vẫn phải nhận biết và cân nhắc báo cáo.",
+          "src": { "t": "Văn bản hợp nhất Nghị định 19/2023/NĐ-CP, Điều 6 – datafiles.chinhphu.vn", "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/120-vbhn-nhnn.signed.pdf" }
+        }
+      ],
+      "todo": [
+        "Cập nhật biểu mẫu nhận biết khách hàng (số định danh, kế toán trưởng, người đại diện theo ủy quyền) và quy trình đánh giá rủi ro trước khi ra mắt sản phẩm, kênh số mới.",
+        "Doanh nghiệp có vốn đầu tư nước ngoài nên chuẩn bị sẵn tài khoản định danh điện tử của tổ chức để rút ngắn thủ tục với ngân hàng, công ty chứng khoán."
+      ],
+      "sources": [
+        { "t": "Luật Phòng, chống rửa tiền số 14/2022/QH15 – toàn văn trên Thư viện Pháp luật", "u": "https://thuvienphapluat.vn/van-ban/Tien-te-Ngan-hang/Luat-14-2022-QH15-Phong-chong-rua-tien-519327.aspx?tab=1" },
+        { "t": "Văn bản hợp nhất Luật Phòng, chống rửa tiền – datafiles.chinhphu.vn", "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/159-vbhn-vpqh.signed.pdf" }
+      ]
+    },
+    {
+      "id": "c6",
+      "topic": "Báo cáo giao dịch đáng ngờ và bảo vệ người báo cáo trung thực",
+      "article": "Điều 26; khoản 3, 4 Điều 39 (mới); Điều 48a (mới) Luật Phòng, chống rửa tiền (Điều 2 Luật số 23/2026/QH16)",
+      "kind": "Sửa đổi",
+      "effective": "01/12/2026",
+      "verdict": "Khen",
+      "old": "Phải báo cáo khi giao dịch do bị can, bị cáo, người bị kết án yêu cầu và có cơ sở nghi ngờ tài sản có nguồn gốc phạm tội, hoặc khi có cơ sở hợp lý nghi ngờ rửa tiền theo dấu hiệu tại Điều 27–33 hoặc dấu hiệu tự xác định. Thời hạn: 03 ngày làm việc từ khi phát sinh hoặc 01 ngày làm việc từ khi phát hiện (Điều 37). Việc cung cấp thông tin không bị coi là vi phạm bảo mật, nhưng luật chưa có điều khoản miễn trách cho người báo cáo trung thực.",
+      "new": "Điều 26 viết lại theo một chuẩn chung: báo cáo cho Ngân hàng Nhà nước khi có cơ sở hợp lý để nghi ngờ tài sản trong giao dịch do phạm tội mà có, dựa trên phân tích thông tin khách hàng, giao dịch và các dấu hiệu tại Điều 27–33a; không còn nêu riêng trường hợp bị can, bị cáo. Dấu hiệu mới phát hiện phải thông báo cho Ngân hàng Nhà nước; Ngân hàng Nhà nước trình Chính phủ bổ sung dấu hiệu theo ngành. Thời hạn tại Điều 37 không thay đổi. Khoản 3 Điều 39: người báo cáo trung thực theo luật không phải chịu trách nhiệm; khoản 4: được bảo vệ như người tố cáo. Thanh tra Chính phủ thanh tra đối tượng báo cáo thuộc các bộ không có thanh tra riêng, theo hướng dựa trên rủi ro.",
+      "reason": {
+        "text": "Đưa chuẩn báo cáo về đúng khuyến nghị quốc tế (nghi ngờ tài sản do phạm tội mà có), bảo vệ người báo cáo để khuyến khích báo cáo, và lấp khoảng trống thanh tra sau sắp xếp bộ máy. Khi giải trình, Chính phủ cho biết giám sát sẽ dựa trên rủi ro, nghĩa vụ tương xứng quy mô và mức độ rủi ro của đối tượng báo cáo.",
+        "src": [
+          { "t": "Quốc hội thông qua Luật sửa đổi 3 luật (24/8/2026) – Báo Chính phủ", "u": "https://baochinhphu.vn/quoc-hoi-thong-luat-sua-doi-bo-sung-mot-so-dieu-cua-3-luat-ve-ngan-hang-phong-chong-rua-tien-cac-to-chuc-tin-dung-102260824143321215.htm" }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Lưu ý",
+          "who": "Ủy ban Kinh tế và Tài chính, khi Ủy ban Thường vụ Quốc hội cho ý kiến về dự thảo ngày 14/7/2026",
+          "text": "Đề nghị rà soát quy định bảo vệ người báo cáo, tố giác hành vi rửa tiền, làm rõ đối tượng được bảo vệ và trách nhiệm thực hiện.",
+          "src": { "t": "Đánh giá đầy đủ tác động đến an toàn hoạt động của hệ thống ngân hàng (14/7/2026) – Báo Đại biểu Nhân dân", "u": "https://daibieunhandan.vn/danh-gia-day-du-tac-dong-cua-du-an-luat-sua-doi-ba-luat-ve-ngan-hang-10423573.html" }
+        },
+        {
+          "tag": "Khen",
+          "who": "Thống đốc Phạm Đức Ấn, báo cáo giải trình ngày 24/8/2026",
+          "text": "Khẳng định thanh tra, giám sát sẽ dựa trên đánh giá rủi ro quốc gia và của từng đối tượng báo cáo, nghĩa vụ tương xứng quy mô, mức độ rủi ro.",
+          "src": { "t": "Sẽ hoàn thiện quy định về ngân hàng làm đại lý quản lý tài sản bảo đảm (24/8/2026) – Vietnambiz", "u": "https://vietnambiz.vn/se-hoan-thien-quy-dinh-ve-ngan-hang-lam-dai-ly-quan-ly-tai-san-bao-dam-cua-tpdn-2026824195924981.htm" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Miễn trách chỉ áp dụng khi báo cáo “trung thực theo quy định”; ngân hàng có thể trì hoãn hoặc từ chối giao dịch chuyển nhượng vốn có dấu hiệu bất thường, nên tiến độ thanh toán trong M&A cần dự phòng thời gian.",
+          "src": { "t": "Văn bản hợp nhất Luật Phòng, chống rửa tiền, Điều 26, 37, 39 – datafiles.chinhphu.vn", "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/159-vbhn-vpqh.signed.pdf" }
+        }
+      ],
+      "todo": [
+        "Đối tượng báo cáo: sửa quy trình báo cáo giao dịch đáng ngờ theo chuẩn mới của Điều 26, giữ thời hạn 03/01 ngày làm việc và 24 giờ của Điều 37; bổ sung cơ chế bảo vệ người báo cáo nội bộ.",
+        "Trong hợp đồng M&A, thêm điều khoản về trường hợp ngân hàng trì hoãn thanh toán do yêu cầu bổ sung thông tin phòng, chống rửa tiền (gia hạn ngày hoàn tất, không coi là vi phạm)."
+      ],
+      "sources": [
+        { "t": "Luật Phòng, chống rửa tiền số 14/2022/QH15 – toàn văn trên Thư viện Pháp luật", "u": "https://thuvienphapluat.vn/van-ban/Tien-te-Ngan-hang/Luat-14-2022-QH15-Phong-chong-rua-tien-519327.aspx?tab=1" },
+        { "t": "Văn bản hợp nhất Luật Phòng, chống rửa tiền – datafiles.chinhphu.vn", "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/159-vbhn-vpqh.signed.pdf" }
+      ]
+    },
+    {
+      "id": "c7",
+      "topic": "Hạn chế sử dụng ngoại hối nâng lên tầm luật",
+      "article": "Điều 31a (mới) Luật Ngân hàng Nhà nước Việt Nam (khoản 3 Điều 1 Luật số 23/2026/QH16); bãi bỏ Điều 22, khoản 2 Điều 34 Pháp lệnh Ngoại hối (Điều 4)",
+      "kind": "Bổ sung",
+      "effective": "01/12/2026",
+      "verdict": "Lưu ý",
+      "old": "Hạn chế sử dụng ngoại hối nằm ở Điều 22 Pháp lệnh Ngoại hối (văn bản của Ủy ban Thường vụ Quốc hội): trên lãnh thổ Việt Nam, giao dịch, thanh toán, niêm yết, quảng cáo, báo giá, định giá, ghi giá trong hợp đồng bằng ngoại hối bị cấm, trừ trường hợp được Ngân hàng Nhà nước cho phép. Đây là hạn chế quyền công dân nhưng chưa được quy định ở tầm luật.",
+      "new": "Điều 31a mới của Luật Ngân hàng Nhà nước: trên lãnh thổ Việt Nam không được sử dụng ngoại hối để giao dịch, thanh toán, niêm yết, quảng cáo, báo giá, định giá, ghi giá trong hợp đồng và các hình thức tương tự; ngoại lệ là trường hợp luật, nghị quyết của Quốc hội hoặc quy định của Thống đốc Ngân hàng Nhà nước cho phép. Điều 22 và khoản 2 Điều 34 Pháp lệnh Ngoại hối bị bãi bỏ.",
+      "reason": {
+        "text": "Luật hóa hạn chế quyền theo yêu cầu Hiến pháp (hạn chế quyền công dân phải quy định bằng luật), đồng thời mở đường cho các ngoại lệ do luật hoặc nghị quyết của Quốc hội đặt ra (như trung tâm tài chính quốc tế, khu thương mại tự do).",
+        "src": [
+          { "t": "Công bố Luật sửa đổi 3 luật – Bảo hiểm tiền gửi Việt Nam", "u": "https://div.gov.vn/cong-bo-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-ngan-hang-nha-nuoc-viet-nam-luat-phong-chong-rua-tien-va-luat-cac-to-chuc-tin-dung" },
+          { "t": "Siết chặt thanh tra đối với các tổ chức tín dụng được nới tỷ lệ an toàn (24/8/2026) – Báo Đầu tư", "u": "https://baodautu.vn/siet-chat-thanh-tra-doi-voi-cac-to-chuc-tin-dung-duoc-noi-ty-le-an-toan-d682327.html" }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Chê",
+          "who": "Đại biểu Quốc hội Trần Vũ Khiêm, khi thảo luận dự thảo tại tổ ngày 06/8/2026",
+          "text": "Đề nghị luật nêu rõ các ngoại lệ (ngoại thương, đầu tư quốc tế, khu thương mại tự do, vay nước ngoài) thay vì để Thống đốc quy định; và không coi hiển thị giá tham chiếu ngoại tệ trên mạng là thanh toán ngoại hối trái phép. Bản cuối vẫn giao Thống đốc.",
+          "src": { "t": "Nâng cao mức độ an toàn, minh bạch và uy tín của hệ thống tài chính, ngân hàng (06/8/2026) – Vietnam+", "u": "https://www.vietnamplus.vn/nang-cao-muc-do-an-toan-minh-bach-va-uy-tin-cua-he-thong-tai-chinh-ngan-hang-post1128584.vnp" }
+        },
+        {
+          "tag": "Khen",
+          "who": "Đại biểu Quốc hội Dương Khắc Mai (Đoàn Lâm Đồng), khi thảo luận dự thảo tại hội trường ngày 09/8/2026",
+          "text": "Ủng hộ đưa hạn chế sử dụng ngoại hối vào luật và bãi bỏ Điều 22 Pháp lệnh Ngoại hối.",
+          "src": { "t": "Quốc hội thảo luận nhiều quy định quan trọng về phòng chống rửa tiền (09/8/2026) – An ninh Thủ đô", "u": "https://anninhthudo.vn/quoc-hoi-thao-luan-nhieu-quy-dinh-quan-trong-ve-phong-chong-rua-tien-va-cac-to-chuc-tin-dung-post662460.antd" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Phạm vi cấm gần như giữ nguyên, nên hợp đồng chuyển nhượng vốn giữa hai bên cư trú vẫn phải định giá, thanh toán bằng đồng Việt Nam; giao dịch với bên bán không cư trú hoặc trên sàn thương mại điện tử niêm yết giá ngoại tệ cần kiểm tra ngoại lệ của Thống đốc. Ngoại lệ có thể mở rộng qua nghị quyết của Quốc hội.",
+          "src": { "t": "Luật số 23/2026/QH16, Điều 31a – toàn văn trên Thư viện Pháp luật", "u": "https://thuvienphapluat.vn/van-ban/Tien-te-Ngan-hang/Luat-sua-doi-Ngan-hang-Nha-nuoc-Viet-Nam-Luat-Phong-chong-rua-tien-2026-so-23-2026-QH16-709712.aspx" }
+        }
+      ],
+      "todo": [
+        "Rà soát điều khoản giá và thanh toán trong hợp đồng mua bán cổ phần, phần vốn góp và hợp đồng thương mại nội địa: chỉ ghi ngoại tệ khi thuộc ngoại lệ được phép; nếu cần quy đổi, ghi rõ cơ chế quy đổi sang đồng Việt Nam.",
+        "Sàn và người bán trên sàn thương mại điện tử: kiểm tra việc niêm yết, báo giá bằng ngoại tệ cho người mua trong nước."
+      ],
+      "sources": [
+        { "t": "Công bố Luật sửa đổi 3 luật (nội dung luật hóa Điều 22 Pháp lệnh Ngoại hối) – Bảo hiểm tiền gửi Việt Nam", "u": "https://div.gov.vn/cong-bo-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-ngan-hang-nha-nuoc-viet-nam-luat-phong-chong-rua-tien-va-luat-cac-to-chuc-tin-dung" },
+        { "t": "Luật số 23/2026/QH16 – toàn văn trên Thư viện Pháp luật", "u": "https://thuvienphapluat.vn/van-ban/Tien-te-Ngan-hang/Luat-sua-doi-Ngan-hang-Nha-nuoc-Viet-Nam-Luat-Phong-chong-rua-tien-2026-so-23-2026-QH16-709712.aspx" }
+      ]
+    },
+    {
+      "id": "c8",
+      "topic": "Ngân hàng Nhà nước được áp tỷ lệ bảo đảm an toàn “khác mức quy định” cho từng tổ chức tín dụng",
+      "article": "Điểm g khoản 2 và khoản 3 (mới) Điều 59 Luật Ngân hàng Nhà nước Việt Nam (khoản 10 Điều 1 Luật số 23/2026/QH16)",
+      "kind": "Bổ sung",
+      "effective": "01/12/2026",
+      "verdict": "Lưu ý",
+      "old": "Điều 59 cho phép Ngân hàng Nhà nước, tùy tính chất và mức độ rủi ro, áp dụng biện pháp với đối tượng thanh tra, giám sát như hạn chế chia cổ tức, chuyển nhượng cổ phần, mở rộng hoạt động; yêu cầu tăng vốn hoặc chuyển nhượng cổ phần; giới hạn tăng trưởng tín dụng; và (điểm g) áp dụng một hoặc nhiều tỷ lệ bảo đảm an toàn cao hơn mức quy định. Luật không cho phép áp tỷ lệ thấp hơn mức chung.",
+      "new": "Giữ quyền áp tỷ lệ cao hơn (điểm g khoản 2). Khoản 3 mới: căn cứ mức độ rủi ro, Ngân hàng Nhà nước có thể quyết định áp dụng tỷ lệ bảo đảm an toàn khác mức quy định để phục vụ phát triển kinh tế – xã hội; tổ chức được áp dụng phải xây dựng và thực hiện lộ trình tuân thủ mức quy định, và chịu thanh tra, giám sát của Ngân hàng Nhà nước. Luật không định lượng phạm vi, điều kiện, thời hạn.",
+      "reason": {
+        "text": "Tạo linh hoạt cho tổ chức tín dụng đủ năng lực cấp vốn cho dự án lớn, trọng điểm. Thống đốc giải trình không thể lượng hóa tiêu chí “nhu cầu phát triển kinh tế – xã hội” trong luật vì danh mục dự án thay đổi theo thời kỳ; thay vào đó bổ sung cơ chế thanh tra, giám sát. Ví dụ Thống đốc nêu: tỷ lệ vốn ngắn hạn cho vay trung, dài hạn có thể khoảng 40% chung toàn hệ thống nhưng lên 50% với tổ chức phù hợp.",
+        "src": [
+          { "t": "Siết chặt thanh tra đối với các tổ chức tín dụng được nới tỷ lệ an toàn (24/8/2026) – Báo Đầu tư", "u": "https://baodautu.vn/siet-chat-thanh-tra-doi-voi-cac-to-chuc-tin-dung-duoc-noi-ty-le-an-toan-d682327.html" },
+          { "t": "Thiết lập cơ chế giám sát và kiểm soát rủi ro hiệu quả (17/8/2026) – Báo Đại biểu Nhân dân", "u": "https://daibieunhandan.vn/thiet-lap-co-che-giam-sat-va-kiem-soat-rui-ro-hieu-qua-10427704.html" }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Chê",
+          "who": "Đại biểu Quốc hội Dương Khắc Mai (Đoàn Lâm Đồng), khi thảo luận dự thảo tại hội trường ngày 09/8/2026",
+          "text": "Cho rằng quy định “tỷ lệ an toàn khác” quá rộng; áp tỷ lệ thấp hơn sẽ nới hàng rào an toàn nên phạm vi phải được giới hạn chặt ngay trong luật.",
+          "src": { "t": "Quốc hội thảo luận nhiều quy định quan trọng về phòng chống rửa tiền (09/8/2026) – An ninh Thủ đô", "u": "https://anninhthudo.vn/quoc-hoi-thao-luan-nhieu-quy-dinh-quan-trong-ve-phong-chong-rua-tien-va-cac-to-chuc-tin-dung-post662460.antd" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Chủ tịch Quốc hội Trần Thanh Mẫn, phiên họp Ủy ban Thường vụ Quốc hội ngày 17/8/2026 (về dự thảo)",
+          "text": "Yêu cầu giới hạn phạm vi, điều kiện, thời hạn áp dụng tỷ lệ khác, có lộ trình đưa về mức chuẩn và chống lạm dụng.",
+          "src": { "t": "Thiết lập cơ chế giám sát và kiểm soát rủi ro hiệu quả (17/8/2026) – Báo Đại biểu Nhân dân", "u": "https://daibieunhandan.vn/thiet-lap-co-che-giam-sat-va-kiem-soat-rui-ro-hieu-qua-10427704.html" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Thống đốc Phạm Đức Ấn, báo cáo giải trình ngày 24/8/2026",
+          "text": "Không lượng hóa tiêu chí trong luật mà dựa vào thanh tra, giám sát đối với tổ chức áp dụng tỷ lệ khác theo khoản 3 Điều 59.",
+          "src": { "t": "Siết chặt thanh tra đối với các tổ chức tín dụng được nới tỷ lệ an toàn (24/8/2026) – Báo Đầu tư", "u": "https://baodautu.vn/siet-chat-thanh-tra-doi-voi-cac-to-chuc-tin-dung-duoc-noi-ty-le-an-toan-d682327.html" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Khi nhà đầu tư nước ngoài mua cổ phần ngân hàng, tỷ lệ an toàn “đẹp” có thể là kết quả của quyết định áp tỷ lệ khác kèm lộ trình; định giá phải tính chi phí quay về mức chuẩn khi lộ trình kết thúc.",
+          "src": { "t": "Luật số 23/2026/QH16, Điều 59 – toàn văn trên Thư viện Pháp luật", "u": "https://thuvienphapluat.vn/van-ban/Tien-te-Ngan-hang/Luat-sua-doi-Ngan-hang-Nha-nuoc-Viet-Nam-Luat-Phong-chong-rua-tien-2026-so-23-2026-QH16-709712.aspx" }
+        }
+      ],
+      "todo": [
+        "Thẩm định M&A ngân hàng, công ty tài chính: yêu cầu cung cấp mọi quyết định của Ngân hàng Nhà nước áp tỷ lệ khác mức quy định, lộ trình tuân thủ và kết quả thanh tra liên quan.",
+        "Đưa cam đoan về tỷ lệ an toàn (tính theo mức chuẩn và theo mức được áp dụng riêng) vào hợp đồng mua bán cổ phần."
+      ],
+      "sources": [
+        { "t": "Luật Ngân hàng Nhà nước Việt Nam 2010, Điều 59 – bản đăng lại trên trang Kế toán An Pha", "u": "https://ketoananpha.vn/-luat-ngan-hang-nha-nuoc-viet-nam-2010" },
+        { "t": "Luật số 23/2026/QH16 – toàn văn trên Thư viện Pháp luật", "u": "https://thuvienphapluat.vn/van-ban/Tien-te-Ngan-hang/Luat-sua-doi-Ngan-hang-Nha-nuoc-Viet-Nam-Luat-Phong-chong-rua-tien-2026-so-23-2026-QH16-709712.aspx" }
+      ]
+    },
+    {
+      "id": "c9",
+      "topic": "Ngân hàng thương mại làm đại lý quản lý tài sản bảo đảm của trái phiếu doanh nghiệp",
+      "article": "Điểm e khoản 2 Điều 114 Luật Các tổ chức tín dụng (Điều 3 Luật số 23/2026/QH16)",
+      "kind": "Bổ sung",
+      "effective": "01/12/2026 (vận hành trên thực tế cần quy định chi tiết trong pháp luật chứng khoán, trái phiếu doanh nghiệp)",
+      "verdict": "Lưu ý",
+      "old": "Khoản 2 Điều 114 cho phép ngân hàng thương mại, theo pháp luật liên quan, mua bán công cụ nợ của Chính phủ, trái phiếu được Chính phủ bảo lãnh, trái phiếu chính quyền địa phương; phát hành trái phiếu; lưu ký chứng khoán; làm ngân hàng giám sát; và quản lý tài sản bảo đảm cho bên cho vay. Luật không có hoạt động đại lý quản lý tài sản bảo đảm cho trái phiếu doanh nghiệp.",
+      "new": "Bổ sung điểm e: ngân hàng thương mại được làm đại lý quản lý tài sản bảo đảm của trái phiếu doanh nghiệp. Quyền, nghĩa vụ các bên, điều kiện, tiêu chí và phạm vi công việc sẽ được quy định trong pháp luật chứng khoán và doanh nghiệp, áp dụng cho cả phát hành riêng lẻ và ra công chúng.",
+      "reason": {
+        "text": "Phát triển thị trường vốn, giảm phụ thuộc vào tín dụng ngân hàng và tăng niềm tin nhà đầu tư trái phiếu bằng một bên quản lý tài sản bảo đảm chuyên nghiệp. Thống đốc cho biết sẽ hoàn thiện quy định để tránh nhầm lẫn cho khách hàng, xung đột lợi ích và kiểm soát rủi ro.",
+        "src": [
+          { "t": "Sẽ hoàn thiện quy định về ngân hàng làm đại lý quản lý tài sản bảo đảm của trái phiếu doanh nghiệp (24/8/2026) – Vietnambiz", "u": "https://vietnambiz.vn/se-hoan-thien-quy-dinh-ve-ngan-hang-lam-dai-ly-quan-ly-tai-san-bao-dam-cua-tpdn-2026824195924981.htm" }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Khen",
+          "who": "Đại biểu Quốc hội Lê Văn Thế (Đoàn Ninh Bình), khi thảo luận dự thảo tại hội trường ngày 09/8/2026",
+          "text": "Ủng hộ vì có thể chuyên nghiệp hơn nếu thiết kế tốt, nhưng cảnh báo xung đột lợi ích khi ngân hàng đồng thời là bên cho vay, phân phối hoặc thanh toán trái phiếu.",
+          "src": { "t": "Quốc hội thảo luận nhiều quy định quan trọng về phòng chống rửa tiền (09/8/2026) – An ninh Thủ đô", "u": "https://anninhthudo.vn/quoc-hoi-thao-luan-nhieu-quy-dinh-quan-trong-ve-phong-chong-rua-tien-va-cac-to-chuc-tin-dung-post662460.antd" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Đại biểu Quốc hội Châu Quỳnh Giao (Đoàn An Giang), khi thảo luận dự thảo tại tổ ngày 06/8/2026",
+          "text": "Dẫn các vụ Tân Hoàng Minh, Vạn Thịnh Phát, đề nghị quy định chi tiết điều kiện đại lý; đặt câu hỏi ngân hàng có dư nợ lớn với tổ chức phát hành có nên làm đại lý, và yêu cầu tách bạch tài sản quản lý với tài sản của ngân hàng.",
+          "src": { "t": "Nâng cao mức độ an toàn, minh bạch và uy tín của hệ thống tài chính, ngân hàng (06/8/2026) – Vietnam+", "u": "https://www.vietnamplus.vn/nang-cao-muc-do-an-toan-minh-bach-va-uy-tin-cua-he-thong-tai-chinh-ngan-hang-post1128584.vnp" }
+        },
+        {
+          "tag": "Chê",
+          "who": "Ông Phan Chí Hiếu, Chủ nhiệm Ủy ban Pháp luật và Tư pháp, phiên họp Ủy ban Thường vụ Quốc hội ngày 17/8/2026 (về dự thảo)",
+          "text": "Đặt vấn đề cơ sở pháp lý chưa đủ để thực hiện ngay khi luật có hiệu lực vì pháp luật chứng khoán chưa quy định cụ thể; gợi ý quy định hiệu lực riêng. Bản cuối vẫn hiệu lực chung 01/12/2026.",
+          "src": { "t": "Thiết lập cơ chế giám sát và kiểm soát rủi ro hiệu quả (17/8/2026) – Báo Đại biểu Nhân dân", "u": "https://daibieunhandan.vn/thiet-lap-co-che-giam-sat-va-kiem-soat-rui-ro-hieu-qua-10427704.html" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Chủ tịch Quốc hội Trần Thanh Mẫn, phiên họp Ủy ban Thường vụ Quốc hội ngày 17/8/2026 (về dự thảo)",
+          "text": "Yêu cầu kiểm soát xung đột lợi ích; ngân hàng không được trở thành “giấy chứng nhận an toàn” cho trái phiếu doanh nghiệp.",
+          "src": { "t": "Thiết lập cơ chế giám sát và kiểm soát rủi ro hiệu quả (17/8/2026) – Báo Đại biểu Nhân dân", "u": "https://daibieunhandan.vn/thiet-lap-co-che-giam-sat-va-kiem-soat-rui-ro-hieu-qua-10427704.html" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Trong M&A dùng nợ vay hoặc trái phiếu để tài trợ, cấu trúc đại lý tài sản bảo đảm do ngân hàng trong nước nắm có thể thay thế phần nào đại lý nước ngoài, nhưng phải chờ quy định chứng khoán; trước mắt cần xác định văn bản nào điều chỉnh quyền của đại lý.",
+          "src": { "t": "Luật Các tổ chức tín dụng số 32/2024/QH15, Điều 114 – Bảo hiểm tiền gửi Việt Nam", "u": "https://www.div.gov.vn/uploads//files/2024/2/luat-cac-to-chuc-tin-dung-32-2024-qh15.pdf" }
+        }
+      ],
+      "todo": [
+        "Tổ chức phát hành trái phiếu: chưa nên thiết kế cấu trúc đại lý quản lý tài sản bảo đảm là ngân hàng cho tới khi có quy định chứng khoán hướng dẫn; nếu dùng, tách bạch vai trò với bên cho vay, phân phối.",
+        "Khi thẩm định doanh nghiệp mục tiêu có trái phiếu đang lưu hành: kiểm tra bên quản lý tài sản bảo đảm, quyền xử lý tài sản và xung đột lợi ích với ngân hàng cho vay."
+      ],
+      "sources": [
+        { "t": "Luật Các tổ chức tín dụng số 32/2024/QH15 – Bảo hiểm tiền gửi Việt Nam", "u": "https://www.div.gov.vn/uploads//files/2024/2/luat-cac-to-chuc-tin-dung-32-2024-qh15.pdf" },
+        { "t": "Luật số 23/2026/QH16, Điều 3 – toàn văn trên Thư viện Pháp luật", "u": "https://thuvienphapluat.vn/van-ban/Tien-te-Ngan-hang/Luat-sua-doi-Ngan-hang-Nha-nuoc-Viet-Nam-Luat-Phong-chong-rua-tien-2026-so-23-2026-QH16-709712.aspx" }
+      ]
+    },
+    {
+      "id": "c10",
+      "topic": "Vị thế đầu tư quốc tế và nghĩa vụ cung cấp số liệu",
+      "article": "Khoản 15 Điều 4 và Điều 35 Luật Ngân hàng Nhà nước Việt Nam (khoản 1, 4 Điều 1 Luật số 23/2026/QH16)",
+      "kind": "Bổ sung",
+      "effective": "01/12/2026",
+      "verdict": "Lưu ý",
+      "old": "Ngân hàng Nhà nước chủ trì lập, theo dõi, dự báo và phân tích cán cân thanh toán quốc tế. Mọi tổ chức, cá nhân có nghĩa vụ cung cấp thông tin để lập bảng cân đối tiền tệ, cán cân thanh toán; Thống đốc quy định đối tượng, phạm vi, loại thông tin, kỳ hạn, phương thức cung cấp.",
+      "new": "Ngân hàng Nhà nước chủ trì lập, phân tích cả cán cân thanh toán quốc tế và vị thế đầu tư quốc tế của Việt Nam. Nghĩa vụ cung cấp thông tin được mở rộng sang số liệu phục vụ vị thế đầu tư quốc tế; Chính phủ (thay cho Thống đốc) quy định phạm vi, loại số liệu, thời hạn, tần suất, phương thức cung cấp.",
+      "reason": {
+        "text": "Bảo đảm Ngân hàng Nhà nước thực hiện nghĩa vụ thành viên IMF về thống kê vị thế đầu tư quốc tế, tương tự cơ chế báo cáo cán cân thanh toán.",
+        "src": [
+          { "t": "Công bố Luật sửa đổi 3 luật – Bảo hiểm tiền gửi Việt Nam", "u": "https://div.gov.vn/cong-bo-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-ngan-hang-nha-nuoc-viet-nam-luat-phong-chong-rua-tien-va-luat-cac-to-chuc-tin-dung" },
+          { "t": "Siết chặt thanh tra đối với các tổ chức tín dụng được nới tỷ lệ an toàn (24/8/2026) – Báo Đầu tư", "u": "https://baodautu.vn/siet-chat-thanh-tra-doi-voi-cac-to-chuc-tin-dung-duoc-noi-ty-le-an-toan-d682327.html" }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Khen",
+          "who": "Thống đốc Phạm Đức Ấn, báo cáo giải trình ngày 24/8/2026",
+          "text": "Nêu rõ Chính phủ quy định đối tượng và cách cung cấp số liệu vị thế đầu tư quốc tế, tương tự cán cân thanh toán, giúp thống nhất đầu mối.",
+          "src": { "t": "Siết chặt thanh tra đối với các tổ chức tín dụng được nới tỷ lệ an toàn (24/8/2026) – Báo Đầu tư", "u": "https://baodautu.vn/siet-chat-thanh-tra-doi-voi-cac-to-chuc-tin-dung-duoc-noi-ty-le-an-toan-d682327.html" }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Doanh nghiệp có vốn đầu tư nước ngoài, có khoản vay nước ngoài hoặc đầu tư ra nước ngoài là nguồn số liệu chính của vị thế đầu tư quốc tế; nghị định của Chính phủ có thể đặt thêm chế độ báo cáo định kỳ cần theo dõi.",
+          "src": { "t": "Luật Ngân hàng Nhà nước Việt Nam 2010, Điều 35 – bản đăng lại trên trang Kế toán An Pha", "u": "https://ketoananpha.vn/-luat-ngan-hang-nha-nuoc-viet-nam-2010" }
+        }
+      ],
+      "todo": [
+        "Theo dõi nghị định của Chính phủ về cung cấp số liệu vị thế đầu tư quốc tế; chuẩn bị số liệu vốn đầu tư trực tiếp, vay nợ nước ngoài, đầu tư ra nước ngoài theo kỳ."
+      ],
+      "sources": [
+        { "t": "Luật Ngân hàng Nhà nước Việt Nam 2010, Điều 4, 35 – bản đăng lại trên trang Kế toán An Pha", "u": "https://ketoananpha.vn/-luat-ngan-hang-nha-nuoc-viet-nam-2010" },
+        { "t": "Luật số 23/2026/QH16 – toàn văn trên Thư viện Pháp luật", "u": "https://thuvienphapluat.vn/van-ban/Tien-te-Ngan-hang/Luat-sua-doi-Ngan-hang-Nha-nuoc-Viet-Nam-Luat-Phong-chong-rua-tien-2026-so-23-2026-QH16-709712.aspx" }
+      ]
+    }
+  ],
+  "sources": [
+    { "t": "Luật số 23/2026/QH16 – toàn văn (cổng chính thống chưa đăng toàn văn trong lần soạn này)", "o": "Thư viện Pháp luật", "u": "https://thuvienphapluat.vn/van-ban/Tien-te-Ngan-hang/Luat-sua-doi-Ngan-hang-Nha-nuoc-Viet-Nam-Luat-Phong-chong-rua-tien-2026-so-23-2026-QH16-709712.aspx" },
+    { "t": "Văn bản hợp nhất Luật Phòng, chống rửa tiền (cập nhật Luật số 23/2026/QH16)", "o": "Văn phòng Quốc hội – datafiles.chinhphu.vn", "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/159-vbhn-vpqh.signed.pdf" },
+    { "t": "Văn bản hợp nhất Nghị định 19/2023/NĐ-CP (sửa bởi Nghị định 427/2026/NĐ-CP)", "o": "Ngân hàng Nhà nước – datafiles.chinhphu.vn", "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/120-vbhn-nhnn.signed.pdf" },
+    { "t": "Luật Phòng, chống rửa tiền số 14/2022/QH15", "o": "Cổng Thành phố Hồ Chí Minh", "u": "https://file-quan3.hochiminhcity.gov.vn/data/documents/0/2023/04/21/host/luat-phong-chong-rua-tien-nam-2022.pdf" },
+    { "t": "Luật Phòng, chống rửa tiền số 14/2022/QH15 – toàn văn", "o": "Thư viện Pháp luật", "u": "https://thuvienphapluat.vn/van-ban/Tien-te-Ngan-hang/Luat-14-2022-QH15-Phong-chong-rua-tien-519327.aspx?tab=1" },
+    { "t": "Luật Các tổ chức tín dụng số 32/2024/QH15", "o": "Bảo hiểm tiền gửi Việt Nam", "u": "https://www.div.gov.vn/uploads//files/2024/2/luat-cac-to-chuc-tin-dung-32-2024-qh15.pdf" },
+    { "t": "Luật Ngân hàng Nhà nước Việt Nam 2010 (bản đăng lại)", "o": "Kế toán An Pha", "u": "https://ketoananpha.vn/-luat-ngan-hang-nha-nuoc-viet-nam-2010" },
+    { "t": "Công bố Luật sửa đổi, bổ sung một số điều của Luật Ngân hàng Nhà nước Việt Nam, Luật Phòng, chống rửa tiền và Luật Các tổ chức tín dụng", "o": "Bảo hiểm tiền gửi Việt Nam", "u": "https://div.gov.vn/cong-bo-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-ngan-hang-nha-nuoc-viet-nam-luat-phong-chong-rua-tien-va-luat-cac-to-chuc-tin-dung" },
+    { "t": "Quốc hội thông qua Luật sửa đổi, bổ sung 3 luật về ngân hàng; phòng, chống rửa tiền; tổ chức tín dụng (24/8/2026)", "o": "Báo Chính phủ", "u": "https://baochinhphu.vn/quoc-hoi-thong-luat-sua-doi-bo-sung-mot-so-dieu-cua-3-luat-ve-ngan-hang-phong-chong-rua-tien-cac-to-chuc-tin-dung-102260824143321215.htm" },
+    { "t": "Hoàn thiện khuôn khổ pháp lý về ngân hàng và phòng, chống rửa tiền (05/8/2026)", "o": "Vietnam+ (TTXVN)", "u": "https://www.vietnamplus.vn/hoan-thien-khuon-kho-phap-ly-ve-ngan-hang-va-phong-chong-rua-tien-post1128212.vnp" },
+    { "t": "Nâng cao mức độ an toàn, minh bạch và uy tín của hệ thống tài chính, ngân hàng (06/8/2026)", "o": "Vietnam+ (TTXVN)", "u": "https://www.vietnamplus.vn/nang-cao-muc-do-an-toan-minh-bach-va-uy-tin-cua-he-thong-tai-chinh-ngan-hang-post1128584.vnp" },
+    { "t": "Quốc hội thảo luận nhiều quy định quan trọng về phòng chống rửa tiền, tài sản mã hóa (09/8/2026)", "o": "An ninh Thủ đô", "u": "https://anninhthudo.vn/quoc-hoi-thao-luan-nhieu-quy-dinh-quan-trong-ve-phong-chong-rua-tien-va-cac-to-chuc-tin-dung-post662460.antd" },
+    { "t": "Đánh giá đầy đủ tác động đến an toàn hoạt động của hệ thống ngân hàng (14/7/2026)", "o": "Báo Đại biểu Nhân dân", "u": "https://daibieunhandan.vn/danh-gia-day-du-tac-dong-cua-du-an-luat-sua-doi-ba-luat-ve-ngan-hang-10423573.html" },
+    { "t": "Thiết lập cơ chế giám sát và kiểm soát rủi ro hiệu quả (17/8/2026)", "o": "Báo Đại biểu Nhân dân", "u": "https://daibieunhandan.vn/thiet-lap-co-che-giam-sat-va-kiem-soat-rui-ro-hieu-qua-10427704.html" },
+    { "t": "Siết chặt thanh tra đối với các tổ chức tín dụng được nới tỷ lệ an toàn (24/8/2026)", "o": "Báo Đầu tư", "u": "https://baodautu.vn/siet-chat-thanh-tra-doi-voi-cac-to-chuc-tin-dung-duoc-noi-ty-le-an-toan-d682327.html" },
+    { "t": "Sẽ hoàn thiện quy định về ngân hàng làm đại lý quản lý tài sản bảo đảm của trái phiếu doanh nghiệp (24/8/2026)", "o": "Vietnambiz", "u": "https://vietnambiz.vn/se-hoan-thien-quy-dinh-ve-ngan-hang-lam-dai-ly-quan-ly-tai-san-bao-dam-cua-tpdn-2026824195924981.htm" },
+    { "t": "Doanh nghiệp bảo hiểm nhân thọ trước quy định mới về phòng, chống rửa tiền (27/10/2026)", "o": "Thời báo Tài chính Việt Nam", "u": "https://thoibaotaichinhvietnam.vn/doanh-nghiep-bao-hiem-nhan-tho-truoc-quy-dinh-moi-ve-phong-chong-rua-tien-205967.html" },
+    { "t": "Giám sát tài sản mã hóa để sớm đưa Việt Nam ra khỏi “danh sách xám” của FATF", "o": "VOV", "u": "https://vov.vn/kinh-te/giam-sat-tai-san-ma-hoa-de-som-dua-viet-nam-ra-khoi-danh-sach-xam-cua-fatf-post1321789.vov" },
+    { "t": "New Regulations on The Law on Anti-Money Laundering", "o": "KPMG Việt Nam", "u": "https://kpmg.com/vn/en/insights/2026/10/new-regulations-on-law-on-anti-money-laundering.html" },
+    { "t": "Beneficial Ownership Declaration in Vietnam: New Obligations under the Amended Law on Enterprises", "o": "I-GLOCAL", "u": "https://www.i-glocal.com/en/report/261216/" }
+  ]
+}
