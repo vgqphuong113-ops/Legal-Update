@@ -1,0 +1,769 @@
+{
+ "date": "2026-12-26",
+ "headline": "Luật số 62/2026/QH16 (hiệu lực 01/3/2027) xóa toàn bộ điều kiện kinh doanh và giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kế toán, thay bằng tiêu chuẩn phân tầng (chỉ người ký báo cáo tài chính, làm kế toán trưởng cho khách hàng mới cần giấy chứng nhận năng lực), siết dịch vụ kế toán qua biên giới (liên danh, dữ liệu, thuế) và rút ngắn thủ tục cấp phép kiểm toán từ 30 xuống 10 ngày làm việc",
+ "summary": "Quốc hội thông qua ngày 21/11/2026 với 476/478 đại biểu tán thành; luật 4 điều sửa Luật Kế toán 2015 và Luật Kiểm toán độc lập 2011, chuyển quản lý dịch vụ kế toán từ tiền kiểm sang hậu kiểm. Với doanh nghiệp có vốn đầu tư nước ngoài và M&A, cần chú ý trách nhiệm của đơn vị khi thuê ngoài kế toán, giấy chứng nhận năng lực của người ký báo cáo tài chính, mô hình kế toán do tập đoàn ở nước ngoài thực hiện và hạn chuyển tiếp với hợp đồng ký từ 01/7/2026.",
+ "labels": [
+  "Quy định hiện hành (Luật Kế toán 88/2015/QH13, Luật Kiểm toán độc lập 67/2011/QH12)",
+  "Luật số 62/2026/QH16"
+ ],
+ "law": {
+  "name": "Luật sửa đổi, bổ sung một số điều của Luật Kế toán và Luật Kiểm toán độc lập",
+  "number": "62/2026/QH16",
+  "amends": "Luật Kế toán số 88/2015/QH13 (đã sửa đổi bởi Luật số 56/2024/QH15 và Luật số 108/2025/QH15) – Điều 1, 15 khoản; Luật Kiểm toán độc lập số 67/2011/QH12 (đã sửa đổi bởi Luật số 97/2015/QH13 và Luật số 56/2024/QH15) – Điều 2, 3 khoản; sửa tên một khoản phí tại Phụ lục Luật Phí và lệ phí số 97/2015/QH13 (khoản 2 Điều 3)",
+  "passed": "21/11/2026 – Kỳ họp thứ 2, Quốc hội khóa XVI (476/478 đại biểu tán thành, 95,39%); Chủ tịch Quốc hội Trần Thanh Mẫn ký chứng thực",
+  "effective": "01/3/2027",
+  "status": "Đã công bố, chưa có hiệu lực (công bố Lệnh của Chủ tịch nước cùng 10 luật kinh tế – tài chính – đầu tư, tin ngày 12/12/2026); chờ nghị định, thông tư hướng dẫn về giấy chứng nhận năng lực, hậu kiểm và dịch vụ qua biên giới",
+  "text_note": "Chưa tìm được toàn văn Luật số 62/2026/QH16 trên vanban.chinhphu.vn hoặc congbao.chinhphu.vn trong lần soạn này; từng khoản của luật mới được đối chiếu với toàn văn trên Thư viện Pháp luật và LuatVietnam, kết hợp thông tin họp báo công bố luật (xaydungchinhsach.chinhphu.vn) và báo cáo giải trình. Nguyên văn khoản 3, 5 Điều 56, Điều 67 và các căn cứ đình chỉ tại Điều 69 mới chưa đối chiếu được từng câu. Quy định cũ của Luật Kế toán đối chiếu với bản gốc năm 2015 (Công báo) đăng trên cổng Sở Tài chính Tây Ninh; chưa đối chiếu từng chữ với văn bản hợp nhất sau Luật 56/2024/QH15 và 108/2025/QH15 nên số điều cũ có thể đã được sửa một phần. Luật Kiểm toán độc lập 2011 đối chiếu bản đăng trên cổng văn bản của VCCI. Ý kiến ghi “khi thảo luận dự thảo” là về dự thảo; bản cuối có thể đã chỉnh lý."
+ },
+ "context": {
+  "text": "Đây là luật sửa đổi theo trình tự rút gọn do Bộ Tài chính chủ trì soạn thảo; Bộ trưởng Ngô Văn Tuấn trình tại Kỳ họp thứ 2 ngày 17/10/2026, Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi) thẩm tra. Mục tiêu là thể chế hóa Nghị quyết 68-NQ/TW và Nghị quyết 244/2025/QH15 về cắt giảm điều kiện kinh doanh, thủ tục hành chính, đồng bộ với Luật số 24/2026/QH16 sửa Luật Đầu tư đã đưa dịch vụ kế toán ra khỏi danh mục ngành, nghề kinh doanh có điều kiện. Quốc hội thảo luận ngày 13/11 và thông qua ngày 21/11/2026 với 476/478 đại biểu tán thành; luật có hiệu lực từ 01/3/2027.",
+  "src": [
+   {
+    "t": "Sửa đổi Luật Kế toán, Kiểm toán độc lập: cải cách thủ tục hành chính, tăng cường hậu kiểm (18/10/2026) – Cổng Kiểm toán nhà nước",
+    "u": "https://sav.gov.vn/vi/bai-viet/sua-doi-luat-ke-toan-kiem-toan-doc-lap-cai-cach-thu-tuc-hanh-chinh-tang-cuong-hau-kiem"
+   },
+   {
+    "t": "Tờ trình của Bộ Tài chính về dự án Luật sửa đổi Luật Kế toán, Luật Kiểm toán độc lập (dự thảo đăng 30/6/2026) – Cổng góp ý dự thảo của Quốc hội",
+    "u": "https://gatewayduthaoonline.quochoi.vn/uploadFiles/host/local/2026/6/30/16/dcb93401768443daa10300a7796f79c4.pdf"
+   },
+   {
+    "t": "Thông qua hai luật và một nghị quyết về tài chính, ngân sách và thuế (21/11/2026) – Báo Tin tức (TTXVN)",
+    "u": "https://baotintuc.vn/thong-qua-hai-luat-va-mot-nghi-quyet-ve-tai-chinh-ngan-sach-va-thue-post1404905.html"
+   },
+   {
+    "t": "Công bố Lệnh của Chủ tịch nước về 10 luật lĩnh vực kinh tế – tài chính – đầu tư (12/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+    "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "476/478",
+   "l": "đại biểu tán thành ngày 21/11/2026 (95,39%); hiệu lực 01/3/2027"
+  },
+  {
+   "v": "100%",
+   "l": "điều kiện kinh doanh và thủ tục tiền kiểm đối với dịch vụ kế toán bị bãi bỏ (Điều 58, 60–66 Luật Kế toán)"
+  },
+  {
+   "v": "30 → 10 ngày làm việc",
+   "l": "thời hạn cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán; cấp lại, điều chỉnh: 20 → 05 ngày làm việc"
+  },
+  {
+   "v": "02 năm",
+   "l": "kinh nghiệm thực tế tối thiểu (cùng giấy chứng nhận năng lực, chứng chỉ bồi dưỡng kế toán trưởng) để cung cấp dịch vụ làm kế toán trưởng"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "30/6/2026",
+   "l": "Đăng dự thảo và tờ trình lấy ý kiến trên Cổng góp ý dự thảo của Quốc hội"
+  },
+  {
+   "d": "01/7/2026",
+   "l": "Mốc phân loại hợp đồng dịch vụ kế toán trong quy định chuyển tiếp"
+  },
+  {
+   "d": "28/9/2026",
+   "l": "Hội nghị đại biểu Quốc hội hoạt động chuyên trách cho ý kiến"
+  },
+  {
+   "d": "17/10/2026",
+   "l": "Bộ trưởng Bộ Tài chính trình dự án luật tại Kỳ họp thứ 2; Ủy ban Kinh tế và Tài chính báo cáo thẩm tra"
+  },
+  {
+   "d": "13/11/2026",
+   "l": "Quốc hội thảo luận tại hội trường"
+  },
+  {
+   "d": "21/11/2026",
+   "l": "Quốc hội thông qua (476/478 đại biểu tán thành)"
+  },
+  {
+   "d": "12/12/2026",
+   "l": "Công bố Lệnh của Chủ tịch nước về 10 luật kinh tế – tài chính – đầu tư"
+  },
+  {
+   "d": "01/3/2027",
+   "l": "Hiệu lực chung của Luật số 62/2026/QH16"
+  },
+  {
+   "d": "Cuối tháng 02/2028",
+   "l": "Hết thời hạn tối đa 12 tháng đối với hợp đồng dịch vụ kế toán ký từ 01/7/2026 đến trước ngày luật có hiệu lực"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Bãi bỏ toàn bộ điều kiện kinh doanh và giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kế toán, chuyển sang hậu kiểm",
+   "article": "Khoản 1, 2, 15 Điều 1 Luật số 62/2026/QH16 (sửa khoản 7, 8 Điều 2; bổ sung khoản 19, 20 Điều 3; bãi bỏ Điều 58, 60–66 Luật Kế toán)",
+   "kind": "Bãi bỏ",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Doanh nghiệp chỉ được kinh doanh dịch vụ kế toán khi có Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kế toán do Bộ Tài chính cấp (Điều 59, 60). Loại hình bị giới hạn ở công ty trách nhiệm hữu hạn hai thành viên trở lên, công ty hợp danh, doanh nghiệp tư nhân và chi nhánh doanh nghiệp nước ngoài; mỗi loại phải có tối thiểu 02 kế toán viên hành nghề, người đại diện theo pháp luật hoặc giám đốc phải là kế toán viên hành nghề, phần vốn góp của kế toán viên hành nghề theo tỷ lệ Chính phủ quy định. Hồ sơ, thời hạn cấp 15 ngày, cấp lại, phí, nghĩa vụ thông báo thay đổi trong 10 ngày được quy định tại Điều 61–66; hộ kinh doanh dịch vụ kế toán phải có người đại diện là kế toán viên hành nghề (Điều 65). Kinh doanh khi chưa có giấy chứng nhận là hành vi bị cấm (khoản 11 Điều 13).",
+   "new": "Bãi bỏ các điều về điều kiện, hồ sơ, thời hạn cấp, cấp lại, phí và thông báo thay đổi (Điều 58, 60–66), không còn Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kế toán. Cá nhân kinh doanh dịch vụ kế toán gồm ba hình thức: tự ký hợp đồng và trực tiếp cung cấp dịch vụ, được tổ chức kinh doanh dịch vụ kế toán cử, hoặc là chủ hộ kinh doanh (hay thành viên được chủ hộ cử). Tổ chức kinh doanh dịch vụ kế toán gồm doanh nghiệp và chi nhánh doanh nghiệp nước ngoài tại Việt Nam, không còn giới hạn loại hình, cơ cấu vốn hay số lượng người hành nghề. Nhà nước quản lý bằng hậu kiểm dựa trên dữ liệu số và quản lý rủi ro; người cung cấp dịch vụ vẫn phải đáp ứng tiêu chuẩn chuyên môn theo Điều 57.",
+   "reason": {
+    "text": "Thể chế hóa Nghị quyết 68-NQ/TW về phát triển kinh tế tư nhân và Nghị quyết 244/2025/QH15 (mục tiêu năm 2026 cắt giảm 100% điều kiện kinh doanh không cần thiết, 50% thời gian, chi phí thủ tục); đồng bộ với Luật số 24/2026/QH16 sửa Luật Đầu tư ngày 24/8/2026 đã đưa dịch vụ kế toán ra khỏi danh mục ngành, nghề kinh doanh có điều kiện. Theo tờ trình, dự án bãi bỏ 100% điều kiện kinh doanh và thủ tục tiền kiểm đối với dịch vụ kế toán.",
+    "src": [
+     {
+      "t": "Tờ trình của Bộ Tài chính về dự án Luật sửa đổi Luật Kế toán, Luật Kiểm toán độc lập (dự thảo đăng 30/6/2026) – Cổng góp ý dự thảo của Quốc hội",
+      "u": "https://gatewayduthaoonline.quochoi.vn/uploadFiles/host/local/2026/6/30/16/dcb93401768443daa10300a7796f79c4.pdf"
+     },
+     {
+      "t": "Sửa đổi Luật Kế toán, Kiểm toán độc lập: cải cách thủ tục hành chính, tăng cường hậu kiểm (18/10/2026) – Cổng Kiểm toán nhà nước",
+      "u": "https://sav.gov.vn/vi/bai-viet/sua-doi-luat-ke-toan-kiem-toan-doc-lap-cai-cach-thu-tuc-hanh-chinh-tang-cuong-hau-kiem"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn, báo cáo giải trình, tiếp thu trước khi thông qua ngày 21/11/2026",
+     "text": "Khẳng định luật bỏ toàn bộ điều kiện kinh doanh, thủ tục hành chính đối với dịch vụ kế toán nhưng vẫn giữ cơ chế bảo đảm chất lượng, phân định trách nhiệm của bên thuê và bên cung cấp; thanh tra, kiểm tra sẽ theo rủi ro, có chế tài đình chỉ.",
+     "src": {
+      "t": "Bãi bỏ điều kiện kinh doanh dịch vụ kế toán, tăng hậu kiểm (21/11/2026) – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/bai-bo-dieu-kien-kinh-doanh-dich-vu-ke-toan-tang-hau-kiem-207352.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Ông Hồ Sĩ Liên, Chủ tịch Hội Kế toán Đồng Nai, khi góp ý dự thảo ngày 03/7/2026",
+     "text": "Ủng hộ bỏ điều kiện kinh doanh: doanh nghiệp tự chọn nhà cung cấp và tự chịu trách nhiệm, vi phạm có thể xử lý bằng pháp luật hành chính, hình sự hiện hành.",
+     "src": {
+      "t": "Doanh nghiệp đồng tình bỏ điều kiện kinh doanh dịch vụ kế toán (03/7/2026) – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/doanh-nghiep-dong-tinh-bo-dieu-kien-kinh-doanh-dich-vu-ke-toan-200114.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Lê Đình Sang, đại diện Công ty TNHH Tư vấn SCS Global Việt Nam, khi góp ý dự thảo ngày 03/7/2026",
+     "text": "Cần tách bạch điều kiện kinh doanh với chất lượng dịch vụ; đề nghị có tiêu chí, đối tượng hậu kiểm rõ ràng và đối xử công bằng giữa các chủ thể.",
+     "src": {
+      "t": "Doanh nghiệp đồng tình bỏ điều kiện kinh doanh dịch vụ kế toán (03/7/2026) – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/doanh-nghiep-dong-tinh-bo-dieu-kien-kinh-doanh-dich-vu-ke-toan-200114.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Hiệp hội Kế toán và Kiểm toán Việt Nam (VAA), tọa đàm tại Nhà Quốc hội ngày 25/8/2026, khi thảo luận dự thảo",
+     "text": "Bỏ cấp phép phải đi đôi với giữ yêu cầu năng lực, đạo đức, trách nhiệm giải trình; việc chứng nhận năng lực của tổ chức nghề nghiệp không được trở thành một dạng “giấy phép con” mới.",
+     "src": {
+      "t": "Tọa đàm lấy ý kiến hoàn thiện Luật Kế toán, Luật Kiểm toán độc lập (26/8/2026) – Tạp chí Kế toán và Kiểm toán (Hiệp hội Kế toán và Kiểm toán Việt Nam)",
+      "u": "https://tapchiketoankiemtoan.vn/toa-dam-lay-y-kien-hoan-thien-luat-ke-toan-luat-kiem-toan-doc-lap-d6788.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Với nhà đầu tư nước ngoài, việc bỏ yêu cầu tối thiểu 02 kế toán viên hành nghề, giám đốc là kế toán viên hành nghề và tỷ lệ vốn góp của người hành nghề mở đường thành lập hoặc mua lại doanh nghiệp dịch vụ kế toán (kể cả mô hình kế toán thuê ngoài cho nhóm công ty) mà không phải xin giấy chứng nhận của Bộ Tài chính; M&A trong ngành này không còn rủi ro mất điều kiện kinh doanh khi thay đổi cơ cấu thành viên.",
+     "src": {
+      "t": "Luật Kế toán số 88/2015/QH13 (bản gốc, Công báo) – cổng Sở Tài chính Tây Ninh",
+      "u": "https://sotaichinh.tayninh.gov.vn/Documents/2019/LKT_88.2015.QH13.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Doanh nghiệp dịch vụ kế toán hiện hữu: rà soát điều lệ, thỏa thuận góp vốn đang ràng buộc tỷ lệ vốn của kế toán viên hành nghề theo luật cũ để nới lỏng sau 01/3/2027; theo dõi nghị định, thông tư về hậu kiểm và cơ sở dữ liệu của Bộ Tài chính.",
+    "Khi thẩm định M&A doanh nghiệp dịch vụ kế toán: chuyển trọng tâm từ giấy chứng nhận đủ điều kiện sang danh sách nhân sự có giấy chứng nhận năng lực, lịch sử bị thanh tra, xử phạt, đình chỉ và chất lượng hợp đồng khách hàng."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kế toán số 88/2015/QH13 (bản gốc, Công báo) – cổng Sở Tài chính Tây Ninh",
+     "u": "https://sotaichinh.tayninh.gov.vn/Documents/2019/LKT_88.2015.QH13.pdf"
+    },
+    {
+     "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Tiêu chuẩn phân tầng người cung cấp dịch vụ kế toán và Giấy chứng nhận năng lực kinh doanh dịch vụ kế toán",
+   "article": "Khoản 8 Điều 1 (thay thế Điều 57) và khoản 2 Điều 1 (bổ sung khoản 21 Điều 3 Luật Kế toán)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Người hành nghề phải có chứng chỉ kế toán viên (tốt nghiệp đại học chuyên ngành tài chính, kế toán, kiểm toán hoặc ngành khác do Bộ Tài chính quy định và đạt kỳ thi; chứng chỉ nước ngoài được công nhận nếu thi đạt phần pháp luật Việt Nam – Điều 57) và phải đăng ký hành nghề dịch vụ kế toán (Điều 58): có năng lực hành vi dân sự đầy đủ, thời gian thực tế làm tài chính, kế toán, kiểm toán từ 36 tháng sau tốt nghiệp đại học, cập nhật kiến thức và chỉ được hành nghề khi có hợp đồng lao động toàn thời gian với một doanh nghiệp hoặc hộ kinh doanh dịch vụ kế toán. Mọi dịch vụ kế toán (kể cả ghi sổ) đều phải do kế toán viên hành nghề thực hiện.",
+   "new": "Điều 57 mới phân tầng theo loại dịch vụ: (1) cung cấp dịch vụ làm kế toán nhưng không trực tiếp ký báo cáo tài chính của khách hàng chỉ cần đáp ứng tiêu chuẩn của người làm kế toán; (2) trực tiếp ký báo cáo tài chính của khách hàng phải có Giấy chứng nhận năng lực kinh doanh dịch vụ kế toán – văn bản xác nhận cá nhân đủ năng lực ký báo cáo tài chính cho khách hàng (khoản 21 Điều 3); (3) cung cấp dịch vụ làm kế toán trưởng phải có giấy chứng nhận năng lực, chứng chỉ bồi dưỡng kế toán trưởng và tối thiểu 02 năm thực tế làm kế toán. Bộ Tài chính quy định việc đánh giá, cấp giấy chứng nhận năng lực. Bỏ yêu cầu đăng ký hành nghề và hợp đồng lao động toàn thời gian với một đơn vị.",
+   "reason": {
+    "text": "Mở rộng chủ thể cung cấp dịch vụ (cá nhân, hộ kinh doanh), đáp ứng nhu cầu thuê ngoài kế toán ngày càng tăng nhưng vẫn kiểm soát chất lượng ở khâu ký báo cáo tài chính. Bộ trưởng Bộ Tài chính giải trình giấy chứng nhận năng lực chỉ xác nhận năng lực cho công việc cụ thể, “không phải giấy phép kinh doanh”.",
+    "src": [
+     {
+      "t": "Bỏ điều kiện kinh doanh dịch vụ kế toán, chuyển sang cơ chế hậu kiểm từ năm 2027 (23/11/2026) – VCCI",
+      "u": "https://vcci.com.vn/tin-tuc/bo-dieu-kien-kinh-doanh-dich-vu-ke-toan-chuyen-sang-co-che-hau-kiem-tu-nam-2027"
+     },
+     {
+      "t": "Cắt giảm điều kiện kinh doanh, mở rộng đối tượng cung cấp dịch vụ kế toán (13/11/2026) – Vietnam+ (TTXVN)",
+      "u": "https://www.vietnamplus.vn/cat-giam-dieu-kien-kinh-doanh-mo-rong-doi-tuong-cung-cap-dich-vu-ke-toan-post1148087.vnp"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Thái Thị An Chung (Đoàn đại biểu Quốc hội tỉnh Nghệ An), khi thảo luận dự thảo ngày 13/11/2026",
+     "text": "Đề nghị bảo đảm thống nhất với Luật Đầu tư vì yêu cầu giấy chứng nhận năng lực có thể tái tạo một loại giấy phép có điều kiện dưới tên gọi khác.",
+     "src": {
+      "t": "Cắt giảm điều kiện kinh doanh, mở rộng đối tượng cung cấp dịch vụ kế toán (13/11/2026) – Vietnam+ (TTXVN)",
+      "u": "https://www.vietnamplus.vn/cat-giam-dieu-kien-kinh-doanh-mo-rong-doi-tuong-cung-cap-dich-vu-ke-toan-post1148087.vnp"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Đồng Ngọc Ba (Đoàn đại biểu Quốc hội tỉnh Gia Lai), hội nghị đại biểu Quốc hội chuyên trách, khi thảo luận dự thảo ngày 28/9/2026",
+     "text": "Đồng tình phân tầng người hành nghề nhưng cho rằng buộc thi lấy chứng chỉ đồng loạt là phức tạp, tốn kém, chưa hợp lý với doanh nghiệp nhỏ.",
+     "src": {
+      "t": "Đại biểu Quốc hội cho ý kiến về dự án Luật sửa đổi Luật Kế toán, Luật Kiểm toán độc lập (28/9/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/dai-bieu-quoc-hoi-cho-y-kien-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-ke-toan-luat-kiem-toan-doc-lap-474731.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn, báo cáo giải trình trước khi thông qua ngày 21/11/2026",
+     "text": "Khẳng định giấy chứng nhận năng lực xác nhận chuyên môn cho việc ký báo cáo tài chính và làm kế toán trưởng, không phải điều kiện gia nhập thị trường; đơn giản thủ tục không hạ chuẩn đạo đức, độc lập.",
+     "src": {
+      "t": "Bỏ điều kiện kinh doanh dịch vụ kế toán, chuyển sang cơ chế hậu kiểm từ năm 2027 (23/11/2026) – VCCI",
+      "u": "https://vcci.com.vn/tin-tuc/bo-dieu-kien-kinh-doanh-dich-vu-ke-toan-chuyen-sang-co-che-hau-kiem-tu-nam-2027"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Phạm Thúy Chinh, Phó Chủ nhiệm Ủy ban Kinh tế và Tài chính, phiên thẩm tra, khi thảo luận dự thảo ngày 03/10/2026",
+     "text": "Đề nghị Bộ Tài chính phối hợp Bộ Giáo dục và Đào tạo xây dựng khung năng lực mới và công bố lộ trình sớm để cơ sở đào tạo cập nhật chương trình.",
+     "src": {
+      "t": "Làm rõ quy định, giảm thủ tục, bảo đảm trách nhiệm (03/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/lam-ro-quy-dinh-giam-thu-tuc-bao-dam-trach-nhiem-10432644.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với doanh nghiệp có vốn đầu tư nước ngoài và khi thẩm định M&A, người ký báo cáo tài chính (phần “người lập biểu” hoặc kế toán trưởng thuê ngoài) phải có giấy chứng nhận năng lực từ 01/3/2027; báo cáo tài chính do người không đủ tiêu chuẩn ký có thể bị coi là lập sai thẩm quyền, ảnh hưởng hồ sơ thuế, kiểm toán và độ tin cậy của số liệu dùng để định giá.",
+     "src": {
+      "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát hợp đồng thuê dịch vụ kế toán, kế toán trưởng: yêu cầu bên cung cấp cam đoan người ký báo cáo tài chính có giấy chứng nhận năng lực (hoặc chứng chỉ cũ được công nhận tương đương) và 02 năm kinh nghiệm với kế toán trưởng.",
+    "Trong danh mục tài liệu thẩm định M&A, bổ sung yêu cầu cung cấp giấy chứng nhận năng lực của người ký báo cáo tài chính các năm từ 2027."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kế toán số 88/2015/QH13 (bản gốc, Công báo) – cổng Sở Tài chính Tây Ninh",
+     "u": "https://sotaichinh.tayninh.gov.vn/Documents/2019/LKT_88.2015.QH13.pdf"
+    },
+    {
+     "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+    },
+    {
+     "t": "Luật số 62/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/ke-toan/luat-so-62-2026-qh16-sua-doi-luat-ke-toan-luat-kiem-toan-doc-lap-459850-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Cung cấp dịch vụ kế toán qua biên giới vào Việt Nam: liên danh, an toàn dữ liệu và nghĩa vụ thuế",
+   "article": "Khoản 9 Điều 1 (thay thế Điều 59 Luật Kế toán)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 59 quy định loại hình doanh nghiệp dịch vụ kế toán và cho phép doanh nghiệp dịch vụ kế toán nước ngoài cung cấp dịch vụ tại Việt Nam qua ba hình thức: góp vốn thành lập doanh nghiệp liên doanh với doanh nghiệp dịch vụ kế toán Việt Nam, mở chi nhánh, hoặc cung cấp dịch vụ qua biên giới theo quy định của Chính phủ. Luật không trực tiếp quy định nghĩa vụ về dữ liệu, thuế của nhà cung cấp qua biên giới; điều kiện cụ thể nằm ở nghị định hướng dẫn.",
+   "new": "Điều 59 mới quy định riêng việc kinh doanh dịch vụ kế toán qua biên giới vào Việt Nam khi không có hiện diện thương mại: nhà cung cấp nước ngoài phải liên danh với tổ chức kinh doanh dịch vụ kế toán tại Việt Nam; bảo đảm an toàn, bảo mật dữ liệu kế toán; tuân thủ quy định về chuyển dữ liệu ra nước ngoài; thực hiện nghĩa vụ thuế tại Việt Nam. Chính phủ quy định chi tiết. Chi nhánh doanh nghiệp nước ngoài tại Việt Nam được coi là tổ chức kinh doanh dịch vụ kế toán (khoản 20 Điều 3) và không còn phải đáp ứng điều kiện riêng của Điều 60 cũ (tối thiểu 02 kế toán viên hành nghề, cam kết chịu trách nhiệm của doanh nghiệp mẹ).",
+   "reason": {
+    "text": "Báo cáo thẩm tra của Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi) đề nghị nhà cung cấp nước ngoài không có hiện diện thương mại phải chịu sự điều chỉnh của pháp luật Việt Nam, nghĩa vụ thuế, có đầu mối chịu trách nhiệm tại Việt Nam và cơ chế bảo vệ khi chuyển dữ liệu.",
+    "src": [
+     {
+      "t": "Sửa đổi Luật Kế toán, Kiểm toán độc lập: cải cách thủ tục hành chính, tăng cường hậu kiểm (18/10/2026) – Cổng Kiểm toán nhà nước",
+      "u": "https://sav.gov.vn/vi/bai-viet/sua-doi-luat-ke-toan-kiem-toan-doc-lap-cai-cach-thu-tuc-hanh-chinh-tang-cuong-hau-kiem"
+     },
+     {
+      "t": "Cắt giảm điều kiện kinh doanh, mở rộng đối tượng cung cấp dịch vụ kế toán (13/11/2026) – Vietnam+ (TTXVN)",
+      "u": "https://www.vietnamplus.vn/cat-giam-dieu-kien-kinh-doanh-mo-rong-doi-tuong-cung-cap-dich-vu-ke-toan-post1148087.vnp"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi), báo cáo thẩm tra ngày 17/10/2026, về dự thảo",
+     "text": "Yêu cầu nhà cung cấp nước ngoài không có hiện diện thương mại tuân thủ pháp luật, nghĩa vụ thuế Việt Nam, có đầu mối chịu trách nhiệm và bảo đảm an toàn khi chuyển dữ liệu.",
+     "src": {
+      "t": "Sửa đổi Luật Kế toán, Kiểm toán độc lập: cải cách thủ tục hành chính, tăng cường hậu kiểm (18/10/2026) – Cổng Kiểm toán nhà nước",
+      "u": "https://sav.gov.vn/vi/bai-viet/sua-doi-luat-ke-toan-kiem-toan-doc-lap-cai-cach-thu-tuc-hanh-chinh-tang-cuong-hau-kiem"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Mô hình phổ biến ở doanh nghiệp có vốn đầu tư nước ngoài – kế toán do trung tâm dịch vụ chung (shared service center) hoặc hãng kế toán của tập đoàn ở nước ngoài thực hiện – sẽ phải rà soát: nếu bên nước ngoài cung cấp dịch vụ cho pháp nhân Việt Nam mà không có hiện diện thương mại thì phải liên danh với tổ chức trong nước, đồng thời chịu quy định về chuyển dữ liệu ra nước ngoài (Luật Bảo vệ dữ liệu cá nhân, Luật An ninh dữ liệu) và thuế nhà thầu.",
+     "src": {
+      "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Luật mới giao Chính phủ quy định chi tiết; trước khi có nghị định, chưa rõ nghĩa vụ áp dụng với dịch vụ nội bộ tập đoàn (không thu phí riêng) hay chỉ với dịch vụ kinh doanh, nên hợp đồng dịch vụ nội bộ cần có điều khoản điều chỉnh khi văn bản hướng dẫn ban hành.",
+     "src": {
+      "t": "Luật số 62/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/ke-toan/luat-so-62-2026-qh16-sua-doi-luat-ke-toan-luat-kiem-toan-doc-lap-459850-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Doanh nghiệp có vốn đầu tư nước ngoài thuê kế toán từ công ty mẹ hoặc trung tâm dịch vụ chung ở nước ngoài: lập sơ đồ luồng dữ liệu kế toán, đánh giá nghĩa vụ liên danh, hồ sơ chuyển dữ liệu ra nước ngoài và thuế nhà thầu trước 01/3/2027.",
+    "Khi thẩm định M&A mục tiêu thuộc tập đoàn nước ngoài: kiểm tra thỏa thuận dịch vụ chuyển tiếp (transitional service agreement) về kế toán sau giao dịch có đáp ứng Điều 59 mới không."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kế toán số 88/2015/QH13 (bản gốc, Công báo) – cổng Sở Tài chính Tây Ninh",
+     "u": "https://sotaichinh.tayninh.gov.vn/Documents/2019/LKT_88.2015.QH13.pdf"
+    },
+    {
+     "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Trách nhiệm của đơn vị kế toán và bên cung cấp khi thuê dịch vụ kế toán",
+   "article": "Khoản 5 Điều 1 (sửa khoản 1 Điều 50) và khoản 7 Điều 1 (sửa khoản 1, 3, 5 Điều 56 Luật Kế toán)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 56 cho phép đơn vị kế toán thuê doanh nghiệp, hộ kinh doanh dịch vụ kế toán làm kế toán hoặc kế toán trưởng; việc thuê phải lập thành hợp đồng bằng văn bản. Đơn vị phải cung cấp thông tin đầy đủ, kịp thời, trung thực và thanh toán phí đúng hạn; người được thuê làm kế toán trưởng phải đáp ứng tiêu chuẩn tại Điều 54. Bên cung cấp chịu trách nhiệm về thông tin, số liệu kế toán theo thỏa thuận trong hợp đồng.",
+   "new": "Khoản 1 Điều 50 mới khẳng định đơn vị kế toán vẫn chịu trách nhiệm tổ chức bộ máy kế toán và chịu trách nhiệm trước pháp luật về công tác kế toán, kể cả khi thuê dịch vụ kế toán hoặc ứng dụng công nghệ thông tin. Điều 56 được sửa khoản 1, 3, 5 để quy định lại quyền, nghĩa vụ của bên thuê và trách nhiệm của cá nhân, tổ chức kinh doanh dịch vụ kế toán (bên thuê phải chọn người đáp ứng tiêu chuẩn tại Điều 57 cho loại dịch vụ tương ứng). Chưa đối chiếu được nguyên văn từng câu của khoản 3, 5 Điều 56 mới.",
+   "reason": {
+    "text": "Khi bỏ tiền kiểm, luật phải phân định rõ trách nhiệm giữa bên thuê dịch vụ, bên cung cấp và cá nhân thực hiện để bảo đảm chất lượng thông tin tài chính; đây cũng là kiến nghị của Hiệp hội Kế toán và Kiểm toán Việt Nam và của Bộ Tài chính khi giải trình.",
+    "src": [
+     {
+      "t": "Tọa đàm lấy ý kiến hoàn thiện Luật Kế toán, Luật Kiểm toán độc lập (26/8/2026) – Tạp chí Kế toán và Kiểm toán (Hiệp hội Kế toán và Kiểm toán Việt Nam)",
+      "u": "https://tapchiketoankiemtoan.vn/toa-dam-lay-y-kien-hoan-thien-luat-ke-toan-luat-kiem-toan-doc-lap-d6788.html"
+     },
+     {
+      "t": "Bãi bỏ điều kiện kinh doanh dịch vụ kế toán, tăng hậu kiểm (21/11/2026) – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/bai-bo-dieu-kien-kinh-doanh-dich-vu-ke-toan-tang-hau-kiem-207352.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Vũ Hồng Quân (Đoàn đại biểu Quốc hội tỉnh Gia Lai), khi thảo luận dự thảo ngày 13/11/2026",
+     "text": "Ủng hộ mở thị trường cho doanh nghiệp nhỏ, hộ kinh doanh nhưng đề nghị có tiêu chuẩn dịch vụ tối thiểu tại Điều 67 và quy định rõ hơn về hợp đồng, trách nhiệm.",
+     "src": {
+      "t": "Cắt giảm điều kiện kinh doanh, mở rộng đối tượng cung cấp dịch vụ kế toán (13/11/2026) – Vietnam+ (TTXVN)",
+      "u": "https://www.vietnamplus.vn/cat-giam-dieu-kien-kinh-doanh-mo-rong-doi-tuong-cung-cap-dich-vu-ke-toan-post1148087.vnp"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại diện Công ty QMC và Công ty TNHH Dịch vụ Kế toán Mirai, hội thảo của Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam ngày 15/10/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị bổ sung trách nhiệm bồi thường với bên thứ ba (ngân hàng, nhà đầu tư, cơ quan thuế) chứ không chỉ khách hàng trực tiếp, và ban hành mẫu hợp đồng dịch vụ chuẩn; luật thông qua không có quy định này.",
+     "src": {
+      "t": "Sửa đổi Luật Kế toán và Luật Kiểm toán độc lập: giảm thủ tục hành chính, siết tiêu chuẩn chuyên môn (16/10/2026) – Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam",
+      "u": "https://vusta.vn/sua-doi-luat-ke-toan-va-luat-kiem-toan-doc-lap-giam-thu-tuc-hanh-chinh-siet-tieu-chuan-chuyen-mon-dao-duc-nghe-nghiep-p95330.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Khoản 1 Điều 50 mới loại bỏ lập luận “đã thuê ngoài thì bên dịch vụ chịu trách nhiệm”: trong M&A, sai sót trên báo cáo tài chính do bên dịch vụ lập vẫn là rủi ro của công ty mục tiêu; bên mua cần cam đoan và bồi hoàn từ bên bán, còn quyền truy đòi bên dịch vụ chỉ dựa trên hợp đồng.",
+     "src": {
+      "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Sửa mẫu hợp đồng thuê dịch vụ kế toán: phạm vi công việc, tiêu chuẩn người thực hiện, trách nhiệm bồi thường, giới hạn trách nhiệm, bảo hiểm trách nhiệm nghề nghiệp (nếu có), bàn giao hồ sơ, dữ liệu khi chấm dứt.",
+    "Thẩm định M&A: rà soát hợp đồng thuê kế toán của công ty mục tiêu và đưa cam đoan về tính đúng đắn của báo cáo tài chính vào hợp đồng mua bán, không để bên bán viện dẫn trách nhiệm của bên dịch vụ."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kế toán số 88/2015/QH13 (bản gốc, Công báo) – cổng Sở Tài chính Tây Ninh",
+     "u": "https://sotaichinh.tayninh.gov.vn/Documents/2019/LKT_88.2015.QH13.pdf"
+    },
+    {
+     "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Hành vi bị cấm và người không được làm kế toán",
+   "article": "Khoản 4 Điều 1 (sửa khoản 9, 14 Điều 13), khoản 6 Điều 1 (sửa khoản 2 Điều 52), khoản 15 Điều 1 (bãi bỏ khoản 11, 12, 13 Điều 13 Luật Kế toán)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Khoản 9 Điều 13 cấm thuê, mượn, cho thuê, cho mượn chứng chỉ kế toán viên, giấy chứng nhận đăng ký hành nghề dưới mọi hình thức; khoản 11–13 cấm kinh doanh dịch vụ kế toán khi chưa có giấy chứng nhận đủ điều kiện, giữ cụm từ “dịch vụ kế toán” trong tên quá 6 tháng khi chưa được cấp, và thuê cá nhân, tổ chức không đủ điều kiện hành nghề; khoản 14 cấm kế toán viên hành nghề, doanh nghiệp dịch vụ kế toán thông đồng với khách hàng cung cấp, xác nhận thông tin sai sự thật. Khoản 2 Điều 52 loại trừ người bị cấm làm kế toán theo bản án, đang bị truy cứu trách nhiệm hình sự, đang chấp hành hình phạt tù hoặc bị kết án về một số tội kinh tế, chức vụ chưa được xóa án tích.",
+   "new": "Khoản 9 Điều 13 mới cấm cho thuê, cho mượn, thuê, mượn giấy chứng nhận năng lực kinh doanh dịch vụ kế toán dưới mọi hình thức, đồng thời cấm mạo danh, sử dụng tên, chữ ký của người khác để kinh doanh dịch vụ kế toán. Khoản 14 mới mở rộng chủ thể bị cấm thông đồng với khách hàng cung cấp, xác nhận thông tin, số liệu kế toán sai sự thật sang mọi cá nhân, tổ chức kinh doanh dịch vụ kế toán. Bãi bỏ các cấm đoán gắn với giấy chứng nhận đủ điều kiện kinh doanh (khoản 11–13). Khoản 2 Điều 52 được sửa để rà soát lại danh sách người không được làm kế toán liên quan đến bản án, truy cứu trách nhiệm hình sự và các tội về kinh tế, chức vụ, tài chính, kế toán.",
+   "reason": {
+    "text": "Hậu kiểm cần chế tài mạnh với hành vi “mượn tên” – rủi ro lớn nhất khi bỏ điều kiện tiền kiểm; bãi bỏ các cấm đoán không còn đối tượng sau khi bỏ giấy chứng nhận đủ điều kiện kinh doanh.",
+    "src": [
+     {
+      "t": "Đã có Luật số 62/2026/QH16 sửa đổi Luật Kế toán và Luật Kiểm toán độc lập – LuatVietnam",
+      "u": "https://luatvietnam.vn/tin-van-ban-moi/da-co-luat-sua-doi-luat-ke-toan-va-luat-kiem-toan-doc-lap-so-186-116698-article.html"
+     },
+     {
+      "t": "Bãi bỏ điều kiện kinh doanh dịch vụ kế toán, tăng hậu kiểm (21/11/2026) – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/bai-bo-dieu-kien-kinh-doanh-dich-vu-ke-toan-tang-hau-kiem-207352.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Cấm mạo danh, sử dụng chữ ký người khác nhắm thẳng vào tình trạng “ký thuê” báo cáo tài chính bằng chứng chỉ của người không trực tiếp làm việc – vấn đề thường gặp ở doanh nghiệp nhỏ và hộ kinh doanh.",
+     "src": {
+      "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Bùi Văn Dũng (đại biểu Quốc hội chuyên trách, Ủy ban Kinh tế và Tài chính), phiên thẩm tra, khi thảo luận dự thảo ngày 03/10/2026",
+     "text": "Đề nghị rà soát việc thu hồi, cấp lại chứng chỉ cho tương xứng với vi phạm, có thể quy định tối thiểu 5 năm mới xét cấp lại với vi phạm nặng.",
+     "src": {
+      "t": "Làm rõ quy định, giảm thủ tục, bảo đảm trách nhiệm (03/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/lam-ro-quy-dinh-giam-thu-tuc-bao-dam-trach-nhiem-10432644.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với M&A, báo cáo tài chính của công ty mục tiêu mà người ký không trực tiếp làm việc hoặc dùng giấy chứng nhận của người khác là dấu hiệu rủi ro về tính trung thực số liệu và có thể dẫn tới xử phạt, truy thu thuế; cần đưa vào danh mục câu hỏi thẩm định.",
+     "src": {
+      "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Kiểm tra người ký báo cáo tài chính của doanh nghiệp (kể cả công ty con) có thực sự là người thực hiện công việc và có giấy chứng nhận đứng tên mình; loại bỏ thỏa thuận “mượn chứng chỉ” trước 01/3/2027.",
+    "Rà soát lý lịch tư pháp, tình trạng truy cứu trách nhiệm hình sự của kế toán trưởng, người làm kế toán theo khoản 2 Điều 52 mới khi bổ nhiệm hoặc thẩm định nhân sự chủ chốt."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kế toán số 88/2015/QH13 (bản gốc, Công báo) – cổng Sở Tài chính Tây Ninh",
+     "u": "https://sotaichinh.tayninh.gov.vn/Documents/2019/LKT_88.2015.QH13.pdf"
+    },
+    {
+     "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Nghĩa vụ của người cung cấp dịch vụ, trường hợp không được cung cấp dịch vụ hoặc ký báo cáo tài chính, đình chỉ kinh doanh",
+   "article": "Khoản 10, 11, 12 Điều 1 (thay thế Điều 67, 68, 69 Luật Kế toán)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 67 buộc kế toán viên hành nghề, doanh nghiệp, hộ kinh doanh dịch vụ kế toán thực hiện đúng hợp đồng, tuân thủ chuẩn mực, bồi thường thiệt hại, cập nhật kiến thức hằng năm, chịu kiểm soát chất lượng và mua bảo hiểm trách nhiệm nghề nghiệp theo quy định của Chính phủ. Điều 68 cấm cung cấp dịch vụ khi người phụ trách hoặc người trực tiếp thực hiện có quan hệ gia đình với người quản lý, kế toán trưởng của đơn vị, có quan hệ kinh tế, tài chính với đơn vị, không đủ năng lực, đang làm kế toán trưởng cho khách hàng có quan hệ với đơn vị. Điều 69 quy định đình chỉ, thu hồi giấy chứng nhận đủ điều kiện (không duy trì điều kiện 3 tháng liên tục, sai phạm nghiêm trọng, không hoạt động 12 tháng, không khắc phục trong 60 ngày…).",
+   "new": "Điều 67 mới quy định trách nhiệm của cá nhân, tổ chức kinh doanh dịch vụ kế toán gồm tuân thủ pháp luật, chuẩn mực, cập nhật kiến thức, lưu hồ sơ và khai báo, cập nhật thông tin vào cơ sở dữ liệu trên Hệ thống thông tin của Bộ Tài chính. Theo báo cáo giải trình, luật không quy định bắt buộc bảo hiểm trách nhiệm nghề nghiệp; thông tin bảo hiểm được đưa vào cơ sở dữ liệu và công khai cho khách hàng tham khảo. Điều 68 mới quy định trường hợp không được kinh doanh dịch vụ kế toán hoặc ký báo cáo tài chính: quan hệ gia đình với người quản lý, kế toán trưởng của khách hàng, không đáp ứng tiêu chuẩn, là cán bộ, công chức, viên chức, người thuộc lực lượng vũ trang. Điều 69 mới thay chế tài thu hồi giấy chứng nhận bằng đình chỉ kinh doanh dịch vụ kế toán với các căn cứ do luật quy định, Bộ Tài chính quy định thủ tục.",
+   "reason": {
+    "text": "Chính phủ đồng ý bỏ công cụ tiền kiểm, luật chỉ quy định nguyên tắc và giao chi tiết cho Chính phủ, Bộ Tài chính; tiếp thu ý kiến đại biểu bổ sung nhóm cán bộ, công chức, viên chức, lực lượng vũ trang vào Điều 68 (kế thừa luật năm 2015) và dùng cơ sở dữ liệu công khai thay cho bảo hiểm bắt buộc.",
+    "src": [
+     {
+      "t": "Thông qua hai luật và một nghị quyết về tài chính, ngân sách và thuế (21/11/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/thong-qua-hai-luat-va-mot-nghi-quyet-ve-tai-chinh-ngan-sach-va-thue-post1404905.html"
+     },
+     {
+      "t": "Bãi bỏ điều kiện kinh doanh dịch vụ kế toán, tăng hậu kiểm (21/11/2026) – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/bai-bo-dieu-kien-kinh-doanh-dich-vu-ke-toan-tang-hau-kiem-207352.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Báo cáo giải trình, tiếp thu, chỉnh lý dự thảo trình Quốc hội trước khi thông qua ngày 21/11/2026",
+     "text": "Không đưa bảo hiểm trách nhiệm nghề nghiệp vào luật; thông tin bảo hiểm được cập nhật vào cơ sở dữ liệu của Bộ Tài chính và công khai để khách hàng tham khảo.",
+     "src": {
+      "t": "Thông qua hai luật và một nghị quyết về tài chính, ngân sách và thuế (21/11/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/thong-qua-hai-luat-va-mot-nghi-quyet-ve-tai-chinh-ngan-sach-va-thue-post1404905.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nhận xét của bản tin",
+     "text": "Luật cũ (khoản 6 Điều 67) buộc mua bảo hiểm trách nhiệm nghề nghiệp; khi không còn nghĩa vụ này và chủ thể cung cấp mở rộng tới cá nhân, hộ kinh doanh, khả năng bồi thường thực tế của bên dịch vụ khi sai sót gây thiệt hại có thể thấp, rủi ro dồn về bên thuê.",
+     "src": {
+      "t": "Luật Kế toán số 88/2015/QH13 (bản gốc, Công báo) – cổng Sở Tài chính Tây Ninh",
+      "u": "https://sotaichinh.tayninh.gov.vn/Documents/2019/LKT_88.2015.QH13.pdf"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Thạch Phước Bình (Đoàn đại biểu Quốc hội tỉnh Vĩnh Long), khi thảo luận dự thảo ngày 28/9/2026",
+     "text": "Đề nghị quy định trách nhiệm bàn giao hồ sơ, dữ liệu khi bên cung cấp ngừng dịch vụ hoặc bị đình chỉ.",
+     "src": {
+      "t": "Đại biểu Quốc hội cho ý kiến về dự án Luật sửa đổi Luật Kế toán, Luật Kiểm toán độc lập (28/9/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/dai-bieu-quoc-hoi-cho-y-kien-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-ke-toan-luat-kiem-toan-doc-lap-474731.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Ông Đặng Quyết Tiến, Cục trưởng Cục Quản lý, giám sát kế toán, kiểm toán (Bộ Tài chính), hội thảo ngày 15/10/2026, khi thảo luận dự thảo",
+     "text": "Cho biết luật chỉ quy định nguyên tắc, chi tiết kỹ thuật đặt ở nghị định, thông tư và Bộ Tài chính sẽ ban hành chuẩn mực đạo đức kế toán, kiểm toán.",
+     "src": {
+      "t": "Sửa đổi Luật Kế toán và Luật Kiểm toán độc lập: giảm thủ tục hành chính, siết tiêu chuẩn chuyên môn (16/10/2026) – Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam",
+      "u": "https://vusta.vn/sua-doi-luat-ke-toan-va-luat-kiem-toan-doc-lap-giam-thu-tuc-hanh-chinh-siet-tieu-chuan-chuyen-mon-dao-duc-nghe-nghiep-p95330.html"
+     }
+    }
+   ],
+   "todo": [
+    "Trước khi ký hợp đồng thuê dịch vụ, tra cứu cơ sở dữ liệu của Bộ Tài chính về người cung cấp (giấy chứng nhận năng lực, tình trạng đình chỉ, bảo hiểm) và yêu cầu tự nguyện mua bảo hiểm trách nhiệm nghề nghiệp với hạn mức phù hợp.",
+    "Kiểm tra xung đột lợi ích theo Điều 68 mới (quan hệ gia đình với người quản lý, kế toán trưởng) khi doanh nghiệp hoặc công ty mục tiêu dùng kế toán thuê ngoài."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kế toán số 88/2015/QH13 (bản gốc, Công báo) – cổng Sở Tài chính Tây Ninh",
+     "u": "https://sotaichinh.tayninh.gov.vn/Documents/2019/LKT_88.2015.QH13.pdf"
+    },
+    {
+     "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Luật Kiểm toán độc lập: rút ngắn thời hạn cấp, cấp lại Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán và bãi bỏ thành phần hồ sơ",
+   "article": "Khoản 1, 2, 3 Điều 2 Luật số 62/2026/QH16 (sửa khoản 1 Điều 23, khoản 3 Điều 24; bãi bỏ điểm a khoản 1, 2, 3 Điều 21 và khoản 2, 3 Điều 22 Luật Kiểm toán độc lập)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Dịch vụ kiểm toán vẫn là ngành nghề kinh doanh có điều kiện. Điều kiện cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán gồm có giấy chứng nhận đăng ký kinh doanh hoặc đầu tư (điểm a khoản 1, 2, 3 Điều 21), tối thiểu 05 kiểm toán viên hành nghề, người đại diện theo pháp luật hoặc giám đốc là kiểm toán viên hành nghề, vốn pháp định; chi nhánh doanh nghiệp kiểm toán nước ngoài cần tối thiểu 02 kiểm toán viên hành nghề và cam kết của doanh nghiệp mẹ. Hồ sơ gồm bản sao giấy chứng nhận đăng ký kinh doanh và bản sao giấy chứng nhận đăng ký hành nghề của kiểm toán viên (khoản 2, 3 Điều 22). Bộ Tài chính cấp trong 30 ngày (khoản 1 Điều 23) và cấp lại, điều chỉnh trong 20 ngày (khoản 3 Điều 24) kể từ ngày nhận hồ sơ hợp lệ.",
+   "new": "Giữ điều kiện kinh doanh dịch vụ kiểm toán về số lượng kiểm toán viên hành nghề, vốn, người đại diện; bãi bỏ điều kiện phải có giấy chứng nhận đăng ký kinh doanh, đăng ký doanh nghiệp, đầu tư (vì đã có trong hệ thống đăng ký doanh nghiệp) và bãi bỏ hai thành phần hồ sơ là bản sao giấy chứng nhận đăng ký kinh doanh và bản sao giấy chứng nhận đăng ký hành nghề của kiểm toán viên. Thời hạn cấp giấy chứng nhận rút còn 10 ngày làm việc; cấp lại, điều chỉnh còn 05 ngày làm việc kể từ ngày nhận hồ sơ hợp lệ; từ chối phải trả lời bằng văn bản, nêu rõ lý do. Áp dụng cho cả doanh nghiệp kiểm toán và chi nhánh doanh nghiệp kiểm toán nước ngoài tại Việt Nam.",
+   "reason": {
+    "text": "Cắt giảm trên 50% thời gian thủ tục theo Nghị quyết 244/2025/QH15; khai thác dữ liệu đã có trong Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp và hệ thống quản lý hành nghề kiểm toán. Bộ Tài chính cam kết hoàn thành kết nối cơ sở dữ liệu kiểm toán viên, doanh nghiệp kiểm toán trước khi luật có hiệu lực.",
+    "src": [
+     {
+      "t": "Tờ trình của Bộ Tài chính về dự án Luật sửa đổi Luật Kế toán, Luật Kiểm toán độc lập (dự thảo đăng 30/6/2026) – Cổng góp ý dự thảo của Quốc hội",
+      "u": "https://gatewayduthaoonline.quochoi.vn/uploadFiles/host/local/2026/6/30/16/dcb93401768443daa10300a7796f79c4.pdf"
+     },
+     {
+      "t": "Thông qua hai luật và một nghị quyết về tài chính, ngân sách và thuế (21/11/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/thong-qua-hai-luat-va-mot-nghi-quyet-ve-tai-chinh-ngan-sach-va-thue-post1404905.html"
+     },
+     {
+      "t": "Công bố Lệnh của Chủ tịch nước về 10 luật lĩnh vực kinh tế – tài chính – đầu tư (12/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+      "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Thứ trưởng Bộ Tài chính Nguyễn Đức Chi, họp báo công bố Lệnh của Chủ tịch nước (tin ngày 12/12/2026)",
+     "text": "Giới thiệu luật cắt giảm một điều kiện kinh doanh, rút ngắn trên 50% thời gian thủ tục kiểm toán độc lập (30 xuống 10 ngày làm việc, 20 xuống 05 ngày làm việc).",
+     "src": {
+      "t": "Công bố Lệnh của Chủ tịch nước về 10 luật lĩnh vực kinh tế – tài chính – đầu tư (12/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+      "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Thạch Phước Bình (Đoàn đại biểu Quốc hội tỉnh Vĩnh Long), khi thảo luận dự thảo ngày 28/9/2026",
+     "text": "Đề nghị làm rõ việc bãi bỏ là cắt giảm điều kiện thực chất hay chỉ bỏ nộp giấy tờ, trách nhiệm khi dữ liệu điện tử thiếu, sai và tránh phê duyệt trùng giữa Bộ Tài chính với Ủy ban Chứng khoán Nhà nước với đơn vị có lợi ích công chúng.",
+     "src": {
+      "t": "Đại biểu Quốc hội cho ý kiến về dự án Luật sửa đổi Luật Kế toán, Luật Kiểm toán độc lập (28/9/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/dai-bieu-quoc-hoi-cho-y-kien-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-ke-toan-luat-kiem-toan-doc-lap-474731.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Nghiêm Mạnh Hùng, Trưởng phòng Giám sát kiểm toán (Bộ Tài chính), khi lấy ý kiến dự thảo ngày 03/7/2026",
+     "text": "Nhấn mạnh kiểm toán độc lập vẫn là ngành nghề kinh doanh có điều kiện; dự thảo chỉ đơn giản hồ sơ do cơ quan quản lý đã khai thác được dữ liệu điện tử.",
+     "src": {
+      "t": "Doanh nghiệp đồng tình bỏ điều kiện kinh doanh dịch vụ kế toán (03/7/2026) – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/doanh-nghiep-dong-tinh-bo-dieu-kien-kinh-doanh-dich-vu-ke-toan-200114.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Với nhà đầu tư nước ngoài mở chi nhánh doanh nghiệp kiểm toán hoặc M&A doanh nghiệp kiểm toán (thay đổi người đại diện, tên, trụ sở cần điều chỉnh giấy chứng nhận), thời gian chờ cấp lại, điều chỉnh giảm từ 20 ngày xuống 05 ngày làm việc, rút ngắn lịch đóng giao dịch.",
+     "src": {
+      "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Khi M&A hoặc tái cấu trúc doanh nghiệp kiểm toán: lập lịch điều chỉnh giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán theo thời hạn 05 ngày làm việc và đảm bảo dữ liệu đăng ký doanh nghiệp, hành nghề trên hệ thống đã khớp trước khi nộp hồ sơ.",
+    "Duy trì đủ số kiểm toán viên hành nghề, vốn sau giao dịch vì các điều kiện thực chất của Điều 21 vẫn giữ nguyên."
+   ],
+   "sources": [
+    {
+     "t": "Luật Kiểm toán độc lập số 67/2011/QH12 – cổng văn bản Liên đoàn Thương mại và Công nghiệp Việt Nam (VCCI)",
+     "u": "https://vcci.com.vn/van-ban-phap-luat/luat-kiem-toan-doc-lap-cua-quoc-hoi-so-672011qh12"
+    },
+    {
+     "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Chuyển tiếp: công nhận chứng chỉ cũ và hợp đồng dịch vụ kế toán đang thực hiện",
+   "article": "Điều 4 Luật số 62/2026/QH16; khoản 2 Điều 3 (bỏ cụm từ “kế toán,” trong tên phí tại Phụ lục Luật Phí và lệ phí)",
+   "kind": "Bổ sung",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Chứng chỉ kế toán viên và Giấy chứng nhận đăng ký hành nghề dịch vụ kế toán do Bộ Tài chính cấp là điều kiện hành nghề; doanh nghiệp, hộ kinh doanh dịch vụ kế toán nộp phí thẩm định điều kiện kinh doanh dịch vụ kế toán theo Luật Phí và lệ phí. Người chỉ có chứng chỉ kế toán viên không có cơ chế liên thông riêng để dự thi chứng chỉ kiểm toán viên theo quy định tại luật.",
+   "new": "Chứng chỉ kế toán viên, chứng chỉ hành nghề kế toán và chứng chỉ kiểm toán viên đã cấp có giá trị tương đương Giấy chứng nhận năng lực kinh doanh dịch vụ kế toán; người có chứng chỉ cũ được dự thi để cấp chứng chỉ kiểm toán viên. Hợp đồng dịch vụ kế toán ký trước 01/7/2026 được tiếp tục thực hiện đến hết thời hạn; hợp đồng ký từ 01/7/2026 đến trước ngày luật có hiệu lực được tiếp tục theo thỏa thuận nhưng không quá 12 tháng kể từ ngày luật có hiệu lực, trong thời gian đó cá nhân chưa phải đáp ứng tiêu chuẩn giấy chứng nhận năng lực (khoản 2, 3 Điều 57) nhưng phải tuân thủ quy định khác. Bỏ phí thẩm định điều kiện kinh doanh đối với dịch vụ kế toán.",
+   "reason": {
+    "text": "Tiếp thu ý kiến đại biểu về xử lý chứng chỉ, hợp đồng đang thực hiện và phí thẩm định khi bỏ thủ tục, bảo đảm không gián đoạn thị trường dịch vụ.",
+    "src": [
+     {
+      "t": "Thông qua hai luật và một nghị quyết về tài chính, ngân sách và thuế (21/11/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/thong-qua-hai-luat-va-mot-nghi-quyet-ve-tai-chinh-ngan-sach-va-thue-post1404905.html"
+     },
+     {
+      "t": "Làm rõ quy định, giảm thủ tục, bảo đảm trách nhiệm (03/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/lam-ro-quy-dinh-giam-thu-tuc-bao-dam-trach-nhiem-10432644.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Thạch Phước Bình (Đoàn đại biểu Quốc hội tỉnh Vĩnh Long), khi thảo luận dự thảo ngày 28/9/2026",
+     "text": "Đề nghị làm rõ phạm vi công nhận tương đương của chứng chỉ cũ, thời hạn sử dụng giấy chứng nhận còn hiệu lực và cách xử lý hồ sơ đã nhận nhưng chưa giải quyết.",
+     "src": {
+      "t": "Đại biểu Quốc hội cho ý kiến về dự án Luật sửa đổi Luật Kế toán, Luật Kiểm toán độc lập (28/9/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/dai-bieu-quoc-hoi-cho-y-kien-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-ke-toan-luat-kiem-toan-doc-lap-474731.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Nguyễn Trường Giang, Phó Chủ nhiệm Ủy ban Pháp luật và Tư pháp, khi thảo luận dự thảo ngày 03/10/2026",
+     "text": "Đề nghị bỏ thủ tục thì phải bỏ phí thẩm định tương ứng và quy định xử lý hồ sơ nộp trước ngày hiệu lực; luật thông qua đã bỏ cụm từ “kế toán,” trong tên khoản phí.",
+     "src": {
+      "t": "Làm rõ quy định, giảm thủ tục, bảo đảm trách nhiệm (03/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/lam-ro-quy-dinh-giam-thu-tuc-bao-dam-trach-nhiem-10432644.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Mốc 01/7/2026 có hiệu lực hồi tố về mặt thời điểm ký hợp đồng: hợp đồng dịch vụ kế toán ký từ ngày này (kể cả hợp đồng nhiều năm của doanh nghiệp có vốn đầu tư nước ngoài) chỉ được giữ nguyên tối đa đến khoảng cuối tháng 02/2028, sau đó người ký báo cáo tài chính phải có giấy chứng nhận năng lực.",
+     "src": {
+      "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Lập danh sách hợp đồng dịch vụ kế toán theo ngày ký (trước hay từ 01/7/2026) và kế hoạch thay thế, bổ sung nhân sự có giấy chứng nhận năng lực trước khi hết thời hạn chuyển tiếp 12 tháng.",
+    "Khi thẩm định M&A, ghi nhận tình trạng chuyển tiếp của hợp đồng kế toán thuê ngoài của công ty mục tiêu và đưa vào kế hoạch hậu sáp nhập."
+   ],
+   "sources": [
+    {
+     "t": "Luật số 62/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+    },
+    {
+     "t": "Luật số 62/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/ke-toan/luat-so-62-2026-qh16-sua-doi-luat-ke-toan-luat-kiem-toan-doc-lap-459850-d1.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật số 62/2026/QH16 – toàn văn (cổng chính thống chưa đăng toàn văn trong lần soạn này)",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Ke-toan-Kiem-toan/Luat-sua-doi-Luat-Ke-toan-va-Luat-Kiem-toan-doc-lap-2026-so-62-2026-QH16-727274.aspx"
+  },
+  {
+   "t": "Luật số 62/2026/QH16 – toàn văn",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/ke-toan/luat-so-62-2026-qh16-sua-doi-luat-ke-toan-luat-kiem-toan-doc-lap-459850-d1.html"
+  },
+  {
+   "t": "Luật Kế toán số 88/2015/QH13 (bản Công báo)",
+   "o": "Sở Tài chính tỉnh Tây Ninh",
+   "u": "https://sotaichinh.tayninh.gov.vn/Documents/2019/LKT_88.2015.QH13.pdf"
+  },
+  {
+   "t": "Luật Kiểm toán độc lập số 67/2011/QH12",
+   "o": "VCCI",
+   "u": "https://vcci.com.vn/van-ban-phap-luat/luat-kiem-toan-doc-lap-cua-quoc-hoi-so-672011qh12"
+  },
+  {
+   "t": "Tờ trình dự án Luật sửa đổi Luật Kế toán, Luật Kiểm toán độc lập",
+   "o": "Bộ Tài chính – Cổng góp ý dự thảo của Quốc hội",
+   "u": "https://gatewayduthaoonline.quochoi.vn/uploadFiles/host/local/2026/6/30/16/dcb93401768443daa10300a7796f79c4.pdf"
+  },
+  {
+   "t": "Tờ trình, báo cáo thẩm tra tại Kỳ họp thứ 2 (18/10/2026)",
+   "o": "Kiểm toán nhà nước",
+   "u": "https://sav.gov.vn/vi/bai-viet/sua-doi-luat-ke-toan-kiem-toan-doc-lap-cai-cach-thu-tuc-hanh-chinh-tang-cuong-hau-kiem"
+  },
+  {
+   "t": "Thảo luận tại hội trường (13/11/2026)",
+   "o": "Vietnam+ (TTXVN)",
+   "u": "https://www.vietnamplus.vn/cat-giam-dieu-kien-kinh-doanh-mo-rong-doi-tuong-cung-cap-dich-vu-ke-toan-post1148087.vnp"
+  },
+  {
+   "t": "Ý kiến đại biểu Quốc hội chuyên trách (28/9/2026)",
+   "o": "Báo Công Thương",
+   "u": "https://congthuong.vn/dai-bieu-quoc-hoi-cho-y-kien-ve-du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-ke-toan-luat-kiem-toan-doc-lap-474731.html"
+  },
+  {
+   "t": "Phiên thẩm tra (03/10/2026)",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/lam-ro-quy-dinh-giam-thu-tuc-bao-dam-trach-nhiem-10432644.html"
+  },
+  {
+   "t": "Thông qua luật, báo cáo giải trình (21/11/2026)",
+   "o": "Báo Tin tức (TTXVN)",
+   "u": "https://baotintuc.vn/thong-qua-hai-luat-va-mot-nghi-quyet-ve-tai-chinh-ngan-sach-va-thue-post1404905.html"
+  },
+  {
+   "t": "Báo cáo giải trình của Bộ trưởng Bộ Tài chính (21/11/2026)",
+   "o": "Thời báo Tài chính Việt Nam",
+   "u": "https://thoibaotaichinhvietnam.vn/bai-bo-dieu-kien-kinh-doanh-dich-vu-ke-toan-tang-hau-kiem-207352.html"
+  },
+  {
+   "t": "Bỏ điều kiện kinh doanh dịch vụ kế toán (23/11/2026)",
+   "o": "VCCI",
+   "u": "https://vcci.com.vn/tin-tuc/bo-dieu-kien-kinh-doanh-dich-vu-ke-toan-chuyen-sang-co-che-hau-kiem-tu-nam-2027"
+  },
+  {
+   "t": "Công bố Lệnh của Chủ tịch nước về 10 luật (12/12/2026)",
+   "o": "Thông tin Chính sách – Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-10-luat-linh-vuc-kinh-te-tai-chinh-dau-tu-119261212055150687.htm"
+  },
+  {
+   "t": "Hội thảo phản biện dự thảo (16/10/2026)",
+   "o": "Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam",
+   "u": "https://vusta.vn/sua-doi-luat-ke-toan-va-luat-kiem-toan-doc-lap-giam-thu-tuc-hanh-chinh-siet-tieu-chuan-chuyen-mon-dao-duc-nghe-nghiep-p95330.html"
+  },
+  {
+   "t": "Lấy ý kiến doanh nghiệp tại Thành phố Hồ Chí Minh (03/7/2026)",
+   "o": "Thời báo Tài chính Việt Nam",
+   "u": "https://thoibaotaichinhvietnam.vn/doanh-nghiep-dong-tinh-bo-dieu-kien-kinh-doanh-dich-vu-ke-toan-200114.html"
+  },
+  {
+   "t": "Tọa đàm tại Nhà Quốc hội (26/8/2026)",
+   "o": "Tạp chí Kế toán và Kiểm toán",
+   "u": "https://tapchiketoankiemtoan.vn/toa-dam-lay-y-kien-hoan-thien-luat-ke-toan-luat-kiem-toan-doc-lap-d6788.html"
+  }
+ ]
+}
