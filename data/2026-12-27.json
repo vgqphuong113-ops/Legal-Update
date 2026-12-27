@@ -1,0 +1,900 @@
+{
+ "date": "2026-12-27",
+ "headline": "Luật Đấu thầu số 60/2026/QH16 (hiệu lực 01/3/2027) buộc nhà thầu nước ngoài vừa liên danh vừa dùng thầu phụ trong nước, đảo nguyên tắc lựa chọn nhà đầu tư từ mặc định đấu thầu quốc tế sang chỉ quốc tế trong trường hợp luật liệt kê, thêm đàm phán cạnh tranh, bỏ sơ tuyển và phương thức hai giai đoạn, đồng thời đưa ngưỡng sở hữu chéo, tỷ lệ bảo đảm và hạn mức chỉ định thầu xuống nghị định",
+ "summary": "Quốc hội thông qua ngày 21/11/2026 với 487 đại biểu tán thành (97,6%); luật 8 chương 59 điều thay thế Luật Đấu thầu 2023 sau 5 lần sửa. Với doanh nghiệp có vốn đầu tư nước ngoài và M&A, cần chú ý điều kiện liên danh kép, cửa đấu thầu dự án có sử dụng đất bị thu hẹp, và các ngưỡng bảo đảm cạnh tranh nay nằm ở nghị định.",
+ "labels": [
+  "Quy định hiện hành (Luật Đấu thầu 22/2023/QH15, hợp nhất 74/VBHN-VPQH)",
+  "Luật Đấu thầu số 60/2026/QH16"
+ ],
+ "law": {
+  "name": "Luật Đấu thầu",
+  "number": "60/2026/QH16",
+  "amends": "Thay thế Luật Đấu thầu số 22/2023/QH15 (đã sửa đổi bởi các Luật số 57/2024/QH15, 90/2025/QH15, 116/2025/QH15, 133/2025/QH15, 142/2025/QH15) – khoản 2 Điều 58",
+  "passed": "21/11/2026 – Kỳ họp thứ 2, Quốc hội khóa XVI (487 đại biểu tán thành, 97,6%)",
+  "effective": "01/3/2027; riêng khoản 4 Điều 35 từ 01/7/2027",
+  "status": "Đã công bố (họp báo công bố Lệnh của Chủ tịch nước ngày 11/12/2026), chưa có hiệu lực; chờ nghị định hướng dẫn về hạn mức chỉ định thầu, bảo đảm cạnh tranh, tỷ lệ bảo đảm dự thầu, ngoại lệ liên danh với nhà thầu nước ngoài",
+  "text_note": "Luật mới đối chiếu với toàn văn đăng trên Thông tin Chính sách (xaydungchinhsach.chinhphu.vn, 23/12/2026) và mục văn bản trên vanban.chinhphu.vn. Quy định hiện hành đối chiếu với Văn bản hợp nhất 74/VBHN-VPQH (tháng 3/2026) trên datafiles.chinhphu.vn, nên số điều cũ là số trong văn bản hợp nhất (gồm các sửa đổi của Luật 57/2024/QH15 và 90/2025/QH15). Việc luật mới không còn ngưỡng sở hữu 30%/20% và hạn chế 12 tháng được xác định trên toàn văn luật; nội dung nghị định hướng dẫn thay thế chưa đối chiếu được. Ý kiến ghi “khi thảo luận dự thảo” là về dự thảo; số điều trong dự thảo có thể khác bản cuối."
+ },
+ "context": {
+  "text": "Luật Đấu thầu 2023 có hiệu lực từ 01/01/2024 nhưng đã sửa 5 lần, nên Bộ Tài chính được giao soạn thảo luật thay thế toàn diện theo trình tự rút gọn; Bộ trưởng Ngô Văn Tuấn trình Quốc hội ngày 23/10/2026, Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi) thẩm tra. Mục tiêu là chuyển trọng tâm từ quản lý quy trình sang quản lý chất lượng, kết quả đầu ra, phân cấp mạnh cho chủ đầu tư, ưu tiên nhà thầu trong nước và thiết kế theo hướng luật khung. Quốc hội thảo luận tại hội trường ngày 06/11 và thông qua ngày 21/11/2026; luật có hiệu lực từ 01/3/2027.",
+  "src": [
+   {
+    "t": "Phiên họp thứ 6 Ủy ban Thường vụ Quốc hội: Đề xuất ưu tiên đấu thầu trong nước (30/9/2026) – Báo Tin tức (TTXVN)",
+    "u": "https://baotintuc.vn/de-xuat-uu-tien-dau-thau-trong-nuoc-tang-co-hoi-cho-doanh-nghiep-viet-post1390071.html"
+   },
+   {
+    "t": "Chuyển trọng tâm từ quản lý quá trình sang quản lý chất lượng, kết quả sản phẩm đầu ra (23/10/2026) – Báo Đại biểu Nhân dân",
+    "u": "https://daibieunhandan.vn/chuyen-trong-tam-tu-quan-ly-qua-trinh-sang-quan-ly-chat-luong-ket-qua-san-pham-dau-ra-10439635.html"
+   },
+   {
+    "t": "Phân cấp mạnh trong đấu thầu phải đi đôi với kiểm soát chặt chẽ (06/11/2026) – Báo Tin tức (TTXVN)",
+    "u": "https://baotintuc.vn/phan-cap-manh-trong-dau-thau-phai-di-doi-voi-kiem-soat-chat-che-post1400466.html"
+   },
+   {
+    "t": "Quốc hội thông qua Luật Đấu thầu sửa đổi với 487 đại biểu tán thành (21/11/2026) – VietnamPlus (TTXVN)",
+    "u": "https://www.vietnamplus.vn/487-dai-bieu-bam-nut-thong-qua-luat-dau-thau-sua-doi-post1149834.vnp"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "487 (97,6%)",
+   "l": "đại biểu tán thành ngày 21/11/2026; luật 8 chương, 59 điều"
+  },
+  {
+   "v": "> 72%",
+   "l": "trong khoảng 600.000 gói thầu năm 2025 thực hiện chỉ định thầu (Bộ trưởng Bộ Tài chính, 06/11/2026)"
+  },
+  {
+   "v": "4 → 2",
+   "l": "phương thức lựa chọn nhà thầu (bỏ hai giai đoạn một túi và hai giai đoạn hai túi hồ sơ)"
+  },
+  {
+   "v": "800 tỷ đồng",
+   "l": "ngưỡng dưới đó dự án đầu tư kinh doanh đấu thầu trong nước theo luật cũ – không còn trong luật mới"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "25/9/2026",
+   "l": "Ủy ban Thường vụ Quốc hội cho ý kiến dự án luật (Phiên họp thứ 6)"
+  },
+  {
+   "d": "23/10/2026",
+   "l": "Bộ trưởng Bộ Tài chính trình dự án luật tại Kỳ họp thứ 2; Ủy ban Kinh tế và Tài chính báo cáo thẩm tra; thảo luận tổ"
+  },
+  {
+   "d": "06/11/2026",
+   "l": "Quốc hội thảo luận tại hội trường"
+  },
+  {
+   "d": "17/11/2026",
+   "l": "Ủy ban Thường vụ Quốc hội cho ý kiến giải trình, tiếp thu"
+  },
+  {
+   "d": "21/11/2026",
+   "l": "Quốc hội thông qua (487 đại biểu tán thành)"
+  },
+  {
+   "d": "11/12/2026",
+   "l": "Họp báo công bố Lệnh của Chủ tịch nước về các luật vừa thông qua"
+  },
+  {
+   "d": "01/3/2027",
+   "l": "Hiệu lực chung của Luật số 60/2026/QH16; Luật Đấu thầu 2023 hết hiệu lực (trừ quy định chuyển tiếp)"
+  },
+  {
+   "d": "01/7/2027",
+   "l": "Hiệu lực khoản 4 Điều 35; hết thời hạn tiếp tục lựa chọn nhà đầu tư theo luật cũ (điểm c, d khoản 1 Điều 59)"
+  },
+  {
+   "d": "31/12/2028",
+   "l": "Hạn cuối thực hiện hợp đồng vật tư y tế ký trước 01/01/2024 (khoản 2 Điều 59)"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Nhà thầu nước ngoài dự thầu quốc tế phải vừa liên danh với nhà thầu trong nước vừa sử dụng nhà thầu phụ trong nước; nhà thầu trong nước được dùng thầu phụ nước ngoài cho phần việc chuyên ngành",
+   "article": "Khoản 1, 2 Điều 9 Luật số 60/2026/QH16 (thay điểm i khoản 1 Điều 5 và khoản 4 Điều 11 Luật Đấu thầu 2023)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Điểm i khoản 1 Điều 5 Luật Đấu thầu 2023 (văn bản hợp nhất 74/VBHN-VPQH) quy định nhà thầu nước ngoài khi dự thầu quốc tế tại Việt Nam phải liên danh với nhà thầu trong nước HOẶC sử dụng nhà thầu phụ trong nước, tức được chọn một trong hai cách; ngoại lệ là trường hợp nhà thầu trong nước không đủ năng lực tham gia bất kỳ phần công việc nào của gói thầu. Đây là một điều kiện về tư cách hợp lệ, không đáp ứng thì hồ sơ dự thầu bị loại. Theo khoản 4 Điều 11, việc nhà thầu trong nước dùng nhà thầu phụ nước ngoài chỉ được nêu cho dự án khoa học, công nghệ, đổi mới sáng tạo, chuyển đổi số tổ chức đấu thầu trong nước, với phần việc chuyên ngành chưa làm được hoặc cần chuyển giao công nghệ.",
+   "new": "Khoản 2 Điều 9 yêu cầu nhà thầu nước ngoài phải liên danh với nhà thầu trong nước VÀ sử dụng nhà thầu phụ trong nước, trừ trường hợp khác do Chính phủ quy định; luật không còn liệt kê ngoại lệ “nhà thầu trong nước không đủ năng lực” mà giao Chính phủ. Khoản 1 Điều 9 cho phép, trong đấu thầu trong nước nói chung, nhà thầu trong nước sử dụng nhà thầu phụ nước ngoài đối với phần việc chuyên ngành mình chưa thực hiện được hoặc cần chuyển giao công nghệ. Ưu đãi vẫn dành cho liên danh có nhà thầu trong nước đảm nhận từ 25% giá trị gói thầu trở lên (điểm d khoản 1 Điều 8).",
+   "reason": {
+    "text": "Cơ quan soạn thảo đặt mục tiêu ưu tiên đấu thầu trong nước, chỉ tổ chức đấu thầu quốc tế trong một số trường hợp để tăng cơ hội cho doanh nghiệp Việt Nam và nội địa hóa; đồng thời Ủy ban Kinh tế và Tài chính lưu ý biện pháp ưu tiên năng lực trong nước phải phù hợp khả năng cung ứng và cam kết quốc tế.",
+    "src": [
+     {
+      "t": "Chuyển trọng tâm từ quản lý quá trình sang quản lý chất lượng, kết quả sản phẩm đầu ra (23/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/chuyen-trong-tam-tu-quan-ly-qua-trinh-sang-quan-ly-chat-luong-ket-qua-san-pham-dau-ra-10439635.html"
+     },
+     {
+      "t": "Phiên họp thứ 6 Ủy ban Thường vụ Quốc hội: Đề xuất ưu tiên đấu thầu trong nước (30/9/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/de-xuat-uu-tien-dau-thau-trong-nuoc-tang-co-hoi-cho-doanh-nghiep-viet-post1390071.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi), Phiên họp Ủy ban Thường vụ Quốc hội ngày 25/9/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị rà soát các quy định ưu đãi, dành riêng gói thầu và yêu cầu sử dụng nhà thầu, nhà thầu phụ trong nước để không hạn chế cạnh tranh quá mức, bảo đảm phù hợp cam kết quốc tế.",
+     "src": {
+      "t": "Phiên họp thứ 6 Ủy ban Thường vụ Quốc hội: Đề xuất ưu tiên đấu thầu trong nước (30/9/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/de-xuat-uu-tien-dau-thau-trong-nuoc-tang-co-hoi-cho-doanh-nghiep-viet-post1390071.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính, báo cáo thẩm tra ngày 23/10/2026, khi thảo luận dự thảo",
+     "text": "Nhà thầu trong nước không được giao cho nhà thầu phụ nước ngoài phần việc chính hoặc phần việc dùng để đánh giá năng lực, kinh nghiệm.",
+     "src": {
+      "t": "Chuyển trọng tâm từ quản lý quá trình sang quản lý chất lượng, kết quả sản phẩm đầu ra (23/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/chuyen-trong-tam-tu-quan-ly-qua-trinh-sang-quan-ly-chat-luong-ket-qua-san-pham-dau-ra-10439635.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "LuatVietnam, bài phân tích ngày 16/12/2026",
+     "text": "Chỉ ra điểm khác biệt cốt lõi: luật cũ cho chọn một trong hai (liên danh hoặc thầu phụ), luật mới buộc đáp ứng đồng thời cả hai, ngoại lệ do Chính phủ quy định.",
+     "src": {
+      "t": "Nhà thầu nước ngoài bắt buộc phải liên danh và sử dụng nhà thầu phụ trong nước khi đấu thầu quốc tế (16/12/2026) – LuatVietnam",
+      "u": "https://luatvietnam.vn/tin-van-ban-moi/nha-thau-nuoc-ngoai-phai-lien-danh-va-su-dung-nha-thau-phu-trong-nuoc-khi-dau-thau-quoc-te-186-117299-article.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với gói thầu thuộc phạm vi cam kết CPTPP, EVFTA, UKVFTA, Nghị định 374/2026/NĐ-CP chỉ cho phép yêu cầu liên danh hoặc dùng thầu phụ trong nước theo điều kiện luật định và giới hạn ưu đãi trong nước theo lộ trình (40% đến 13/1/2029, sau đó 30%); nhà thầu từ nước thành viên cần đối chiếu nghị định này trước khi áp quy tắc “phải cả hai” của Điều 9.",
+     "src": {
+      "t": "Nghị định 374/2026/NĐ-CP: Ưu đãi đấu thầu sẽ thu hẹp (20/10/2026) – Doanh nghiệp và Hội nhập (Hiệp hội Doanh nghiệp nhỏ và vừa Việt Nam)",
+      "u": "https://doanhnghiephoinhap.vn/nghi-dinh-3742026nd-cp-uu-dai-dau-thau-se-thu-hep-doanh-nghiep-viet-con-bao-lau-de-tu-dung-vung-151843.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nhận xét của bản tin",
+     "text": "Với doanh nghiệp có vốn đầu tư nước ngoài, quy tắc kép làm tăng chi phí cấu trúc dự thầu (thỏa thuận liên danh, phân chia phạm vi, thầu phụ) và đẩy rủi ro phụ thuộc vào đối tác trong nước; việc chuyển ngoại lệ sang nghị định khiến điều kiện tư cách hợp lệ có thể thay đổi mà không cần sửa luật.",
+     "src": {
+      "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Nhà thầu nước ngoài: chuẩn bị sẵn danh sách đối tác liên danh và nhà thầu phụ trong nước cho các gói dự kiến dự thầu sau 01/3/2027; theo dõi nghị định hướng dẫn về các trường hợp ngoại lệ của khoản 2 Điều 9.",
+    "Khi thẩm định M&A một nhà thầu xây lắp, EPC trong nước có đối tác nước ngoài: rà soát các thỏa thuận liên danh, thầu phụ đang dự thầu để xác định gói nào áp luật cũ (đã phát hành hồ sơ mời thầu trước 01/3/2027 theo điểm b khoản 1 Điều 59) và gói nào phải tái cấu trúc."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 74/VBHN-VPQH (tháng 3/2026) Luật Đấu thầu số 22/2023/QH15 – datafiles.chinhphu.vn (PDF)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf"
+    },
+    {
+     "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Đảo chiều nguyên tắc lựa chọn nhà đầu tư: từ mặc định đấu thầu quốc tế sang chỉ đấu thầu quốc tế trong trường hợp luật liệt kê",
+   "article": "Khoản 4, 5 Điều 9 Luật số 60/2026/QH16 (thay khoản 2, 3 Điều 11 Luật Đấu thầu 2023)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027 (dự án đầu tư kinh doanh được tiếp tục theo luật cũ đến 01/7/2027 theo điểm c, d khoản 1 Điều 59)",
+   "verdict": "Chê",
+   "old": "Khoản 2 Điều 11 Luật Đấu thầu 2023 (hợp nhất) quy định đấu thầu quốc tế được áp dụng cho dự án đầu tư kinh doanh, trừ các trường hợp: ngành, nghề chưa tiếp cận thị trường đối với nhà đầu tư nước ngoài; dự án phải đấu thầu trong nước vì quốc phòng, an ninh, trật tự; dự án có tổng vốn đầu tư dưới 800 tỷ đồng; dự án đã mời quốc tế nhưng không có nhà đầu tư nước ngoài quan tâm. Khu vực đất, biển hạn chế tiếp cận do cơ quan có thẩm quyền quyết định sau khi lấy ý kiến Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao (khoản 3). Như vậy, nhà đầu tư nước ngoài mặc nhiên được dự thầu dự án từ 800 tỷ đồng trở lên.",
+   "new": "Khoản 4 Điều 9 chỉ tổ chức đấu thầu quốc tế lựa chọn nhà đầu tư khi dự án cần nhà đầu tư nước ngoài để nghiên cứu phát triển công nghệ cao, chuyển giao công nghệ, đào tạo; cần nhà đầu tư nước ngoài để tham gia chuỗi cung ứng toàn cầu; hoặc pháp luật chuyên ngành quy định. Khoản 5 buộc đấu thầu trong nước với dự án thuộc ngành, nghề chưa tiếp cận thị trường đối với nhà đầu tư nước ngoài hoặc đã mời quốc tế mà không có nhà đầu tư nước ngoài quan tâm. Ngưỡng 800 tỷ đồng không còn trong luật; toàn văn không ghi rõ đấu thầu trong nước là mặc định nhưng các trường hợp quốc tế được liệt kê hạn chế.",
+   "reason": {
+    "text": "Theo Bộ trưởng Bộ Tài chính Ngô Văn Tuấn khi trình dự án, dự thảo ưu tiên đấu thầu trong nước (Điều 9) và chỉ đấu thầu quốc tế với một số dự án; mục tiêu chung là tăng cơ hội cho doanh nghiệp Việt Nam, rút ngắn thời gian chuẩn bị dự án.",
+    "src": [
+     {
+      "t": "Chuyển trọng tâm từ quản lý quá trình sang quản lý chất lượng, kết quả sản phẩm đầu ra (23/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/chuyen-trong-tam-tu-quan-ly-qua-trinh-sang-quan-ly-chat-luong-ket-qua-san-pham-dau-ra-10439635.html"
+     },
+     {
+      "t": "Phiên họp thứ 6 Ủy ban Thường vụ Quốc hội: Đề xuất ưu tiên đấu thầu trong nước (30/9/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/de-xuat-uu-tien-dau-thau-trong-nuoc-tang-co-hoi-cho-doanh-nghiep-viet-post1390071.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Phó Chủ tịch Quốc hội Nguyễn Thị Hồng, kết luận Phiên họp Ủy ban Thường vụ Quốc hội ngày 25/9/2026, khi thảo luận dự thảo",
+     "text": "Nhấn mạnh yêu cầu bảo đảm phạm vi rõ ràng và phù hợp với các điều ước quốc tế khi thiết kế cơ chế ưu tiên trong nước.",
+     "src": {
+      "t": "Phiên họp thứ 6 Ủy ban Thường vụ Quốc hội: Đề xuất ưu tiên đấu thầu trong nước (30/9/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/de-xuat-uu-tien-dau-thau-trong-nuoc-tang-co-hoi-cho-doanh-nghiep-viet-post1390071.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nhận xét của bản tin",
+     "text": "Với nhà đầu tư nước ngoài muốn tham gia dự án có sử dụng đất (khu đô thị, thương mại dịch vụ), cửa vào trực tiếp qua đấu thầu bị thu hẹp mạnh: trừ dự án công nghệ cao, chuỗi cung ứng hoặc luật chuyên ngành cho phép, con đường khả thi là hợp tác hoặc mua cổ phần doanh nghiệp trong nước trúng thầu – làm tăng vai trò của M&A sau trúng thầu.",
+     "src": {
+      "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Cần đối chiếu với Luật số 34/2026/QH16 sửa Luật Đầu tư và pháp luật đất đai về điều kiện chuyển nhượng dự án, vì khi doanh nghiệp trúng thầu thay đổi chủ sở hữu, hợp đồng dự án và cam kết bảo đảm thực hiện (Điều 43) có thể chịu ràng buộc riêng.",
+     "src": {
+      "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Nhà đầu tư nước ngoài: lập luận chứng dự án thuộc diện công nghệ cao, chuyển giao công nghệ hoặc chuỗi cung ứng toàn cầu nếu muốn đề xuất đấu thầu quốc tế; nếu không, chuẩn bị phương án liên doanh với nhà đầu tư trong nước.",
+    "Thẩm định M&A doanh nghiệp đang tham gia lựa chọn nhà đầu tư: xác định hồ sơ mời thầu phát hành trước hay sau 01/7/2027 để biết áp luật cũ hay mới, và rà soát điều khoản thay đổi chủ sở hữu trong hợp đồng dự án."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 74/VBHN-VPQH (tháng 3/2026) Luật Đấu thầu số 22/2023/QH15 – datafiles.chinhphu.vn (PDF)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf"
+    },
+    {
+     "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Tái cấu trúc hình thức lựa chọn nhà thầu: thêm đàm phán cạnh tranh, đặt hàng, chào giá trực tuyến; gộp chào hàng cạnh tranh và mua sắm trực tiếp; chủ đầu tư tự chọn hình thức",
+   "article": "Điều 19, 20 Luật số 60/2026/QH16 (thay Điều 20–29b Luật Đấu thầu 2023)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Luật Đấu thầu 2023 có các hình thức: đấu thầu rộng rãi, đấu thầu hạn chế, chỉ định thầu, chào hàng cạnh tranh (gói dịch vụ phi tư vấn thông dụng, hàng hóa sẵn có, xây lắp đơn giản trong hạn mức Chính phủ quy định – Điều 24), mua sắm trực tiếp (Điều 25: chỉ một lần, khối lượng dưới 130% hợp đồng trước, đơn giá không vượt, trong 12 tháng), tự thực hiện, tham gia thực hiện của cộng đồng, đàm phán giá thuốc và thiết bị y tế, lựa chọn trong trường hợp đặc biệt. Chưa có hình thức đàm phán cạnh tranh và đặt hàng trong luật. Điều 29b cho chủ đầu tư chọn hình thức khác khi đủ điều kiện.",
+   "new": "Điều 19 quy định 10 hình thức: đấu thầu rộng rãi, đấu thầu hạn chế, đàm phán cạnh tranh (khi chưa xác định đủ phạm vi, yêu cầu kỹ thuật, công nghệ hoặc giá gói thầu; mời ít nhất 02 nhà thầu đủ năng lực), chào giá trực tuyến (gói trong hạn mức Chính phủ quy định), tham gia của cộng đồng (gói không quá 05 tỷ đồng), chỉ định thầu, đặt hàng (sản phẩm dịch vụ công, ngành chiến lược, khoa học công nghệ đặc biệt, hạ tầng năng lượng, số…), tự thực hiện, đàm phán giá, trường hợp đặc biệt. Mua sắm bổ sung từ nhà thầu đã trúng thầu rộng rãi, hạn chế trở thành một trường hợp chỉ định thầu (điểm h khoản 6); giới hạn 130% và 12 tháng không còn ghi trong luật. Điều 20 cho chủ đầu tư chọn hình thức; gói đủ điều kiện hình thức đặc thù vẫn có thể chuyển sang đấu thầu rộng rãi, hạn chế.",
+   "reason": {
+    "text": "Đơn giản hóa thủ tục, phân cấp mạnh cho chủ đầu tư, chuyển trọng tâm từ quản lý quy trình sang quản lý chất lượng, kết quả đầu ra; dự thảo gộp chào hàng cạnh tranh vào đấu thầu rộng rãi, gộp mua sắm trực tiếp vào chỉ định thầu và bổ sung đàm phán cạnh tranh.",
+    "src": [
+     {
+      "t": "4 nhóm vấn đề trọng tâm trong dự thảo Luật Đấu thầu sửa đổi (30/9/2026) – VOV",
+      "u": "https://vov.vn/chinh-tri/4-nhom-van-de-trong-tam-trong-du-thao-luat-dau-thau-sua-doi-post1337180.vov"
+     },
+     {
+      "t": "Sửa Luật Đấu thầu: Siết hành vi dàn xếp, nâng khống giá, chia nhỏ gói thầu (23/10/2026) – Báo Đầu tư Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/sua-luat-dau-thau-siet-hanh-vi-dan-xep-nang-khong-gia-chia-nho-goi-thau-post400091.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Nguyễn Hồng Việt (Đoàn Hưng Yên), thảo luận tổ ngày 23/10/2026, khi thảo luận dự thảo",
+     "text": "Đánh giá cao việc Điều 19 đưa đàm phán cạnh tranh và chào giá trực tuyến từ nghị định lên luật, tạo khuôn khổ rõ ràng.",
+     "src": {
+      "t": "Luật Đấu thầu (sửa đổi): Tăng tự chủ phải đi cùng kiểm soát (23/10/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/luat-dau-thau-sua-doi-tang-tu-chu-phai-di-cung-kiem-soat-478283.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính, báo cáo thẩm tra ngày 23/10/2026, khi thảo luận dự thảo",
+     "text": "Với đàm phán cạnh tranh, cần bảo vệ bí mật kinh doanh, sở hữu trí tuệ của nhà thầu, kiểm chứng giá khách quan và tăng trách nhiệm giải trình của chủ đầu tư.",
+     "src": {
+      "t": "Chuyển trọng tâm từ quản lý quá trình sang quản lý chất lượng, kết quả sản phẩm đầu ra (23/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/chuyen-trong-tam-tu-quan-ly-qua-trinh-sang-quan-ly-chat-luong-ket-qua-san-pham-dau-ra-10439635.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Thứ trưởng Bộ Tài chính Trần Quốc Phương, báo cáo giải trình tại Ủy ban Thường vụ Quốc hội ngày 17/11/2026",
+     "text": "Lựa chọn hình thức phải căn cứ mục tiêu, tính chất, quy mô, tiến độ của gói thầu chứ không chỉ dựa vào mức độ cạnh tranh.",
+     "src": {
+      "t": "Dự thảo Luật Đấu thầu (sửa đổi) đủ điều kiện trình Quốc hội thông qua (17/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/du-thao-luat-dau-thau-sua-doi-du-dieu-kien-trinh-quoc-hoi-thong-qua-481626.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Đàm phán cạnh tranh phù hợp gói công nghệ, phần mềm, giải pháp tích hợp – nơi doanh nghiệp có vốn đầu tư nước ngoài và các sàn, nền tảng công nghệ thường có lợi thế; nhưng nhà thầu cần chủ động thỏa thuận bảo mật trước khi đàm phán vì luật chỉ nêu nguyên tắc.",
+     "src": {
+      "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Doanh nghiệp cung cấp công nghệ, giải pháp cho khu vực công: chuẩn bị mẫu thỏa thuận bảo mật và hồ sơ năng lực cho đàm phán cạnh tranh; theo dõi nghị định về hạn mức chào giá trực tuyến.",
+    "Khi thẩm định M&A nhà cung cấp cho khu vực công: phân loại doanh thu theo hình thức lựa chọn (rộng rãi, chỉ định, mua sắm bổ sung) để đánh giá tính bền vững của hợp đồng sau khi luật mới áp dụng."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 74/VBHN-VPQH (tháng 3/2026) Luật Đấu thầu số 22/2023/QH15 – datafiles.chinhphu.vn (PDF)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf"
+    },
+    {
+     "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Chỉ định thầu mở rộng tiêu chí, hạn mức giao Chính phủ; cấm chia nhỏ gói thầu để lọt hạn mức",
+   "article": "Khoản 6, 12 Điều 19 và điểm (thiếu công bằng) Điều 14 Luật số 60/2026/QH16 (thay Điều 23 Luật Đấu thầu 2023)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 23 Luật Đấu thầu 2023 (đã sửa bởi Luật 90/2025/QH15) cho chỉ định thầu trong các trường hợp: cấp bách vì quốc phòng, an ninh, đối ngoại, thiên tai, dịch bệnh; bí mật nhà nước; dự án đầu tư công đặc biệt, quan trọng quốc gia; yêu cầu kỹ thuật đặc thù, bản quyền, tương thích công nghệ; chỉ một nhà cung cấp; gói trong hạn mức Chính phủ quy định; ngành chiến lược, khoa học công nghệ đặc biệt, chuyển đổi số; gói cần đẩy nhanh tiến độ. Mua sắm trực tiếp là hình thức riêng có giới hạn 130% khối lượng và 12 tháng.",
+   "new": "Khoản 6 Điều 19 giữ các nhóm tiêu chí trên (cấp bách, bí mật, dự án Quốc hội cho phép, kỹ thuật đặc thù, nhà cung cấp duy nhất, hạn mức) và bổ sung trường hợp mua hàng hóa từ nhà thầu đã trúng đấu thầu rộng rãi, hạn chế, đã ký hợp đồng tương tự (điểm h). Hạn mức và trường hợp cụ thể do Chính phủ quy định. Điều 14 bổ sung hành vi bị cấm: chia nhỏ dự án, dự toán mua sắm thành các gói để áp dụng hạn mức chỉ định thầu hoặc hạn chế sự tham gia.",
+   "reason": {
+    "text": "Bộ trưởng Ngô Văn Tuấn giải trình: hạn mức gắn với giá gói thầu biến động theo thị trường nên cần giao Chính phủ để linh hoạt điều chỉnh; luật quy định điều kiện, tiêu chí và siết điều kiện các hình thức không cạnh tranh trong trường hợp cấp bách.",
+    "src": [
+     {
+      "t": "Luật Đấu thầu: Giao Chính phủ quy định hạn mức chỉ định thầu (21/11/2026) – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/luat-dau-thau-giao-chinh-phu-quy-dinh-han-muc-chi-dinh-thau-207351.html"
+     },
+     {
+      "t": "Quốc hội thông qua Luật Đấu thầu sửa đổi với 487 đại biểu tán thành (21/11/2026) – VietnamPlus (TTXVN)",
+      "u": "https://www.vietnamplus.vn/487-dai-bieu-bam-nut-thong-qua-luat-dau-thau-sua-doi-post1149834.vnp"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Chủ tịch Quốc hội Trần Thanh Mẫn, thảo luận tổ ngày 23/10/2026, khi thảo luận dự thảo",
+     "text": "Cảnh báo tỷ lệ chỉ định thầu năm 2025 đã trên 80%, cần cơ chế phòng ngừa, minh bạch và trách nhiệm của người quyết định.",
+     "src": {
+      "t": "Sửa đổi Luật Đấu thầu: Đẩy mạnh phân cấp, siết chặt trách nhiệm (24/10/2026) – Cổng Kiểm toán nhà nước",
+      "u": "https://sav.gov.vn/vi/bai-viet/sua-doi-luat-dau-thau-day-manh-phan-cap-siet-chat-trach-nhiem"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Phó Chủ tịch Quốc hội Nguyễn Hồng Diên, thảo luận tổ ngày 23/10/2026, khi thảo luận dự thảo",
+     "text": "Tiêu chí còn định tính có thể mở rộng chỉ định thầu, hạn chế cạnh tranh; các lựa chọn chính sách này nên quy định ngay trong luật.",
+     "src": {
+      "t": "Sửa đổi Luật Đấu thầu: Đẩy mạnh phân cấp, siết chặt trách nhiệm (24/10/2026) – Cổng Kiểm toán nhà nước",
+      "u": "https://sav.gov.vn/vi/bai-viet/sua-doi-luat-dau-thau-day-manh-phan-cap-siet-chat-trach-nhiem"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Lê Thị Thanh Lam (Đoàn Cần Thơ), thảo luận hội trường ngày 06/11/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị công khai toàn bộ hồ sơ, giá gói thầu và giá chỉ định trên Hệ thống mạng đấu thầu quốc gia trong 15 ngày, trừ bí mật quốc phòng, an ninh.",
+     "src": {
+      "t": "Phân cấp mạnh trong đấu thầu phải đi đôi với kiểm soát chặt chẽ (06/11/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/phan-cap-manh-trong-dau-thau-phai-di-doi-voi-kiem-soat-chat-che-post1400466.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn, thảo luận hội trường ngày 06/11/2026",
+     "text": "Cho biết năm 2025 có khoảng 600.000 gói thầu, trên 72% thực hiện chỉ định thầu.",
+     "src": {
+      "t": "Phân cấp mạnh trong đấu thầu phải đi đôi với kiểm soát chặt chẽ (06/11/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/phan-cap-manh-trong-dau-thau-phai-di-doi-voi-kiem-soat-chat-che-post1400466.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với M&A, doanh thu từ hợp đồng chỉ định thầu (nhất là mua sắm bổ sung theo điểm h) có rủi ro bị thanh tra lại về chia nhỏ gói thầu; nhà mua cần yêu cầu cam đoan và bồi hoàn riêng cho nhóm hợp đồng này.",
+     "src": {
+      "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát các hợp đồng chỉ định thầu của doanh nghiệp mục tiêu trong 2–3 năm gần nhất: căn cứ chỉ định, giá trị, dấu hiệu chia nhỏ; đưa vào điều khoản cam đoan, bảo đảm và bồi hoàn trong hợp đồng mua bán cổ phần.",
+    "Theo dõi nghị định quy định hạn mức chỉ định thầu và chào giá trực tuyến để cập nhật quy trình bán hàng cho khu vực công."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 74/VBHN-VPQH (tháng 3/2026) Luật Đấu thầu số 22/2023/QH15 – datafiles.chinhphu.vn (PDF)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf"
+    },
+    {
+     "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Bỏ sơ tuyển, mời quan tâm, kế hoạch tổng thể và phương thức hai giai đoạn; chỉ còn một túi và hai túi hồ sơ",
+   "article": "Điều 21, 22 Luật số 60/2026/QH16 (thay Điều 30–33, 36 Luật Đấu thầu 2023)",
+   "kind": "Bãi bỏ",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Luật Đấu thầu 2023 có bốn phương thức: một giai đoạn một túi hồ sơ, một giai đoạn hai túi hồ sơ (tư vấn, một số gói hỗn hợp, thuốc, vật tư y tế, công nghệ cao), hai giai đoạn một túi hồ sơ (gói chưa xác định đủ thông số kỹ thuật), hai giai đoạn hai túi hồ sơ (công nghệ mới, phức tạp) – Điều 30–33. Có các bước trung gian như lựa chọn danh sách ngắn, mời quan tâm, và kế hoạch tổng thể lựa chọn nhà thầu (Điều 36, tùy chọn, phê duyệt sau báo cáo nghiên cứu khả thi).",
+   "new": "Chỉ còn hai phương thức: một túi hồ sơ (Điều 21) và hai túi hồ sơ (Điều 22) – áp dụng cho dịch vụ tư vấn, gói có công nghệ cao, công nghệ chiến lược, phần mềm nội bộ, vật tư và thiết bị y tế. Các bước sơ tuyển, mời quan tâm, kế hoạch tổng thể và phương thức hai giai đoạn bị loại bỏ; gói chưa xác định đủ phạm vi, kỹ thuật được xử lý bằng hình thức đàm phán cạnh tranh. Lựa chọn nhà đầu tư dùng một túi hồ sơ (Điều 24), chỉ bổ sung bước mời quan tâm khi pháp luật đất đai, chuyên ngành yêu cầu (Điều 31).",
+   "reason": {
+    "text": "Cắt giảm thủ tục trung gian và chi phí tuân thủ, rút ngắn thời gian thực hiện dự án; dự thảo bỏ sơ tuyển, mời quan tâm, kế hoạch tổng thể lựa chọn nhà thầu và phương thức hai giai đoạn.",
+    "src": [
+     {
+      "t": "Trình Quốc hội xem xét 4 dự án luật thuộc lĩnh vực tài chính, ngân sách, đầu tư (23/10/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/trinh-quoc-hoi-xem-xet-4-du-an-luat-thuoc-linh-vuc-tai-chinh-ngan-sach-dau-tu-post1396746.html"
+     },
+     {
+      "t": "4 nhóm vấn đề trọng tâm trong dự thảo Luật Đấu thầu sửa đổi (30/9/2026) – VOV",
+      "u": "https://vov.vn/chinh-tri/4-nhom-van-de-trong-tam-trong-du-thao-luat-dau-thau-sua-doi-post1337180.vov"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Thường vụ Quốc hội (qua báo cáo của Chủ nhiệm Ủy ban Kinh tế và Tài chính Phan Văn Mãi) ngày 30/9/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị có cơ chế bảo đảm cho gói thầu phức tạp nếu bỏ phương thức hai giai đoạn hai túi hồ sơ.",
+     "src": {
+      "t": "4 nhóm vấn đề trọng tâm trong dự thảo Luật Đấu thầu sửa đổi (30/9/2026) – VOV",
+      "u": "https://vov.vn/chinh-tri/4-nhom-van-de-trong-tam-trong-du-thao-luat-dau-thau-sua-doi-post1337180.vov"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính, báo cáo thẩm tra ngày 23/10/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị thận trọng vì Luật Đấu thầu 2023 đã sửa nhiều lần, nay sửa toàn diện theo trình tự rút gọn; chỉ sửa vấn đề đã chín và chuẩn bị văn bản hướng dẫn trước khi luật có hiệu lực.",
+     "src": {
+      "t": "Trình Quốc hội xem xét 4 dự án luật thuộc lĩnh vực tài chính, ngân sách, đầu tư (23/10/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/trinh-quoc-hoi-xem-xet-4-du-an-luat-thuoc-linh-vuc-tai-chinh-ngan-sach-dau-tu-post1396746.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Bỏ sơ tuyển giúp nhà thầu nước ngoài và nhà thầu mới (kể cả doanh nghiệp vừa được mua lại, đổi tên) không bị loại sớm ở vòng danh sách ngắn; năng lực được đánh giá một lần trong hồ sơ dự thầu.",
+     "src": {
+      "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Nhà thầu: chuẩn hóa bộ hồ sơ năng lực, kinh nghiệm nộp kèm hồ sơ dự thầu ngay từ đầu vì không còn vòng sơ tuyển.",
+    "Với gói kỹ thuật phức tạp sau 01/3/2027, chuẩn bị phương án kỹ thuật linh hoạt để đàm phán thay cho vòng kỹ thuật của phương thức hai giai đoạn cũ."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 74/VBHN-VPQH (tháng 3/2026) Luật Đấu thầu số 22/2023/QH15 – datafiles.chinhphu.vn (PDF)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf"
+    },
+    {
+     "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Bảo đảm cạnh tranh: bỏ các ngưỡng sở hữu chéo 30%/20% và hạn chế 12 tháng khỏi luật, giao Chính phủ quy định",
+   "article": "Điều 6 Luật số 60/2026/QH16 (thay Điều 6 và điểm e khoản 6 Điều 16 Luật Đấu thầu 2023)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 6 Luật Đấu thầu 2023 yêu cầu nhà thầu độc lập về pháp lý, tài chính với chủ đầu tư, bên mời thầu và các nhà thầu tư vấn (lập, thẩm định hồ sơ, giám sát…). Khoản 4: nhà thầu và chủ đầu tư không được sở hữu trên 30% cổ phần, vốn góp của nhau; trong đấu thầu hạn chế các nhà thầu không sở hữu trên 20% của nhau; nhà thầu và tư vấn không có cổ phần của nhau và không cùng sở hữu trên 20% một bên thứ ba; ngoại lệ cho công ty mẹ, con trong tập đoàn kinh tế nhà nước (khoản 4a). Điểm e khoản 6 Điều 16 cấm người từng giữ chức vụ lãnh đạo, quản lý tại cơ quan, tổ chức tham dự thầu gói thầu do nơi đó quản lý trong 12 tháng kể từ khi nghỉ việc.",
+   "new": "Điều 6 chỉ còn liệt kê tư cách hợp lệ: đăng ký thành lập hợp pháp, không đang giải thể, phá sản, không bị cấm tham dự thầu, không bị truy cứu trách nhiệm hình sự, và “bảo đảm cạnh tranh theo quy định của Chính phủ”. Theo toàn văn đăng trên Thông tin Chính sách, luật không còn ghi các ngưỡng sở hữu 30%/20% và quy định hạn chế 12 tháng đối với người từng là lãnh đạo; Điều 14 vẫn cấm các hành vi thiếu công bằng như tư vấn vừa lập vừa thẩm định, người có quan hệ gia đình tham dự thầu, nhà thầu FEED trúng gói thi công.",
+   "reason": {
+    "text": "Theo hướng luật khung (Nghị quyết 66-NQ/TW): luật quy định nguyên tắc, nội dung hay biến động giao Chính phủ dưới giám sát chặt chẽ. Ủy ban Kinh tế và Tài chính đề nghị giữ nguyên tắc cốt lõi về độc lập, chỉ bỏ hạn chế 12 tháng khi các luật liên quan có cơ chế tương ứng.",
+    "src": [
+     {
+      "t": "Dự thảo Luật Đấu thầu (sửa đổi) đủ điều kiện trình Quốc hội thông qua (17/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/du-thao-luat-dau-thau-sua-doi-du-dieu-kien-trinh-quoc-hoi-thong-qua-481626.html"
+     },
+     {
+      "t": "Phiên họp thứ 6 Ủy ban Thường vụ Quốc hội: Đề xuất ưu tiên đấu thầu trong nước (30/9/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/de-xuat-uu-tien-dau-thau-trong-nuoc-tang-co-hoi-cho-doanh-nghiep-viet-post1390071.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính, Phiên họp Ủy ban Thường vụ Quốc hội ngày 25/9/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị cân nhắc việc bỏ hạn chế 12 tháng đối với nhà thầu có người từng là lãnh đạo, quản lý tại chủ đầu tư, bên mời thầu; chỉ bỏ khi pháp luật liên quan có cơ chế thay thế.",
+     "src": {
+      "t": "Phiên họp thứ 6 Ủy ban Thường vụ Quốc hội: Đề xuất ưu tiên đấu thầu trong nước (30/9/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/de-xuat-uu-tien-dau-thau-trong-nuoc-tang-co-hoi-cho-doanh-nghiep-viet-post1390071.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Thường vụ Quốc hội (báo cáo của Chủ nhiệm Phan Văn Mãi) ngày 30/9/2026, khi thảo luận dự thảo",
+     "text": "Yêu cầu rà soát hành vi thông thầu, gian lận, xung đột lợi ích và các nguyên tắc bảo đảm độc lập.",
+     "src": {
+      "t": "4 nhóm vấn đề trọng tâm trong dự thảo Luật Đấu thầu sửa đổi (30/9/2026) – VOV",
+      "u": "https://vov.vn/chinh-tri/4-nhom-van-de-trong-tam-trong-du-thao-luat-dau-thau-sua-doi-post1337180.vov"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính, báo cáo thẩm tra ngày 23/10/2026",
+     "text": "Cảnh báo việc giao Chính phủ quy định chi tiết quá nhiều (38 điều) có thể ảnh hưởng tính cạnh tranh.",
+     "src": {
+      "t": "Sửa Luật Đấu thầu: Siết hành vi dàn xếp, nâng khống giá, chia nhỏ gói thầu (23/10/2026) – Báo Đầu tư Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/sua-luat-dau-thau-siet-hanh-vi-dan-xep-nang-khong-gia-chia-nho-goi-thau-post400091.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Đây là điểm M&A nhạy cảm nhất: khi nhà đầu tư mua cổ phần một nhà thầu đang có hợp đồng với doanh nghiệp cùng tập đoàn (hoặc mua cả chủ đầu tư và nhà thầu), ngưỡng sở hữu chéo quyết định tư cách hợp lệ; nay ngưỡng nằm ở nghị định nên phải kiểm tra văn bản hướng dẫn tại thời điểm đóng giao dịch, không thể dựa vào luật.",
+     "src": {
+      "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Khi thẩm định M&A: lập sơ đồ sở hữu giữa doanh nghiệp mục tiêu, bên mua và các chủ đầu tư, tư vấn của các gói đang dự thầu; đối chiếu ngưỡng bảo đảm cạnh tranh tại nghị định hướng dẫn mới (chưa đối chiếu được trong lần soạn này).",
+    "Đưa vào hợp đồng mua bán cổ phần điều kiện tiên quyết hoặc cam kết không để giao dịch làm mất tư cách hợp lệ ở các gói thầu đang tham dự."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 74/VBHN-VPQH (tháng 3/2026) Luật Đấu thầu số 22/2023/QH15 – datafiles.chinhphu.vn (PDF)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf"
+    },
+    {
+     "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Mở rộng lựa chọn nhà thầu trước khi dự án được phê duyệt; chủ đầu tư hủy thầu không bồi hoàn chi phí",
+   "article": "Điều 30 Luật số 60/2026/QH16 (thay Điều 42 Luật Đấu thầu 2023)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 42 Luật Đấu thầu 2023 cho phép thực hiện trước một số bước lựa chọn nhà thầu trước khi phê duyệt dự án với: hàng hóa đã xác định phạm vi; dịch vụ bồi thường, giải phóng mặt bằng, tái định cư; tư vấn quản lý dự án; gói thầu nhà tài trợ yêu cầu. Chỉ được ký hợp đồng sau khi dự án được phê duyệt; nhà thầu không nộp bảo đảm dự thầu nhưng phải cam kết tham dự; nếu dự án, khoản vay không được phê duyệt thì chủ đầu tư hủy thầu và không bồi hoàn.",
+   "new": "Điều 30 mở rộng danh mục: hàng hóa đã xác định phạm vi, thông số; tư vấn, phi tư vấn, hàng hóa, xây lắp phục vụ bồi thường, tái định cư, di dời hạ tầng kỹ thuật, rà phá bom mìn; tư vấn quản lý dự án, thiết kế chi tiết, giám sát thi công; gói ODA theo yêu cầu nhà tài trợ; và gói có yêu cầu cấp bách về tiến độ. Trước phê duyệt chỉ được phê duyệt kế hoạch, danh sách ngắn, hồ sơ mời thầu, đánh giá, xác định nhà thầu trúng thầu; hợp đồng chỉ ký sau phê duyệt. Nhà thầu không nộp bảo đảm dự thầu nhưng cam kết bằng văn bản; dự án không được duyệt thì chủ đầu tư hủy thầu, không bồi hoàn chi phí.",
+   "reason": {
+    "text": "Rút ngắn thời gian chuẩn bị dự án, cho phép “đấu thầu trước” như một trong các giải pháp đơn giản hóa thủ tục của nhóm chính sách thứ ba.",
+    "src": [
+     {
+      "t": "4 nhóm vấn đề trọng tâm trong dự thảo Luật Đấu thầu sửa đổi (30/9/2026) – VOV",
+      "u": "https://vov.vn/chinh-tri/4-nhom-van-de-trong-tam-trong-du-thao-luat-dau-thau-sua-doi-post1337180.vov"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Lê Công Đỉnh (Đoàn Tây Ninh), thảo luận tổ ngày 23/10/2026, khi thảo luận dự thảo",
+     "text": "Hoan nghênh việc đấu thầu trước giúp tiết kiệm thời gian triển khai dự án.",
+     "src": {
+      "t": "Luật Đấu thầu (sửa đổi): Tăng tự chủ phải đi cùng kiểm soát (23/10/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/luat-dau-thau-sua-doi-tang-tu-chu-phai-di-cung-kiem-soat-478283.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Lê Công Đỉnh (Đoàn Tây Ninh), thảo luận tổ ngày 23/10/2026, khi thảo luận dự thảo",
+     "text": "Phản đối quy định chủ đầu tư hủy thầu không bồi hoàn; đề nghị chi trả chi phí chuẩn bị hồ sơ hợp lý cho nhà thầu.",
+     "src": {
+      "t": "Luật Đấu thầu (sửa đổi): Tăng tự chủ phải đi cùng kiểm soát (23/10/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/luat-dau-thau-sua-doi-tang-tu-chu-phai-di-cung-kiem-soat-478283.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Bản luật cuối vẫn giữ quy tắc không bồi hoàn (Điều 30), nên rủi ro chi phí dự thầu cho gói “cấp bách về tiến độ” – nhóm mới, tiêu chí còn rộng – do nhà thầu gánh; doanh nghiệp có vốn đầu tư nước ngoài cần định giá rủi ro này trong ngân sách dự thầu.",
+     "src": {
+      "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Trước khi dự thầu gói “đấu thầu trước”: kiểm tra tình trạng phê duyệt dự án, nguồn vốn; giới hạn chi phí chuẩn bị hồ sơ vì không được bồi hoàn nếu dự án không được duyệt.",
+    "Trong thẩm định M&A, không ghi nhận gói “trúng thầu trước” là hợp đồng chắc chắn cho đến khi dự án được phê duyệt và hợp đồng được ký."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 74/VBHN-VPQH (tháng 3/2026) Luật Đấu thầu số 22/2023/QH15 – datafiles.chinhphu.vn (PDF)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf"
+    },
+    {
+     "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Tỷ lệ bảo đảm dự thầu và bảo đảm thực hiện hợp đồng không còn ấn định trong luật",
+   "article": "Điều 13, 40, 43 Luật số 60/2026/QH16 (thay Điều 14, 68, 75 Luật Đấu thầu 2023)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 14 Luật Đấu thầu 2023 ấn định bảo đảm dự thầu 1%–1,5% giá gói thầu (gói xây lắp, hàng hóa quy mô nhỏ), 1,5%–3% với gói khác, và 0,5%–1,5% tổng mức đầu tư khi lựa chọn nhà đầu tư; hiệu lực bằng thời gian hiệu lực hồ sơ dự thầu cộng 30 ngày. Điều 68 ấn định bảo đảm thực hiện hợp đồng 2%–10% giá hợp đồng; miễn cho tư vấn, tự thực hiện, gói trong hạn mức chỉ định thầu. Điều 75: bảo đảm thực hiện hợp đồng dự án đầu tư kinh doanh 1%–3% tổng mức đầu tư.",
+   "new": "Điều 13 giữ hình thức (đặt cọc, thư bảo lãnh của tổ chức tín dụng, chứng thư bảo lãnh bảo hiểm), hoàn trả cho nhà thầu không trúng trong 14 ngày kể từ khi phê duyệt kết quả và các trường hợp không hoàn trả; khoản 6 giao Chính phủ quy định chi tiết, luật không nêu tỷ lệ. Điều 40 tương tự với bảo đảm thực hiện hợp đồng: giữ các trường hợp không hoàn trả và các trường hợp miễn, tỷ lệ do Chính phủ quy định. Điều 43 cho dự án không cần ký hợp đồng thì nhà đầu tư phải ký quỹ hoặc có bảo lãnh cho nghĩa vụ ký quỹ.",
+   "reason": {
+    "text": "Theo hướng luật khung, các nội dung chi tiết, thường xuyên thay đổi được giao Chính phủ quy định dưới sự giám sát chặt chẽ của Quốc hội.",
+    "src": [
+     {
+      "t": "Dự thảo Luật Đấu thầu (sửa đổi) đủ điều kiện trình Quốc hội thông qua (17/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/du-thao-luat-dau-thau-sua-doi-du-dieu-kien-trinh-quoc-hoi-thong-qua-481626.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính, báo cáo thẩm tra ngày 23/10/2026",
+     "text": "Cảnh báo dự thảo giao Chính phủ quy định chi tiết tới 38 điều, có thể ảnh hưởng tính cạnh tranh.",
+     "src": {
+      "t": "Sửa Luật Đấu thầu: Siết hành vi dàn xếp, nâng khống giá, chia nhỏ gói thầu (23/10/2026) – Báo Đầu tư Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/sua-luat-dau-thau-siet-hanh-vi-dan-xep-nang-khong-gia-chia-nho-goi-thau-post400091.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với doanh nghiệp có vốn đầu tư nước ngoài, tỷ lệ bảo lãnh quyết định hạn mức tín dụng cần thu xếp với ngân hàng (thường cần bảo lãnh đối ứng từ công ty mẹ); khi chưa có nghị định, nên giả định khung cũ (đến 3% và 10%) để lập kế hoạch vốn.",
+     "src": {
+      "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát hạn mức bảo lãnh ngân hàng, bảo lãnh đối ứng của công ty mẹ cho năm 2027; cập nhật ngay khi nghị định hướng dẫn Điều 13, 40 ban hành.",
+    "Trong M&A, kiểm tra các bảo lãnh thực hiện hợp đồng đang hiệu lực và điều kiện bên phát hành bảo lãnh khi doanh nghiệp đổi chủ sở hữu."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 74/VBHN-VPQH (tháng 3/2026) Luật Đấu thầu số 22/2023/QH15 – datafiles.chinhphu.vn (PDF)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf"
+    },
+    {
+     "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "topic": "Siết hành vi bị cấm (nâng khống giá, giao thầu phụ trái phép, giao vai trò quản lý) và bổ sung chế tài trên Hệ thống mạng đấu thầu quốc gia",
+   "article": "Điều 14, khoản 2 Điều 53 Luật số 60/2026/QH16 (thay Điều 16, Điều 87 Luật Đấu thầu 2023)",
+   "kind": "Bổ sung",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Điều 16 Luật Đấu thầu 2023 cấm đưa, nhận, môi giới hối lộ, lợi dụng chức vụ, thông thầu, gian lận, cản trở, không bảo đảm công bằng, minh bạch, tiết lộ thông tin, chuyển nhượng thầu trái phép. Hợp đồng phải ghi phạm vi công việc dành cho nhà thầu phụ và giá trị tối đa (khoản 2 Điều 67). Điều 87 quy định xử lý kỷ luật, xử phạt hành chính, truy cứu hình sự, bồi thường và cấm tham gia hoạt động đấu thầu từ 06 tháng đến 05 năm, công khai quyết định cấm trên Hệ thống mạng đấu thầu quốc gia.",
+   "new": "Điều 14 bổ sung vào hành vi thông thầu việc thỏa thuận nâng khống giá gói thầu, dự toán ngay từ khâu chuẩn bị; cấm chia nhỏ gói thầu để lọt hạn mức chỉ định thầu; cấm giao thầu phụ vượt phạm vi hợp đồng cho phép khi chưa được chấp thuận, giao toàn bộ công việc cho nhà thầu phụ hoặc giao vai trò quản lý. Luật không ấn định tỷ lệ thầu phụ, nhà thầu chính chịu trách nhiệm toàn diện trước chủ đầu tư. Khoản 2 Điều 53 giữ mức cấm 06 tháng–05 năm và bổ sung: công khai vi phạm, xếp hạng uy tín, khóa chức năng, tài khoản trên Hệ thống mạng đấu thầu quốc gia, không hoàn trả bảo đảm, chấm dứt hợp đồng.",
+   "reason": {
+    "text": "Nhóm chính sách thứ tư: tăng cường kiểm soát, giám sát, ngăn nâng khống giá gói thầu, siết giao thầu phụ trái phép, chuyển nhượng hợp đồng không được phép, giám sát dựa trên dữ liệu của Hệ thống mạng đấu thầu quốc gia.",
+    "src": [
+     {
+      "t": "4 nhóm vấn đề trọng tâm trong dự thảo Luật Đấu thầu sửa đổi (30/9/2026) – VOV",
+      "u": "https://vov.vn/chinh-tri/4-nhom-van-de-trong-tam-trong-du-thao-luat-dau-thau-sua-doi-post1337180.vov"
+     },
+     {
+      "t": "Sửa Luật Đấu thầu: Siết hành vi dàn xếp, nâng khống giá, chia nhỏ gói thầu (23/10/2026) – Báo Đầu tư Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/sua-luat-dau-thau-siet-hanh-vi-dan-xep-nang-khong-gia-chia-nho-goi-thau-post400091.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn, báo cáo giải trình trước khi thông qua ngày 21/11/2026",
+     "text": "Giải thích luật không quy định cứng tỷ lệ công việc giao nhà thầu phụ để linh hoạt theo loại, quy mô gói thầu; nhà thầu chính chịu trách nhiệm toàn diện về chất lượng, tiến độ.",
+     "src": {
+      "t": "Quốc hội thông qua Luật Đấu thầu sửa đổi với 487 đại biểu tán thành (21/11/2026) – VietnamPlus (TTXVN)",
+      "u": "https://www.vietnamplus.vn/487-dai-bieu-bam-nut-thong-qua-luat-dau-thau-sua-doi-post1149834.vnp"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Phó Thủ tướng Nguyễn Văn Thắng, Phiên họp Ủy ban Thường vụ Quốc hội ngày 17/11/2026",
+     "text": "Cho biết cơ chế kiểm soát việc giao thầu phụ sẽ được quy định cụ thể tại nghị định hướng dẫn.",
+     "src": {
+      "t": "Dự thảo Luật Đấu thầu (sửa đổi) đủ điều kiện trình Quốc hội thông qua (17/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/du-thao-luat-dau-thau-sua-doi-du-dieu-kien-trinh-quoc-hoi-thong-qua-481626.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Văn Mạnh (Đoàn Phú Thọ), thảo luận hội trường ngày 06/11/2026, khi thảo luận dự thảo",
+     "text": "Mở rộng hình thức không cạnh tranh mà thiếu hậu kiểm độc lập và ngưỡng định lượng có thể dẫn đến thông thầu, chia nhỏ hợp đồng.",
+     "src": {
+      "t": "Phân cấp mạnh trong đấu thầu phải đi đôi với kiểm soát chặt chẽ (06/11/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/phan-cap-manh-trong-dau-thau-phai-di-doi-voi-kiem-soat-chat-che-post1400466.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Chế tài khóa tài khoản và xếp hạng uy tín trên Hệ thống mạng đấu thầu quốc gia có thể làm doanh nghiệp mục tiêu mất khả năng dự thầu ngay; khi M&A, lịch sử vi phạm của nhà thầu cần được tra cứu trực tiếp trên hệ thống chứ không chỉ dựa vào cam đoan của bên bán.",
+     "src": {
+      "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Nhà thầu: rà soát chính sách giao thầu phụ, đảm bảo có chấp thuận của chủ đầu tư cho phần việc vượt phạm vi đã ghi trong hợp đồng và không giao vai trò quản lý.",
+    "Thẩm định M&A: tra cứu quyết định cấm, xếp hạng uy tín, tình trạng tài khoản của doanh nghiệp mục tiêu và công ty liên kết trên Hệ thống mạng đấu thầu quốc gia."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 74/VBHN-VPQH (tháng 3/2026) Luật Đấu thầu số 22/2023/QH15 – datafiles.chinhphu.vn (PDF)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf"
+    },
+    {
+     "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "topic": "Tách riêng các trường hợp tự quyết mua sắm, trong đó có gói thầu không dùng ngân sách của doanh nghiệp nhà nước và nhà đầu tư trúng thầu là doanh nghiệp nhà nước",
+   "article": "Điều 3 Luật số 60/2026/QH16 (thay khoản 7 Điều 3 Luật Đấu thầu 2023, đã sửa bởi Luật 90/2025/QH15)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Khoản 7 Điều 3 Luật Đấu thầu 2023 (sửa bởi Luật 90/2025/QH15) cho một số chủ thể tự quyết định việc mua sắm trong các trường hợp liệt kê, như gói thầu không dùng ngân sách nhà nước của doanh nghiệp nhà nước, thuê, mua tài sản gắn liền với đất, một số gói lựa chọn nhà thầu ở nước ngoài của cơ quan nhà nước; quy định nằm trong điều về áp dụng luật.",
+   "new": "Điều 3 tách thành điều riêng: cơ quan, tổ chức tự quyết trong các trường hợp như gói do nhà tài trợ yêu cầu; lựa chọn nhà thầu ở nước ngoài của cơ quan nhà nước, đơn vị sự nghiệp, doanh nghiệp nhà nước và công ty con 100% vốn của doanh nghiệp nhà nước; thuê, mua nhà, trụ sở, tài sản gắn liền với đất; gói không dùng ngân sách của doanh nghiệp nhà nước, đơn vị sự nghiệp tự chủ, trường đại học công lập (phải công khai quy định mua sắm trên Hệ thống mạng đấu thầu quốc gia); lựa chọn hòa giải viên, trọng tài viên. Khoản 4 cho nhà đầu tư trúng thầu là doanh nghiệp nhà nước tự quyết việc lựa chọn nhà thầu cho dự án đầu tư kinh doanh.",
+   "reason": {
+    "text": "Tăng tự chủ, phân cấp cho chủ thể sử dụng vốn không thuộc ngân sách, bảo đảm hệ thống pháp luật thống nhất, phạm vi điều chỉnh rõ ràng với luật chuyên ngành.",
+    "src": [
+     {
+      "t": "4 nhóm vấn đề trọng tâm trong dự thảo Luật Đấu thầu sửa đổi (30/9/2026) – VOV",
+      "u": "https://vov.vn/chinh-tri/4-nhom-van-de-trong-tam-trong-du-thao-luat-dau-thau-sua-doi-post1337180.vov"
+     },
+     {
+      "t": "Điểm mới đáng chú ý của Luật Đấu thầu 2026 (17/12/2026) – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-dang-chu-y-cua-luat-dau-thau-2026-883-117386-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "LuatVietnam, bài phân tích ngày 17/12/2026",
+     "text": "Ghi nhận việc tách các trường hợp tự quyết thành quy định độc lập, liệt kê rõ đối tượng, giúp dễ áp dụng hơn so với luật cũ.",
+     "src": {
+      "t": "Điểm mới đáng chú ý của Luật Đấu thầu 2026 (17/12/2026) – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-dang-chu-y-cua-luat-dau-thau-2026-883-117386-article.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Thị Thanh Bình (Đoàn Hưng Yên), thảo luận tổ ngày 23/10/2026, khi thảo luận dự thảo",
+     "text": "Đồng tình phân cấp nhưng đơn giản hóa phải đi kèm cạnh tranh thực chất và kiểm soát xung đột lợi ích.",
+     "src": {
+      "t": "Luật Đấu thầu (sửa đổi): Tăng tự chủ phải đi cùng kiểm soát (23/10/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/luat-dau-thau-sua-doi-tang-tu-chu-phai-di-cung-kiem-soat-478283.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với doanh nghiệp có vốn đầu tư nước ngoài bán hàng cho doanh nghiệp nhà nước, quy trình mua sắm sẽ theo quy chế riêng từng doanh nghiệp nhà nước (công khai trên Hệ thống mạng đấu thầu quốc gia) thay vì Luật Đấu thầu; liên doanh có vốn nhà nước dưới 100% cần xác định mình có thuộc diện “doanh nghiệp nhà nước” để biết có được tự quyết hay không.",
+     "src": {
+      "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+      "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Nhà cung cấp cho doanh nghiệp nhà nước: thu thập quy chế mua sắm nội bộ đã công khai của từng khách hàng để chuẩn bị hồ sơ phù hợp.",
+    "Với liên doanh có phần vốn nhà nước: xác định tỷ lệ sở hữu nhà nước để biết gói thầu không dùng ngân sách có thuộc diện tự quyết theo Điều 3 hay phải áp dụng Luật Đấu thầu."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 74/VBHN-VPQH (tháng 3/2026) Luật Đấu thầu số 22/2023/QH15 – datafiles.chinhphu.vn (PDF)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf"
+    },
+    {
+     "t": "Toàn văn Luật Đấu thầu số 60/2026/QH16 (đăng 23/12/2026) – Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+     "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật Đấu thầu số 60/2026/QH16 – toàn văn",
+   "o": "Thông tin Chính sách (xaydungchinhsach.chinhphu.vn)",
+   "u": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dau-thau-so-60-2026-qh16-119261216165431284.htm"
+  },
+  {
+   "t": "Luật số 60/2026/QH16 của Quốc hội: Luật Đấu thầu",
+   "o": "Hệ thống văn bản Chính phủ",
+   "u": "https://vanban.chinhphu.vn/?pageid=27160&docid=220674&classid=1&typegroupid=3"
+  },
+  {
+   "t": "Văn bản hợp nhất 74/VBHN-VPQH Luật Đấu thầu (PDF)",
+   "o": "Văn phòng Quốc hội – datafiles.chinhphu.vn",
+   "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf"
+  },
+  {
+   "t": "Quốc hội thông qua Luật Đấu thầu sửa đổi với 487 đại biểu tán thành (21/11/2026)",
+   "o": "VietnamPlus",
+   "u": "https://www.vietnamplus.vn/487-dai-bieu-bam-nut-thong-qua-luat-dau-thau-sua-doi-post1149834.vnp"
+  },
+  {
+   "t": "Luật Đấu thầu: Giao Chính phủ quy định hạn mức chỉ định thầu (21/11/2026)",
+   "o": "Thời báo Tài chính Việt Nam",
+   "u": "https://thoibaotaichinhvietnam.vn/luat-dau-thau-giao-chinh-phu-quy-dinh-han-muc-chi-dinh-thau-207351.html"
+  },
+  {
+   "t": "Trình Quốc hội xem xét 4 dự án luật thuộc lĩnh vực tài chính, ngân sách, đầu tư (23/10/2026)",
+   "o": "Báo Tin tức (TTXVN)",
+   "u": "https://baotintuc.vn/trinh-quoc-hoi-xem-xet-4-du-an-luat-thuoc-linh-vuc-tai-chinh-ngan-sach-dau-tu-post1396746.html"
+  },
+  {
+   "t": "Chuyển trọng tâm từ quản lý quá trình sang quản lý chất lượng, kết quả đầu ra (23/10/2026)",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/chuyen-trong-tam-tu-quan-ly-qua-trinh-sang-quan-ly-chat-luong-ket-qua-san-pham-dau-ra-10439635.html"
+  },
+  {
+   "t": "Phân cấp mạnh trong đấu thầu phải đi đôi với kiểm soát chặt chẽ (06/11/2026)",
+   "o": "Báo Tin tức (TTXVN)",
+   "u": "https://baotintuc.vn/phan-cap-manh-trong-dau-thau-phai-di-doi-voi-kiem-soat-chat-che-post1400466.html"
+  },
+  {
+   "t": "4 nhóm vấn đề trọng tâm trong dự thảo Luật Đấu thầu sửa đổi (30/9/2026)",
+   "o": "VOV",
+   "u": "https://vov.vn/chinh-tri/4-nhom-van-de-trong-tam-trong-du-thao-luat-dau-thau-sua-doi-post1337180.vov"
+  },
+  {
+   "t": "Đề xuất ưu tiên đấu thầu trong nước, tăng cơ hội cho doanh nghiệp Việt (30/9/2026)",
+   "o": "Báo Tin tức (TTXVN)",
+   "u": "https://baotintuc.vn/de-xuat-uu-tien-dau-thau-trong-nuoc-tang-co-hoi-cho-doanh-nghiep-viet-post1390071.html"
+  },
+  {
+   "t": "Dự thảo Luật Đấu thầu (sửa đổi) đủ điều kiện trình Quốc hội thông qua (17/11/2026)",
+   "o": "Báo Công Thương",
+   "u": "https://congthuong.vn/du-thao-luat-dau-thau-sua-doi-du-dieu-kien-trinh-quoc-hoi-thong-qua-481626.html"
+  },
+  {
+   "t": "Luật Đấu thầu (sửa đổi): Tăng tự chủ phải đi cùng kiểm soát (23/10/2026)",
+   "o": "Báo Công Thương",
+   "u": "https://congthuong.vn/luat-dau-thau-sua-doi-tang-tu-chu-phai-di-cung-kiem-soat-478283.html"
+  },
+  {
+   "t": "Sửa đổi Luật Đấu thầu: Đẩy mạnh phân cấp, siết chặt trách nhiệm (24/10/2026)",
+   "o": "Kiểm toán nhà nước",
+   "u": "https://sav.gov.vn/vi/bai-viet/sua-doi-luat-dau-thau-day-manh-phan-cap-siet-chat-trach-nhiem"
+  },
+  {
+   "t": "Sửa Luật Đấu thầu: Siết hành vi dàn xếp, nâng khống giá, chia nhỏ gói thầu (23/10/2026)",
+   "o": "Báo Đầu tư Chứng khoán",
+   "u": "https://www.tinnhanhchungkhoan.vn/sua-luat-dau-thau-siet-hanh-vi-dan-xep-nang-khong-gia-chia-nho-goi-thau-post400091.html"
+  },
+  {
+   "t": "Nhà thầu nước ngoài bắt buộc phải liên danh và sử dụng nhà thầu phụ trong nước (16/12/2026)",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/tin-van-ban-moi/nha-thau-nuoc-ngoai-phai-lien-danh-va-su-dung-nha-thau-phu-trong-nuoc-khi-dau-thau-quoc-te-186-117299-article.html"
+  },
+  {
+   "t": "Điểm mới đáng chú ý của Luật Đấu thầu 2026 (17/12/2026)",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-dang-chu-y-cua-luat-dau-thau-2026-883-117386-article.html"
+  },
+  {
+   "t": "Nghị định 374/2026/NĐ-CP: Ưu đãi đấu thầu sẽ thu hẹp (20/10/2026)",
+   "o": "Doanh nghiệp và Hội nhập",
+   "u": "https://doanhnghiephoinhap.vn/nghi-dinh-3742026nd-cp-uu-dai-dau-thau-se-thu-hep-doanh-nghiep-viet-con-bao-lau-de-tu-dung-vung-151843.html"
+  },
+  {
+   "t": "Công bố 8 luật mới lĩnh vực tài chính (11/12/2026)",
+   "o": "Báo Đầu tư Chứng khoán",
+   "u": "https://www.tinnhanhchungkhoan.vn/cong-bo-8-luat-moi-linh-vuc-tai-chinh-post403058.html"
+  },
+  {
+   "t": "Công bố Lệnh của Chủ tịch nước đối với 19 luật (11/12/2026)",
+   "o": "Báo Sài Gòn Giải Phóng",
+   "u": "https://www.sggp.org.vn/cong-bo-lenh-cua-chu-tich-nuoc-doi-voi-19-luat-post886255.html"
+  }
+ ]
+}
