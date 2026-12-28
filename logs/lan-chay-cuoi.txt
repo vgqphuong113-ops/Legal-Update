@@ -1,1 +1,3 @@
-[Văn Bản Pháp Lý] Đã có bài ngày 27/12/2026, bỏ qua.
+[Văn Bản Pháp Lý] Đã có bài ngày 28/12/2026, bỏ qua.
+[LS Group và E1] Đang viết bài ngày 28/12/2026 bằng gemini-3.5-flash…
+[LS Group và E1] LỖI: Unsupported state or unable to authenticate data
