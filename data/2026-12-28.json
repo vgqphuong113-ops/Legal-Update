@@ -1,0 +1,817 @@
+{
+ "date": "2026-12-28",
+ "headline": "Luật Đấu giá tài sản số 29/2026/QH16 (hiệu lực 01/7/2027) buộc nợ xấu của mọi tổ chức tín dụng phải qua đấu giá, nâng tiền đặt trước đấu giá đất ở cho cá nhân lên 20–50%, cấm toàn quốc 6 tháng–5 năm người bỏ cọc đất và khoáng sản, loại người thân và công ty cùng nhóm chi phối khỏi cùng một phiên, bắt buộc đấu giá trực tuyến với tài sản công, đất dự án, và mở chương riêng cho đấu giá tự nguyện theo thỏa thuận",
+ "summary": "Quốc hội thông qua ngày 20/11/2026 với 475/482 đại biểu tán thành; luật 7 chương 66 điều thay thế Luật Đấu giá tài sản 2016 (đã sửa năm 2023, 2024). Với M&A và doanh nghiệp có vốn đầu tư nước ngoài, cần chú ý diện bắt buộc đấu giá nợ xấu, quy tắc loại pháp nhân liên kết và rủi ro lệnh cấm đấu giá đất của công ty mục tiêu.",
+ "labels": [
+  "Quy định hiện hành (Luật Đấu giá tài sản 01/2016/QH14, hợp nhất 23/VBHN-VPQH; Nghị quyết 66.11/2026/NQ-CP)",
+  "Luật Đấu giá tài sản số 29/2026/QH16"
+ ],
+ "law": {
+  "name": "Luật Đấu giá tài sản",
+  "number": "29/2026/QH16",
+  "amends": "Thay thế Luật Đấu giá tài sản số 01/2016/QH14 (đã sửa đổi bởi Luật số 16/2023/QH15 và Luật số 37/2024/QH15) – khoản 3 Điều 65; Điều 64 sửa đổi Luật Viễn thông số 24/2023/QH15 và bãi bỏ khoản 4 Điều 125 Luật Quản lý, sử dụng tài sản công số 15/2017/QH14",
+  "passed": "20/11/2026 – Kỳ họp thứ 2, Quốc hội khóa XVI (475/482 đại biểu tán thành)",
+  "effective": "01/7/2027; riêng khoản 1 Điều 64 (sửa Luật Viễn thông) từ 15/01/2027",
+  "status": "Đã thông qua và có toàn văn, chưa có hiệu lực; chờ nghị định hướng dẫn về tiêu chí mức tiền đặt trước, ngưỡng bắt buộc đấu giá trực tuyến và đấu giá tự nguyện",
+  "text_note": "Toàn văn luật mới chưa tìm thấy trên cổng chính thống tại thời điểm viết, nên được đối chiếu theo toàn văn trên LuatVietnam (đã ghi rõ trong tên nguồn); thông tin thông qua, số đại biểu và các điều 7, 35, 58, 61 được đối chiếu thêm với tin của Bộ Tư pháp. Quy định hiện hành đối chiếu với Văn bản hợp nhất 23/VBHN-VPQH (16/9/2024), nên số điều cũ là số trong văn bản hợp nhất; Nghị quyết 66.11/2026/NQ-CP đối chiếu qua tin của VCCI. Tiêu chí lựa chọn tổ chức đấu giá theo Điều 26 luật mới và điều kiện tiếp cận thị trường của nhà đầu tư nước ngoài vào dịch vụ đấu giá chưa đối chiếu được. Ý kiến ghi “khi thảo luận dự thảo” là về dự thảo (64 điều); số điều trong dự thảo khác bản cuối (66 điều)."
+ },
+ "context": {
+  "text": "Luật Đấu giá tài sản 2016 có hiệu lực từ 01/7/2017 và đã sửa hai lần (2023, 2024), nhưng tình trạng thông đồng, dìm giá, trả giá cao rồi bỏ cọc vẫn diễn ra, buộc Chính phủ ban hành Nghị quyết 66.11/2026/NQ-CP để xử lý tạm thời. Bộ Tư pháp chủ trì soạn thảo luật thay thế; Bộ trưởng Hoàng Thanh Tùng trình Quốc hội ngày 19/10/2026, Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi) thẩm tra. Mục tiêu là thể chế hóa chủ trương phân cấp, cắt giảm thủ tục, chuyển đổi số và phòng chống tham nhũng; luật được thông qua ngày 20/11/2026, có hiệu lực từ 01/7/2027.",
+  "src": [
+   {
+    "t": "Quốc hội nghe trình dự án Luật Đấu giá tài sản (sửa đổi) (19/10/2026) – Báo Công lý",
+    "u": "https://congly.vn/quoc-hoi-nghe-trinh-du-an-luat-dau-gia-tai-san-sua-doi-543825.html"
+   },
+   {
+    "t": "Dự án Luật Đấu giá tài sản (sửa đổi): tăng mức đặt trước lên đến 50%, bổ sung chế tài với hành vi bỏ cọc (19/10/2026) – Tạp chí Luật sư Việt Nam",
+    "u": "https://lsvn.vn/du-an-luat-dau-gia-tai-san-sua-doi-tang-muc-dat-truoc-len-den-50-bo-sung-che-tai-voi-hanh-vi-bo-coc-va-truc-loi-dau-gia-a181149.html"
+   },
+   {
+    "t": "Nâng tiền đặt cọc đấu giá đất lên mức tối đa 50% – Nghị quyết 66.11/2026/NQ-CP (09/01/2026) – Liên đoàn Thương mại và Công nghiệp Việt Nam (VCCI)",
+    "u": "https://www.vcci.com.vn/news/nang-tien-dat-coc-dau-gia-dat-len-muc-toi-da-50"
+   },
+   {
+    "t": "Quốc hội thông qua Luật Đấu giá tài sản (sửa đổi) (20/11/2026) – Cổng thông tin Bộ Tư pháp",
+    "u": "https://moj.gov.vn/portal/tin-tuc/chi-tiet/quoc-hoi-thong-qua-luat-sua-oi-bo-sung-mot-so-ieu-cua-luat-au-gia-tai-san-sua-oi-tos4yr6c54.html"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "475/482",
+   "l": "đại biểu tán thành ngày 20/11/2026; luật 7 chương, 66 điều"
+  },
+  {
+   "v": "20–50%",
+   "l": "tiền đặt trước khi đấu giá quyền sử dụng đất ở giao cho cá nhân (mức chung 5–20%, đất dự án 10–20%)"
+  },
+  {
+   "v": "8,6% → 3,1%",
+   "l": "tỷ lệ kết quả bị hủy do bỏ cọc, năm 2025 so với 9 tháng 2026 (Bộ trưởng Bộ Tư pháp, 03/11/2026)"
+  },
+  {
+   "v": "6 tháng – 5 năm",
+   "l": "thời hạn cấm tham gia đấu giá đất, khoáng sản trên toàn quốc (khoản 3 Điều 58)"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "06/01/2026",
+   "l": "Nghị quyết 66.11/2026/NQ-CP tạm thời nâng tiền đặt trước đất ở cho cá nhân lên 10–50%"
+  },
+  {
+   "d": "19/10/2026",
+   "l": "Bộ trưởng Bộ Tư pháp trình dự án luật tại Kỳ họp thứ 2; Ủy ban Kinh tế và Tài chính báo cáo thẩm tra; thảo luận tổ"
+  },
+  {
+   "d": "03/11/2026",
+   "l": "Quốc hội thảo luận tại hội trường; Bộ trưởng Bộ Tư pháp giải trình"
+  },
+  {
+   "d": "20/11/2026",
+   "l": "Quốc hội thông qua (475/482 đại biểu tán thành)"
+  },
+  {
+   "d": "15/01/2027",
+   "l": "Hiệu lực khoản 1 Điều 64 (sửa đổi Luật Viễn thông)"
+  },
+  {
+   "d": "28/02/2027",
+   "l": "Nghị quyết 66.11/2026/NQ-CP hết hiệu lực"
+  },
+  {
+   "d": "01/7/2027",
+   "l": "Hiệu lực chung của Luật số 29/2026/QH16; Luật Đấu giá tài sản 2016 hết hiệu lực"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Danh mục tài sản phải đấu giá: nợ xấu của mọi tổ chức tín dụng và tổ chức xử lý nợ xấu phải qua đấu giá; bổ sung hàng dự trữ chiến lược và liệt kê chi tiết tài sản công",
+   "article": "Khoản 1, 2 Điều 5 Luật số 29/2026/QH16 (thay khoản 1, 2 Điều 4 Luật Đấu giá tài sản 2016)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Khoản 1 Điều 4 Luật Đấu giá tài sản 2016 (văn bản hợp nhất 23/VBHN-VPQH) liệt kê 16 nhóm tài sản pháp luật buộc phải đấu giá: quyền sử dụng đất, quyền khai thác khoáng sản, tần số vô tuyến điện, mã, số viễn thông và tên miền “.vn”, rừng, tài sản cố định của doanh nghiệp, hàng dự trữ quốc gia, tài sản công, tài sản thi hành án, tài sản bảo đảm, tài sản phá sản… Riêng nợ xấu và tài sản bảo đảm của khoản nợ xấu chỉ thuộc diện bắt buộc đấu giá khi thuộc tổ chức do Nhà nước sở hữu 100% vốn điều lệ do Ngân hàng Nhà nước thành lập (điểm o). Khoản 2 cho phép đấu giá tài sản ngoài danh mục nếu chủ sở hữu tự nguyện lựa chọn.",
+   "new": "Khoản 1 Điều 5 giữ cấu trúc danh mục (15 nhóm, điểm a–p) nhưng điểm o mở rộng sang nợ xấu và tài sản bảo đảm của khoản nợ xấu của tổ chức tín dụng, tổ chức xử lý nợ xấu nói chung, không còn giới hạn ở tổ chức do Nhà nước sở hữu 100% vốn. Điểm g bổ sung hàng dự trữ chiến lược bên cạnh hàng dự trữ quốc gia; điểm h liệt kê cụ thể tài sản công tại cơ quan, đơn vị, tài sản kết cấu hạ tầng, tài sản thuộc sở hữu toàn dân và tài sản của dự án dùng vốn nhà nước. Giá khởi điểm của tài sản thuộc khoản 1 xác định theo pháp luật chuyên ngành, tài sản tự nguyện bán do người có tài sản tự xác định (Điều 8).",
+   "reason": {
+    "text": "Cơ quan soạn thảo (Bộ Tư pháp) nêu mục tiêu phát triển dịch vụ đấu giá, tăng công khai, minh bạch, phòng chống tham nhũng, thất thoát tài sản nhà nước; Ủy ban Kinh tế và Tài chính đề nghị làm rõ phạm vi để tránh chồng chéo với pháp luật chuyên ngành.",
+    "src": [
+     {
+      "t": "Quốc hội nghe trình dự án Luật Đấu giá tài sản (sửa đổi) (19/10/2026) – Báo Công lý",
+      "u": "https://congly.vn/quoc-hoi-nghe-trinh-du-an-luat-dau-gia-tai-san-sua-doi-543825.html"
+     },
+     {
+      "t": "Hoàn thiện quy định về đấu giá tài sản, tháo gỡ vướng mắc từ thực tiễn cơ sở (19/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hoan-thien-quy-dinh-ve-dau-gia-tai-san-thao-go-vuong-mac-tu-thuc-tien-co-so-10434621.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "LuatVietnam, bài phân tích ngày 16/12/2026",
+     "text": "Chỉ ra điểm o không còn giới hạn nợ xấu của tổ chức do Nhà nước sở hữu toàn bộ vốn, mà áp dụng cho tổ chức tín dụng, tổ chức xử lý nợ xấu nói chung.",
+     "src": {
+      "t": "15 nhóm tài sản phải đấu giá từ ngày 01/7/2027 (16/12/2026) – LuatVietnam",
+      "u": "https://luatvietnam.vn/tin-van-ban-moi/15-nhom-tai-san-phai-dau-gia-tu-ngay-01-7-2027-186-117351-article.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Hoàng Trường (Đoàn Hà Nội), thảo luận tổ ngày 19/10/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị làm rõ phạm vi điều chỉnh để tránh chồng chéo với Luật Đất đai, pháp luật quản lý tài sản công và Luật Thi hành án dân sự.",
+     "src": {
+      "t": "Hoàn thiện quy định về đấu giá tài sản, tháo gỡ vướng mắc từ thực tiễn cơ sở (19/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hoan-thien-quy-dinh-ve-dau-gia-tai-san-thao-go-vuong-mac-tu-thuc-tien-co-so-10434621.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với giao dịch mua bán danh mục nợ xấu (một kênh M&A ngân hàng, công ty quản lý tài sản phổ biến), cần đối chiếu điểm o khoản 1 Điều 5 với cơ chế bán nợ theo thỏa thuận trong pháp luật tổ chức tín dụng: nếu đọc theo nghĩa rộng, nhà đầu tư nước ngoài muốn mua nợ xấu theo thỏa thuận song phương có thể phải đi qua đấu giá công khai. Luật không tự nêu ngoại lệ, nên cần chờ nghị định hướng dẫn.",
+     "src": {
+      "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Mở rộng diện bắt buộc đấu giá với nợ xấu giúp giá bán minh bạch hơn và giảm rủi ro bán rẻ tài sản bảo đảm cho bên có quan hệ, điều mà nhà đầu tư thẩm định ngân hàng mục tiêu thường phải kiểm tra.",
+     "src": {
+      "t": "15 nhóm tài sản phải đấu giá từ ngày 01/7/2027 (16/12/2026) – LuatVietnam",
+      "u": "https://luatvietnam.vn/tin-van-ban-moi/15-nhom-tai-san-phai-dau-gia-tu-ngay-01-7-2027-186-117351-article.html"
+     }
+    }
+   ],
+   "todo": [
+    "Bên mua nợ xấu hoặc tài sản bảo đảm (kể cả quỹ đầu tư nước ngoài): rà soát giao dịch dự kiến ký sau 01/7/2027 xem có thuộc điểm o khoản 1 Điều 5 không; nếu có, dự trù lịch trình đấu giá thay cho đàm phán song phương.",
+    "Khi thẩm định M&A tổ chức tín dụng hoặc công ty quản lý tài sản: kiểm tra quy trình bán nợ nội bộ đã cập nhật yêu cầu đấu giá mới chưa."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 23/VBHN-VPQH ngày 16/9/2024 hợp nhất Luật Đấu giá tài sản (đăng trên cổng Trung tâm Dịch vụ đấu giá tài sản tỉnh Ninh Bình)",
+     "u": "https://trungtamdichvudaugiataisan.ninhbinh.gov.vn/van-ban/van-ban-hop-nhat-23vbhn-vpqh-ngay-16092024-hop-nhat-luat-dau-gia-tai-san-168.html"
+    },
+    {
+     "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+    },
+    {
+     "t": "15 nhóm tài sản phải đấu giá từ ngày 01/7/2027 (16/12/2026) – LuatVietnam",
+     "u": "https://luatvietnam.vn/tin-van-ban-moi/15-nhom-tai-san-phai-dau-gia-tu-ngay-01-7-2027-186-117351-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Tiền đặt trước: khung chung 5–20% giữ nguyên, riêng đấu giá đất ở cho cá nhân nâng lên 20–50% giá khởi điểm; Chính phủ đặt tiêu chí chọn mức",
+   "article": "Khoản 2, 10 Điều 35 Luật số 29/2026/QH16 (thay khoản 1a Điều 39 Luật 2016; nâng lên tầm luật cơ chế của Nghị quyết 66.11/2026/NQ-CP)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Khoản 1a Điều 39 Luật Đấu giá tài sản 2016 (sửa đổi năm 2024) quy định tiền đặt trước do người có tài sản và tổ chức đấu giá thỏa thuận, tối thiểu 5% và tối đa 20% giá khởi điểm; riêng đấu giá quyền sử dụng đất để giao đất, cho thuê đất thực hiện dự án đầu tư là 10–20%. Tiền đặt trước gửi vào tài khoản thanh toán riêng của tổ chức đấu giá, có thể thay bằng bảo lãnh ngân hàng. Để xử lý tình trạng bỏ cọc, Nghị quyết 66.11/2026/NQ-CP của Chính phủ (ban hành tháng 01/2026, hiệu lực đến 28/02/2027) tạm thời cho phép mức 10–50% khi đấu giá đất ở giao cho cá nhân.",
+   "new": "Khoản 2 Điều 35 giữ mức chung 5–20% giá khởi điểm; đấu giá quyền sử dụng đất giao, cho thuê để thực hiện dự án đầu tư vẫn là 10–20%, còn đấu giá quyền sử dụng đất ở giao cho cá nhân là 20–50%; quyền khai thác khoáng sản theo pháp luật địa chất và khoáng sản. Khoản 10 giao Chính phủ quy định tiêu chí xác định mức cụ thể trong khung. Người không trúng được hoàn trả trong 3 ngày làm việc; người trúng vi phạm khiến kết quả bị hủy không được nhận lại tiền đặt trước (khoản 2 Điều 58).",
+   "reason": {
+    "text": "Ngăn tình trạng trả giá cao rồi bỏ cọc, cò mồi trục lợi trên thị trường bất động sản; Bộ Tư pháp dẫn kết quả thí điểm Nghị quyết 66.11 (Thanh Hóa giảm số kết quả bị hủy từ 377 xuống 82 vụ) và đề nghị giữ mức 20–50%, giao Chính phủ đặt tiêu chí.",
+    "src": [
+     {
+      "t": "Dự án Luật Đấu giá tài sản (sửa đổi): tăng mức đặt trước lên đến 50%, bổ sung chế tài với hành vi bỏ cọc (19/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/du-an-luat-dau-gia-tai-san-sua-doi-tang-muc-dat-truoc-len-den-50-bo-sung-che-tai-voi-hanh-vi-bo-coc-va-truc-loi-dau-gia-a181149.html"
+     },
+     {
+      "t": "Bộ trưởng Bộ Tư pháp giải trình về dự thảo Luật Đấu giá tài sản (sửa đổi) (03/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/bo-truong-bo-tu-phap-giai-trinh-ve-du-thao-luat-dau-gia-tai-san-sua-doi-479688.html"
+     },
+     {
+      "t": "Quốc hội thông qua Luật Đấu giá tài sản (sửa đổi) (20/11/2026) – Cổng thông tin Bộ Tư pháp",
+      "u": "https://moj.gov.vn/portal/tin-tuc/chi-tiet/quoc-hoi-thong-qua-luat-sua-oi-bo-sung-mot-so-ieu-cua-luat-au-gia-tai-san-sua-oi-tos4yr6c54.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi), báo cáo thẩm tra ngày 19/10/2026, khi thảo luận dự thảo",
+     "text": "Cho rằng mức trần 50% là tương đối cao, có thể ảnh hưởng khả năng tiếp cận, chi phí vốn và mức độ cạnh tranh; đề nghị bổ sung số liệu và căn cứ chọn khung.",
+     "src": {
+      "t": "Dự án Luật Đấu giá tài sản (sửa đổi): tăng mức đặt trước lên đến 50%, bổ sung chế tài với hành vi bỏ cọc (19/10/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/du-an-luat-dau-gia-tai-san-sua-doi-tang-muc-dat-truoc-len-den-50-bo-sung-che-tai-voi-hanh-vi-bo-coc-va-truc-loi-dau-gia-a181149.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Tư pháp Hoàng Thanh Tùng, giải trình tại hội trường ngày 03/11/2026, khi thảo luận dự thảo",
+     "text": "Dẫn số liệu tỷ lệ hủy kết quả do bỏ cọc giảm từ 8,6% (2025) xuống 3,1% (9 tháng 2026) sau khi áp mức cọc cao, nên đề nghị giữ khung 20–50% cho cá nhân.",
+     "src": {
+      "t": "Bộ trưởng Bộ Tư pháp giải trình về dự thảo Luật Đấu giá tài sản (sửa đổi) (03/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/bo-truong-bo-tu-phap-giai-trinh-ve-du-thao-luat-dau-gia-tai-san-sua-doi-479688.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Luật sư Nguyễn Văn Đỉnh (Đoàn Luật sư Thành phố Hà Nội), khi bình luận Nghị quyết 66.11 ngày 08/01/2026",
+     "text": "Cảnh báo mức cọc cao có thể thành rào cản, giảm cạnh tranh, và có kịch bản nhóm lợi ích đưa nhiều thửa ra cùng lúc để người dân không kịp huy động tiền.",
+     "src": {
+      "t": "Tăng tiền đặt trước đấu giá đất lên 50%: Chặn bỏ cọc hay làm khó dân? (08/01/2026) – Báo Dân trí",
+      "u": "https://dantri.com.vn/bat-dong-san/tang-tien-dat-truoc-dau-gia-dat-len-50-chan-bo-coc-hay-lam-kho-dan-20260108063848360.htm"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Luật sư Phạm Thanh Tuấn (Đoàn Luật sư Thành phố Hà Nội), khi bình luận Nghị quyết 66.11 ngày 08/01/2026",
+     "text": "Ủng hộ vì mức cọc cao buộc người tham gia cân nhắc năng lực tài chính, tăng răn đe đầu cơ, thổi giá.",
+     "src": {
+      "t": "Tăng tiền đặt trước đấu giá đất lên 50%: Chặn bỏ cọc hay làm khó dân? (08/01/2026) – Báo Dân trí",
+      "u": "https://dantri.com.vn/bat-dong-san/tang-tien-dat-truoc-dau-gia-dat-len-50-chan-bo-coc-hay-lam-kho-dan-20260108063848360.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Nghị quyết 66.11 hết hiệu lực ngày 28/02/2027 nhưng luật mới chỉ có hiệu lực từ 01/7/2027, nên khoảng 01/3–30/6/2027 có thể quay về khung 5–20% của luật cũ đối với đất ở cho cá nhân; doanh nghiệp dự án vẫn ở mức 10–20% trong cả hai chế độ.",
+     "src": {
+      "t": "Nâng tiền đặt cọc đấu giá đất lên mức tối đa 50% – Nghị quyết 66.11/2026/NQ-CP (09/01/2026) – Liên đoàn Thương mại và Công nghiệp Việt Nam (VCCI)",
+      "u": "https://www.vcci.com.vn/news/nang-tien-dat-coc-dau-gia-dat-len-muc-toi-da-50"
+     }
+    }
+   ],
+   "todo": [
+    "Doanh nghiệp bất động sản (kể cả có vốn đầu tư nước ngoài) đấu giá đất dự án: lập kế hoạch dòng tiền cho mức cọc 10–20% và theo dõi nghị định về tiêu chí chọn mức theo khoản 10 Điều 35.",
+    "Kiểm tra phiên đấu giá dự kiến trong giai đoạn 01/3–30/6/2027 để xác định áp quy định nào về tiền đặt trước."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 23/VBHN-VPQH ngày 16/9/2024 hợp nhất Luật Đấu giá tài sản (đăng trên cổng Trung tâm Dịch vụ đấu giá tài sản tỉnh Ninh Bình)",
+     "u": "https://trungtamdichvudaugiataisan.ninhbinh.gov.vn/van-ban/van-ban-hop-nhat-23vbhn-vpqh-ngay-16092024-hop-nhat-luat-dau-gia-tai-san-168.html"
+    },
+    {
+     "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+    },
+    {
+     "t": "Nâng tiền đặt cọc đấu giá đất lên mức tối đa 50% – Nghị quyết 66.11/2026/NQ-CP (09/01/2026) – Liên đoàn Thương mại và Công nghiệp Việt Nam (VCCI)",
+     "u": "https://www.vcci.com.vn/news/nang-tien-dat-coc-dau-gia-dat-len-muc-toi-da-50"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Mở rộng diện không được đăng ký tham gia đấu giá: người thân, công ty mẹ, công ty con, doanh nghiệp bị chi phối; cấm nhận ủy quyền chéo; bắt buộc định danh điện tử khi đấu giá trực tuyến",
+   "article": "Điều 34; khoản 6 Điều 10 Luật số 29/2026/QH16 (thay khoản 4 Điều 38 và điểm d khoản 5 Điều 9 Luật 2016)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Khoản 4 Điều 38 Luật 2016 không cho đăng ký người mất năng lực hành vi, người làm việc tại tổ chức đấu giá đang thực hiện cuộc đấu giá và người thân của đấu giá viên điều hành, người thẩm định giá tài sản, người có quyền quyết định bán tài sản và người không có quyền mua theo luật. Việc vợ, chồng, anh chị em ruột, hoặc công ty mẹ, công ty con, doanh nghiệp bị chi phối cùng tham gia một tài sản được quy định là hành vi bị cấm của người tham gia (điểm d khoản 5 Điều 9), chứ không phải điều kiện loại ngay từ khâu đăng ký.",
+   "new": "Điều 34 đưa vào diện không được đăng ký: người đang bị cấm tham gia đấu giá; người nhận ủy quyền của người khác đối với tài sản mà chính mình cũng tham gia, hoặc nhận ủy quyền của từ hai người trở lên cho cùng một tài sản; người có cha, mẹ, vợ, chồng, con, anh chị em ruột cùng tham gia; người có công ty mẹ, công ty con hoặc doanh nghiệp bị chi phối cùng tham gia. Khi mua hồ sơ đấu giá trực tuyến, cá nhân hoặc người đại diện theo pháp luật phải dùng tài khoản định danh điện tử. Khoản 6 Điều 10 tiếp tục cấm thông đồng, móc nối để dìm giá, nâng giá.",
+   "reason": {
+    "text": "Khắc phục tình trạng cò mồi, quân xanh, dùng người thân hoặc pháp nhân liên kết để thao túng giá mà Tờ trình của Chính phủ nêu là bất cập lớn sau gần 10 năm thi hành Luật 2016.",
+    "src": [
+     {
+      "t": "Kỳ họp thứ 2: Khắc phục tình trạng cò mồi, trục lợi trong đấu giá tài sản (19/10/2026) – Báo Tin tức (TTXVN)",
+      "u": "https://baotintuc.vn/khac-phuc-tinh-trang-co-moi-truc-loi-trong-dau-gia-tai-san-post1395470.html"
+     },
+     {
+      "t": "Thúc đẩy chuyển đổi số, nâng cao tính minh bạch trong hoạt động đấu giá (15/12/2026) – Tạp chí Dân chủ và Pháp luật (Bộ Tư pháp)",
+      "u": "https://danchuphapluat.vn/thuc-day-chuyen-doi-so-nang-cao-tinh-minh-bach-trong-hoat-dong-dau-gia-10930.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Luật sư Lê Thống Nhất (Đoàn Luật sư Thành phố Hà Nội), bình luận ngày 09/12/2026",
+     "text": "Đánh giá quy định chống thông đồng, dìm giá giúp bảo vệ cạnh tranh lành mạnh và lợi ích của Nhà nước.",
+     "src": {
+      "t": "Siết kỷ cương, tăng chế tài, minh bạch hoạt động đấu giá tài sản (09/12/2026) – Báo Hànộimới",
+      "u": "https://hanoimoi.vn/siet-ky-cuong-tang-che-tai-minh-bach-hoat-dong-dau-gia-tai-san-1769828.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Bộ trưởng Bộ Tư pháp Hoàng Thanh Tùng, giải trình ngày 03/11/2026, khi thảo luận dự thảo",
+     "text": "Xác nhận người thân, công ty mẹ, công ty con, đơn vị liên kết không được cùng tham gia một tài sản.",
+     "src": {
+      "t": "Bộ trưởng Bộ Tư pháp giải trình về dự thảo Luật Đấu giá tài sản (sửa đổi) (03/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/bo-truong-bo-tu-phap-giai-trinh-ve-du-thao-luat-dau-gia-tai-san-sua-doi-479688.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với tập đoàn có vốn đầu tư nước ngoài nhiều pháp nhân tại Việt Nam, khái niệm “doanh nghiệp bị chi phối” dẫn chiếu pháp luật doanh nghiệp, nên nhiều công ty con cùng nộp hồ sơ cho một khu đất sẽ bị loại; sau một thương vụ M&A, bên mua và công ty mục tiêu cũng trở thành nhóm liên kết.",
+     "src": {
+      "t": "Luật Đấu giá tài sản 2026: Bổ sung nhiều hành vi bị nghiêm cấm (22/12/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/luat-dau-gia-tai-san-2026-bo-sung-nhieu-hanh-vi-bi-nghiem-cam.htm"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nhận xét của bản tin",
+     "text": "Luật cấm người thân, pháp nhân liên kết nhưng không xử lý trực tiếp việc nhờ người không có quan hệ đứng tên, khoảng trống đã được luật sư chỉ ra khi bình luận cơ chế cấm của Nghị quyết 66.11.",
+     "src": {
+      "t": "Tăng tiền đặt trước đấu giá đất lên 50%: Chặn bỏ cọc hay làm khó dân? (08/01/2026) – Báo Dân trí",
+      "u": "https://dantri.com.vn/bat-dong-san/tang-tien-dat-truoc-dau-gia-dat-len-50-chan-bo-coc-hay-lam-kho-dan-20260108063848360.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Tập đoàn có nhiều công ty con: lập danh sách pháp nhân liên kết và quy trình nội bộ chỉ cho một pháp nhân đăng ký mỗi tài sản.",
+    "Khi thẩm định M&A: kiểm tra các phiên đấu giá công ty mục tiêu đang tham gia để tránh xung đột với pháp nhân của bên mua sau khi hoàn tất giao dịch."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 23/VBHN-VPQH ngày 16/9/2024 hợp nhất Luật Đấu giá tài sản (đăng trên cổng Trung tâm Dịch vụ đấu giá tài sản tỉnh Ninh Bình)",
+     "u": "https://trungtamdichvudaugiataisan.ninhbinh.gov.vn/van-ban/van-ban-hop-nhat-23vbhn-vpqh-ngay-16092024-hop-nhat-luat-dau-gia-tai-san-168.html"
+    },
+    {
+     "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+    },
+    {
+     "t": "Luật Đấu giá tài sản 2026: Bổ sung nhiều hành vi bị nghiêm cấm (22/12/2026) – VnEconomy",
+     "u": "https://vneconomy.vn/luat-dau-gia-tai-san-2026-bo-sung-nhieu-hanh-vi-bi-nghiem-cam.htm"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Chế tài bỏ cọc: cấm tham gia đấu giá đất, khoáng sản 6 tháng–5 năm trên toàn quốc, mở rộng sang hành vi từ chối kết quả và từ chối ký biên bản",
+   "article": "Khoản 2–6 Điều 58; khoản 3 Điều 40; khoản 3 Điều 43 Luật số 29/2026/QH16 (thay khoản 2 Điều 70 Luật 2016)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Khoản 2 Điều 70 Luật 2016 (sửa đổi năm 2024) quy định người trúng đấu giá vi phạm nghĩa vụ thanh toán thì bị cấm tham gia đấu giá đối với loại tài sản đó trong thời hạn 6 tháng đến 5 năm. Việc từ chối ký biên bản hoặc từ chối kết quả trúng đấu giá chủ yếu dẫn tới đấu giá không thành (Điều 52) và mất tiền đặt trước. Nghị quyết 66.11/2026/NQ-CP tạm thời đặt mức cấm 2–5 năm (không nộp tiền) hoặc 6 tháng–3 năm (nộp không đủ) đối với đấu giá đất ở cho cá nhân.",
+   "new": "Khoản 3 Điều 58 áp mức cấm 6 tháng đến 5 năm đối với loại tài sản là quyền sử dụng đất Nhà nước giao, cho thuê và quyền khai thác khoáng sản, cho ba nhóm hành vi: từ chối kết quả trúng đấu giá, từ chối ký biên bản đấu giá, và vi phạm nghĩa vụ thanh toán khiến quyết định phê duyệt kết quả bị hủy. Cơ quan phê duyệt kết quả ra quyết định cấm; lệnh cấm có hiệu lực trên toàn quốc và được đăng trên Cổng Đấu giá tài sản quốc gia, gửi Bộ Tư pháp (khoản 4–6). Người trúng có vi phạm khiến kết quả bị hủy không được nhận lại tiền đặt trước (khoản 2).",
+   "reason": {
+    "text": "Tình trạng trả giá cao rồi bỏ cọc làm méo mó giá đất, gây thất thu; Chính phủ bổ sung hai căn cứ cấm mới theo giải trình, đồng thời không mở rộng sang mọi tài sản công.",
+    "src": [
+     {
+      "t": "Quốc hội thông qua Luật Đấu giá tài sản (sửa đổi) (20/11/2026) – Cổng thông tin Bộ Tư pháp",
+      "u": "https://moj.gov.vn/portal/tin-tuc/chi-tiet/quoc-hoi-thong-qua-luat-sua-oi-bo-sung-mot-so-ieu-cua-luat-au-gia-tai-san-sua-oi-tos4yr6c54.html"
+     },
+     {
+      "t": "Bộ trưởng Bộ Tư pháp giải trình về dự thảo Luật Đấu giá tài sản (sửa đổi) (03/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/bo-truong-bo-tu-phap-giai-trinh-ve-du-thao-luat-dau-gia-tai-san-sua-doi-479688.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Bộ trưởng Bộ Tư pháp Hoàng Thanh Tùng, giải trình ngày 03/11/2026, khi thảo luận dự thảo",
+     "text": "Cho biết một số đại biểu muốn áp lệnh cấm cho mọi tài sản công, nhưng cơ quan soạn thảo chỉ giữ với quyền sử dụng đất và quyền khai thác khoáng sản.",
+     "src": {
+      "t": "Bộ trưởng Bộ Tư pháp giải trình về dự thảo Luật Đấu giá tài sản (sửa đổi) (03/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/bo-truong-bo-tu-phap-giai-trinh-ve-du-thao-luat-dau-gia-tai-san-sua-doi-479688.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Bộ Tư pháp, báo cáo tại phiên thông qua ngày 20/11/2026",
+     "text": "Khoản 3 Điều 58 bổ sung hai căn cứ cấm là từ chối kết quả và từ chối ký biên bản, lấp khoảng trống của luật cũ.",
+     "src": {
+      "t": "Quốc hội thông qua Luật Đấu giá tài sản (sửa đổi) (20/11/2026) – Cổng thông tin Bộ Tư pháp",
+      "u": "https://moj.gov.vn/portal/tin-tuc/chi-tiet/quoc-hoi-thong-qua-luat-sua-oi-bo-sung-mot-so-ieu-cua-luat-au-gia-tai-san-sua-oi-tos4yr6c54.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Luật sư Nguyễn Văn Đỉnh (Đoàn Luật sư Thành phố Hà Nội), khi bình luận Nghị quyết 66.11 ngày 08/01/2026",
+     "text": "Kỳ vọng lệnh cấm lấp khoảng trống pháp lý nhưng lưu ý siết quá chặt có thể làm giảm số người tham gia.",
+     "src": {
+      "t": "Tăng tiền đặt trước đấu giá đất lên 50%: Chặn bỏ cọc hay làm khó dân? (08/01/2026) – Báo Dân trí",
+      "u": "https://dantri.com.vn/bat-dong-san/tang-tien-dat-truoc-dau-gia-dat-len-50-chan-bo-coc-hay-lam-kho-dan-20260108063848360.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Lệnh cấm áp cho pháp nhân trúng đấu giá, nên trong M&A công ty bất động sản, lịch sử bị cấm tham gia đấu giá đất là yếu tố làm giảm giá trị: công ty mục tiêu có thể không được dự đấu giá quỹ đất mới trên toàn quốc tới 5 năm.",
+     "src": {
+      "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Khi thẩm định M&A doanh nghiệp bất động sản, khai khoáng: tra cứu Cổng Đấu giá tài sản quốc gia về quyết định cấm tham gia đấu giá đối với công ty mục tiêu và đưa vào cam đoan, bảo đảm.",
+    "Thiết lập quy trình phê duyệt nội bộ trước khi trả giá để tránh từ chối kết quả hoặc từ chối ký biên bản."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 23/VBHN-VPQH ngày 16/9/2024 hợp nhất Luật Đấu giá tài sản (đăng trên cổng Trung tâm Dịch vụ đấu giá tài sản tỉnh Ninh Bình)",
+     "u": "https://trungtamdichvudaugiataisan.ninhbinh.gov.vn/van-ban/van-ban-hop-nhat-23vbhn-vpqh-ngay-16092024-hop-nhat-luat-dau-gia-tai-san-168.html"
+    },
+    {
+     "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Lựa chọn tổ chức đấu giá: công khai trên Cổng Đấu giá tài sản quốc gia, cấm chọn tổ chức do người có tài sản thành lập hoặc chi phối",
+   "article": "Điều 26; điểm d khoản 5 và điểm đ khoản 2 Điều 10 Luật số 29/2026/QH16 (thay Điều 56 và Điều 9 Luật 2016)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Điều 56 Luật 2016 (sửa đổi năm 2024) yêu cầu người có tài sản thông báo công khai việc lựa chọn tổ chức hành nghề đấu giá và tự lựa chọn căn cứ hồ sơ và các tiêu chí tại khoản 4, như cơ sở vật chất, phương án đấu giá, năng lực, kinh nghiệm và uy tín của tổ chức, chịu trách nhiệm về lựa chọn của mình. Luật không có quy định riêng cấm người có tài sản chọn tổ chức đấu giá do chính mình thành lập hoặc có khả năng chi phối.",
+   "new": "Điều 26 yêu cầu thông báo lựa chọn tổ chức đấu giá công khai trên Cổng Đấu giá tài sản quốc gia; nếu không có hồ sơ tham gia thì phải lựa chọn lại hoặc thành lập Hội đồng đấu giá. Điểm d khoản 5 Điều 10 cấm người có tài sản chọn tổ chức hành nghề đấu giá do mình thành lập hoặc có khả năng chi phối theo pháp luật doanh nghiệp để đấu giá tài sản của mình. Khoản 2 Điều 10 cấm tổ chức đấu giá giả mạo hồ sơ, cung cấp thông tin sai lệch khi tham gia lựa chọn, lập danh sách, hồ sơ khống và đấu giá tài sản mà chính tổ chức đó đã thẩm định giá.",
+   "reason": {
+    "text": "Tăng tính khách quan, minh bạch khi lựa chọn tổ chức đấu giá; Ủy ban Kinh tế và Tài chính đề nghị làm rõ tiêu chí, đặc biệt trường hợp chỉ định.",
+    "src": [
+     {
+      "t": "Quốc hội nghe trình dự án Luật Đấu giá tài sản (sửa đổi) (19/10/2026) – Báo Công lý",
+      "u": "https://congly.vn/quoc-hoi-nghe-trinh-du-an-luat-dau-gia-tai-san-sua-doi-543825.html"
+     },
+     {
+      "t": "Cấm lựa chọn tổ chức đấu giá có quan hệ chi phối với người có tài sản (16/12/2026) – LuatVietnam",
+      "u": "https://luatvietnam.vn/tin-van-ban-moi/cam-lua-chon-to-chuc-dau-gia-co-quan-he-chi-phoi-voi-nguoi-co-tai-san-186-117355-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "LuatVietnam, bài phân tích ngày 16/12/2026",
+     "text": "Nêu đây là nội dung bổ sung so với luật 2016, kèm cấm lập danh sách, hồ sơ khống trước đây chưa có quy định riêng.",
+     "src": {
+      "t": "Cấm lựa chọn tổ chức đấu giá có quan hệ chi phối với người có tài sản (16/12/2026) – LuatVietnam",
+      "u": "https://luatvietnam.vn/tin-van-ban-moi/cam-lua-chon-to-chuc-dau-gia-co-quan-he-chi-phoi-voi-nguoi-co-tai-san-186-117355-article.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính, báo cáo thẩm tra ngày 19/10/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị làm rõ tiêu chí lựa chọn, nhất là trường hợp chỉ định trực tiếp, để bảo đảm khách quan.",
+     "src": {
+      "t": "Quốc hội nghe trình dự án Luật Đấu giá tài sản (sửa đổi) (19/10/2026) – Báo Công lý",
+      "u": "https://congly.vn/quoc-hoi-nghe-trinh-du-an-luat-dau-gia-tai-san-sua-doi-543825.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Hoàng Trường (Đoàn Hà Nội), ngày 19/10/2026, khi thảo luận dự thảo",
+     "text": "Ủng hộ thủ tục rút gọn cho tài sản giá trị thấp (dưới 200 triệu đồng) nhưng đề nghị khống chế tổng giá trị và cấm chia nhỏ tài sản.",
+     "src": {
+      "t": "Hoàn thiện quy định về đấu giá tài sản, tháo gỡ vướng mắc từ thực tiễn cơ sở (19/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hoan-thien-quy-dinh-ve-dau-gia-tai-san-thao-go-vuong-mac-tu-thuc-tien-co-so-10434621.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Ngân hàng, công ty quản lý tài sản thuộc tập đoàn có công ty đấu giá nội bộ cần xem lại mô hình: tài sản bảo đảm, nợ xấu bắt buộc đấu giá không thể giao cho công ty đấu giá trong cùng nhóm chi phối.",
+     "src": {
+      "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Tập đoàn tài chính có công ty đấu giá con: rà soát hợp đồng dịch vụ đấu giá với các đơn vị trong nhóm, chuyển sang tổ chức độc lập cho tài sản bắt buộc đấu giá từ 01/7/2027.",
+    "Khi thẩm định M&A một doanh nghiệp đấu giá: đánh giá tỷ trọng doanh thu từ khách hàng cùng nhóm, vì nguồn này có thể mất sau khi luật có hiệu lực."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 23/VBHN-VPQH ngày 16/9/2024 hợp nhất Luật Đấu giá tài sản (đăng trên cổng Trung tâm Dịch vụ đấu giá tài sản tỉnh Ninh Bình)",
+     "u": "https://trungtamdichvudaugiataisan.ninhbinh.gov.vn/van-ban/van-ban-hop-nhat-23vbhn-vpqh-ngay-16092024-hop-nhat-luat-dau-gia-tai-san-168.html"
+    },
+    {
+     "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+    },
+    {
+     "t": "Cấm lựa chọn tổ chức đấu giá có quan hệ chi phối với người có tài sản (16/12/2026) – LuatVietnam",
+     "u": "https://luatvietnam.vn/tin-van-ban-moi/cam-lua-chon-to-chuc-dau-gia-co-quan-he-chi-phoi-voi-nguoi-co-tai-san-186-117355-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Đấu giá trực tuyến chuyển từ tùy chọn sang bắt buộc với một số tài sản công và đất dự án đầu tư; ngưỡng giá khởi điểm do Chính phủ quy định",
+   "article": "Khoản 5, 6 Điều 37 Luật số 29/2026/QH16 (thay khoản 1 Điều 40 và Điều 43a Luật 2016)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Khoản 1 Điều 40 Luật 2016 (sửa đổi năm 2024) cho tổ chức đấu giá và người có tài sản thỏa thuận chọn một trong bốn hình thức: trực tiếp bằng lời nói, bỏ phiếu trực tiếp, bỏ phiếu gián tiếp hoặc trực tuyến. Điều 43a, 43b chỉ quy định cách thực hiện khi đã chọn đấu giá trực tuyến qua Cổng Đấu giá tài sản quốc gia hoặc trang thông tin đấu giá trực tuyến; không có loại tài sản nào bắt buộc trực tuyến.",
+   "new": "Khoản 5 Điều 37 bắt buộc đấu giá qua Hệ thống đấu giá trực tuyến đối với tài sản công (trừ trụ sở làm việc và nhà gắn liền với đất), tài sản kết cấu hạ tầng và quyền sử dụng đất giao, cho thuê để thực hiện dự án đầu tư thuộc diện chấp thuận chủ trương hoặc phê duyệt dự án, theo ngưỡng giá khởi điểm do Chính phủ quy định. Khoản 6 khuyến khích trực tuyến với tài sản khác. Kết quả phải đăng trên Cổng hoặc hệ thống trực tuyến trong 5 ngày làm việc (Điều 44).",
+   "reason": {
+    "text": "Thực hiện chủ trương chuyển đổi số, giảm sự can thiệp của con người và chống cò mồi; dự thảo đặt ngưỡng 200 triệu đồng, sau thẩm tra chuyển cho Chính phủ quy định.",
+    "src": [
+     {
+      "t": "Hoàn thiện khung pháp lý đấu giá tài sản, ngăn chặn triệt để tình trạng bỏ cọc (19/10/2026) – VietnamPlus (TTXVN)",
+      "u": "https://www.vietnamplus.vn/hoan-thien-khung-phap-ly-dau-gia-tai-san-ngan-chan-triet-de-tinh-trang-bo-coc-post1142843.vnp"
+     },
+     {
+      "t": "Quốc hội thông qua Luật Đấu giá tài sản (sửa đổi) (20/11/2026) – Cổng thông tin Bộ Tư pháp",
+      "u": "https://moj.gov.vn/portal/tin-tuc/chi-tiet/quoc-hoi-thong-qua-luat-sua-oi-bo-sung-mot-so-ieu-cua-luat-au-gia-tai-san-sua-oi-tos4yr6c54.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính (Chủ nhiệm Phan Văn Mãi), ngày 19/10/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị làm rõ căn cứ ngưỡng 200 triệu đồng và có biện pháp chống chia nhỏ tài sản để né đấu giá trực tuyến.",
+     "src": {
+      "t": "Hoàn thiện khung pháp lý đấu giá tài sản, ngăn chặn triệt để tình trạng bỏ cọc (19/10/2026) – VietnamPlus (TTXVN)",
+      "u": "https://www.vietnamplus.vn/hoan-thien-khung-phap-ly-dau-gia-tai-san-ngan-chan-triet-de-tinh-trang-bo-coc-post1142843.vnp"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Tạ Đình Thi (Đoàn Hà Nội), ngày 19/10/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị phân định vai trò Cổng quốc gia, Hệ thống trực tuyến và trang của tổ chức, xác định dữ liệu gốc, xử lý sự cố, tấn công mạng và hoàn phí khi phiên bị hủy do lỗi hệ thống.",
+     "src": {
+      "t": "Hoàn thiện quy định về đấu giá tài sản, tháo gỡ vướng mắc từ thực tiễn cơ sở (19/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hoan-thien-quy-dinh-ve-dau-gia-tai-san-thao-go-vuong-mac-tu-thuc-tien-co-so-10434621.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Báo cáo của Chính phủ dẫn trên Báo Hànộimới ngày 09/12/2026",
+     "text": "Hệ thống trực tuyến vận hành từ tháng 9/2026 đã có 1.071 tài khoản; 5 phiên hoàn thành thu cao hơn giá khởi điểm khoảng 3,9 tỷ đồng.",
+     "src": {
+      "t": "Siết kỷ cương, tăng chế tài, minh bạch hoạt động đấu giá tài sản (09/12/2026) – Báo Hànộimới",
+      "u": "https://hanoimoi.vn/siet-ky-cuong-tang-che-tai-minh-bach-hoat-dong-dau-gia-tai-san-1769828.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với nhà đầu tư nước ngoài đấu giá đất dự án, đấu giá trực tuyến bắt buộc kéo theo yêu cầu định danh điện tử cho người đại diện theo pháp luật (Điều 34), cần chuẩn bị tài khoản trước khi mua hồ sơ.",
+     "src": {
+      "t": "Luật Đấu giá tài sản 2026: Bổ sung nhiều hành vi bị nghiêm cấm (22/12/2026) – VnEconomy",
+      "u": "https://vneconomy.vn/luat-dau-gia-tai-san-2026-bo-sung-nhieu-hanh-vi-bi-nghiem-cam.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Doanh nghiệp có vốn đầu tư nước ngoài dự kiến đấu giá đất dự án: chuẩn bị tài khoản định danh điện tử cho người đại diện theo pháp luật và quy trình ký số nội bộ.",
+    "Theo dõi nghị định quy định ngưỡng giá khởi điểm bắt buộc đấu giá trực tuyến."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 23/VBHN-VPQH ngày 16/9/2024 hợp nhất Luật Đấu giá tài sản (đăng trên cổng Trung tâm Dịch vụ đấu giá tài sản tỉnh Ninh Bình)",
+     "u": "https://trungtamdichvudaugiataisan.ninhbinh.gov.vn/van-ban/van-ban-hop-nhat-23vbhn-vpqh-ngay-16092024-hop-nhat-luat-dau-gia-tai-san-168.html"
+    },
+    {
+     "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Chương riêng về đấu giá tài sản tự nguyện: các bên được tự thỏa thuận trình tự, hình thức, tiền đặt trước; tổ chức đấu giá được hợp tác với tổ chức nước ngoài",
+   "article": "Chương IV, Điều 49–54 Luật số 29/2026/QH16 (thay khoản 2 Điều 4 Luật 2016)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Khoản 2 Điều 4 Luật 2016 chỉ ghi nhận tài sản ngoài danh mục bắt buộc mà cá nhân, tổ chức tự nguyện lựa chọn đấu giá theo quy định của luật này. Luật không có chương riêng cho đấu giá tự nguyện, nên về cơ bản trình tự, thủ tục (niêm yết, thông báo, hình thức, tiền đặt trước 5–20%) được áp dụng như với tài sản bắt buộc đấu giá.",
+   "new": "Điều 51 cho người có tài sản và tổ chức đấu giá thỏa thuận về niêm yết, thông báo, thời gian xem tài sản, cách thức tham gia và tiền đặt trước, công khai hay không công khai giá khởi điểm, hình thức đấu giá (kể cả hình thức khác ngoài Điều 37) và phương thức trả giá, được ban hành quy tắc đấu giá riêng không trái Bộ luật Dân sự. Người có tài sản tự xác định giá khởi điểm và có thể thay đổi bước giá, số vòng, hình thức ngay tại phiên (Điều 52). Tổ chức đấu giá được hợp tác với tổ chức hành nghề đấu giá trong và ngoài nước (Điều 53); người trúng và người có tài sản được thỏa thuận hủy kết quả theo Bộ luật Dân sự (Điều 54).",
+   "reason": {
+    "text": "Tách đấu giá tự nguyện khỏi khuôn thủ tục dành cho tài sản công để phát triển thị trường dịch vụ đấu giá, tôn trọng quyền tự định đoạt của chủ sở hữu.",
+    "src": [
+     {
+      "t": "Quốc hội nghe trình dự án Luật Đấu giá tài sản (sửa đổi) (19/10/2026) – Báo Công lý",
+      "u": "https://congly.vn/quoc-hoi-nghe-trinh-du-an-luat-dau-gia-tai-san-sua-doi-543825.html"
+     },
+     {
+      "t": "Thúc đẩy chuyển đổi số, nâng cao tính minh bạch trong hoạt động đấu giá (15/12/2026) – Tạp chí Dân chủ và Pháp luật (Bộ Tư pháp)",
+      "u": "https://danchuphapluat.vn/thuc-day-chuyen-doi-so-nang-cao-tinh-minh-bach-trong-hoat-dong-dau-gia-10930.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Tạp chí Dân chủ và Pháp luật (Bộ Tư pháp), ngày 15/12/2026",
+     "text": "Giới thiệu Chương IV cho phép cá nhân, tổ chức tự nguyện bán đấu giá tài sản không thuộc diện bắt buộc theo cơ chế linh hoạt.",
+     "src": {
+      "t": "Thúc đẩy chuyển đổi số, nâng cao tính minh bạch trong hoạt động đấu giá (15/12/2026) – Tạp chí Dân chủ và Pháp luật (Bộ Tư pháp)",
+      "u": "https://danchuphapluat.vn/thuc-day-chuyen-doi-so-nang-cao-tinh-minh-bach-trong-hoat-dong-dau-gia-10930.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Cơ chế thỏa thuận gần với đấu giá cạnh tranh trong M&A (bán cổ phần, tài sản qua nhiều vòng chào giá) và đấu giá tài sản nghệ thuật quốc tế; việc cho hợp tác với tổ chức nước ngoài mở đường cho phiên đấu giá xuyên biên giới.",
+     "src": {
+      "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Điều 49–54 không nói rõ đấu giá tự nguyện có phải đăng trên Cổng Đấu giá tài sản quốc gia hay không, và giao Chính phủ quy định chi tiết; doanh nghiệp tổ chức đấu giá cổ phần, tài sản riêng cần chờ nghị định trước khi thiết kế quy tắc.",
+     "src": {
+      "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Khi bên bán dùng hình thức đấu giá để bán cổ phần hoặc tài sản ngoài danh mục bắt buộc: soạn quy tắc đấu giá riêng theo Điều 51, ghi rõ quyền thay đổi bước giá, số vòng và điều kiện hủy kết quả.",
+    "Doanh nghiệp đấu giá có đối tác nước ngoài: rà soát thỏa thuận hợp tác theo Điều 53 và nghị định hướng dẫn."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 23/VBHN-VPQH ngày 16/9/2024 hợp nhất Luật Đấu giá tài sản (đăng trên cổng Trung tâm Dịch vụ đấu giá tài sản tỉnh Ninh Bình)",
+     "u": "https://trungtamdichvudaugiataisan.ninhbinh.gov.vn/van-ban/van-ban-hop-nhat-23vbhn-vpqh-ngay-16092024-hop-nhat-luat-dau-gia-tai-san-168.html"
+    },
+    {
+     "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Doanh nghiệp đấu giá thành lập theo Luật Doanh nghiệp; đấu giá viên chỉ cần bằng đại học bất kỳ; Chủ tịch Ủy ban nhân dân cấp tỉnh cấp chứng chỉ",
+   "article": "Điều 11, 13, 16, 19, 20 Luật số 29/2026/QH16 (thay Điều 10, 14, 15, 23 Luật 2016)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Điều 23 Luật 2016 chỉ cho doanh nghiệp đấu giá hoạt động dưới hình thức doanh nghiệp tư nhân (chủ doanh nghiệp phải là đấu giá viên và là Giám đốc) hoặc công ty hợp danh (ít nhất một thành viên hợp danh là đấu giá viên), tên phải có cụm từ tương ứng, có trụ sở và cơ sở vật chất. Điều 10 yêu cầu đấu giá viên có bằng đại học thuộc các ngành luật, kinh tế, kế toán, tài chính, ngân hàng…; Bộ trưởng Bộ Tư pháp cấp chứng chỉ hành nghề trong 15 ngày (Điều 14).",
+   "new": "Điều 19 cho phép doanh nghiệp đấu giá là doanh nghiệp đăng ký ngành nghề dịch vụ đấu giá theo pháp luật doanh nghiệp và thông báo cho Sở Tư pháp nơi đặt trụ sở; luật không còn giới hạn loại hình doanh nghiệp tư nhân và công ty hợp danh. Điều 11 chỉ yêu cầu trình độ đại học trở lên, không giới hạn ngành, tốt nghiệp khóa đào tạo nghề và đạt kiểm tra tập sự. Chủ tịch Ủy ban nhân dân cấp tỉnh cấp, cấp lại, thu hồi chứng chỉ (khoản 7 Điều 13); không cấp lại cho người bị kết án về tội liên quan đấu giá, lừa đảo, tham nhũng dù đã xóa án tích; tổ chức phải mua bảo hiểm trách nhiệm nghề nghiệp cho đấu giá viên.",
+   "reason": {
+    "text": "Thể chế hóa chủ trương phân cấp, cắt giảm điều kiện kinh doanh; Tờ trình nêu doanh nghiệp đấu giá thành lập, hoạt động theo Luật Doanh nghiệp.",
+    "src": [
+     {
+      "t": "Quốc hội nghe trình dự án Luật Đấu giá tài sản (sửa đổi) (19/10/2026) – Báo Công lý",
+      "u": "https://congly.vn/quoc-hoi-nghe-trinh-du-an-luat-dau-gia-tai-san-sua-doi-543825.html"
+     },
+     {
+      "t": "Thúc đẩy chuyển đổi số, nâng cao tính minh bạch trong hoạt động đấu giá (15/12/2026) – Tạp chí Dân chủ và Pháp luật (Bộ Tư pháp)",
+      "u": "https://danchuphapluat.vn/thuc-day-chuyen-doi-so-nang-cao-tinh-minh-bach-trong-hoat-dong-dau-gia-10930.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Quốc hội Hoàng Thị Thu Trang, bình luận ngày 09/12/2026",
+     "text": "Cho rằng chuyển thẩm quyền cấp chứng chỉ về Chủ tịch Ủy ban nhân dân cấp tỉnh phù hợp phân cấp và mô hình chính quyền địa phương hai cấp.",
+     "src": {
+      "t": "Siết kỷ cương, tăng chế tài, minh bạch hoạt động đấu giá tài sản (09/12/2026) – Báo Hànộimới",
+      "u": "https://hanoimoi.vn/siet-ky-cuong-tang-che-tai-minh-bach-hoat-dong-dau-gia-tai-san-1769828.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Tạp chí Dân chủ và Pháp luật (Bộ Tư pháp), ngày 15/12/2026",
+     "text": "Ghi nhận luật giảm điều kiện đầu tư kinh doanh, phân cấp cấp, thu hồi chứng chỉ và bổ sung bảo hiểm trách nhiệm nghề nghiệp.",
+     "src": {
+      "t": "Thúc đẩy chuyển đổi số, nâng cao tính minh bạch trong hoạt động đấu giá (15/12/2026) – Tạp chí Dân chủ và Pháp luật (Bộ Tư pháp)",
+      "u": "https://danchuphapluat.vn/thuc-day-chuyen-doi-so-nang-cao-tinh-minh-bach-trong-hoat-dong-dau-gia-10930.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Bỏ giới hạn loại hình mở khả năng doanh nghiệp đấu giá dạng công ty cổ phần, công ty trách nhiệm hữu hạn có cổ đông là nhà đầu tư tài chính, kể cả nhà đầu tư nước ngoài; tuy vậy luật không nêu điều kiện tiếp cận thị trường với nhà đầu tư nước ngoài nên cần đối chiếu pháp luật đầu tư (chưa đối chiếu được).",
+     "src": {
+      "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Nhà đầu tư muốn góp vốn, mua lại doanh nghiệp đấu giá: kiểm tra điều kiện tiếp cận thị trường đối với nhà đầu tư nước ngoài và chuẩn bị chuyển đổi loại hình sau 01/7/2027.",
+    "Doanh nghiệp đấu giá hiện hữu: rà soát hợp đồng bảo hiểm trách nhiệm nghề nghiệp cho từng đấu giá viên."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 23/VBHN-VPQH ngày 16/9/2024 hợp nhất Luật Đấu giá tài sản (đăng trên cổng Trung tâm Dịch vụ đấu giá tài sản tỉnh Ninh Bình)",
+     "u": "https://trungtamdichvudaugiataisan.ninhbinh.gov.vn/van-ban/van-ban-hop-nhat-23vbhn-vpqh-ngay-16092024-hop-nhat-luat-dau-gia-tai-san-168.html"
+    },
+    {
+     "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "topic": "Hủy kết quả đấu giá: bổ sung căn cứ hủy do người không đủ điều kiện trúng; bảo vệ người mua ngay tình",
+   "article": "Khoản 2 Điều 7; Điều 60, 61 Luật số 29/2026/QH16 (thay Điều 72, 73 Luật 2016)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 72 Luật 2016 (sửa đổi năm 2024) quy định kết quả đấu giá bị hủy khi các bên thỏa thuận, hợp đồng bị Tòa án tuyên vô hiệu, hợp đồng dịch vụ bị hủy, hoặc có quyết định xử phạt vi phạm hành chính về hành vi thông đồng, dìm giá. Theo khoản 1 Điều 73, các bên khôi phục tình trạng ban đầu, hoàn trả tài sản đã nhận, bên có lỗi bồi thường.",
+   "new": "Điều 60 bổ sung căn cứ hủy khi có quyết định xử phạt về việc đấu giá tài sản không được phép bán, hoặc người không đủ điều kiện, đang bị cấm tham gia lại trúng đấu giá, và cho người có tài sản tự hủy hoặc không phê duyệt kết quả trong trường hợp đó. Khi hủy, cơ quan phê duyệt thu hồi quyết định, người có tài sản hủy hợp đồng hoặc yêu cầu Tòa án tuyên vô hiệu (Điều 61). Khoản 2 Điều 7 khẳng định quyền sở hữu vẫn thuộc người mua ngay tình khi có tranh chấp của người thứ ba nếu việc đấu giá đúng quy định.",
+   "reason": {
+    "text": "Ủy ban Kinh tế và Tài chính đề nghị làm rõ hậu quả pháp lý của việc hủy, bảo vệ người mua ngay tình đã thanh toán hoặc đăng ký quyền sở hữu và thống nhất với pháp luật dân sự.",
+    "src": [
+     {
+      "t": "Quốc hội nghe trình dự án Luật Đấu giá tài sản (sửa đổi) (19/10/2026) – Báo Công lý",
+      "u": "https://congly.vn/quoc-hoi-nghe-trinh-du-an-luat-dau-gia-tai-san-sua-doi-543825.html"
+     },
+     {
+      "t": "Quốc hội thông qua Luật Đấu giá tài sản (sửa đổi) (20/11/2026) – Cổng thông tin Bộ Tư pháp",
+      "u": "https://moj.gov.vn/portal/tin-tuc/chi-tiet/quoc-hoi-thong-qua-luat-sua-oi-bo-sung-mot-so-ieu-cua-luat-au-gia-tai-san-sua-oi-tos4yr6c54.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Kinh tế và Tài chính, báo cáo thẩm tra ngày 19/10/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị bảo vệ người mua ngay tình và đồng bộ thời hạn khiếu nại, khởi kiện với pháp luật dân sự.",
+     "src": {
+      "t": "Quốc hội nghe trình dự án Luật Đấu giá tài sản (sửa đổi) (19/10/2026) – Báo Công lý",
+      "u": "https://congly.vn/quoc-hoi-nghe-trinh-du-an-luat-dau-gia-tai-san-sua-doi-543825.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Bộ Tư pháp, báo cáo tại phiên thông qua ngày 20/11/2026",
+     "text": "Người mua đã thanh toán vẫn giữ quyền sở hữu dù bản án làm căn cứ đấu giá sau đó bị sửa, nếu việc đấu giá đúng luật.",
+     "src": {
+      "t": "Quốc hội thông qua Luật Đấu giá tài sản (sửa đổi) (20/11/2026) – Cổng thông tin Bộ Tư pháp",
+      "u": "https://moj.gov.vn/portal/tin-tuc/chi-tiet/quoc-hoi-thong-qua-luat-sua-oi-bo-sung-mot-so-ieu-cua-luat-au-gia-tai-san-sua-oi-tos4yr6c54.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Trong M&A, tài sản công ty mục tiêu mua qua đấu giá (đất, tài sản thi hành án, tài sản bảo đảm) vẫn có rủi ro bị hủy nếu chính công ty mục tiêu thuộc diện không được đăng ký hoặc đang bị cấm; bảo vệ ngay tình không che chắn cho người trúng vi phạm.",
+     "src": {
+      "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Khi thẩm định M&A: lập danh mục tài sản công ty mục tiêu có được qua đấu giá, kiểm tra tư cách tham gia tại thời điểm đấu giá và quyết định phê duyệt kết quả.",
+    "Đưa vào hợp đồng mua bán cổ phần điều khoản bồi hoàn nếu kết quả đấu giá trước hoàn tất giao dịch bị hủy."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 23/VBHN-VPQH ngày 16/9/2024 hợp nhất Luật Đấu giá tài sản (đăng trên cổng Trung tâm Dịch vụ đấu giá tài sản tỉnh Ninh Bình)",
+     "u": "https://trungtamdichvudaugiataisan.ninhbinh.gov.vn/van-ban/van-ban-hop-nhat-23vbhn-vpqh-ngay-16092024-hop-nhat-luat-dau-gia-tai-san-168.html"
+    },
+    {
+     "t": "Toàn văn Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+    },
+    {
+     "t": "Quốc hội thông qua Luật Đấu giá tài sản (sửa đổi) (20/11/2026) – Cổng thông tin Bộ Tư pháp",
+     "u": "https://moj.gov.vn/portal/tin-tuc/chi-tiet/quoc-hoi-thong-qua-luat-sua-oi-bo-sung-mot-so-ieu-cua-luat-au-gia-tai-san-sua-oi-tos4yr6c54.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật Đấu giá tài sản số 29/2026/QH16 – toàn văn trên LuatVietnam",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/tu-phap/luat-dau-gia-tai-san-2026-so-29-2026-qh16-460235-d1.html"
+  },
+  {
+   "t": "Văn bản hợp nhất 23/VBHN-VPQH Luật Đấu giá tài sản",
+   "o": "Văn phòng Quốc hội (Công báo)",
+   "u": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-23-vbhn-vpqh-42964.htm"
+  },
+  {
+   "t": "Văn bản hợp nhất 23/VBHN-VPQH – toàn văn",
+   "o": "Trung tâm Dịch vụ đấu giá tài sản tỉnh Ninh Bình",
+   "u": "https://trungtamdichvudaugiataisan.ninhbinh.gov.vn/van-ban/van-ban-hop-nhat-23vbhn-vpqh-ngay-16092024-hop-nhat-luat-dau-gia-tai-san-168.html"
+  },
+  {
+   "t": "Quốc hội thông qua Luật Đấu giá tài sản (sửa đổi)",
+   "o": "Bộ Tư pháp",
+   "u": "https://moj.gov.vn/portal/tin-tuc/chi-tiet/quoc-hoi-thong-qua-luat-sua-oi-bo-sung-mot-so-ieu-cua-luat-au-gia-tai-san-sua-oi-tos4yr6c54.html"
+  },
+  {
+   "t": "Quốc hội nghe trình dự án Luật Đấu giá tài sản (sửa đổi)",
+   "o": "Báo Công lý",
+   "u": "https://congly.vn/quoc-hoi-nghe-trinh-du-an-luat-dau-gia-tai-san-sua-doi-543825.html"
+  },
+  {
+   "t": "Bộ trưởng Bộ Tư pháp giải trình về dự thảo Luật Đấu giá tài sản (sửa đổi)",
+   "o": "Báo Công Thương",
+   "u": "https://congthuong.vn/bo-truong-bo-tu-phap-giai-trinh-ve-du-thao-luat-dau-gia-tai-san-sua-doi-479688.html"
+  },
+  {
+   "t": "Hoàn thiện quy định về đấu giá tài sản, tháo gỡ vướng mắc từ thực tiễn cơ sở",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/hoan-thien-quy-dinh-ve-dau-gia-tai-san-thao-go-vuong-mac-tu-thuc-tien-co-so-10434621.html"
+  },
+  {
+   "t": "Nghị quyết 66.11/2026/NQ-CP: nâng tiền đặt cọc đấu giá đất lên tối đa 50%",
+   "o": "VCCI",
+   "u": "https://www.vcci.com.vn/news/nang-tien-dat-coc-dau-gia-dat-len-muc-toi-da-50"
+  },
+  {
+   "t": "Danh sách 38 luật được thông qua tại Kỳ họp thứ 2, Quốc hội khóa XVI",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/tin-van-ban-moi/danh-sach-cac-luat-duoc-thong-qua-tai-ky-hop-thu-2-quoc-hoi-xvi-186-115980-article.html"
+  }
+ ]
+}
