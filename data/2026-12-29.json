@@ -1,0 +1,831 @@
+{
+ "date": "2026-12-29",
+ "headline": "Luật số 61/2026/QH16 sửa Luật Sở hữu trí tuệ (hiệu lực 01/3/2027) bỏ đăng ký hợp đồng chuyển nhượng: quyền sở hữu công nghiệp và quyền đối với giống cây trồng chỉ chuyển cho bên nhận khi cơ quan ghi nhận sửa đổi văn bằng, bỏ thẻ và giấy chứng nhận giám định sở hữu trí tuệ để thay bằng thông báo trong 10 ngày làm việc, và chuyển quản lý giống cây trồng về Bộ Khoa học và Công nghệ",
+ "summary": "Quốc hội thông qua ngày 21/11/2026 (100% đại biểu có mặt tán thành), luật 3 điều bãi bỏ 18 thủ tục hành chính và 5 điều kiện kinh doanh, luật hóa các cải cách tạm thời theo Nghị quyết 66.17 và 66.18/2026/NQ-CP. Với M&A, điểm quan trọng nhất là thời điểm chuyển quyền gắn với ngày ghi nhận sửa đổi văn bằng, tạo khoảng chờ giữa ký, thanh toán và chuyển quyền.",
+ "labels": [
+  "Quy định hiện hành (Luật Sở hữu trí tuệ, hợp nhất 160/2026/VBHN-LQ-VPQH)",
+  "Luật số 61/2026/QH16"
+ ],
+ "law": {
+  "name": "Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ",
+  "number": "61/2026/QH16",
+  "amends": "Sửa đổi, bổ sung Luật Sở hữu trí tuệ số 50/2005/QH11 (đã sửa đổi bởi các Luật số 36/2009/QH12, 42/2019/QH14, 07/2022/QH15, 93/2025/QH15, 131/2025/QH15 và 11/2026/QH16)",
+  "passed": "21/11/2026 – Kỳ họp thứ 2, Quốc hội khóa XVI (100% đại biểu tham gia biểu quyết tán thành)",
+  "effective": "01/3/2027",
+  "status": "Đã thông qua, đã có văn bản hợp nhất, chưa có hiệu lực; chờ nghị định về đăng ký hợp đồng sử dụng, hoạt động giám định và văn bản của Bộ trưởng Bộ Khoa học và Công nghệ về giống cây trồng",
+  "text_note": "Nội dung mới được đối chiếu với văn bản hợp nhất Luật Sở hữu trí tuệ của Văn phòng Quốc hội (bản ký số đăng trên datafiles.chinhphu.vn, đã hợp nhất Luật số 61/2026/QH16; bản đọc được chưa hiện số và ngày ký), số điều là số trong Luật Sở hữu trí tuệ sau sửa đổi; quy định hiện hành đối chiếu với Văn bản hợp nhất 160/2026/VBHN-LQ-VPQH (Công báo số 540 ngày 06/10/2026, bản Công báo trên Thư viện Pháp luật). Chưa đọc trực tiếp bản gốc Luật số 61/2026/QH16; số khoản của Điều 1 luật sửa đổi lấy theo chú thích của văn bản hợp nhất và LuatVietnam. Nội dung Nghị quyết 66.17 và 66.18/2026/NQ-CP đối chiếu qua tờ trình (VietnamPlus) và bản tin KPMG, chưa đọc toàn văn nghị quyết. Thời hạn cụ thể để phục hồi Bằng bảo hộ giống theo Điều 170 cũ và việc bỏ hạn chế với tổ chức hành nghề luật sư nước ngoài trong giám định chưa đối chiếu được chi tiết. Ý kiến ghi “khi thảo luận dự thảo” là về dự thảo; số điều trong dự thảo có thể khác bản cuối."
+ },
+ "context": {
+  "text": "Đây là lần sửa Luật Sở hữu trí tuệ 2005 thứ sáu, chỉ khoảng một năm sau Luật số 131/2025/QH15 (hiệu lực 01/4/2026). Bộ Khoa học và Công nghệ chủ trì soạn thảo; Bộ trưởng Vũ Hải Quân trình ngày 24/10/2026, Ủy ban Pháp luật và Tư pháp (Chủ nhiệm Phan Chí Hiếu) thẩm tra. Phạm vi hẹp có chủ đích: luật hóa việc cắt 18 thủ tục, 5 điều kiện kinh doanh đã thí điểm theo Nghị quyết 66.17 và 66.18/2026/NQ-CP (hết hạn 28/02/2027) và gom quản lý quyền đối với giống cây trồng về một đầu mối.",
+  "src": [
+   {
+    "t": "Sửa Luật Sở hữu trí tuệ: bỏ điều kiện kinh doanh, cần giải pháp kiểm soát hiệu quả giám định (24/10/2026) – VietnamPlus",
+    "u": "https://www.vietnamplus.vn/sua-luat-so-huu-tri-tue-bo-dieu-kien-kinh-doanh-can-giai-phap-kiem-soat-hieu-qua-giam-dinh-post1143982.vnp"
+   },
+   {
+    "t": "Đề xuất bỏ 18 thủ tục về sở hữu trí tuệ (24/10/2026) – VnExpress",
+    "u": "https://vnexpress.net/de-xuat-bo-18-thu-tuc-ve-so-huu-tri-tue-5136315.html"
+   },
+   {
+    "t": "Bộ trưởng Bộ Khoa học và Công nghệ giải trình 6 nhóm vấn đề đại biểu Quốc hội quan tâm (03/11/2026) – Báo Công Thương",
+    "u": "https://congthuong.vn/bo-truong-bo-khoa-hoc-va-cong-nghe-giai-trinh-6-nhom-van-de-dai-bieu-quoc-hoi-quan-tam-479632.html"
+   },
+   {
+    "t": "Bản tin cập nhật pháp luật – Nghị quyết 66.18/2026/NQ-CP (7/2026) – KPMG Việt Nam",
+    "u": "https://assets.kpmg.com/content/dam/kpmgsites/vn/pdf/2026/07/legal-alert-resolution-66-18-vi.pdf"
+   },
+   {
+    "t": "Quốc hội thông qua Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ, bãi bỏ 18 thủ tục hành chính (21/11/2026) – Báo Đại biểu Nhân dân",
+    "u": "https://daibieunhandan.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-so-huu-tri-tue-bai-bo-18-thu-tuc-hanh-chinh-10444441.html"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "18",
+   "l": "thủ tục hành chính bị bãi bỏ, gồm đăng ký hợp đồng chuyển nhượng quyền sở hữu công nghiệp và quyền đối với giống cây trồng"
+  },
+  {
+   "v": "5",
+   "l": "điều kiện kinh doanh bị cắt giảm, chủ yếu với dịch vụ giám định sở hữu trí tuệ"
+  },
+  {
+   "v": "10 ngày làm việc",
+   "l": "hạn thông báo bằng văn bản khi bắt đầu hoạt động giám định hoặc thay đổi thông tin (khoản 5 Điều 201)"
+  },
+  {
+   "v": "90 → 30 ngày",
+   "l": "thời hạn công bố đơn đăng ký bảo hộ giống cây trồng (Điều 177)"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "15/5/2026",
+   "l": "Nghị quyết 66.17/2026/NQ-CP đưa giám định sở hữu trí tuệ ra khỏi ngành, nghề kinh doanh có điều kiện"
+  },
+  {
+   "d": "01/7/2026",
+   "l": "Nghị quyết 66.18/2026/NQ-CP (ban hành 18/5/2026) có hiệu lực, tạm bãi bỏ đăng ký hợp đồng chuyển nhượng quyền sở hữu công nghiệp"
+  },
+  {
+   "d": "24/10/2026",
+   "l": "Bộ trưởng Bộ Khoa học và Công nghệ trình dự án luật; Ủy ban Pháp luật và Tư pháp báo cáo thẩm tra; thảo luận tổ"
+  },
+  {
+   "d": "03/11/2026",
+   "l": "Quốc hội thảo luận tại hội trường; Bộ trưởng giải trình 6 nhóm vấn đề"
+  },
+  {
+   "d": "21/11/2026",
+   "l": "Quốc hội thông qua Luật số 61/2026/QH16"
+  },
+  {
+   "d": "28/02/2027",
+   "l": "Nghị quyết 66.18/2026/NQ-CP hết hiệu lực"
+  },
+  {
+   "d": "01/3/2027",
+   "l": "Hiệu lực chung của Luật số 61/2026/QH16"
+  },
+  {
+   "d": "31/3/2027",
+   "l": "Hạn thông báo của tổ chức, cá nhân giám định hoạt động từ 01/7/2026 (30 ngày kể từ ngày luật có hiệu lực)"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Chuyển nhượng quyền sở hữu công nghiệp: bỏ đăng ký hợp đồng, quyền chuyển cho bên nhận khi cơ quan ghi nhận sửa đổi văn bằng",
+   "article": "Khoản 2, 3 Điều 138; khoản 1a Điều 97; Điều 148 Luật Sở hữu trí tuệ (sửa đổi bởi khoản 2, 3, 5 Điều 1 Luật số 61/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Khoản 1 Điều 148 (văn bản hợp nhất 160/2026/VBHN-LQ-VPQH): với quyền sở hữu công nghiệp xác lập trên cơ sở đăng ký (sáng chế, kiểu dáng công nghiệp, nhãn hiệu…), hợp đồng chuyển nhượng chỉ có hiệu lực khi đã được đăng ký tại cơ quan quản lý nhà nước về quyền sở hữu công nghiệp. Điều 138 chỉ yêu cầu hợp đồng bằng văn bản; hồ sơ đăng ký hợp đồng chuyển nhượng theo quy định của Bộ trưởng Bộ Khoa học và Công nghệ (khoản 2 Điều 150). Từ 01/7/2026, Nghị quyết 66.18/2026/NQ-CP đã tạm thời bãi bỏ thủ tục đăng ký hợp đồng chuyển nhượng, áp dụng đến hết 28/02/2027.",
+   "new": "Hợp đồng chuyển nhượng vẫn phải lập bằng văn bản và có hiệu lực giữa các bên theo pháp luật dân sự. Với quyền xác lập trên cơ sở đăng ký, việc chuyển nhượng chỉ có hiệu lực kể từ khi cơ quan quản lý nhà nước ghi nhận việc sửa đổi thông tin chủ văn bằng; bên nhận có quyền của chủ sở hữu từ thời điểm đó (khoản 3 Điều 138). Bên nhận chuyển nhượng, hoặc bên chuyển nhượng còn đứng tên văn bằng, được yêu cầu sửa đổi văn bằng và phải nộp phí, lệ phí (khoản 1a Điều 97). Điều 148 không còn quy định về hiệu lực của hợp đồng chuyển nhượng. Chuyển tiếp: hồ sơ đăng ký hợp đồng nộp trước 01/7/2026 chưa xử lý xong được giải quyết theo luật tại thời điểm nộp; hồ sơ sửa đổi văn bằng nộp từ 01/7/2026 đến trước 01/3/2027 có hiệu lực từ khi được ghi nhận.",
+   "reason": {
+    "text": "Chính phủ nêu cần luật hóa việc bãi bỏ thủ tục đăng ký hợp đồng chuyển nhượng đã thực hiện theo Nghị quyết 66.18/2026/NQ-CP, để hệ thống pháp luật thống nhất khi cơ chế tạm thời hết hạn; thay đổi chủ văn bằng chuyển sang thủ tục sửa đổi văn bằng.",
+    "src": [
+     {
+      "t": "Sửa Luật Sở hữu trí tuệ: bỏ điều kiện kinh doanh, cần giải pháp kiểm soát hiệu quả giám định (24/10/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/sua-luat-so-huu-tri-tue-bo-dieu-kien-kinh-doanh-can-giai-phap-kiem-soat-hieu-qua-giam-dinh-post1143982.vnp"
+     },
+     {
+      "t": "Đề xuất bỏ 18 thủ tục về sở hữu trí tuệ (24/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/de-xuat-bo-18-thu-tuc-ve-so-huu-tri-tue-5136315.html"
+     },
+     {
+      "t": "Bản tin cập nhật pháp luật – Nghị quyết 66.18/2026/NQ-CP (7/2026) – KPMG Việt Nam",
+      "u": "https://assets.kpmg.com/content/dam/kpmgsites/vn/pdf/2026/07/legal-alert-resolution-66-18-vi.pdf"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Nguyễn Thành Trung (Đoàn Thành phố Hải Phòng), phát biểu tại hội trường ngày 03/11/2026, khi thảo luận dự thảo",
+     "text": "Đồng tình chuyển từ đăng ký hợp đồng sang ghi nhận thay đổi trên văn bằng, nhưng đề nghị làm rõ quyền, trách nhiệm các bên từ khi ký đến khi được ghi nhận, nhất là khi một quyền bị chuyển nhượng nhiều lần hoặc bị từ chối ghi nhận, kèm thứ tự ưu tiên giữa các giao dịch.",
+     "src": {
+      "t": "Luật hóa các nguyên tắc cốt lõi về tính độc lập, trách nhiệm đối với kết luận giám định (03/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/luat-hoa-cac-nguyen-tac-cot-loi-ve-tinh-doc-lap-trach-nhiem-doi-voi-ket-luan-giam-dinh-10441645.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Bùi Văn Dũng (Đoàn Thanh Hóa), phát biểu tại hội trường ngày 03/11/2026, khi thảo luận dự thảo",
+     "text": "Cảnh báo doanh nghiệp có thể đã trả tiền nhưng chưa được ghi nhận là chủ sở hữu trong thời gian dài; đề xuất buộc cơ quan quản lý công khai tiến độ và thông báo lý do chậm.",
+     "src": {
+      "t": "Tháo gỡ vướng mắc về thủ tục, bảo vệ thành quả của người sáng tạo (03/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/thao-go-vuong-mac-ve-thu-tuc-bao-ve-thanh-qua-cua-nguoi-sang-tao-10441634.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Trần Đức Thuận (Đoàn Nghệ An), thảo luận tổ ngày 24/10/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị phân biệt hiệu lực hợp đồng giữa các bên với thời điểm chuyển giao quyền, quy định quyền, nghĩa vụ trong thời gian chờ ghi nhận và thời hạn giải quyết thủ tục.",
+     "src": {
+      "t": "Đơn giản hóa thủ tục sở hữu trí tuệ phải đi đôi với bảo đảm quyền lợi (24/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/don-gian-hoa-thu-tuc-so-huu-tri-tue-phai-di-doi-voi-bao-dam-quyen-loi-10440354.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Ngọc Sơn, phát biểu tại hội trường ngày 03/11/2026, khi thảo luận dự thảo (theo Vietnam IP dẫn Báo Chính phủ)",
+     "text": "Chỉ ra khoảng trống rủi ro giữa lúc hợp đồng có hiệu lực và lúc được ghi nhận, đặc biệt nếu bên chuyển nhượng mất khả năng thanh toán; đề nghị quy tắc ưu tiên và thời hạn xử lý.",
+     "src": {
+      "t": "Refining Intellectual Property Law: Safeguarding Transactions and Appraisal Quality (04/11/2026, đăng lại tin Báo Chính phủ) – Vietnam IP",
+      "u": "https://vietnamip.com.vn/en/refining-intellectual-property-law-safeguarding-transactions-and-appraisal-quality/"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Tạp chí Doanh nghiệp và Hội nhập, bài phân tích ngày 17/12/2026",
+     "text": "Nhấn mạnh ký hợp đồng hay thanh toán đủ chưa có nghĩa bên mua đã là chủ sở hữu hợp pháp; khuyến nghị quy định rõ tiến độ thanh toán, bên làm thủ tục, thời hạn ghi nhận và phương án khi hồ sơ bị từ chối.",
+     "src": {
+      "t": "Luật Sở hữu trí tuệ sửa đổi 2026: khơi thông giá trị tài sản trí tuệ của doanh nghiệp (17/12/2026) – Tạp chí Doanh nghiệp và Hội nhập",
+      "u": "https://doanhnghiephoinhap.vn/luat-so-huu-tri-tue-sua-doi-2026-khoi-thong-gia-tri-tai-san-tri-tue-cua-doanh-nghiep-156714.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Trong M&A theo hình thức mua tài sản (asset deal) hoặc tách nhãn hiệu, sáng chế khỏi công ty mục tiêu, thời điểm chuyển quyền nay gắn với ngày cơ quan ghi nhận sửa đổi văn bằng, không phải ngày ký hay ngày hoàn tất giao dịch. Khoảng chờ này cần được xử lý bằng điều kiện tiên quyết, ủy quyền thực hiện quyền và cam kết của bên bán trong hợp đồng; luật không quy định thời hạn xử lý hồ sơ sửa đổi văn bằng.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Chỉnh mẫu hợp đồng chuyển nhượng quyền sở hữu công nghiệp: tách thời điểm ký, thời điểm thanh toán và thời điểm chuyển quyền (ngày ghi nhận sửa đổi văn bằng); đặt nghĩa vụ nộp hồ sơ, thời hạn và hậu quả nếu bị từ chối ghi nhận.",
+    "Khi thẩm định M&A: đối chiếu chủ văn bằng ghi trong cơ sở dữ liệu với hợp đồng chuyển nhượng; với giao dịch ký từ 01/7/2026, kiểm tra hồ sơ sửa đổi văn bằng đã được ghi nhận chưa, thay vì tìm giấy chứng nhận đăng ký hợp đồng.",
+    "Trong thời gian chờ ghi nhận: yêu cầu bên chuyển nhượng cam kết không chuyển nhượng, cấp phép, thế chấp quyền cho bên thứ ba và hợp tác bảo vệ quyền khi có xâm phạm."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 160/2026/VBHN-LQ-VPQH ngày 29/9/2026 Luật Sở hữu trí tuệ (Công báo số 540 ngày 06/10/2026; bản Công báo đăng trên Thư viện Pháp luật)",
+     "u": "https://cdn.thuvienphapluat.vn/uploads/tintuc/2026/10/07/V%C4%83n-b%E1%BA%A3n-h%E1%BB%A3p-nh%E1%BA%A5t-160-2026-VBHN-LQ-VPQH.pdf"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Chuyển nhượng một phần danh mục hàng hóa, dịch vụ của nhãn hiệu: bên nhận được cấp giấy chứng nhận riêng qua thủ tục sửa đổi văn bằng",
+   "article": "Điểm b khoản 1a và khoản 1b Điều 97 Luật Sở hữu trí tuệ (bổ sung bởi khoản 2 Điều 1 Luật số 61/2026/QH16)",
+   "kind": "Bổ sung",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Luật hiện hành không có thủ tục riêng cho việc thay đổi chủ văn bằng do chuyển nhượng: chuyển nhượng (toàn bộ hay một phần danh mục hàng hóa, dịch vụ của nhãn hiệu) phải đi qua thủ tục đăng ký hợp đồng chuyển nhượng theo Điều 148, 150. Khoản 4, 5 Điều 139 vẫn giới hạn: chuyển nhượng nhãn hiệu không được gây nhầm lẫn về đặc tính, nguồn gốc hàng hóa, dịch vụ, và bên nhận phải đáp ứng điều kiện đối với người có quyền đăng ký nhãn hiệu đó.",
+   "new": "Bên nhận chuyển nhượng, hoặc bên chuyển nhượng còn đứng tên, được yêu cầu sửa đổi văn bằng khi chuyển nhượng một phần danh mục hàng hóa, dịch vụ (thu hẹp danh mục trên văn bằng gốc). Nếu yêu cầu hợp lệ, bên nhận được cấp giấy chứng nhận đăng ký nhãn hiệu cho phần hàng hóa, dịch vụ được chuyển nhượng (khoản 1b Điều 97). Các giới hạn tại Điều 139 vẫn giữ nguyên.",
+   "reason": {
+    "text": "Thay thế thủ tục đăng ký hợp đồng bị bãi bỏ bằng thủ tục sửa đổi văn bằng, trong nhóm 18 thủ tục hành chính được cắt giảm.",
+    "src": [
+     {
+      "t": "Sửa Luật Sở hữu trí tuệ: bỏ điều kiện kinh doanh, cần giải pháp kiểm soát hiệu quả giám định (24/10/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/sua-luat-so-huu-tri-tue-bo-dieu-kien-kinh-doanh-can-giai-phap-kiem-soat-hieu-qua-giam-dinh-post1143982.vnp"
+     },
+     {
+      "t": "Quốc hội thông qua Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ, bãi bỏ 18 thủ tục hành chính (21/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-so-huu-tri-tue-bai-bo-18-thu-tuc-hanh-chinh-10444441.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Tạp chí Doanh nghiệp và Hội nhập, bài phân tích ngày 17/12/2026",
+     "text": "Cho rằng quy định giúp doanh nghiệp tái cấu trúc tài sản trí tuệ theo từng nhóm hàng hóa, dịch vụ.",
+     "src": {
+      "t": "Luật Sở hữu trí tuệ sửa đổi 2026: khơi thông giá trị tài sản trí tuệ của doanh nghiệp (17/12/2026) – Tạp chí Doanh nghiệp và Hội nhập",
+      "u": "https://doanhnghiephoinhap.vn/luat-so-huu-tri-tue-sua-doi-2026-khoi-thong-gia-tri-tai-san-tri-tue-cua-doanh-nghiep-156714.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Thị Minh Tú (Đoàn Nghệ An), thảo luận tổ ngày 24/10/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị quy định cơ chế tách văn bằng, giữ nguyên ngày nộp đơn, ngày ưu tiên và thời hạn bảo hộ còn lại; yêu cầu ghi nhận phải dựa trên tài liệu chứng minh giao dịch hợp pháp.",
+     "src": {
+      "t": "Đơn giản hóa thủ tục sở hữu trí tuệ phải đi đôi với bảo đảm quyền lợi (24/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/don-gian-hoa-thu-tuc-so-huu-tri-tue-phai-di-doi-voi-bao-dam-quyen-loi-10440354.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Luật không tự nêu việc giấy chứng nhận cấp cho bên nhận giữ ngày nộp đơn, ngày ưu tiên của văn bằng gốc; điểm này phụ thuộc văn bản hướng dẫn và cần theo dõi khi định giá nhãn hiệu được tách trong giao dịch chia tách doanh nghiệp, bán mảng kinh doanh.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Khi chia tách mảng kinh doanh hoặc bán một dòng sản phẩm: lập danh mục hàng hóa, dịch vụ cần tách theo từng nhóm, kiểm tra rủi ro nhầm lẫn theo khoản 4 Điều 139 trước khi ký.",
+    "Đưa vào hợp đồng điều khoản cùng tồn tại (coexistence) giữa bên giữ phần còn lại và bên nhận phần danh mục được tách."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 160/2026/VBHN-LQ-VPQH ngày 29/9/2026 Luật Sở hữu trí tuệ (Công báo số 540 ngày 06/10/2026; bản Công báo đăng trên Thư viện Pháp luật)",
+     "u": "https://cdn.thuvienphapluat.vn/uploads/tintuc/2026/10/07/V%C4%83n-b%E1%BA%A3n-h%E1%BB%A3p-nh%E1%BA%A5t-160-2026-VBHN-LQ-VPQH.pdf"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Hợp đồng sử dụng đối tượng sở hữu công nghiệp (li-xăng): hiệu lực giữa các bên theo pháp luật dân sự; trừ nhãn hiệu, vẫn phải đăng ký mới có giá trị với bên thứ ba",
+   "article": "Điều 148, Điều 150 Luật Sở hữu trí tuệ (sửa đổi bởi khoản 5 Điều 1 Luật số 61/2026/QH16); khoản 2 Điều 98, Điều 119a",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 148 (sau Luật số 131/2025/QH15) quy định: hợp đồng sử dụng đối tượng sở hữu công nghiệp có hiệu lực theo thỏa thuận giữa các bên; trừ hợp đồng sử dụng nhãn hiệu, phải đăng ký tại cơ quan nhà nước có thẩm quyền mới có giá trị pháp lý đối với bên thứ ba; hợp đồng mặc nhiên chấm dứt nếu quyền của bên giao chấm dứt. Điều 150: Chính phủ quy định hồ sơ, xử lý đăng ký hợp đồng sử dụng; Bộ trưởng Bộ Khoa học và Công nghệ quy định với hợp đồng chuyển nhượng.",
+   "new": "Điều 148 nay chỉ điều chỉnh hợp đồng sử dụng: hợp đồng có hiệu lực giữa các bên theo pháp luật dân sự; trừ hợp đồng sử dụng nhãn hiệu, vẫn phải đăng ký tại cơ quan nhà nước có thẩm quyền mới có giá trị pháp lý đối với bên thứ ba; hợp đồng mặc nhiên chấm dứt khi quyền của bên giao chấm dứt. Điều 150 chỉ còn giao Chính phủ quy định hồ sơ, trình tự đăng ký hợp đồng sử dụng. Khoản 2 Điều 98 và Điều 119a thay cụm “chuyển giao quyền sở hữu công nghiệp” bằng “sử dụng đối tượng sở hữu công nghiệp” để đồng bộ.",
+   "reason": {
+    "text": "Tách bạch chuyển nhượng (đã bỏ đăng ký hợp đồng) với cấp phép sử dụng; cơ quan soạn thảo giải trình giao dịch về quyền là giao dịch dân sự theo Bộ luật Dân sự và pháp luật sở hữu trí tuệ.",
+    "src": [
+     {
+      "t": "Bộ trưởng Bộ Khoa học và Công nghệ giải trình 6 nhóm vấn đề đại biểu Quốc hội quan tâm (03/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/bo-truong-bo-khoa-hoc-va-cong-nghe-giai-trinh-6-nhom-van-de-dai-bieu-quoc-hoi-quan-tam-479632.html"
+     },
+     {
+      "t": "Sửa Luật Sở hữu trí tuệ: bỏ điều kiện kinh doanh, cần giải pháp kiểm soát hiệu quả giám định (24/10/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/sua-luat-so-huu-tri-tue-bo-dieu-kien-kinh-doanh-can-giai-phap-kiem-soat-hieu-qua-giam-dinh-post1143982.vnp"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Lương Đình Hưng (Đoàn Nghệ An), thảo luận tổ ngày 24/10/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị dùng khái niệm “giá trị đối kháng với bên thứ ba” cho khớp Điều 297 Bộ luật Dân sự 2015, thay vì “giá trị pháp lý đối với bên thứ ba”.",
+     "src": {
+      "t": "Đơn giản hóa thủ tục sở hữu trí tuệ phải đi đôi với bảo đảm quyền lợi (24/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/don-gian-hoa-thu-tuc-so-huu-tri-tue-phai-di-doi-voi-bao-dam-quyen-loi-10440354.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Trần Đức Thuận (Đoàn Nghệ An), thảo luận tổ ngày 24/10/2026, khi thảo luận dự thảo",
+     "text": "Đồng tình giữ đăng ký hợp đồng sử dụng nhưng đề nghị đơn giản hóa thủ tục điện tử và đánh giá tác động với doanh nghiệp.",
+     "src": {
+      "t": "Đơn giản hóa thủ tục sở hữu trí tuệ phải đi đôi với bảo đảm quyền lợi (24/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/don-gian-hoa-thu-tuc-so-huu-tri-tue-phai-di-doi-voi-bao-dam-quyen-loi-10440354.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Luật sư Phạm Vũ Khánh Toàn, Luật sư điều hành, Pham & Associates, bình luận dự thảo ngày 24/9/2026",
+     "text": "Tách hiệu lực hợp đồng khỏi đăng ký có thể giảm chậm trễ, nhưng bên thứ ba vẫn cần sổ đăng ký tin cậy, tra cứu được và có dấu thời gian.",
+     "src": {
+      "t": "How is Vietnam’s IP Law being redesigned? (24/9/2026) – Pham & Associates",
+      "u": "https://pham.com.vn/en/news-and-event/how-is-vietnams-ip-law-being-redesigned.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nhận xét của bản tin",
+     "text": "Câu chữ khoản 2 Điều 148 về giá trị với bên thứ ba vẫn giữ như cũ, không tiếp thu đề xuất dùng thuật ngữ đối kháng của Bộ luật Dân sự; cách hiểu hậu quả của việc không đăng ký li-xăng sáng chế, kiểu dáng (ví dụ khi chủ sở hữu chuyển nhượng quyền cho người khác) vẫn để ngỏ.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với doanh nghiệp có vốn đầu tư nước ngoài nhận li-xăng sáng chế, kiểu dáng từ công ty mẹ, việc chưa đăng ký hợp đồng có thể làm bên nhận li-xăng mất vị thế trước bên nhận chuyển nhượng sau này; hợp đồng li-xăng nhãn hiệu thì không cần đăng ký.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát danh mục hợp đồng li-xăng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí của công ty mục tiêu: hợp đồng nào chưa đăng ký thì đánh giá rủi ro với bên thứ ba và đặt điều kiện đăng ký trước khi hoàn tất giao dịch.",
+    "Trong giao dịch mua quyền sở hữu công nghiệp: yêu cầu bên bán công bố mọi li-xăng hiện hữu (kể cả li-xăng nhãn hiệu không đăng ký) vì li-xăng gắn với quyền và có thể chấm dứt khi quyền của bên giao chấm dứt."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 160/2026/VBHN-LQ-VPQH ngày 29/9/2026 Luật Sở hữu trí tuệ (Công báo số 540 ngày 06/10/2026; bản Công báo đăng trên Thư viện Pháp luật)",
+     "u": "https://cdn.thuvienphapluat.vn/uploads/tintuc/2026/10/07/V%C4%83n-b%E1%BA%A3n-h%E1%BB%A3p-nh%E1%BA%A5t-160-2026-VBHN-LQ-VPQH.pdf"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Giám định sở hữu trí tuệ: bỏ điều kiện kinh doanh, giấy chứng nhận tổ chức và thẻ giám định viên, thay bằng nghĩa vụ thông báo và nguyên tắc độc lập",
+   "article": "Điều 201 Luật Sở hữu trí tuệ (sửa đổi bởi khoản 20 Điều 1 Luật số 61/2026/QH16); khoản 6, 7 Điều 220",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 201 (sau Luật số 131/2025/QH15): tổ chức giám định phải là doanh nghiệp, hợp tác xã, đơn vị sự nghiệp công lập hoặc tổ chức hành nghề luật sư có ít nhất một giám định viên có thẻ; tổ chức hành nghề luật sư nước ngoài không được kinh doanh dịch vụ này. Thẻ giám định viên chỉ cấp cho công dân Việt Nam thường trú tại Việt Nam, có trình độ đại học đúng chuyên ngành và đủ 5 năm hoạt động chuyên môn kèm khóa đào tạo nghiệp vụ, hoặc 15 năm giải quyết tranh chấp tại Tòa án, trọng tài hoặc hỗ trợ giám định. Từ 01/7/2026, Nghị quyết 66.17/2026/NQ-CP đã đưa giám định sở hữu trí tuệ ra khỏi danh mục ngành, nghề kinh doanh có điều kiện.",
+   "new": "Cá nhân có năng lực hành vi dân sự đầy đủ hoặc tổ chức được thành lập hợp pháp đều được giám định (khoản 1). Không được giám định khi có quyền, lợi ích liên quan đến đối tượng, vụ việc hoặc không bảo đảm độc lập, khách quan (khoản 4). Phải thông báo bằng văn bản cho cơ quan nhà nước có thẩm quyền trong 10 ngày làm việc kể từ khi bắt đầu hoạt động và khi thay đổi thông tin; cơ quan công bố trên trang điện tử trong 10 ngày làm việc (khoản 5). Kết luận giám định là một nguồn chứng cứ, không kết luận về hành vi xâm phạm hay tranh chấp (khoản 6). Chuyển tiếp: tổ chức, cá nhân đã được ghi nhận hoặc cấp thẻ không phải thông báo; tổ chức hoạt động từ 01/7/2026 theo Nghị quyết 66.17/2026/NQ-CP phải thông báo trong 30 ngày kể từ 01/3/2027.",
+   "reason": {
+    "text": "Luật hóa việc cắt giảm điều kiện kinh doanh đã thực hiện theo Nghị quyết 66.17/2026/NQ-CP (15/5/2026) và Luật sửa đổi Luật Đầu tư 2026; kiểm soát chất lượng chuyển sang hậu kiểm, nghĩa vụ thông tin và tự chịu trách nhiệm.",
+    "src": [
+     {
+      "t": "Sửa Luật Sở hữu trí tuệ: bỏ điều kiện kinh doanh, cần giải pháp kiểm soát hiệu quả giám định (24/10/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/sua-luat-so-huu-tri-tue-bo-dieu-kien-kinh-doanh-can-giai-phap-kiem-soat-hieu-qua-giam-dinh-post1143982.vnp"
+     },
+     {
+      "t": "Bộ trưởng Bộ Khoa học và Công nghệ giải trình 6 nhóm vấn đề đại biểu Quốc hội quan tâm (03/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/bo-truong-bo-khoa-hoc-va-cong-nghe-giai-trinh-6-nhom-van-de-dai-bieu-quoc-hoi-quan-tam-479632.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Ủy ban Pháp luật và Tư pháp của Quốc hội (Chủ nhiệm Phan Chí Hiếu), báo cáo thẩm tra ngày 24/10/2026, khi thảo luận dự thảo",
+     "text": "Bỏ điều kiện khi chưa có cơ chế hậu kiểm rõ ràng có thể ảnh hưởng chất lượng, độ tin cậy của kết luận; kết luận khác nhau về cùng vụ việc gây khó cho cơ quan nhà nước.",
+     "src": {
+      "t": "Đề xuất bỏ điều kiện kinh doanh giám định sở hữu trí tuệ (24/10/2026) – Báo Sài Gòn Giải Phóng",
+      "u": "https://www.sggp.org.vn/de-xuat-bo-dieu-kien-kinh-doanh-giam-dinh-so-huu-tri-tue-post878213.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Trần Anh Tuấn (Đoàn Thành phố Hồ Chí Minh), thảo luận tổ ngày 24/10/2026, khi thảo luận dự thảo",
+     "text": "Cảnh báo xung đột lợi ích khi một tổ chức vừa tư vấn, đại diện một bên vừa giám định chính vụ việc; đề nghị nguyên tắc công khai xung đột lợi ích và tránh tạo điều kiện kinh doanh mới qua văn bản hướng dẫn.",
+     "src": {
+      "t": "Sửa đổi Luật Sở hữu trí tuệ: đã có một số cải cách thực chất nhưng phạm vi còn hẹp (24/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/sua-doi-luat-so-huu-tri-tue-da-co-mot-so-cai-cach-thuc-chat-nhung-pham-vi-con-hep-10440289.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Thành Trung (Đoàn Thành phố Hải Phòng), phát biểu tại hội trường ngày 03/11/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị luật hóa ngay trong Điều 201 các nguyên tắc độc lập, giải trình phương pháp, trách nhiệm với kết luận sai và cơ chế giám định lại.",
+     "src": {
+      "t": "Luật hóa các nguyên tắc cốt lõi về tính độc lập, trách nhiệm đối với kết luận giám định (03/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/luat-hoa-cac-nguyen-tac-cot-loi-ve-tinh-doc-lap-trach-nhiem-doi-voi-ket-luan-giam-dinh-10441645.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Luật sư Phạm Vũ Khánh Toàn, Pham & Associates, bình luận dự thảo ngày 24/9/2026",
+     "text": "Đánh giá đây là bước chuyển từ kiểm soát đầu vào sang minh bạch và trách nhiệm sau; kết luận giám định nên là chứng cứ, không thay phán quyết.",
+     "src": {
+      "t": "How is Vietnam’s IP Law being redesigned? (24/9/2026) – Pham & Associates",
+      "u": "https://pham.com.vn/en/news-and-event/how-is-vietnams-ip-law-being-redesigned.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Khoản 6 Điều 201 nay ghi rõ kết luận giám định chỉ là một nguồn chứng cứ; sàn thương mại điện tử và chủ nhãn hiệu xử lý hàng giả trên sàn sẽ phải thẩm định uy tín, tính độc lập của đơn vị giám định thay vì dựa vào thẻ giám định viên.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Khi dùng kết luận giám định để yêu cầu sàn thương mại điện tử gỡ hàng hoặc khởi kiện: chọn đơn vị đã thông báo hoạt động, kiểm tra xung đột lợi ích và yêu cầu nêu rõ phương pháp.",
+    "Đơn vị tư vấn, công ty luật đang cung cấp dịch vụ giám định từ 01/7/2026 mà chưa có thẻ: nộp thông báo trước 31/3/2027 (30 ngày kể từ 01/3/2027)."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 160/2026/VBHN-LQ-VPQH ngày 29/9/2026 Luật Sở hữu trí tuệ (Công báo số 540 ngày 06/10/2026; bản Công báo đăng trên Thư viện Pháp luật)",
+     "u": "https://cdn.thuvienphapluat.vn/uploads/tintuc/2026/10/07/V%C4%83n-b%E1%BA%A3n-h%E1%BB%A3p-nh%E1%BA%A5t-160-2026-VBHN-LQ-VPQH.pdf"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Quản lý nhà nước: chuyển quyền đối với giống cây trồng từ Bộ Nông nghiệp và Môi trường sang Bộ Khoa học và Công nghệ; Bộ Khoa học và Công nghệ là cơ quan đầu mối",
+   "article": "Khoản 2, 3, 5 Điều 11 Luật Sở hữu trí tuệ (sửa đổi bởi khoản 1 Điều 1 Luật số 61/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Khoản 2 Điều 11 (văn bản hợp nhất 160/2026/VBHN-LQ-VPQH): Bộ Khoa học và Công nghệ chủ trì, phối hợp với Bộ Văn hóa, Thể thao và Du lịch và Bộ Nông nghiệp và Môi trường quản lý nhà nước về sở hữu trí tuệ, trực tiếp quản lý quyền sở hữu công nghiệp; Bộ Văn hóa, Thể thao và Du lịch quản lý quyền tác giả, quyền liên quan; Bộ Nông nghiệp và Môi trường quản lý quyền đối với giống cây trồng.",
+   "new": "Bộ Khoa học và Công nghệ là cơ quan đầu mối giúp Chính phủ thống nhất quản lý nhà nước về sở hữu trí tuệ, trực tiếp quản lý quyền sở hữu công nghiệp và quyền đối với giống cây trồng; Bộ Văn hóa, Thể thao và Du lịch quản lý quyền tác giả và quyền liên quan. Khoản 3, 5 điều chỉnh tương ứng trách nhiệm phối hợp và thẩm quyền quy định chi tiết của Chính phủ. Nhiều điều về giống cây trồng giao Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết.",
+   "reason": {
+    "text": "Tinh gọn đầu mối, giảm chồng chéo, dùng chung hạ tầng dữ liệu; Ủy ban Pháp luật và Tư pháp tán thành và đề nghị luật ghi rõ Bộ Khoa học và Công nghệ là cơ quan đầu mối.",
+    "src": [
+     {
+      "t": "Sửa Luật Sở hữu trí tuệ: bỏ điều kiện kinh doanh, cần giải pháp kiểm soát hiệu quả giám định (24/10/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/sua-luat-so-huu-tri-tue-bo-dieu-kien-kinh-doanh-can-giai-phap-kiem-soat-hieu-qua-giam-dinh-post1143982.vnp"
+     },
+     {
+      "t": "Đề xuất bỏ 18 thủ tục về sở hữu trí tuệ (24/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/de-xuat-bo-18-thu-tuc-ve-so-huu-tri-tue-5136315.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Ủy ban Pháp luật và Tư pháp của Quốc hội, báo cáo thẩm tra ngày 24/10/2026, khi thảo luận dự thảo",
+     "text": "Tán thành chuyển trách nhiệm quản lý quyền đối với giống cây trồng sang Bộ Khoa học và Công nghệ để tinh gọn đầu mối.",
+     "src": {
+      "t": "Sửa Luật Sở hữu trí tuệ: bỏ điều kiện kinh doanh, cần giải pháp kiểm soát hiệu quả giám định (24/10/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/sua-luat-so-huu-tri-tue-bo-dieu-kien-kinh-doanh-can-giai-phap-kiem-soat-hieu-qua-giam-dinh-post1143982.vnp"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Thị Minh Tú (Đoàn Nghệ An), thảo luận tổ ngày 24/10/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị phân định trách nhiệm với các bộ, ngành và xử lý vướng mắc với khoản 4 Điều 13 Luật Trồng trọt.",
+     "src": {
+      "t": "Đơn giản hóa thủ tục sở hữu trí tuệ phải đi đôi với bảo đảm quyền lợi (24/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/don-gian-hoa-thu-tuc-so-huu-tri-tue-phai-di-doi-voi-bao-dam-quyen-loi-10440354.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Thành Trung (Đoàn Thành phố Hải Phòng), phát biểu tại hội trường ngày 03/11/2026, khi thảo luận dự thảo",
+     "text": "Yêu cầu bàn giao hồ sơ, dữ liệu, kết quả khảo nghiệm liên tục, không phát sinh thủ tục hay nghĩa vụ mới cho hồ sơ đang giải quyết.",
+     "src": {
+      "t": "Luật hóa các nguyên tắc cốt lõi về tính độc lập, trách nhiệm đối với kết luận giám định (03/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/luat-hoa-cac-nguyen-tac-cot-loi-ve-tinh-doc-lap-trach-nhiem-doi-voi-ket-luan-giam-dinh-10441645.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Một đầu mối cho cả sáng chế, nhãn hiệu và giống cây trồng thuận lợi cho thẩm định M&A doanh nghiệp nông nghiệp, giống cây trồng có vốn đầu tư nước ngoài; nhưng công nhận lưu hành giống vẫn theo Luật Trồng trọt, nên vẫn phải làm việc với hai bộ.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Doanh nghiệp giống cây trồng: theo dõi văn bản của Bộ Khoa học và Công nghệ thay thế thông tư cũ về hồ sơ, phí, lệ phí; cập nhật địa chỉ nộp hồ sơ từ 01/3/2027."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 160/2026/VBHN-LQ-VPQH ngày 29/9/2026 Luật Sở hữu trí tuệ (Công báo số 540 ngày 06/10/2026; bản Công báo đăng trên Thư viện Pháp luật)",
+     "u": "https://cdn.thuvienphapluat.vn/uploads/tintuc/2026/10/07/V%C4%83n-b%E1%BA%A3n-h%E1%BB%A3p-nh%E1%BA%A5t-160-2026-VBHN-LQ-VPQH.pdf"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Chuyển nhượng quyền đối với giống cây trồng: bỏ đăng ký hợp đồng, chủ bằng mới được xác lập khi cơ quan ghi nhận sửa đổi Bằng bảo hộ",
+   "article": "Khoản 1, 3, 5 Điều 194; khoản 1, 1a, 3 Điều 172 Luật Sở hữu trí tuệ (sửa đổi, bổ sung bởi khoản 8, 19 Điều 1 Luật số 61/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Điều 194 (văn bản hợp nhất 160/2026/VBHN-LQ-VPQH): chuyển nhượng là chuyển toàn bộ quyền; bên nhận trở thành chủ bằng kể từ ngày hợp đồng chuyển nhượng được đăng ký tại cơ quan quản lý nhà nước; quyền thuộc đồng sở hữu phải được tất cả đồng chủ sở hữu đồng ý; hợp đồng phải lập bằng văn bản. Điều 172 chỉ cho sửa sai sót tên, địa chỉ và cấp lại Bằng bảo hộ khi mất, hỏng.",
+   "new": "Hợp đồng chuyển nhượng có hiệu lực giữa các bên theo pháp luật dân sự; việc chuyển nhượng có hiệu lực kể từ khi cơ quan quản lý nhà nước ghi nhận sửa đổi thông tin Bằng bảo hộ, bên nhận có quyền của chủ bằng từ thời điểm đó (khoản 3 Điều 194). Bên nhận hoặc bên chuyển nhượng được yêu cầu sửa đổi thông tin chủ bằng, có nộp phí, lệ phí (khoản 1a Điều 172). Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết. Chuyển tiếp: hồ sơ đăng ký chuyển nhượng nộp trước 01/3/2027 xử lý theo luật tại thời điểm nộp; tranh chấp về hiệu lực hợp đồng xác lập trước 01/3/2027 áp dụng luật tại thời điểm giao kết.",
+   "reason": {
+    "text": "Đồng bộ với cơ chế chuyển nhượng quyền sở hữu công nghiệp, cắt giảm thủ tục đăng ký hợp đồng chuyển nhượng quyền đối với giống cây trồng.",
+    "src": [
+     {
+      "t": "Đề xuất bỏ 18 thủ tục về sở hữu trí tuệ (24/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/de-xuat-bo-18-thu-tuc-ve-so-huu-tri-tue-5136315.html"
+     },
+     {
+      "t": "Sửa Luật Sở hữu trí tuệ: bỏ điều kiện kinh doanh, cần giải pháp kiểm soát hiệu quả giám định (24/10/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/sua-luat-so-huu-tri-tue-bo-dieu-kien-kinh-doanh-can-giai-phap-kiem-soat-hieu-qua-giam-dinh-post1143982.vnp"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Báo Đại biểu Nhân dân, tin Quốc hội thông qua luật ngày 21/11/2026",
+     "text": "Ghi nhận thủ tục đăng ký hợp đồng chuyển nhượng quyền sở hữu công nghiệp và quyền đối với giống cây trồng nằm trong 18 thủ tục được bãi bỏ.",
+     "src": {
+      "t": "Quốc hội thông qua Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ, bãi bỏ 18 thủ tục hành chính (21/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-so-huu-tri-tue-bai-bo-18-thu-tuc-hanh-chinh-10444441.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Vũ Trung (Đoàn Thành phố Hồ Chí Minh), thảo luận tổ ngày 24/10/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị bảo mật hợp đồng chuyển giao, cho nộp bản trích lục thay toàn bộ hợp đồng và đặt thời hạn xử lý hồ sơ ngay trong luật.",
+     "src": {
+      "t": "Sửa đổi Luật Sở hữu trí tuệ: đã có một số cải cách thực chất nhưng phạm vi còn hẹp (24/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/sua-doi-luat-so-huu-tri-tue-da-co-mot-so-cai-cach-thuc-chat-nhung-pham-vi-con-hep-10440289.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Khi mua doanh nghiệp giống cây trồng, giá trị thường nằm ở Bằng bảo hộ giống; với giao dịch mua tài sản, cần tính thời gian chờ ghi nhận vào lịch hoàn tất vì trước thời điểm ghi nhận bên mua chưa có quyền của chủ bằng.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Thẩm định M&A doanh nghiệp giống: đối chiếu chủ bằng trên Sổ đăng ký quốc gia, tình trạng nộp lệ phí duy trì và mọi hợp đồng chuyển nhượng chưa được ghi nhận."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 160/2026/VBHN-LQ-VPQH ngày 29/9/2026 Luật Sở hữu trí tuệ (Công báo số 540 ngày 06/10/2026; bản Công báo đăng trên Thư viện Pháp luật)",
+     "u": "https://cdn.thuvienphapluat.vn/uploads/tintuc/2026/10/07/V%C4%83n-b%E1%BA%A3n-h%E1%BB%A3p-nh%E1%BA%A5t-160-2026-VBHN-LQ-VPQH.pdf"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Tạm đình chỉ tự động Bằng bảo hộ giống cây trồng khi không nộp lệ phí duy trì; phục hồi khi nộp đủ",
+   "article": "Điều 170; khoản 3 Điều 169; khoản 3 Điều 188 Luật Sở hữu trí tuệ (sửa đổi bởi khoản 7, 21 Điều 1 Luật số 61/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 170 (văn bản hợp nhất 160/2026/VBHN-LQ-VPQH) chỉ có cơ chế đình chỉ hiệu lực Bằng bảo hộ: giống không còn đáp ứng tính đồng nhất, ổn định; chủ bằng không nộp lệ phí duy trì; không cung cấp vật liệu nhân giống; không chịu thay đổi tên giống theo yêu cầu. Việc không nộp lệ phí dẫn đến đình chỉ; chủ bằng có thể đề nghị phục hồi trong thời hạn luật định sau khi khắc phục.",
+   "new": "Bằng bảo hộ tự động bị tạm đình chỉ từ ngày bắt đầu năm hiệu lực mà lệ phí duy trì chưa được nộp, và tiếp tục có hiệu lực khi chủ bằng nộp đủ lệ phí. Trong thời gian tạm đình chỉ, chủ bằng vẫn thực hiện một số quyền theo khoản 1 Điều 170, và khoản 3 Điều 188 dẫn chiếu thêm khoản 1 Điều 170 về tiền đền bù. Bằng bị đình chỉ nếu không nộp lệ phí trong 6 tháng kể từ khi bị tạm đình chỉ, cùng các căn cứ khác; quyết định được công bố trên Công báo trong 30 ngày.",
+   "reason": {
+    "text": "Đơn giản hóa thủ tục và phù hợp Công ước UPOV, theo giải trình của Bộ trưởng Bộ Khoa học và Công nghệ.",
+    "src": [
+     {
+      "t": "Bộ trưởng Bộ Khoa học và Công nghệ giải trình 6 nhóm vấn đề đại biểu Quốc hội quan tâm (03/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/bo-truong-bo-khoa-hoc-va-cong-nghe-giai-trinh-6-nhom-van-de-dai-bieu-quoc-hoi-quan-tam-479632.html"
+     },
+     {
+      "t": "10 điểm mới của Luật Sở hữu trí tuệ sửa đổi 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/10-diem-moi-luat-so-huu-tri-tue-sua-doi-2026-883-116918-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Bùi Văn Dũng (Đoàn Thanh Hóa), phát biểu tại hội trường ngày 03/11/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị bổ sung nhắc hạn nộp lệ phí bằng phương tiện điện tử (khoản 3 Điều 170) và xem xét lại thời hạn khắc phục sau đình chỉ (khoản 5 Điều 170).",
+     "src": {
+      "t": "Tháo gỡ vướng mắc về thủ tục, bảo vệ thành quả của người sáng tạo (03/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/thao-go-vuong-mac-ve-thu-tuc-bao-ve-thanh-qua-cua-nguoi-sang-tao-10441634.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Tạm đình chỉ diễn ra tự động, không cần quyết định riêng; khi thẩm định M&A, tình trạng nộp lệ phí từng năm trở thành điểm kiểm tra bắt buộc, vì một năm quên nộp có thể dẫn tới đình chỉ sau 6 tháng.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Lập lịch theo dõi lệ phí duy trì Bằng bảo hộ giống cây trồng theo năm hiệu lực; đưa vào cam kết của bên bán rằng mọi lệ phí đã nộp đủ."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 160/2026/VBHN-LQ-VPQH ngày 29/9/2026 Luật Sở hữu trí tuệ (Công báo số 540 ngày 06/10/2026; bản Công báo đăng trên Thư viện Pháp luật)",
+     "u": "https://cdn.thuvienphapluat.vn/uploads/tintuc/2026/10/07/V%C4%83n-b%E1%BA%A3n-h%E1%BB%A3p-nh%E1%BA%A5t-160-2026-VBHN-LQ-VPQH.pdf"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Thủ tục cấp Bằng bảo hộ giống cây trồng: công bố đơn trong 30 ngày trên Công báo, cho người nộp đơn tự khảo nghiệm DUS, liệt kê 5 trường hợp từ chối",
+   "article": "Điều 176, 177, 178, 181, 182 Luật Sở hữu trí tuệ (sửa đổi bởi khoản 12–16, 21 Điều 1 Luật số 61/2026/QH16); khoản 8 Điều 220",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Điều 177: đơn được chấp nhận phải công bố trên tạp chí chuyên ngành trong 90 ngày kể từ ngày chấp nhận. Điều 178: thẩm định tính mới, tên gọi và kết quả khảo nghiệm kỹ thuật (tính khác biệt, đồng nhất, ổn định – DUS); khảo nghiệm do cơ quan nhà nước hoặc tổ chức, cá nhân đủ năng lực theo quy định của Bộ Nông nghiệp và Môi trường thực hiện, luật quy định trực tiếp thời hạn thẩm định kết quả. Điều 182: từ chối khi không đáp ứng điều kiện tại Điều 176, 178, kèm trình tự thông báo dự định từ chối.",
+   "new": "Đơn hợp lệ về hình thức được công bố trên Công báo về giống cây trồng trong 30 ngày kể từ ngày được coi là hợp lệ; ngày công bố là mốc để người thứ ba gửi ý kiến (Điều 177, 181). Khảo nghiệm DUS có thể do người nộp đơn, tổ chức, cá nhân khác hoặc cơ quan nhà nước thực hiện, kể cả cơ quan bảo hộ của thành viên UPOV; cơ quan có thể dùng kết quả đã có (Điều 178), và quy định này áp dụng cả cho đơn đã nộp nhưng chưa nộp kết quả DUS trước 01/3/2027. Điều 182 liệt kê 5 trường hợp từ chối: không đủ điều kiện bảo hộ; người nộp không có quyền đăng ký; không phải người nộp đơn hợp lệ sớm nhất; đơn nộp cùng ngày không thỏa thuận được và không phải người chọn tạo đầu tiên; đơn không hợp lệ.",
+   "reason": {
+    "text": "Lược bỏ quy định chi tiết về hồ sơ, trình tự xác lập quyền để giao Bộ trưởng Bộ Khoa học và Công nghệ quy định; rút ngắn thời hạn công bố đơn từ 90 xuống 30 ngày.",
+    "src": [
+     {
+      "t": "Sửa Luật Sở hữu trí tuệ: bỏ điều kiện kinh doanh, cần giải pháp kiểm soát hiệu quả giám định (24/10/2026) – VietnamPlus",
+      "u": "https://www.vietnamplus.vn/sua-luat-so-huu-tri-tue-bo-dieu-kien-kinh-doanh-can-giai-phap-kiem-soat-hieu-qua-giam-dinh-post1143982.vnp"
+     },
+     {
+      "t": "Đề xuất bỏ 18 thủ tục về sở hữu trí tuệ (24/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/de-xuat-bo-18-thu-tuc-ve-so-huu-tri-tue-5136315.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Bùi Văn Dũng (Đoàn Thanh Hóa), phát biểu tại hội trường ngày 03/11/2026, khi thảo luận dự thảo",
+     "text": "Đánh giá tích cực việc cho người đăng ký tự khảo nghiệm, nêu kinh nghiệm Singapore chấp nhận báo cáo khảo nghiệm của thành viên UPOV khác.",
+     "src": {
+      "t": "Tháo gỡ vướng mắc về thủ tục, bảo vệ thành quả của người sáng tạo (03/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/thao-go-vuong-mac-ve-thu-tuc-bao-ve-thanh-qua-cua-nguoi-sang-tao-10441634.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Thị Minh Tú (Đoàn Nghệ An), thảo luận tổ ngày 24/10/2026, khi thảo luận dự thảo",
+     "text": "Tự khảo nghiệm không được coi là tự xác nhận đủ điều kiện bảo hộ; cơ quan quản lý vẫn phải đánh giá kết quả.",
+     "src": {
+      "t": "Đơn giản hóa thủ tục sở hữu trí tuệ phải đi đôi với bảo đảm quyền lợi (24/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/don-gian-hoa-thu-tuc-so-huu-tri-tue-phai-di-doi-voi-bao-dam-quyen-loi-10440354.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Nguyễn Vũ Trung (Đoàn Thành phố Hồ Chí Minh), thảo luận tổ ngày 24/10/2026, khi thảo luận dự thảo",
+     "text": "Cho rằng phạm vi cải cách còn hẹp, thiếu thời hạn xử lý có chế tài và đề nghị công khai thời gian xử lý trung bình, hồ sơ tồn đọng.",
+     "src": {
+      "t": "Sửa đổi Luật Sở hữu trí tuệ: đã có một số cải cách thực chất nhưng phạm vi còn hẹp (24/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/sua-doi-luat-so-huu-tri-tue-da-co-mot-so-cai-cach-thuc-chat-nhung-pham-vi-con-hep-10440289.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Doanh nghiệp giống có vốn đầu tư nước ngoài có thể dùng kết quả DUS đã có tại nước thành viên UPOV, rút ngắn thời gian đưa giống mới vào Việt Nam; quy trình chi tiết chuyển xuống văn bản của Bộ trưởng nên cần theo dõi.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Doanh nghiệp giống có công ty mẹ ở nước thành viên UPOV: chuẩn bị bộ kết quả DUS sẵn có để nộp kèm đơn tại Việt Nam.",
+    "Với đơn đang chờ: kiểm tra đã nộp kết quả DUS chưa để áp dụng cơ chế khảo nghiệm mới từ 01/3/2027."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 160/2026/VBHN-LQ-VPQH ngày 29/9/2026 Luật Sở hữu trí tuệ (Công báo số 540 ngày 06/10/2026; bản Công báo đăng trên Thư viện Pháp luật)",
+     "u": "https://cdn.thuvienphapluat.vn/uploads/tintuc/2026/10/07/V%C4%83n-b%E1%BA%A3n-h%E1%BB%A3p-nh%E1%BA%A5t-160-2026-VBHN-LQ-VPQH.pdf"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "topic": "Mở rộng quyền của chủ bằng: định nghĩa giống có nguồn gốc chủ yếu (EDV) bằng 3 điều kiện cộng gộp",
+   "article": "Điều 187 Luật Sở hữu trí tuệ (sửa đổi bởi khoản 18 Điều 1 Luật số 61/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Điều 187 (văn bản hợp nhất 160/2026/VBHN-LQ-VPQH): quyền của chủ bằng mở rộng sang giống có nguồn gốc chủ yếu từ giống được bảo hộ (giống vẫn giữ phần lớn biểu hiện các tính trạng của giống gốc), trừ khi giống được bảo hộ lại có nguồn gốc chủ yếu từ giống khác; giống không khác biệt rõ ràng; và giống mà việc sản xuất cần dùng lặp lại giống được bảo hộ.",
+   "new": "Giữ ba nhóm giống được mở rộng quyền, nhưng giống có nguồn gốc chủ yếu phải đồng thời: (a) được tạo ra chủ yếu từ giống ban đầu hoặc từ giống cũng có nguồn gốc chủ yếu từ giống ban đầu và giữ các tính trạng chủ yếu do kiểu gen của giống ban đầu quyết định; (b) khác biệt rõ ràng với giống ban đầu; (c) phù hợp với giống ban đầu về biểu hiện các tính trạng chủ yếu, trừ khác biệt do quá trình tạo giống. Giữ ngoại lệ khi giống được bảo hộ lại có nguồn gốc chủ yếu từ giống khác. Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết.",
+   "reason": {
+    "text": "Phù hợp Công ước UPOV và làm rõ phạm vi quyền, theo giải trình của cơ quan soạn thảo.",
+    "src": [
+     {
+      "t": "Bộ trưởng Bộ Khoa học và Công nghệ giải trình 6 nhóm vấn đề đại biểu Quốc hội quan tâm (03/11/2026) – Báo Công Thương",
+      "u": "https://congthuong.vn/bo-truong-bo-khoa-hoc-va-cong-nghe-giai-trinh-6-nhom-van-de-dai-bieu-quoc-hoi-quan-tam-479632.html"
+     },
+     {
+      "t": "Đề xuất bỏ 18 thủ tục về sở hữu trí tuệ (24/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/de-xuat-bo-18-thu-tuc-ve-so-huu-tri-tue-5136315.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Luật sư Phạm Vũ Khánh Toàn, Pham & Associates, bình luận dự thảo ngày 24/9/2026",
+     "text": "Các khái niệm “nguồn gốc chủ yếu” và “khác biệt rõ ràng” cần tiêu chuẩn kỹ thuật chính xác để bảo vệ đầu tư chọn tạo mà không cản nghiên cứu, cạnh tranh hợp pháp.",
+     "src": {
+      "t": "How is Vietnam’s IP Law being redesigned? (24/9/2026) – Pham & Associates",
+      "u": "https://pham.com.vn/en/news-and-event/how-is-vietnams-ip-law-being-redesigned.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Pháp luật và Tư pháp của Quốc hội, báo cáo thẩm tra ngày 24/10/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị đánh giá kỹ việc áp dụng quy định mới về quyền đối với giống cho các Bằng bảo hộ đã cấp để bảo vệ người đã đầu tư, khai thác.",
+     "src": {
+      "t": "Đề xuất bỏ 18 thủ tục về sở hữu trí tuệ (24/10/2026) – VnExpress",
+      "u": "https://vnexpress.net/de-xuat-bo-18-thu-tuc-ve-so-huu-tri-tue-5136315.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Khi thẩm định M&A doanh nghiệp chọn tạo giống, cần rà soát danh mục giống phát triển từ giống của người khác: định nghĩa mới có thể đưa một số giống vào phạm vi quyền của chủ bằng giống ban đầu, tạo rủi ro phải xin phép hoặc trả phí.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát phả hệ chọn tạo của các giống thương mại chủ lực; nếu xuất phát từ giống được bảo hộ của bên thứ ba, đánh giá theo 3 điều kiện tại Điều 187 và cân nhắc thỏa thuận li-xăng."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất số 160/2026/VBHN-LQ-VPQH ngày 29/9/2026 Luật Sở hữu trí tuệ (Công báo số 540 ngày 06/10/2026; bản Công báo đăng trên Thư viện Pháp luật)",
+     "u": "https://cdn.thuvienphapluat.vn/uploads/tintuc/2026/10/07/V%C4%83n-b%E1%BA%A3n-h%E1%BB%A3p-nh%E1%BA%A5t-160-2026-VBHN-LQ-VPQH.pdf"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Văn bản hợp nhất Luật Sở hữu trí tuệ (Văn phòng Quốc hội, 12/2026, đã hợp nhất Luật số 61/2026/QH16) – datafiles.chinhphu.vn",
+   "o": "Văn phòng Quốc hội (Cổng thông tin điện tử Chính phủ)",
+   "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/184-vbhn-vpqh.signed.pdf"
+  },
+  {
+   "t": "Văn bản hợp nhất số 160/2026/VBHN-LQ-VPQH ngày 29/9/2026 Luật Sở hữu trí tuệ (Công báo số 540 ngày 06/10/2026; bản Công báo đăng trên Thư viện Pháp luật)",
+   "o": "Văn phòng Quốc hội (Công báo)",
+   "u": "https://cdn.thuvienphapluat.vn/uploads/tintuc/2026/10/07/V%C4%83n-b%E1%BA%A3n-h%E1%BB%A3p-nh%E1%BA%A5t-160-2026-VBHN-LQ-VPQH.pdf"
+  },
+  {
+   "t": "Quốc hội thông qua Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ, bãi bỏ 18 thủ tục hành chính (21/11/2026) – Báo Đại biểu Nhân dân",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-so-huu-tri-tue-bai-bo-18-thu-tuc-hanh-chinh-10444441.html"
+  },
+  {
+   "t": "Sửa Luật Sở hữu trí tuệ: bỏ điều kiện kinh doanh, cần giải pháp kiểm soát hiệu quả giám định (24/10/2026) – VietnamPlus",
+   "o": "VietnamPlus (Thông tấn xã Việt Nam)",
+   "u": "https://www.vietnamplus.vn/sua-luat-so-huu-tri-tue-bo-dieu-kien-kinh-doanh-can-giai-phap-kiem-soat-hieu-qua-giam-dinh-post1143982.vnp"
+  },
+  {
+   "t": "Đề xuất bỏ 18 thủ tục về sở hữu trí tuệ (24/10/2026) – VnExpress",
+   "o": "VnExpress",
+   "u": "https://vnexpress.net/de-xuat-bo-18-thu-tuc-ve-so-huu-tri-tue-5136315.html"
+  },
+  {
+   "t": "Bộ trưởng Bộ Khoa học và Công nghệ giải trình 6 nhóm vấn đề đại biểu Quốc hội quan tâm (03/11/2026) – Báo Công Thương",
+   "o": "Báo Công Thương",
+   "u": "https://congthuong.vn/bo-truong-bo-khoa-hoc-va-cong-nghe-giai-trinh-6-nhom-van-de-dai-bieu-quoc-hoi-quan-tam-479632.html"
+  },
+  {
+   "t": "Đã có Luật Sở hữu trí tuệ sửa đổi 2026, số 61/2026/QH16 – LuatVietnam",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/tin-van-ban-moi/da-co-luat-so-huu-tri-tue-sua-doi-2026-so-61-2026-qh16-186-116711-article.html"
+  },
+  {
+   "t": "10 điểm mới của Luật Sở hữu trí tuệ sửa đổi 2026 – LuatVietnam",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/linh-vuc-khac/10-diem-moi-luat-so-huu-tri-tue-sua-doi-2026-883-116918-article.html"
+  },
+  {
+   "t": "Danh sách 38 luật được thông qua tại Kỳ họp thứ 2, Quốc hội khóa XVI – LuatVietnam",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/tin-van-ban-moi/danh-sach-cac-luat-duoc-thong-qua-tai-ky-hop-thu-2-quoc-hoi-xvi-186-115980-article.html"
+  },
+  {
+   "t": "Bản tin cập nhật pháp luật – Nghị quyết 66.18/2026/NQ-CP (7/2026) – KPMG Việt Nam",
+   "o": "KPMG Việt Nam",
+   "u": "https://assets.kpmg.com/content/dam/kpmgsites/vn/pdf/2026/07/legal-alert-resolution-66-18-vi.pdf"
+  },
+  {
+   "t": "How is Vietnam’s IP Law being redesigned? (24/9/2026) – Pham & Associates",
+   "o": "Pham & Associates",
+   "u": "https://pham.com.vn/en/news-and-event/how-is-vietnams-ip-law-being-redesigned.html"
+  },
+  {
+   "t": "Refining Intellectual Property Law: Safeguarding Transactions and Appraisal Quality (04/11/2026, đăng lại tin Báo Chính phủ) – Vietnam IP",
+   "o": "Vietnam IP",
+   "u": "https://vietnamip.com.vn/en/refining-intellectual-property-law-safeguarding-transactions-and-appraisal-quality/"
+  },
+  {
+   "t": "Luật Sở hữu trí tuệ sửa đổi 2026: khơi thông giá trị tài sản trí tuệ của doanh nghiệp (17/12/2026) – Tạp chí Doanh nghiệp và Hội nhập",
+   "o": "Tạp chí Doanh nghiệp và Hội nhập",
+   "u": "https://doanhnghiephoinhap.vn/luat-so-huu-tri-tue-sua-doi-2026-khoi-thong-gia-tri-tai-san-tri-tue-cua-doanh-nghiep-156714.html"
+  }
+ ]
+}
