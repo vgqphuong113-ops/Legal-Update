@@ -1,0 +1,812 @@
+{
+ "date": "2026-12-30",
+ "headline": "Luật Định danh và xác thực điện tử số 43/2026/QH16 (hiệu lực 01/7/2027) lần đầu đưa định danh điện tử lên tầm luật: mở dịch vụ xác thực cho mọi pháp nhân đủ điều kiện chỉ với thông báo trước Bộ Công an (bỏ độc quyền đơn vị Công an), buộc tài khoản giao dịch ngân hàng, chứng khoán, thương mại điện tử, ví điện tử, tài sản số liên kết danh tính quốc gia, cho người bán nước ngoài trên sàn dùng kết quả xác thực nước ngoài và cấp chữ ký số công cộng miễn phí trên VNeID từ 01/3/2027",
+ "summary": "Quốc hội thông qua ngày 20/11/2026 (473/478 đại biểu tham gia biểu quyết tán thành, 94,79%), luật 7 chương 45 điều thay khung Nghị định 69/2024/NĐ-CP và sửa Luật Căn cước, Luật Giao dịch điện tử, Luật Thương mại điện tử, Luật Chuyển đổi số. Với sàn thương mại điện tử và M&A nền tảng số, điểm quan trọng nhất là nghĩa vụ liên kết tài khoản ở tầm luật, điều kiện mới với nhà cung cấp eKYC và tác động tới thị trường chữ ký số.",
+ "labels": [
+  "Quy định hiện hành (Nghị định 69/2024/NĐ-CP sửa đổi bởi Nghị định 320/2026/NĐ-CP; Luật Căn cước; Luật Giao dịch điện tử; Luật Thương mại điện tử)",
+  "Luật số 43/2026/QH16"
+ ],
+ "law": {
+  "name": "Luật Định danh và xác thực điện tử",
+  "number": "43/2026/QH16",
+  "amends": "Luật mới; sửa đổi, bổ sung Luật Căn cước số 26/2023/QH15, Luật Giao dịch điện tử số 20/2023/QH15, Luật Thương mại điện tử số 122/2025/QH15 và Luật Chuyển đổi số (Điều 43); thay thế khung quy định tại Nghị định 69/2024/NĐ-CP (sửa đổi bởi Nghị định 320/2026/NĐ-CP)",
+  "passed": "20/11/2026 – Kỳ họp thứ 2, Quốc hội khóa XVI (473/478 đại biểu tham gia biểu quyết tán thành, 94,79% tổng số đại biểu)",
+  "effective": "01/7/2027; riêng việc cấp chứng thư chữ ký số công cộng của cơ quan quản lý định danh quốc gia từ 01/3/2027",
+  "status": "Đã thông qua, đã có văn bản hợp nhất Luật Căn cước và Luật Thương mại điện tử (bản ký số trên datafiles.chinhphu.vn), chưa có hiệu lực; chờ nghị định hướng dẫn Điều 8, 23, 30, 36",
+  "text_note": "Nội dung Luật số 43/2026/QH16 đối chiếu theo toàn văn trên LuatVietnam (chưa tìm được bản gốc ký số trên cổng chính thống); các điều sửa Luật Căn cước và Luật Thương mại điện tử đối chiếu thêm với văn bản hợp nhất của Văn phòng Quốc hội trên datafiles.chinhphu.vn (chưa ghi số, ngày). Quy định hiện hành theo Nghị định 69/2024/NĐ-CP (toàn văn qua cơ sở dữ liệu VCCI, Thư viện Pháp luật và bài của Bộ Khoa học và Công nghệ); nội dung Nghị định 320/2026/NĐ-CP đối chiếu qua Báo Chính phủ, Báo Pháp luật Việt Nam và Tuổi Trẻ, chưa đọc toàn văn. Chưa đối chiếu được: điều kiện chi tiết về vốn, sở hữu nước ngoài của tổ chức cung cấp dịch vụ (do Chính phủ quy định), nội dung cũ khoản 14–16 Điều 3 Luật Căn cước, sửa đổi Luật Chuyển đổi số. Ý kiến ghi “khi thảo luận dự thảo” là về dự thảo (8 chương 46 điều); số điều trong dự thảo có thể khác bản cuối."
+ },
+ "context": {
+  "text": "Đây là lần đầu định danh và xác thực điện tử được quy định ở tầm luật; trước đó chỉ nằm trong Nghị định 69/2024/NĐ-CP và Nghị định 320/2026/NĐ-CP, với Luật Căn cước 2023 điều chỉnh căn cước điện tử. Bộ Công an chủ trì soạn thảo; Bộ trưởng Lương Tam Quang trình ngày 26/10/2026, Ủy ban Quốc phòng, An ninh và Đối ngoại (Chủ nhiệm Lê Tấn Tới) thẩm tra. Mục tiêu: khuôn khổ thống nhất cho danh tính số, xã hội hóa dịch vụ, xử lý tài khoản ảo và lừa đảo trực tuyến. Luật được thông qua cùng ngày với nhóm luật về an ninh và chuyển đổi số, gồm Luật An ninh dữ liệu.",
+  "src": [
+   {
+    "t": "Đề xuất mở rộng nhóm đối tượng phải định danh điện tử, gồm cả hàng hóa, video... (26/10/2026) – Thanh Niên",
+    "u": "https://thanhnien.vn/de-xuat-mo-rong-nhom-doi-tuong-phai-dinh-danh-dien-tu-gom-ca-hang-hoa-video-185261026095734158.htm"
+   },
+   {
+    "t": "Thẩm tra dự án Luật Định danh và xác thực điện tử (26/10/2026) – Xây dựng chính sách, Cổng Thông tin điện tử Chính phủ",
+    "u": "https://xaydungchinhsach.chinhphu.vn/tham-tra-du-an-luat-dinh-danh-va-xac-thuc-dien-tu-1192610261510589.htm"
+   },
+   {
+    "t": "Xử lý triệt để tài khoản ảo, lừa đảo trực tuyến, ngăn chặn giả mạo sinh trắc học tinh vi (26/10/2026, theo Báo Chính phủ) – CafeF",
+    "u": "https://cafef.vn/xu-ly-triet-de-tai-khoan-ao-lua-dao-truc-tuyen-ngan-chan-gia-mao-sinh-trac-hoc-tinh-vi-188261026134008089.chn"
+   },
+   {
+    "t": "Quốc hội thông qua Luật Định danh và xác thực điện tử (20/11/2026) – Cổng thông tin Cục Cảnh sát quản lý hành chính về trật tự xã hội, Bộ Công an",
+    "u": "https://canhsatquanlyhanhchinh.gov.vn/gioi-thieu/quoc-hoi-thong-qua-luat-dinh-danh-va-xac-thuc-dien-tu-4387"
+   },
+   {
+    "t": "Danh sách 38 luật được thông qua tại Kỳ họp thứ 2, Quốc hội khóa XVI – LuatVietnam",
+    "u": "https://luatvietnam.vn/tin-van-ban-moi/danh-sach-cac-luat-duoc-thong-qua-tai-ky-hop-thu-2-quoc-hoi-xvi-186-115980-article.html"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "94,79%",
+   "l": "tổng số đại biểu Quốc hội tán thành (473/478 đại biểu tham gia biểu quyết), ngày 20/11/2026"
+  },
+  {
+   "v": "7 chương, 45 điều",
+   "l": "quy mô luật, sửa 4 luật khác tại Điều 43"
+  },
+  {
+   "v": "5 nhóm",
+   "l": "đối tượng định danh điện tử: tổ chức, cá nhân; hàng hóa; dữ liệu, tài sản số; sự kiện, giao dịch; địa điểm (Điều 7)"
+  },
+  {
+   "v": "05 năm",
+   "l": "thời hạn tối thiểu lưu nhật ký xác thực và lưu danh tính tự chủ sau khi hết hiệu lực (Điều 14, 28)"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "01/7/2024",
+   "l": "Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử có hiệu lực"
+  },
+  {
+   "d": "28/9/2026",
+   "l": "Nghị định 320/2026/NĐ-CP sửa Nghị định 69/2024 có hiệu lực (liên kết tài khoản 11 lĩnh vực)"
+  },
+  {
+   "d": "26/10/2026",
+   "l": "Chính phủ trình dự án luật tại Kỳ họp thứ 2"
+  },
+  {
+   "d": "20/11/2026",
+   "l": "Quốc hội thông qua Luật số 43/2026/QH16"
+  },
+  {
+   "d": "31/12/2026",
+   "l": "Hạn liên kết VNeID với tài khoản tạo trước 28/9/2026 ở 11 lĩnh vực (theo Nghị định 320/2026)"
+  },
+  {
+   "d": "01/3/2027",
+   "l": "Cơ quan quản lý định danh quốc gia bắt đầu cấp chứng thư chữ ký số công cộng (khoản 2 Điều 44)"
+  },
+  {
+   "d": "30/6/2027",
+   "l": "Hạn liên kết VNeID với tài khoản ngân hàng tạo trước 28/9/2026 (theo Nghị định 320/2026)"
+  },
+  {
+   "d": "01/7/2027",
+   "l": "Hiệu lực chung của Luật số 43/2026/QH16 và các sửa đổi Luật Căn cước, Luật Thương mại điện tử"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Mở thị trường dịch vụ định danh, xác thực điện tử: từ “chỉ đơn vị Công an” sang mọi pháp nhân đủ điều kiện, chuyển từ xin giấy xác nhận sang thông báo trước",
+   "article": "Khoản 2 Điều 8; Điều 36, 37, 40 Luật số 43/2026/QH16",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Dịch vụ xác thực điện tử là ngành, nghề kinh doanh có điều kiện (Điều 22 Nghị định 69/2024/NĐ-CP). Tổ chức cung cấp dịch vụ phải là đơn vị sự nghiệp công lập hoặc doanh nghiệp trong Công an nhân dân; người đứng đầu hoặc người đại diện theo pháp luật là công dân Việt Nam thường trú tại Việt Nam; có nhân sự trình độ đại học về an toàn thông tin, công nghệ thông tin hoặc điện tử viễn thông; thiết bị đặt tại Việt Nam và được kiểm định (Điều 23). Phải được Bộ Công an cấp Giấy xác nhận đủ điều kiện, thời hạn thẩm định 30 ngày, có lấy ý kiến các bộ; bị thu hồi khi không hoạt động liên tục từ 06 tháng, giải thể, phá sản hoặc không khắc phục vi phạm về dữ liệu, an ninh mạng (Điều 26).",
+   "new": "Định danh các đối tượng ngoài nhóm Nhà nước bắt buộc được giao cho tổ chức đáp ứng điều kiện tại Điều 36, theo nhu cầu của chủ thể và bên sử dụng dịch vụ (khoản 2 Điều 8). Điều kiện: thành lập hợp pháp tại Việt Nam, có tư cách pháp nhân và năng lực tài chính; hệ thống kỹ thuật đạt tiêu chuẩn quốc gia; nhân sự chuyên môn; cơ chế bảo vệ dữ liệu, phương án ứng phó sự cố và bảo đảm liên tục; bảo hiểm trách nhiệm; kết nối với Hệ thống định danh và xác thực điện tử; thông báo cho Bộ Công an trước khi cung cấp dịch vụ. Riêng xác thực trong cơ sở dữ liệu quốc gia hoặc chuyên ngành vẫn chỉ do đơn vị sự nghiệp công lập hoặc doanh nghiệp nhà nước thực hiện. Khi chấm dứt hoạt động phải thông báo trước 30 ngày và chuyển giao dữ liệu; Bộ Công an có thể chỉ định bên nhận nếu các bên không thỏa thuận được (Điều 37). Chính phủ quy định chi tiết.",
+   "reason": {
+    "text": "Chính phủ trình chủ trương xã hội hóa: tổ chức đủ điều kiện được cung cấp dịch vụ định danh, xác thực theo nhu cầu, Nhà nước giữ phần đối tượng cốt lõi. Ủy ban Quốc phòng, An ninh và Đối ngoại nhất trí xã hội hóa nhưng đề nghị có khung tiêu chuẩn kỹ thuật tối thiểu và trách nhiệm bồi thường.",
+    "src": [
+     {
+      "t": "Đề xuất mở rộng nhóm đối tượng phải định danh điện tử, gồm cả hàng hóa, video... (26/10/2026) – Thanh Niên",
+      "u": "https://thanhnien.vn/de-xuat-mo-rong-nhom-doi-tuong-phai-dinh-danh-dien-tu-gom-ca-hang-hoa-video-185261026095734158.htm"
+     },
+     {
+      "t": "Thẩm tra dự án Luật Định danh và xác thực điện tử (26/10/2026) – Xây dựng chính sách, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/tham-tra-du-an-luat-dinh-danh-va-xac-thuc-dien-tu-1192610261510589.htm"
+     },
+     {
+      "t": "Bộ trưởng Lương Tam Quang tiếp thu, giải trình về hai dự án Luật Định danh và xác thực điện tử và Luật An ninh dữ liệu (04/11/2026) – Cổng thông tin Bộ Công an",
+      "u": "https://botruong.bocongan.gov.vn/bai-viet/bo-truong-luong-tam-quang-giai-trinh-lam-ro-ve-dinh-danh-dien-tu-va-an-ninh-du-lieu-1793777487"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Đây là thay đổi lớn nhất với thị trường: Nghị định 69/2024 chỉ cho đơn vị sự nghiệp công lập hoặc doanh nghiệp trong Công an nhân dân cung cấp dịch vụ xác thực; luật mới mở cho mọi pháp nhân thành lập hợp pháp tại Việt Nam, kể cả doanh nghiệp tư nhân như công ty eKYC, công ty chữ ký số, fintech, với thủ tục thông báo trước thay cho giấy xác nhận.",
+     "src": {
+      "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Liên đoàn Thương mại và Công nghiệp Việt Nam (VCCI), văn bản góp ý ngày 22/8/2026, khi thảo luận dự thảo",
+     "text": "Cho rằng dự thảo chưa rõ là cấp phép hay chỉ thông báo rồi hậu kiểm; đề nghị luật quy định rõ chế độ, căn cứ từ chối, thu hồi và lượng hóa tiêu chí “năng lực tài chính”, nhân sự; công nhận kết quả kiểm định theo pháp luật giao dịch điện tử.",
+     "src": {
+      "t": "Góp ý dự thảo Luật Định danh và xác thực điện tử (22/8/2026) – VCCI, VIB Online",
+      "u": "https://vibonline.com.vn/bao_cao/gop-y-du-thao-luat-dinh-danh-va-xac-thuc-dien-tu"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Triệu Thị Ngọc Diễm (Đoàn Thành phố Cần Thơ), phát biểu ngày 04/11/2026, khi thảo luận dự thảo",
+     "text": "Cho rằng cơ chế chỉ thông báo trước với Bộ Công an thực chất là giám sát sau; đề nghị chấp thuận trước, có thẩm định kỹ thuật và cấp giấy chứng nhận hoặc giấy phép trước khi hoạt động. Bản luật cuối vẫn giữ cơ chế thông báo.",
+     "src": {
+      "t": "Đưa xác thực điện tử trở thành “chìa khóa” xác lập niềm tin trên không gian số (04/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/dua-xac-thuc-dien-tu-tro-thanh-chia-khoa-xac-lap-niem-tin-tren-khong-gian-so-10441801.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Liên đoàn Thương mại và Công nghiệp Việt Nam (VCCI), theo Diễn đàn Doanh nghiệp ngày 23/6/2026, khi thảo luận dự thảo",
+     "text": "Cảnh báo doanh nghiệp tư nhân có thể phải cạnh tranh với chủ thể hưởng hạ tầng do Nhà nước đầu tư; đề nghị ghi nguyên tắc cạnh tranh bình đẳng giữa doanh nghiệp nhà nước và tư nhân.",
+     "src": {
+      "t": "Luật Định danh và xác thực điện tử: Cần bảo đảm cạnh tranh bình đẳng (23/6/2026) – Diễn đàn Doanh nghiệp (VCCI)",
+      "u": "https://diendandoanhnghiep.vn/luat-dinh-danh-va-xac-thuc-dien-tu-can-bao-dam-canh-tranh-binh-dang-10180832.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với doanh nghiệp có vốn đầu tư nước ngoài và M&A: Điều 36 chỉ yêu cầu “thành lập hợp pháp tại Việt Nam”, phần đã đối chiếu không có điều kiện riêng về tỷ lệ sở hữu nước ngoài, nhưng chi tiết do Chính phủ quy định và chưa đối chiếu được với danh mục ngành nghề hạn chế tiếp cận thị trường. Nhà đầu tư mua công ty eKYC nên coi điều kiện về người đại diện, lưu trữ tại Việt Nam và kết nối với Bộ Công an là điều kiện tiên quyết của giao dịch.",
+     "src": {
+      "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Với công ty mục tiêu đang cung cấp eKYC, chữ ký số, xác thực: rà soát khả năng đáp ứng Điều 36 (năng lực tài chính, bảo hiểm trách nhiệm, tiêu chuẩn kỹ thuật) và lập kế hoạch thông báo Bộ Công an trước 01/7/2027",
+    "Trong hợp đồng mua bán cổ phần, phần vốn góp: đưa việc hoàn tất thông báo và kết nối với Hệ thống định danh và xác thực điện tử vào điều kiện tiên quyết hoặc cam kết sau hoàn tất; theo dõi nghị định hướng dẫn Điều 36"
+   ],
+   "sources": [
+    {
+     "t": "Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử – Cơ sở dữ liệu văn bản của VCCI",
+     "u": "https://vcci.com.vn/legal-document/69-2024-nd-cp"
+    },
+    {
+     "t": "Điều kiện cung cấp dịch vụ xác thực điện tử (27/6/2024) – Cổng thông tin Bộ Khoa học và Công nghệ",
+     "u": "https://mst.gov.vn/dieu-kien-cung-cap-dich-vu-xac-thuc-dien-tu-197240627083206405.htm"
+    },
+    {
+     "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Tài khoản giao dịch điện tử rủi ro cao bắt buộc xác thực và liên kết với danh tính điện tử quốc gia",
+   "article": "Khoản 5, 6, 7 Điều 23 Luật số 43/2026/QH16",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027 (lộ trình do Chính phủ quy định)",
+   "verdict": "Lưu ý",
+   "old": "Nghĩa vụ liên kết tài khoản mới ở cấp nghị định: Nghị định 69/2024/NĐ-CP, sửa đổi bởi Nghị định 320/2026/NĐ-CP (hiệu lực 28/9/2026), buộc tài khoản tạo trước 28/9/2026 trong 11 lĩnh vực (giáo dục, Bình dân học vụ số, chứng khoán, viễn thông, thương mại điện tử, hóa đơn điện tử, kinh doanh vận tải, du lịch, dược, khám chữa bệnh, mạng xã hội) phải liên kết, xác thực với VNeID trước 31/12/2026; tài khoản ngân hàng hạn đến trước 30/6/2027. Nền tảng muốn kết nối phải đáp ứng yêu cầu an toàn hệ thống thông tin tối thiểu cấp độ 3 và bảo vệ dữ liệu cá nhân (Điều 18 Nghị định 69/2024 sửa đổi bởi Điều 10 Nghị định 320/2026).",
+   "new": "Luật hóa nghĩa vụ: tài khoản giao dịch điện tử trong các lĩnh vực rủi ro cao như ngân hàng, chứng khoán, viễn thông, thương mại điện tử, khám chữa bệnh, ví điện tử, tài sản số, trò chơi điện tử trực tuyến, tên miền, mạng xã hội và lĩnh vực tương tự phải được xác thực với danh tính điện tử quốc gia và liên kết với danh tính đó (khoản 5). Danh sách mở: Bộ trưởng, Thủ trưởng cơ quan ngang bộ xác định thêm giao dịch rủi ro cao trong lĩnh vực mình quản lý (khoản 6). Chính phủ quy định cách xác thực với cơ quan quản lý định danh quốc gia và lộ trình (khoản 7).",
+   "reason": {
+    "text": "Bộ trưởng Bộ Công an Lương Tam Quang nêu mục tiêu xử lý triệt để SIM nặc danh, tài khoản ảo và lừa đảo trực tuyến; khi giải trình, Bộ trưởng khẳng định các lĩnh vực rủi ro cao phải xác thực với danh tính quốc gia và liên kết tài khoản, nhưng thu thập tối thiểu, không đồng bộ nội dung giao dịch.",
+    "src": [
+     {
+      "t": "Xử lý triệt để tài khoản ảo, lừa đảo trực tuyến, ngăn chặn giả mạo sinh trắc học tinh vi (26/10/2026, theo Báo Chính phủ) – CafeF",
+      "u": "https://cafef.vn/xu-ly-triet-de-tai-khoan-ao-lua-dao-truc-tuyen-ngan-chan-gia-mao-sinh-trac-hoc-tinh-vi-188261026134008089.chn"
+     },
+     {
+      "t": "Bộ trưởng Lương Tam Quang tiếp thu, giải trình về hai dự án Luật Định danh và xác thực điện tử và Luật An ninh dữ liệu (04/11/2026) – Cổng thông tin Bộ Công an",
+      "u": "https://botruong.bocongan.gov.vn/bai-viet/bo-truong-luong-tam-quang-giai-trinh-lam-ro-ve-dinh-danh-dien-tu-va-an-ninh-du-lieu-1793777487"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Thượng tướng Lê Tấn Tới, Chủ nhiệm Ủy ban Quốc phòng, An ninh và Đối ngoại, báo cáo thẩm tra ngày 26/10/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị chỉ bắt buộc liên kết danh tính với giao dịch mà luật chuyên ngành yêu cầu và tương xứng mức độ rủi ro. Bản cuối vẫn để Bộ trưởng tự xác định thêm lĩnh vực, nên phạm vi có thể mở rộng bằng văn bản cấp bộ.",
+     "src": {
+      "t": "Thẩm tra dự án Luật Định danh và xác thực điện tử (26/10/2026) – Xây dựng chính sách, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/tham-tra-du-an-luat-dinh-danh-va-xac-thuc-dien-tu-1192610261510589.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Luật sư Nguyễn Hữu Tuấn, Đoàn Luật sư Thành phố Hà Nội, trên Tuổi Trẻ ngày 23/12/2026",
+     "text": "Về đợt liên kết theo Nghị định 320/2026: nền tảng phải chủ động xác định tài khoản thuộc diện, thông báo rõ lý do, hạn, cách làm, đầu mối hỗ trợ; không được chờ hết hạn rồi khóa tài khoản và đẩy rủi ro cho khách hàng, cũng không được viện lý do “chưa tích hợp” để kéo dài nghĩa vụ.",
+     "src": {
+      "t": "10 nhóm tài khoản phải liên kết với VNeID trước ngày 31-12: Trách nhiệm không chỉ của người dân (23/12/2026) – Tuổi Trẻ",
+      "u": "https://tuoitre.vn/10-nhom-tai-khoan-phai-lien-ket-voi-vneid-truoc-ngay-31-12-trach-nhiem-khong-chi-cua-nguoi-dan-100261222194213713.htm"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nhận xét của bản tin",
+     "text": "Luật dùng cụm “lĩnh vực tương tự” và trao quyền bổ sung cho từng bộ, trong khi lộ trình nằm ở nghị định: doanh nghiệp khó dự báo phạm vi và chi phí tuân thủ, nhất là nền tảng hoạt động đa lĩnh vực (ví điện tử kèm sàn thương mại điện tử, trò chơi trực tuyến).",
+     "src": {
+      "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với sàn thương mại điện tử và M&A: tỷ lệ tài khoản đã liên kết, khả năng kết nối hệ thống (cấp độ 3) và kế hoạch xử lý tài khoản không liên kết là chỉ số cần thẩm định, vì tài khoản phải khóa có thể làm giảm người dùng hoạt động, ảnh hưởng định giá.",
+     "src": {
+      "t": "11 nhóm tài khoản điện tử phải liên kết, xác thực VNeID trước ngày 31/12/2026 (11/10/2026) – Báo Pháp luật Việt Nam",
+      "u": "https://baophapluat.vn/11-nhom-tai-khoan-dien-tu-phai-lien-ket-xac-thuc-vneid-truoc-ngay-31-12-2026.html"
+     }
+    }
+   ],
+   "todo": [
+    "Thống kê tài khoản người bán, người livestream, người tiếp thị liên kết và người mua đã liên kết VNeID; lập kế hoạch cho tài khoản quá hạn 31/12/2026 (ngân hàng: 30/6/2027)",
+    "Khi thẩm định M&A nền tảng số: yêu cầu hồ sơ cấp độ an toàn hệ thống thông tin, hợp đồng kết nối với hệ thống định danh, và cam kết về tình trạng liên kết tài khoản"
+   ],
+   "sources": [
+    {
+     "t": "Quy định mới về định danh và xác thực điện tử – Nghị định 320/2026/NĐ-CP (14/8/2026) – Báo Chính phủ",
+     "u": "https://baochinhphu.vn/quy-dinh-moi-ve-dinh-danh-va-xac-thuc-dien-tu-102260814175225085.htm"
+    },
+    {
+     "t": "Nghị định số 320/2026/NĐ-CP về định danh và xác thực điện tử – Xây dựng chính sách, Cổng Thông tin điện tử Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-320-2026-nd-cp-ve-dinh-danh-va-xac-thuc-dien-tu-119260815180442475.htm"
+    },
+    {
+     "t": "11 nhóm tài khoản điện tử phải liên kết, xác thực VNeID trước ngày 31/12/2026 (11/10/2026) – Báo Pháp luật Việt Nam",
+     "u": "https://baophapluat.vn/11-nhom-tai-khoan-dien-tu-phai-lien-ket-xac-thuc-vneid-truoc-ngay-31-12-2026.html"
+    },
+    {
+     "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Thương mại điện tử: xác thực người bán, người livestream, người tiếp thị liên kết theo luật định danh; thêm phương án cho người nước ngoài không cư trú",
+   "article": "Khoản 3 Điều 43 Luật số 43/2026/QH16 (sửa điểm c khoản 1 Điều 17, điểm a khoản 1 Điều 21, khoản 4 Điều 22, khoản 1 Điều 24, điểm a khoản 1 Điều 25, điểm a khoản 1 Điều 26 Luật Thương mại điện tử)",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Luật Thương mại điện tử 122/2025/QH15 (hiệu lực 01/7/2026): chủ quản nền tảng trung gian có chức năng đặt hàng phải xác thực điện tử danh tính người bán trước khi cho bán hàng; chủ quản nền tảng phải xác thực danh tính người livestream bán hàng trước khi cho livestream; tổ chức cung cấp dịch vụ tiếp thị liên kết phải xác thực người tiếp thị liên kết trước khi cho thực hiện. Với người nước ngoài, việc xác thực thực hiện qua giấy tờ hợp pháp. Người bán, người livestream, người tiếp thị liên kết có nghĩa vụ cung cấp thông tin để xác thực.",
+   "new": "Các nghĩa vụ xác thực nêu trên được thực hiện “theo pháp luật về định danh và xác thực điện tử”, tức gắn với danh tính điện tử và hệ thống của Luật số 43/2026/QH16. Với tổ chức, cá nhân nước ngoài không có đại diện hoặc không cư trú tại Việt Nam, khi hệ thống chưa đủ điều kiện xác thực ngoài lãnh thổ, việc kiểm tra thực hiện qua giấy tờ hợp pháp hoặc bằng danh tính và kết quả xác thực điện tử của nước ngoài. Người bán, người livestream, người tiếp thị liên kết cung cấp thông tin cho chủ quản nền tảng để phục vụ xác thực danh tính điện tử.",
+   "reason": {
+    "text": "Đồng bộ Luật Thương mại điện tử với luật chuyên ngành mới về định danh; Bộ trưởng Bộ Công an giải trình thương mại điện tử thuộc nhóm lĩnh vực rủi ro cao phải xác thực với danh tính quốc gia.",
+    "src": [
+     {
+      "t": "Văn bản hợp nhất Luật Thương mại điện tử (đã hợp nhất Luật số 43/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/187-vbhn-vpqh.signed.pdf"
+     },
+     {
+      "t": "Bộ trưởng Lương Tam Quang tiếp thu, giải trình về hai dự án Luật Định danh và xác thực điện tử và Luật An ninh dữ liệu (04/11/2026) – Cổng thông tin Bộ Công an",
+      "u": "https://botruong.bocongan.gov.vn/bai-viet/bo-truong-luong-tam-quang-giai-trinh-lam-ro-ve-dinh-danh-dien-tu-va-an-ninh-du-lieu-1793777487"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Phương án dùng danh tính và kết quả xác thực nước ngoài giúp sàn xuyên biên giới và người bán nước ngoài không phải chỉ dựa vào bản giấy tờ, giảm chi phí kiểm tra thủ công.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Thương mại điện tử (đã hợp nhất Luật số 43/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/187-vbhn-vpqh.signed.pdf"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Tô Ái Vang (Đoàn Thành phố Cần Thơ), phát biểu ngày 04/11/2026, khi thảo luận dự thảo",
+     "text": "Phản đối để tổ chức cung cấp dịch vụ tự quyết định công nhận danh tính số nước ngoài vì rủi ro gian lận, rửa tiền; đề xuất chỉ công nhận hệ thống nước ngoài trong danh sách Bộ Công an phê duyệt.",
+     "src": {
+      "t": "Quốc hội thảo luận về dự án Luật Định danh và xác thực điện tử (04/11/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-thao-luan-ve-du-an-luat-dinh-danh-va-xac-thuc-dien-tu-a182065.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với sàn thương mại điện tử: luật không nói rõ ai quyết định khi nào hệ thống “chưa đủ điều kiện xác thực ngoài lãnh thổ”, nên phương án dự phòng cho người bán nước ngoài phụ thuộc văn bản hướng dẫn; sàn cần lưu vết căn cứ áp dụng phương án dự phòng.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Thương mại điện tử (đã hợp nhất Luật số 43/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/187-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Cập nhật quy chế hoạt động sàn và quy trình mở gian hàng, cấp quyền livestream, tiếp thị liên kết: tách luồng xác thực bằng danh tính quốc gia và luồng người nước ngoài không cư trú",
+    "Rà soát hợp đồng với nhà cung cấp eKYC: bảo đảm đối tác đáp ứng Điều 36 Luật số 43/2026/QH16 từ 01/7/2027"
+   ],
+   "sources": [
+    {
+     "t": "Luật Thương mại điện tử số 122/2025/QH15 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/thuong-mai/luat-thuong-mai-dien-tu-cua-quoc-hoi-so-122-2025-qh15-423356-d1.html"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Thương mại điện tử (đã hợp nhất Luật số 43/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/187-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Công nhận danh tính và kết quả xác thực điện tử nước ngoài",
+   "article": "Điều 38 Luật số 43/2026/QH16",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Nghị định 69/2024/NĐ-CP chỉ cấp tài khoản định danh điện tử cho người nước ngoài từ 6 tuổi có thẻ thường trú hoặc tạm trú (Điều 7); Nghị định 320/2026/NĐ-CP mở cho người nước ngoài nhập cảnh hoặc cư trú hợp pháp, không phân biệt mức độ. Trong phần đã đối chiếu, chưa có cơ chế chung công nhận danh tính số hoặc kết quả xác thực do hệ thống nước ngoài cấp.",
+   "new": "Danh tính điện tử và kết quả xác thực điện tử nước ngoài được sử dụng tại Việt Nam nếu đạt mức độ xác thực tương ứng và tương thích kỹ thuật, thông qua Nền tảng định danh và xác thực điện tử. Việc tạm dừng, thu hồi, chấm dứt công nhận do văn bản hướng dẫn quy định chi tiết.",
+   "reason": {
+    "text": "Ủy ban Quốc phòng, An ninh và Đối ngoại đề nghị rà soát việc công nhận danh tính, chữ ký số và kết quả xác thực nước ngoài để tương thích với các hiệp định thương mại tự do thế hệ mới.",
+    "src": [
+     {
+      "t": "Thẩm tra dự án Luật Định danh và xác thực điện tử (26/10/2026) – Xây dựng chính sách, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/tham-tra-du-an-luat-dinh-danh-va-xac-thuc-dien-tu-1192610261510589.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Trần Mạnh Huy (Đoàn Thành phố Đà Nẵng), phát biểu ngày 04/11/2026, khi thảo luận dự thảo",
+     "text": "Hỏi trách nhiệm với giao dịch đã hoàn tất khi việc công nhận bị tạm dừng, thu hồi; đề xuất việc thay đổi trạng thái công nhận không tự động làm vô hiệu giao dịch đã xác lập và phải phân định nghĩa vụ lưu chứng cứ, bồi thường.",
+     "src": {
+      "t": "Minh định trách nhiệm, bảo đảm an toàn xác thực điện tử (04/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/minh-dinh-trach-nhiem-bao-dam-an-toan-xac-thuc-dien-tu-10441863.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Mở đường cho nhà đầu tư nước ngoài, thành viên hội đồng quản trị không cư trú thực hiện giao dịch điện tử bằng danh tính số của nước họ, có ích cho ký kết từ xa trong giao dịch M&A, nếu hệ thống nước ngoài được kết nối qua Nền tảng.",
+     "src": {
+      "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Luật không tự động làm cho chữ ký điện tử nước ngoài có giá trị như chữ ký số Việt Nam; việc công nhận chữ ký số nước ngoài vẫn theo Luật Giao dịch điện tử.",
+     "src": {
+      "t": "Luật Giao dịch điện tử số 20/2023/QH15 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Luat-Giao-dich-dien-tu-2023-20-2023-QH15-513347.aspx?rel=chu-de"
+     }
+    }
+   ],
+   "todo": [
+    "Với hồ sơ M&A có bên nước ngoài ký từ xa: xác định cơ chế xác thực (chữ ký số được công nhận hay danh tính số nước ngoài) và ghi rõ trong điều khoản về hình thức ký",
+    "Theo dõi danh sách hệ thống định danh nước ngoài được kết nối qua Nền tảng"
+   ],
+   "sources": [
+    {
+     "t": "Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử – Cơ sở dữ liệu văn bản của VCCI",
+     "u": "https://vcci.com.vn/legal-document/69-2024-nd-cp"
+    },
+    {
+     "t": "Quy định mới về định danh và xác thực điện tử – Nghị định 320/2026/NĐ-CP (14/8/2026) – Báo Chính phủ",
+     "u": "https://baochinhphu.vn/quy-dinh-moi-ve-dinh-danh-va-xac-thuc-dien-tu-102260814175225085.htm"
+    },
+    {
+     "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Mức độ xác thực, giá trị kết quả xác thực và chứng thư điện tử tương đương bản gốc",
+   "article": "Điều 25, 28, 29, 30 Luật số 43/2026/QH16",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Nghị định 69/2024/NĐ-CP chia tài khoản định danh thành 4 mức (mức 1: một yếu tố; mức 2: hai yếu tố, không sinh trắc; mức 3: từ hai yếu tố có một yếu tố sinh trắc; mức 4: sinh trắc, sở hữu và tri thức) (Điều 20). Dùng căn cước điện tử mức 2 tương đương dùng thẻ căn cước (khoản 3 Điều 28); sử dụng tài khoản, dịch vụ xác thực có giá trị xác nhận, chấp thuận giao dịch (khoản 3 Điều 14); kết quả xác thực không được chia sẻ hoặc dùng làm yếu tố cho giao dịch khác (khoản 4 Điều 19). Chưa có khái niệm chứng thư điện tử xác nhận thông tin.",
+   "new": "Ba mức xác thực: mức 1 một yếu tố; mức 2 hai yếu tố thuộc nhóm tri thức và sở hữu; mức 3 tối thiểu hai yếu tố có ít nhất một yếu tố đặc trưng (sinh trắc) (Điều 25). Kết quả xác thực không thành công phải nêu lý do, hướng khắc phục; không được từ chối dịch vụ chỉ vì một lần thất bại mà không có cơ chế xem xét lại; nhật ký lưu tối thiểu 05 năm (Điều 28). Kết quả xác thực chỉ có giá trị trong đúng giao dịch, không thay thế xác thực cho giao dịch khác; sự chấp thuận của chủ thể phải gắn với nội dung, thời điểm, hành vi cụ thể; nếu luật chuyên ngành chưa quy định giá trị tương đương thì kết quả xác thực có thể thay thế hình thức xác nhận, chứng nhận (Điều 29). Chứng thư điện tử có giá trị tương đương bản gốc khi do cơ quan cấp bản gốc, tổ chức cung cấp dịch vụ xác thực hoặc chủ quản dữ liệu gốc phát hành (khoản 6 Điều 30).",
+   "reason": {
+    "text": "Tờ trình nêu yêu cầu khuôn khổ pháp lý thống nhất, hiệu lực pháp lý cao làm cơ sở cho giao dịch điện tử và kinh tế số; chứng thư điện tử thay việc nộp lại giấy tờ.",
+    "src": [
+     {
+      "t": "Đề xuất mở rộng nhóm đối tượng phải định danh điện tử, gồm cả hàng hóa, video... (26/10/2026) – Thanh Niên",
+      "u": "https://thanhnien.vn/de-xuat-mo-rong-nhom-doi-tuong-phai-dinh-danh-dien-tu-gom-ca-hang-hoa-video-185261026095734158.htm"
+     },
+     {
+      "t": "12 nội dung đáng chú ý của Luật Định danh và xác thực điện tử 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/12-noi-dung-dang-chu-y-cua-luat-dinh-danh-va-xac-thuc-dien-tu-2026-883-117231-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Phạm Trọng Nhân (Đoàn Thành phố Hồ Chí Minh), phát biểu ngày 04/11/2026, khi thảo luận dự thảo",
+     "text": "Cho rằng không nên coi sinh trắc là yếu tố an toàn nhất vì khuôn mặt, giọng nói dễ bị thu thập và không thay đổi được khi lộ; đề nghị giao dịch rủi ro cao bắt buộc mức 3 kết hợp yếu tố sở hữu; cảnh báo dự thảo chưa rõ gánh nặng chứng minh khi bị mạo danh.",
+     "src": {
+      "t": "Minh định trách nhiệm, bảo đảm an toàn xác thực điện tử (04/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/minh-dinh-trach-nhiem-bao-dam-an-toan-xac-thuc-dien-tu-10441863.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Thạch Phước Bình (Đoàn Vĩnh Long), phát biểu ngày 04/11/2026, khi thảo luận dự thảo",
+     "text": "Ủng hộ giới hạn giá trị kết quả xác thực trong phạm vi giao dịch, nhưng lưu ý đúng danh tính không chứng minh ý chí đồng ý; đề nghị phương thức xác nhận rõ ràng cho giao dịch giá trị lớn.",
+     "src": {
+      "t": "Quốc hội thảo luận về dự án Luật Định danh và xác thực điện tử (04/11/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-thao-luan-ve-du-an-luat-dinh-danh-va-xac-thuc-dien-tu-a182065.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Liên đoàn Thương mại và Công nghiệp Việt Nam (VCCI), văn bản góp ý ngày 22/8/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị miễn trách nhiệm cho bên sử dụng dịch vụ thiện chí đã xác thực đúng quy trình khi thiệt hại do kết quả xác thực sai, trừ khi có lỗi; trách nhiệm nên thuộc tổ chức xác thực.",
+     "src": {
+      "t": "Góp ý dự thảo Luật Định danh và xác thực điện tử (22/8/2026) – VCCI, VIB Online",
+      "u": "https://vibonline.com.vn/bao_cao/gop-y-du-thao-luat-dinh-danh-va-xac-thuc-dien-tu"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với M&A: chứng thư điện tử từ cơ quan cấp bản gốc có thể dùng thay bản sao chứng thực giấy tờ pháp lý của công ty mục tiêu trong data room; nhưng kết quả xác thực chỉ có giá trị trong giao dịch đã xác thực, nên không dùng lại kết quả eKYC cũ cho lần ký khác.",
+     "src": {
+      "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát điều khoản phân bổ rủi ro giả mạo danh tính trong hợp đồng với nhà cung cấp eKYC và điều khoản sử dụng nền tảng",
+    "Thiết lập quy trình xem xét lại khi xác thực thất bại (Điều 28) cho khách hàng là người cao tuổi, người khuyết tật"
+   ],
+   "sources": [
+    {
+     "t": "Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử – Cơ sở dữ liệu văn bản của VCCI",
+     "u": "https://vcci.com.vn/legal-document/69-2024-nd-cp"
+    },
+    {
+     "t": "Nghị định 69/2024/NĐ-CP – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/cong-nghe-thong-tin/nghi-dinh-69-2024-nd-cp-quy-dinh-dinh-danh-xac-thuc-dien-tu-597437.aspx"
+    },
+    {
+     "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Không yêu cầu xuất trình lại giấy tờ đã được định danh điện tử",
+   "article": "Khoản 8 Điều 4; khoản 5 Điều 11; khoản 4 Điều 34 Luật số 43/2026/QH16",
+   "kind": "Sửa đổi",
+   "effective": "01/7/2027",
+   "verdict": "Khen",
+   "old": "Khoản 3 Điều 33 Luật Căn cước: khi người dân đã xuất trình căn cước điện tử theo yêu cầu, cơ quan không được yêu cầu xuất trình lại giấy tờ hoặc cung cấp thông tin đã tích hợp. Nghị định 320/2026/NĐ-CP cấm cơ quan, tổ chức yêu cầu nộp giấy tờ đã có trên VNeID, bổ sung 66 loại giấy tờ của cá nhân và 140 loại của cơ quan, tổ chức được tích hợp.",
+   "new": "Nguyên tắc chung: không yêu cầu xuất trình giấy tờ đã được định danh điện tử, trừ trường hợp không đủ điều kiện xác thực điện tử (khoản 8 Điều 4). Khi dữ liệu trong cơ sở dữ liệu quốc gia, chuyên ngành đã đầy đủ, chính xác thì cơ quan nhà nước tự đồng bộ, chủ thể không phải đăng ký lại (khoản 5 Điều 11). Cơ quan nhà nước dùng kết quả xác thực thay cho việc yêu cầu nộp lại giấy tờ (khoản 4 Điều 34). Không thu phí định danh do cơ quan nhà nước thực hiện; chủ thể khai thác thông tin của mình không phải nộp phí (Điều 35).",
+   "reason": {
+    "text": "Bộ trưởng Bộ Công an giải trình: với dữ liệu đã đầy đủ, chính xác trong cơ sở dữ liệu, Nhà nước tự tạo lập danh tính để người dân không phải khai lại.",
+    "src": [
+     {
+      "t": "Quốc hội thảo luận về dự án Luật Định danh và xác thực điện tử (04/11/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-thao-luan-ve-du-an-luat-dinh-danh-va-xac-thuc-dien-tu-a182065.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Sí Thị Mai Anh (Đoàn Lào Cai), phát biểu ngày 04/11/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị tái sử dụng dữ liệu, mã định danh hiện có, cơ quan tự khai thác thay vì yêu cầu người dân cung cấp, và có quy trình rõ để sửa dữ liệu sai lệch.",
+     "src": {
+      "t": "Quốc hội thảo luận về dự án Luật Định danh và xác thực điện tử (04/11/2026) – Tạp chí Luật sư Việt Nam",
+      "u": "https://lsvn.vn/quoc-hoi-thao-luan-ve-du-an-luat-dinh-danh-va-xac-thuc-dien-tu-a182065.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Nguyên tắc này ràng buộc trực tiếp cơ quan nhà nước; luật không buộc đối tác thương mại hoặc bên mua trong M&A chấp nhận giấy tờ điện tử thay bản gốc, trừ khi dùng chứng thư điện tử theo khoản 6 Điều 30.",
+     "src": {
+      "t": "12 nội dung đáng chú ý của Luật Định danh và xác thực điện tử 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/12-noi-dung-dang-chu-y-cua-luat-dinh-danh-va-xac-thuc-dien-tu-2026-883-117231-article.html"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát thủ tục nội bộ (đăng ký doanh nghiệp, đầu tư, lao động nước ngoài) để tận dụng giấy tờ đã tích hợp, giảm bản sao chứng thực"
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất Luật Căn cước (đã hợp nhất Luật số 43/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/189-vbhn-vpqh.signed.pdf"
+    },
+    {
+     "t": "Quy định mới về định danh và xác thực điện tử – Nghị định 320/2026/NĐ-CP (14/8/2026) – Báo Chính phủ",
+     "u": "https://baochinhphu.vn/quy-dinh-moi-ve-dinh-danh-va-xac-thuc-dien-tu-102260814175225085.htm"
+    },
+    {
+     "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Mở rộng đối tượng định danh điện tử: từ con người, tổ chức sang hàng hóa, tài sản số, dữ liệu, sự kiện, địa điểm",
+   "article": "Điều 7, 8, 12, 20 Luật số 43/2026/QH16; điểm d khoản 2 Điều 43 (bãi bỏ khoản 14, 15, 16 Điều 3 Luật Căn cước)",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Luật Căn cước 2023 và Nghị định 69/2024/NĐ-CP định danh điện tử cho công dân Việt Nam, người nước ngoài và cơ quan, tổ chức (Điều 7 Nghị định 69/2024); tài khoản định danh của tổ chức không phân mức độ. Các khái niệm về định danh, xác thực điện tử nằm tại khoản 14–16 Điều 3 Luật Căn cước.",
+   "new": "Năm nhóm đối tượng: cơ quan, tổ chức, cá nhân; sản phẩm, hàng hóa, tài sản; dữ liệu, phần mềm, tài sản số; sự kiện, giao dịch; địa điểm, không gian (Điều 7). Nhà nước định danh dữ liệu cốt lõi, quan trọng, vũ khí, vật liệu nổ và sản phẩm rủi ro cao; tổ chức đủ điều kiện định danh phần còn lại theo nhu cầu; Chính phủ ban hành danh mục và lộ trình bắt buộc (Điều 8). Có mã định danh quốc gia (mỗi đối tượng một mã) và mã tự chủ (có thể nhiều mã, mã từ lần thứ hai phải liên kết mã đầu) (Điều 12). Tài sản, dữ liệu, sự kiện phải liên kết với danh tính của chủ thể khi giao dịch (Điều 20). Việc định danh không làm phát sinh hay thay đổi quyền sở hữu (Điều 4).",
+   "reason": {
+    "text": "Tờ trình đề xuất định danh cả hàng hóa, dữ liệu, video, sự kiện để phục vụ kinh tế số; Ủy ban thẩm tra cho rằng phạm vi quá rộng, đề nghị tách danh mục bắt buộc và khuyến khích.",
+    "src": [
+     {
+      "t": "Đề xuất mở rộng nhóm đối tượng phải định danh điện tử, gồm cả hàng hóa, video... (26/10/2026) – Thanh Niên",
+      "u": "https://thanhnien.vn/de-xuat-mo-rong-nhom-doi-tuong-phai-dinh-danh-dien-tu-gom-ca-hang-hoa-video-185261026095734158.htm"
+     },
+     {
+      "t": "Thẩm tra dự án Luật Định danh và xác thực điện tử (26/10/2026) – Xây dựng chính sách, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/tham-tra-du-an-luat-dinh-danh-va-xac-thuc-dien-tu-1192610261510589.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Thượng tướng Lê Tấn Tới, Chủ nhiệm Ủy ban Quốc phòng, An ninh và Đối ngoại, báo cáo thẩm tra ngày 26/10/2026, khi thảo luận dự thảo",
+     "text": "Đánh giá phạm vi Điều 7 quá rộng, cần cân nhắc tính khả thi với đối tượng phi vật chất và nguy cơ lộ bí mật nhà nước, bí mật kinh doanh.",
+     "src": {
+      "t": "Thẩm tra dự án Luật Định danh và xác thực điện tử (26/10/2026) – Xây dựng chính sách, Cổng Thông tin điện tử Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/tham-tra-du-an-luat-dinh-danh-va-xac-thuc-dien-tu-1192610261510589.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Vũ Thị Lan Anh (Đoàn Nghệ An), phát biểu tại tổ ngày 26/10/2026, khi thảo luận dự thảo",
+     "text": "Cảnh báo nếu không quy định rõ, định danh “tự nguyện” có thể thành bắt buộc trên thực tế, làm tăng chi phí tuân thủ; đề nghị nêu rõ điều kiện, thẩm quyền xác định đối tượng có nghĩa vụ.",
+     "src": {
+      "t": "Làm rõ nguyên tắc tự nguyện trong định danh điện tử (26/10/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/lam-ro-nguyen-tac-tu-nguyen-trong-dinh-danh-dien-tu-10440605.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Liên đoàn Thương mại và Công nghiệp Việt Nam (VCCI), theo Diễn đàn Doanh nghiệp ngày 23/6/2026, khi thảo luận dự thảo",
+     "text": "Đề nghị giữ các mã đã có (mã doanh nghiệp, mã thửa đất, mã GS1, số đăng ký sở hữu trí tuệ) và coi tương thích GS1 là nguyên tắc cốt lõi để không cản trở xuất khẩu.",
+     "src": {
+      "t": "Luật Định danh và xác thực điện tử: Cần bảo đảm cạnh tranh bình đẳng (23/6/2026) – Diễn đàn Doanh nghiệp (VCCI)",
+      "u": "https://diendandoanhnghiep.vn/luat-dinh-danh-va-xac-thuc-dien-tu-can-bao-dam-canh-tranh-binh-dang-10180832.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với M&A và sàn thương mại điện tử: nếu Chính phủ đưa một số hàng hóa hoặc tài sản số vào danh mục bắt buộc, chi phí gắn mã và liên kết chủ sở hữu sẽ là chi phí vận hành mới; luật khẳng định định danh không thay đổi quyền sở hữu, nên thẩm định quyền sở hữu tài sản vẫn theo luật chuyên ngành.",
+     "src": {
+      "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Theo dõi danh mục đối tượng định danh bắt buộc do Chính phủ ban hành (khoản 4 Điều 8), đặc biệt hàng hóa rủi ro cao và tài sản số",
+    "Khi thẩm định: không coi mã định danh tài sản là bằng chứng quyền sở hữu; vẫn kiểm tra giấy chứng nhận, đăng ký chuyên ngành"
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất Luật Căn cước (đã hợp nhất Luật số 43/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/189-vbhn-vpqh.signed.pdf"
+    },
+    {
+     "t": "Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử – Cơ sở dữ liệu văn bản của VCCI",
+     "u": "https://vcci.com.vn/legal-document/69-2024-nd-cp"
+    },
+    {
+     "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Chứng thư chữ ký số công cộng do cơ quan định danh quốc gia cấp, miễn phí trên VNeID",
+   "article": "Khoản 1 Điều 43 (sửa khoản 2 Điều 33 Luật Giao dịch điện tử); khoản 6 Điều 32; khoản 2 Điều 44 Luật số 43/2026/QH16",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Khoản 2 Điều 33 Luật Giao dịch điện tử 2023: chứng thư chữ ký số công cộng do tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng cấp theo Luật Giao dịch điện tử; thị trường do các tổ chức được cấp phép cung cấp, thu phí theo thỏa thuận.",
+   "new": "Chứng thư chữ ký số công cộng có thể do cơ quan quản lý định danh và xác thực điện tử quốc gia (Bộ Công an) cấp theo pháp luật về định danh, hoặc do tổ chức cung cấp dịch vụ chứng thực chữ ký số công cộng cấp theo Luật Giao dịch điện tử. Ứng dụng định danh quốc gia (VNeID) cung cấp miễn phí dịch vụ chứng thực chữ ký số công cộng. Việc cấp chứng thư của cơ quan quản lý quốc gia bắt đầu từ 01/3/2027, sớm hơn hiệu lực chung.",
+   "reason": {
+    "text": "Chính phủ đặt mục tiêu VNeID trở thành nền tảng dùng chung, tích hợp chữ ký số công cộng và kênh thanh toán; luật quy định VNeID cung cấp miễn phí dịch vụ này.",
+    "src": [
+     {
+      "t": "Quốc hội luật hóa yêu cầu xác thực danh tính tài khoản mạng xã hội (20/11/2026) – Dân trí",
+      "u": "https://dantri.com.vn/thoi-su/quoc-hoi-luat-hoa-yeu-cau-xac-thuc-danh-tinh-tai-khoan-mang-xa-hoi-20261120173051691.htm"
+     },
+     {
+      "t": "12 nội dung đáng chú ý của Luật Định danh và xác thực điện tử 2026 – LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/12-noi-dung-dang-chu-y-cua-luat-dinh-danh-va-xac-thuc-dien-tu-2026-883-117231-article.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Liên đoàn Thương mại và Công nghiệp Việt Nam (VCCI), văn bản góp ý ngày 22/8/2026, khi thảo luận dự thảo",
+     "text": "Cho rằng dịch vụ chứng thực chữ ký số miễn phí do Nhà nước cung cấp cho cá nhân có thể ảnh hưởng thị trường hiện hữu và cần đánh giá theo pháp luật cạnh tranh; đề nghị VNeID là hạ tầng dùng chung, không cạnh tranh trực tiếp ở mảng thương mại.",
+     "src": {
+      "t": "Góp ý dự thảo Luật Định danh và xác thực điện tử (22/8/2026) – VCCI, VIB Online",
+      "u": "https://vibonline.com.vn/bao_cao/gop-y-du-thao-luat-dinh-danh-va-xac-thuc-dien-tu"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với M&A: công ty chữ ký số (CA) là mục tiêu thâu tóm cần được định giá lại vì phân khúc cá nhân có thể bị thay thế bởi chứng thư miễn phí trên VNeID từ 01/3/2027; phân khúc doanh nghiệp và dịch vụ giá trị gia tăng ít chịu tác động hơn.",
+     "src": {
+      "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Với doanh nghiệp, người lao động và người bán cá nhân trên sàn có thể ký số hợp đồng, chứng từ bằng chứng thư miễn phí, giảm chi phí số hóa hợp đồng lao động, hợp đồng thương mại nhỏ.",
+     "src": {
+      "t": "Luật Giao dịch điện tử số 20/2023/QH15 – toàn văn trên Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Luat-Giao-dich-dien-tu-2023-20-2023-QH15-513347.aspx?rel=chu-de"
+     }
+    }
+   ],
+   "todo": [
+    "Với giao dịch thâu tóm tổ chức chứng thực chữ ký số: điều chỉnh mô hình doanh thu và cơ chế điều chỉnh giá (earn-out) cho rủi ro chứng thư miễn phí trên VNeID",
+    "Rà soát quy chế ký số nội bộ để chấp nhận chứng thư do cơ quan định danh quốc gia cấp từ 01/3/2027"
+   ],
+   "sources": [
+    {
+     "t": "Luật Giao dịch điện tử số 20/2023/QH15 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Luat-Giao-dich-dien-tu-2023-20-2023-QH15-513347.aspx?rel=chu-de"
+    },
+    {
+     "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "topic": "Nghĩa vụ vận hành mới: lưu danh tính tại Việt Nam, nhật ký 05 năm, kiểm soát trí tuệ nhân tạo, cấm mua bán danh tính",
+   "article": "Khoản 1, 6 Điều 6; Điều 14; Điều 40; Điều 42 Luật số 43/2026/QH16",
+   "kind": "Bổ sung",
+   "effective": "01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Nghị định 69/2024/NĐ-CP: thông tin danh tính lưu vĩnh viễn, nhật ký truy cập lưu tối thiểu 05 năm (Điều 17); thiết bị của tổ chức xác thực đặt tại Việt Nam (khoản 3 Điều 23); báo cáo 6 tháng và hằng năm (khoản 1 Điều 33). Điều 7 Luật Căn cước quy định các hành vi bị nghiêm cấm về căn cước, chưa đề cập riêng giả mạo sinh trắc bằng công nghệ hoặc trí tuệ nhân tạo.",
+   "new": "Nghiêm cấm chiếm đoạt, mua bán, thuê, cho thuê danh tính điện tử; cấm dùng sinh trắc giả, hình ảnh giả để tạo lập, giả mạo danh tính (Điều 6). Danh tính tự chủ phải lưu tại Việt Nam, giữ tối thiểu 05 năm sau khi hết hiệu lực, có phương án sao lưu, phục hồi (Điều 14). Tổ chức cung cấp dịch vụ phải bảo đảm chất lượng, an toàn, lưu nhật ký, thông báo sự cố, niêm yết công khai chi phí và chịu trách nhiệm về kết quả (Điều 40). Hệ thống trí tuệ nhân tạo dùng trong định danh, xác thực phải được kiểm thử độc lập, chống giả mạo, giám sát liên tục, giải thích được và lưu nhật ký; bên sử dụng chịu trách nhiệm về kết quả (Điều 42).",
+   "reason": {
+    "text": "Tờ trình nêu yêu cầu thu thập tối thiểu, ghi nhận, lưu vết, truy vết và cấm sinh trắc giả, hình ảnh giả để chống lừa đảo công nghệ cao.",
+    "src": [
+     {
+      "t": "Xử lý triệt để tài khoản ảo, lừa đảo trực tuyến, ngăn chặn giả mạo sinh trắc học tinh vi (26/10/2026, theo Báo Chính phủ) – CafeF",
+      "u": "https://cafef.vn/xu-ly-triet-de-tai-khoan-ao-lua-dao-truc-tuyen-ngan-chan-gia-mao-sinh-trac-hoc-tinh-vi-188261026134008089.chn"
+     },
+     {
+      "t": "Đề xuất mở rộng nhóm đối tượng phải định danh điện tử, gồm cả hàng hóa, video... (26/10/2026) – Thanh Niên",
+      "u": "https://thanhnien.vn/de-xuat-mo-rong-nhom-doi-tuong-phai-dinh-danh-dien-tu-gom-ca-hang-hoa-video-185261026095734158.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Triệu Thị Ngọc Diễm (Đoàn Thành phố Cần Thơ), phát biểu ngày 04/11/2026, khi thảo luận dự thảo",
+     "text": "Đề xuất trường dữ liệu tối thiểu cho nhật ký xác thực (mã định danh, giờ chuẩn quốc gia, IP, mã thiết bị, phương thức và mức xác thực), ký số và gắn dấu thời gian để làm chứng cứ.",
+     "src": {
+      "t": "Đưa xác thực điện tử trở thành “chìa khóa” xác lập niềm tin trên không gian số (04/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/dua-xac-thuc-dien-tu-tro-thanh-chia-khoa-xac-lap-niem-tin-tren-khong-gian-so-10441801.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Dương Khắc Mai (Đoàn Lâm Đồng), phát biểu ngày 04/11/2026, khi thảo luận dự thảo",
+     "text": "Cảnh báo tập trung nhật ký rộng và lưu lâu có thể làm lộ thói quen giao dịch; đề nghị giới hạn trường dữ liệu, mục đích, quyền truy cập và thời hạn lưu.",
+     "src": {
+      "t": "Đưa xác thực điện tử trở thành “chìa khóa” xác lập niềm tin trên không gian số (04/11/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/dua-xac-thuc-dien-tu-tro-thanh-chia-khoa-xac-lap-niem-tin-tren-khong-gian-so-10441801.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với doanh nghiệp có vốn đầu tư nước ngoài dùng nhà cung cấp eKYC đặt máy chủ ở nước ngoài: yêu cầu lưu danh tính tự chủ tại Việt Nam và nghĩa vụ về trí tuệ nhân tạo tại Điều 42 buộc rà soát lại kiến trúc dữ liệu, cộng thêm nghĩa vụ chuyển dữ liệu theo Luật An ninh dữ liệu.",
+     "src": {
+      "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+      "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+     }
+    }
+   ],
+   "todo": [
+    "Lập bản đồ dữ liệu danh tính và nhật ký xác thực: nơi lưu, thời hạn, ai truy cập; chuyển về Việt Nam nếu thuộc danh tính tự chủ",
+    "Yêu cầu nhà cung cấp mô hình nhận diện khuôn mặt cung cấp báo cáo kiểm thử độc lập và cơ chế chống giả mạo (Điều 42)",
+    "Trong thẩm định M&A: đưa câu hỏi về sự cố lộ lọt danh tính, khiếu nại xác thực sai và bảo hiểm trách nhiệm vào danh mục yêu cầu tài liệu"
+   ],
+   "sources": [
+    {
+     "t": "Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử – Cơ sở dữ liệu văn bản của VCCI",
+     "u": "https://vcci.com.vn/legal-document/69-2024-nd-cp"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Căn cước (đã hợp nhất Luật số 43/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/189-vbhn-vpqh.signed.pdf"
+    },
+    {
+     "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn trên LuatVietnam",
+     "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật Định danh và xác thực điện tử số 43/2026/QH16 – toàn văn",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/tu-phap/luat-dinh-danh-va-xac-thuc-dien-tu-2026-so-43-2026-qh16-460237-d1.html"
+  },
+  {
+   "t": "Văn bản hợp nhất Luật Căn cước (hợp nhất Luật số 43/2026/QH16)",
+   "o": "Văn phòng Quốc hội – datafiles.chinhphu.vn",
+   "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/189-vbhn-vpqh.signed.pdf"
+  },
+  {
+   "t": "Văn bản hợp nhất Luật Thương mại điện tử (hợp nhất Luật số 43/2026/QH16)",
+   "o": "Văn phòng Quốc hội – datafiles.chinhphu.vn",
+   "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/187-vbhn-vpqh.signed.pdf"
+  },
+  {
+   "t": "Nghị định 69/2024/NĐ-CP về định danh và xác thực điện tử",
+   "o": "VCCI",
+   "u": "https://vcci.com.vn/legal-document/69-2024-nd-cp"
+  },
+  {
+   "t": "Nghị định 320/2026/NĐ-CP – Quy định mới về định danh và xác thực điện tử",
+   "o": "Báo Chính phủ",
+   "u": "https://baochinhphu.vn/quy-dinh-moi-ve-dinh-danh-va-xac-thuc-dien-tu-102260814175225085.htm"
+  },
+  {
+   "t": "Luật Thương mại điện tử số 122/2025/QH15",
+   "o": "LuatVietnam",
+   "u": "https://luatvietnam.vn/thuong-mai/luat-thuong-mai-dien-tu-cua-quoc-hoi-so-122-2025-qh15-423356-d1.html"
+  },
+  {
+   "t": "Luật Giao dịch điện tử số 20/2023/QH15",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Luat-Giao-dich-dien-tu-2023-20-2023-QH15-513347.aspx?rel=chu-de"
+  },
+  {
+   "t": "Thẩm tra dự án Luật Định danh và xác thực điện tử",
+   "o": "Xây dựng chính sách – Cổng Thông tin điện tử Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/tham-tra-du-an-luat-dinh-danh-va-xac-thuc-dien-tu-1192610261510589.htm"
+  },
+  {
+   "t": "Hồ sơ dự thảo Luật Định danh và xác thực điện tử",
+   "o": "Quốc hội",
+   "u": "https://duthaoonline.quochoi.vn/dt/luat-dinh-danh-va-xac-thuc-dien-tu-/260713150509319292"
+  },
+  {
+   "t": "Góp ý dự thảo Luật Định danh và xác thực điện tử",
+   "o": "VCCI",
+   "u": "https://vibonline.com.vn/bao_cao/gop-y-du-thao-luat-dinh-danh-va-xac-thuc-dien-tu"
+  },
+  {
+   "t": "Thảo luận dự án Luật Định danh và xác thực điện tử",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/minh-dinh-trach-nhiem-bao-dam-an-toan-xac-thuc-dien-tu-10441863.html"
+  }
+ ]
+}
