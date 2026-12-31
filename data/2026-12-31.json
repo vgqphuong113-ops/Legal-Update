@@ -1,0 +1,911 @@
+{
+  "date": "2026-12-31",
+  "headline": "Luật số 46/2026/QH16 sửa Luật Bảo vệ môi trường (hiệu lực 01/3/2027) thu gọn phân loại dự án còn 3 nhóm, miễn đánh giá tác động môi trường cho dự án thứ cấp trong khu, cụm công nghiệp đạt chuẩn, bỏ vận hành thử nghiệm và “cấp lại” giấy phép môi trường (thay bằng gia hạn, giấy phép cũ dưới 10 năm được kéo dài), bỏ quyền đóng tiền vào Quỹ thay nghĩa vụ tái chế và lần đầu đặt điều kiện chuyển tín chỉ carbon ra nước ngoài",
+  "summary": "Quốc hội thông qua ngày 21/11/2026 (481/482 đại biểu tán thành), luật 4 điều sửa đổi, bổ sung, bãi bỏ 79 điều và thêm 3 điều mới của Luật Bảo vệ môi trường 2020. Với doanh nghiệp có vốn đầu tư nước ngoài và M&A nhà máy, điểm quan trọng nhất là lịch cấp phép ngắn hơn, quy tắc gia hạn dựa trên lịch sử tuân thủ, nghĩa vụ EPR phải tự thực hiện và cơ chế chấp thuận trước với tín chỉ carbon xuất khẩu.",
+  "labels": [
+    "Quy định hiện hành (Luật Bảo vệ môi trường số 72/2020/QH14, đã sửa đổi đến Luật 146/2025/QH15)",
+    "Luật số 46/2026/QH16"
+  ],
+  "law": {
+    "name": "Luật sửa đổi, bổ sung một số điều của Luật Bảo vệ môi trường",
+    "number": "46/2026/QH16",
+    "amends": "Luật Bảo vệ môi trường số 72/2020/QH14 (đã được sửa đổi, bổ sung bởi một số luật, gần nhất là Luật số 146/2025/QH15)",
+    "passed": "21/11/2026 – Kỳ họp thứ 2, Quốc hội khóa XVI (481/482 đại biểu tán thành)",
+    "effective": "01/3/2027; riêng yêu cầu năng lực tổ chức tư vấn môi trường (khoản 1 Điều 31, khoản 1 Điều 43) từ 01/01/2028",
+    "status": "Đã thông qua, đã có văn bản hợp nhất của Văn phòng Quốc hội (bản ký số trên datafiles.chinhphu.vn); chưa có hiệu lực; chờ nghị định, thông tư hướng dẫn (Điều 28, 30, 37, 43, 54, 72a, 139a, 152a)",
+    "text_note": "Nội dung mới đối chiếu với văn bản hợp nhất Luật Bảo vệ môi trường của Văn phòng Quốc hội (hợp nhất Luật số 46/2026/QH16) trên datafiles.chinhphu.vn và toàn văn Luật số 46/2026/QH16 trên LuatVietnam (chưa tìm được bản gốc ký số riêng của Luật số 46 trên cổng chính thống). Quy định hiện hành đối chiếu theo bản gốc Luật số 72/2020/QH14 trên Thư viện Pháp luật (bản ký số trên cổng Bộ Công Thương không truy cập được), có kiểm tra chú thích văn bản hợp nhất để loại các khoản đã bị Luật 146/2025/QH15 sửa trước (ví dụ bỏ cấp đổi giấy phép khi đổi chủ từ 01/01/2026). Chưa đối chiếu được: nội dung khoản 1 Điều 39, Điều 46 theo Luật 146/2025/QH15 (nếu có thay đổi), bản gốc khoản 1 Điều 31, ngưỡng “lưu lượng lớn” và tỷ lệ chuyển giao tín chỉ tối đa (do Chính phủ quy định). Ý kiến ghi “khi thảo luận dự thảo” là về dự thảo; số điều có thể khác bản cuối."
+  },
+  "context": {
+    "text": "Đây là lần sửa lớn nhất của Luật Bảo vệ môi trường 2020 (có hiệu lực từ 01/01/2022), sau các lần sửa nhỏ, gần nhất là Luật 146/2025/QH15. Bộ Nông nghiệp và Môi trường chủ trì soạn thảo; Bộ trưởng Bộ Tư pháp Hoàng Thanh Tùng thừa ủy quyền Thủ tướng trình Tờ trình ngày 24/10/2026, Ủy ban Khoa học, Công nghệ và Môi trường (Chủ nhiệm Nguyễn Thanh Hải) thẩm tra; Bộ trưởng Trịnh Việt Hùng trình báo cáo giải trình, tiếp thu trước khi thông qua. Luật thể chế hóa Kết luận 75-KL/TW ngày 28/7/2026 với 5 nhóm chính sách: cải cách thủ tục và hậu kiểm, chất thải là tài nguyên, kiểm soát chất lượng môi trường, chuyển đổi số và thử nghiệm có kiểm soát, khí hậu và thị trường carbon.",
+    "src": [
+      {
+        "t": "Cắt, giảm đối tượng phải thực hiện đánh giá tác động môi trường (24/10/2026, Tờ trình và Báo cáo thẩm tra) – Báo Đầu tư Chứng khoán",
+        "u": "https://www.tinnhanhchungkhoan.vn/cat-giam-doi-tuong-phai-danh-gia-tac-dong-moi-truong-post400137.html"
+      },
+      {
+        "t": "Sửa Luật Bảo vệ môi trường: Giảm thủ tục, không buông lỏng kiểm soát rủi ro (24/10/2026) – Báo Nông nghiệp và Môi trường",
+        "u": "https://nongnghiepmoitruong.vn/sua-luat-bao-ve-moi-truong-giam-thu-tuc-khong-buong-long-kiem-soat-rui-ro-d838018.html"
+      },
+      {
+        "t": "Cắt giảm nhiều đối tượng phải thực hiện đánh giá tác động môi trường, tăng hậu kiểm (21/11/2026) – Báo Xây dựng",
+        "u": "https://baoxaydung.vn/cat-giam-nhieu-doi-tuong-phai-thuc-hien-danh-gia-tac-dong-moi-truong-tang-hau-kiem-192261121111249053.htm"
+      },
+      {
+        "t": "Khẩn trương đưa Luật Bảo vệ môi trường sửa đổi vào cuộc sống (28/12/2026) – Cục Môi trường, Bộ Nông nghiệp và Môi trường",
+        "u": "https://vea.mae.gov.vn/tin-tuc-su-kien/13449/khan-truong-dua-luat-bao-ve-moi-truong-sua-doi-vao-cuoc-song"
+      },
+      {
+        "t": "Danh sách 38 luật được thông qua tại Kỳ họp thứ 2, Quốc hội khóa XVI – LuatVietnam",
+        "u": "https://luatvietnam.vn/tin-van-ban-moi/danh-sach-cac-luat-duoc-thong-qua-tai-ky-hop-thu-2-quoc-hoi-xvi-186-115980-article.html"
+      }
+    ]
+  },
+  "figures": [
+    {
+      "v": "79 + 3",
+      "l": "số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung, bãi bỏ và số điều mới (Điều 72a, 139a, 152a)"
+    },
+    {
+      "v": "> 90%",
+      "l": "dự án thuộc diện đánh giá tác động môi trường, giấy phép môi trường được cắt giảm thủ tục từ 01/3/2027 (giải trình của Bộ trưởng Trịnh Việt Hùng)"
+    },
+    {
+      "v": "52,5% / 52,3%",
+      "l": "mức giảm dự kiến thời gian giải quyết thủ tục / chi phí tuân thủ; 7 thủ tục hành chính bị bãi bỏ (Cục Môi trường)"
+    },
+    {
+      "v": "481/482",
+      "l": "đại biểu Quốc hội tán thành khi thông qua ngày 21/11/2026"
+    }
+  ],
+  "timeline": [
+    {
+      "d": "01/01/2022",
+      "l": "Luật Bảo vệ môi trường số 72/2020/QH14 có hiệu lực"
+    },
+    {
+      "d": "01/01/2026",
+      "l": "Luật 146/2025/QH15 sửa một số điều (bỏ cấp đổi giấy phép môi trường khi đổi tên, đổi chủ) có hiệu lực"
+    },
+    {
+      "d": "25/5/2026",
+      "l": "Nghị định 110/2026/NĐ-CP về trách nhiệm tái chế, xử lý chất thải của nhà sản xuất, nhập khẩu có hiệu lực"
+    },
+    {
+      "d": "24/10/2026",
+      "l": "Chính phủ trình dự án luật; Ủy ban Khoa học, Công nghệ và Môi trường trình báo cáo thẩm tra"
+    },
+    {
+      "d": "06/11/2026",
+      "l": "Quốc hội thảo luận tại hội trường"
+    },
+    {
+      "d": "21/11/2026",
+      "l": "Quốc hội thông qua Luật số 46/2026/QH16"
+    },
+    {
+      "d": "01/3/2027",
+      "l": "Hiệu lực chung của Luật số 46/2026/QH16; giấy phép môi trường dưới 10 năm được kéo dài (trừ loại 07 năm)"
+    },
+    {
+      "d": "01/01/2028",
+      "l": "Hiệu lực yêu cầu năng lực tổ chức tư vấn môi trường"
+    }
+  ],
+  "changes": [
+    {
+      "id": "c1",
+      "topic": "Phân loại dự án theo rủi ro môi trường: từ 4 nhóm xuống 3 nhóm, yếu tố nhạy cảm được liệt kê cụ thể",
+      "article": "Điều 28 Luật Bảo vệ môi trường (sửa theo khoản 11 Điều 1 Luật số 46/2026/QH16)",
+      "kind": "Sửa đổi",
+      "effective": "01/3/2027",
+      "verdict": "Khen",
+      "old": "Dự án đầu tư được chia thành 4 nhóm I, II, III, IV theo quy mô, công suất, loại hình, diện tích sử dụng đất, mặt nước, khu vực biển, quy mô khai thác tài nguyên và yếu tố nhạy cảm (khoản 1, 2 Điều 28). Nhóm I là nguy cơ tác động xấu ở mức cao (ô nhiễm quy mô lớn, xử lý chất thải nguy hại, nhập khẩu phế liệu, dự án quy mô trung bình có yếu tố nhạy cảm, di dân tái định cư quy mô lớn); nhóm II là có nguy cơ; nhóm III là ít nguy cơ (vẫn phát sinh nước thải, bụi, khí thải phải xử lý); nhóm IV là không có nguy cơ. Cơ chế quản lý (đánh giá sơ bộ, đánh giá tác động môi trường, giấy phép, đăng ký) gắn với từng nhóm.",
+      "new": "Dự án được thu gọn còn 3 nhóm: Nhóm I (nguy cơ tác động xấu mức cao, gồm nhà máy điện hạt nhân, dự án do Quốc hội hoặc Thủ tướng quyết định chủ trương có chiếm dụng khu vực nhạy cảm, dự án sử dụng đất, mặt nước, khu vực biển quy mô lớn, khai thác khoáng sản nhóm I, xử lý chất thải nguy hại liên tỉnh hoặc nhập khẩu phế liệu), Nhóm II (có nguy cơ, trừ nhóm I) và Nhóm III (ít nguy cơ). Tiêu chí gồm loại hình, công suất, quy mô, lưu lượng nước thải, bụi, khí thải và yếu tố nhạy cảm. Yếu tố nhạy cảm được liệt kê cụ thể: đất có mặt nước, khu vực biển, rừng đặc dụng, phòng hộ, tự nhiên, khu bảo tồn, di sản thiên nhiên thế giới, đất ngập nước quan trọng, di tích, danh lam thắng cảnh, xả nước thải vào nguồn nước cấp sinh hoạt, xả bụi, khí thải tại khu dân cư tập trung. Địa bàn hoạt động được đưa vào tiêu chí để phân định thẩm quyền trung ương, địa phương.",
+      "reason": {
+        "text": "Tờ trình của Chính phủ (Bộ trưởng Bộ Tư pháp Hoàng Thanh Tùng trình ngày 24/10/2026) nêu phân loại dự án và thủ tục môi trường chưa tương ứng mức rủi ro, làm tăng chi phí cho dự án ít nguy cơ; Ủy ban Khoa học, Công nghệ và Môi trường tán thành thu gọn còn 3 nhóm nhưng lưu ý thận trọng khi bỏ yếu tố nhạy cảm như khu dân cư tập trung, nguồn nước cấp sinh hoạt.",
+        "src": [
+          {
+            "t": "Cắt, giảm đối tượng phải thực hiện đánh giá tác động môi trường (24/10/2026, Tờ trình và Báo cáo thẩm tra) – Báo Đầu tư Chứng khoán",
+            "u": "https://www.tinnhanhchungkhoan.vn/cat-giam-doi-tuong-phai-danh-gia-tac-dong-moi-truong-post400137.html"
+          },
+          {
+            "t": "Sửa Luật Bảo vệ môi trường: Giảm thủ tục, không buông lỏng kiểm soát rủi ro (24/10/2026) – Báo Nông nghiệp và Môi trường",
+            "u": "https://nongnghiepmoitruong.vn/sua-luat-bao-ve-moi-truong-giam-thu-tuc-khong-buong-long-kiem-soat-rui-ro-d838018.html"
+          }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Khen",
+          "who": "Nhận xét của bản tin",
+          "text": "Bỏ nhóm IV và gắn tiêu chí với lưu lượng xả thải giúp doanh nghiệp tự xác định nhóm của dự án ngay từ khâu chuẩn bị hồ sơ chủ trương đầu tư, giảm tranh cãi với cơ quan cấp phép; với nhà đầu tư nước ngoài, việc phân nhóm quyết định lịch trình (đánh giá sơ bộ, đánh giá tác động môi trường, giấy phép hay đăng ký) nên phải làm ngay ở giai đoạn lập kế hoạch dự án.",
+          "src": {
+            "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+            "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Ông Lê Trọng Yên, Thứ trưởng Bộ Nông nghiệp và Môi trường (phỏng vấn ngày 06/11/2026, khi thảo luận dự thảo)",
+          "text": "Việc bổ sung tiêu chí di dân tái định cư, danh lam thắng cảnh, xả nước thải vào nguồn cấp nước sinh hoạt, khí thải gần khu dân cư sẽ làm tăng số dự án phải làm đánh giá tác động môi trường hoặc xin giấy phép; ông nhấn mạnh đẩy mạnh hậu kiểm không có nghĩa là buông lỏng quản lý.",
+          "src": {
+            "t": "Sửa Luật Bảo vệ môi trường: Xóa bỏ cơ chế “xin – cho”, chuyển mạnh sang hậu kiểm (06/11/2026) – VOV",
+            "u": "https://vov.vn/xa-hoi/sua-luat-bao-ve-moi-truong-xoa-bo-co-che-xin-cho-chuyen-manh-sang-hau-kiem-post1347856.vov"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Bà Huỳnh Thị Anh Thảo, Đoàn đại biểu Quốc hội tỉnh Gia Lai (thảo luận ngày 06/11/2026, khi thảo luận dự thảo)",
+          "text": "Đề nghị bổ sung di sản văn hóa vật thể, vùng đệm, địa điểm quy hoạch khảo cổ và xác định yếu tố nhạy cảm theo cả phạm vi chịu tác động, không chỉ vị trí dự án; với khu dân cư nên dựa vào khả năng chịu ảnh hưởng của bụi, khí thải.",
+          "src": {
+            "t": "Sửa Luật Bảo vệ môi trường: Kiểm soát rủi ro, hỗ trợ đầu tư (thảo luận hội trường 06/11/2026) – Báo Gia Lai",
+            "u": "https://baogialai.com.vn/kiem-soat-chat-rui-ro-ve-moi-truong-tao-thuan-loi-cho-hoat-dong-dau-tu-post604182.html"
+          }
+        },
+        {
+          "tag": "Khen",
+          "who": "Ông Nguyễn Thanh Hải, Chủ nhiệm Ủy ban Khoa học, Công nghệ và Môi trường (Báo cáo thẩm tra ngày 24/10/2026)",
+          "text": "Ủy ban tán thành thu gọn còn 3 nhóm rủi ro, đồng thời đề nghị cắt giảm thủ tục phải đi cùng phân loại rủi ro chính xác và hậu kiểm hiệu quả.",
+          "src": {
+            "t": "Cắt, giảm đối tượng phải thực hiện đánh giá tác động môi trường (24/10/2026, Tờ trình và Báo cáo thẩm tra) – Báo Đầu tư Chứng khoán",
+            "u": "https://www.tinnhanhchungkhoan.vn/cat-giam-doi-tuong-phai-danh-gia-tac-dong-moi-truong-post400137.html"
+          }
+        }
+      ],
+      "todo": [
+        "Rà soát lại nhóm dự án theo Điều 28 mới cho mọi dự án đang chuẩn bị chủ trương đầu tư hoặc mở rộng sau 01/3/2027, đặc biệt yếu tố nhạy cảm về nguồn nước cấp sinh hoạt và khu dân cư tập trung.",
+        "Trong thẩm định M&A, đối chiếu nhóm dự án của công ty mục tiêu theo luật cũ và luật mới để xác định thủ tục môi trường còn phải làm nếu bên mua dự kiến tăng công suất."
+      ],
+      "sources": [
+        {
+          "t": "Luật Bảo vệ môi trường số 72/2020/QH14 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+          "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Bao-ve-moi-truong-2020-431147.aspx"
+        },
+        {
+          "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+          "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+        },
+        {
+          "t": "Điểm mới Luật Bảo vệ môi trường sửa đổi 2026 (đối chiếu từng khoản Điều 1, Điều 3, Điều 4) – LuatVietnam",
+          "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-bao-ve-moi-truong-sua-doi-2026-883-117305-article.html"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "topic": "Thu hẹp đối tượng đánh giá tác động môi trường; miễn cho dự án thứ cấp trong khu, cụm công nghiệp đã đáp ứng hạ tầng",
+      "article": "Điều 30 Luật Bảo vệ môi trường (sửa theo khoản 12 Điều 1 Luật số 46/2026/QH16); Điều 29 (đánh giá sơ bộ)",
+      "kind": "Sửa đổi",
+      "effective": "01/3/2027",
+      "verdict": "Khen",
+      "old": "Phải đánh giá tác động môi trường với toàn bộ dự án nhóm I và một số dự án nhóm II quy định tại Điều 28 (khoản 1 Điều 30); chỉ dự án đầu tư công khẩn cấp được miễn (khoản 2 Điều 30). Đánh giá sơ bộ tác động môi trường áp dụng cho dự án nhóm I. Dự án thứ cấp trong khu công nghiệp vẫn phải lập báo cáo đánh giá tác động môi trường nếu thuộc nhóm I hoặc nhóm II tương ứng, kể cả khi hạ tầng khu đã có thủ tục môi trường.",
+      "new": "Phải đánh giá tác động môi trường với: điện hạt nhân, lò phản ứng nghiên cứu; dự án chiếm dụng khu vực nhạy cảm; dự án sử dụng đất, mặt nước, khu vực biển từ quy mô trung bình trở lên; khai thác khoáng sản có giấy phép; dự án sản xuất, kinh doanh, dịch vụ có nguy cơ ô nhiễm hoặc có nguy cơ tác động xấu trong thi công theo danh mục của Chính phủ (khoản 1 Điều 30). Miễn cho: dự án đầu tư công khẩn cấp và nạo vét khẩn cấp; dự án mà luật chuyên ngành không yêu cầu; dự án nằm trong khu sản xuất, kinh doanh, dịch vụ tập trung hoặc cụm công nghiệp đáp ứng hạ tầng bảo vệ môi trường (Điều 51, 52) và đã hoàn thành thủ tục môi trường cho hạ tầng; nạo vét duy tu luồng đã có đánh giá tác động môi trường và không thay đổi (khoản 2). Đánh giá sơ bộ chỉ áp dụng cho dự án nhóm I vừa thuộc diện đánh giá tác động môi trường vừa phải có quyết định hoặc chấp thuận chủ trương đầu tư (Điều 29).",
+      "reason": {
+        "text": "Theo Báo cáo giải trình, tiếp thu do Bộ trưởng Bộ Nông nghiệp và Môi trường Trịnh Việt Hùng trình ngày 21/11/2026, từ 01/3/2027 hơn 90% dự án thuộc diện phải đánh giá tác động môi trường và giấy phép môi trường được cắt giảm thủ tục; thời gian giải quyết và chi phí tuân thủ giảm hơn 52%. Chủ trương chuyển từ tiền kiểm sang hậu kiểm theo Kết luận 75-KL/TW ngày 28/7/2026.",
+        "src": [
+          {
+            "t": "Cắt giảm nhiều đối tượng phải thực hiện đánh giá tác động môi trường, tăng hậu kiểm (21/11/2026) – Báo Xây dựng",
+            "u": "https://baoxaydung.vn/cat-giam-nhieu-doi-tuong-phai-thuc-hien-danh-gia-tac-dong-moi-truong-tang-hau-kiem-192261121111249053.htm"
+          },
+          {
+            "t": "Khẩn trương đưa Luật Bảo vệ môi trường sửa đổi vào cuộc sống (28/12/2026) – Cục Môi trường, Bộ Nông nghiệp và Môi trường",
+            "u": "https://vea.mae.gov.vn/tin-tuc-su-kien/13449/khan-truong-dua-luat-bao-ve-moi-truong-sua-doi-vao-cuoc-song"
+          },
+          {
+            "t": "Sửa Luật Bảo vệ môi trường: Xóa bỏ cơ chế “xin – cho”, chuyển mạnh sang hậu kiểm (06/11/2026) – VOV",
+            "u": "https://vov.vn/xa-hoi/sua-luat-bao-ve-moi-truong-xoa-bo-co-che-xin-cho-chuyen-manh-sang-hau-kiem-post1347856.vov"
+          }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Khen",
+          "who": "Nhận xét của bản tin",
+          "text": "Miễn đánh giá tác động môi trường cho dự án thứ cấp trong khu, cụm công nghiệp đã có hạ tầng đạt chuẩn là lợi ích trực tiếp lớn nhất cho nhà đầu tư nước ngoài vào sản xuất, vì phần lớn dự án có vốn đầu tư nước ngoài đặt trong khu công nghiệp; thời gian từ cấp Giấy chứng nhận đăng ký đầu tư đến khởi công có thể rút ngắn đáng kể.",
+          "src": {
+            "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+            "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Ông Nguyễn Thanh Hải, Chủ nhiệm Ủy ban Khoa học, Công nghệ và Môi trường (Báo cáo thẩm tra ngày 24/10/2026, khi thảo luận dự thảo)",
+          "text": "Dự án thứ cấp trong khu công nghiệp có nguồn thải lớn, chất thải độc hại hoặc nhập khẩu phế liệu không nên được miễn đánh giá tác động môi trường.",
+          "src": {
+            "t": "Sửa Luật Bảo vệ môi trường: Giảm thủ tục, không buông lỏng kiểm soát rủi ro (24/10/2026) – Báo Nông nghiệp và Môi trường",
+            "u": "https://nongnghiepmoitruong.vn/sua-luat-bao-ve-moi-truong-giam-thu-tuc-khong-buong-long-kiem-soat-rui-ro-d838018.html"
+          }
+        },
+        {
+          "tag": "Chê",
+          "who": "Thiếu tướng Nguyễn Minh Tuấn, Giám đốc Công an tỉnh Phú Thọ, Đoàn đại biểu Quốc hội tỉnh Phú Thọ (thảo luận ngày 06/11/2026, khi thảo luận dự thảo)",
+          "text": "Lo ngại phân quyền quá nhiều cho địa phương trong thẩm định khi năng lực chưa đáp ứng; cho rằng sai phạm trong đánh giá tác động môi trường thời gian qua chủ yếu do con người, cần làm rõ trách nhiệm cơ quan thẩm định.",
+          "src": {
+            "t": "Từ kinh nghiệm điều tra sai phạm, đại biểu hiến kế đánh giá tác động môi trường (06/11/2026) – Báo Công an nhân dân",
+            "u": "https://cand.vn/tu-kinh-nghiem-dieu-tra-sai-pham-dai-bieu-hien-ke-danh-gia-tac-dong-moi-truong-post826990.html"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Ông Võ Tiến Nghị, Đoàn đại biểu Quốc hội tỉnh Quảng Trị (thảo luận ngày 06/11/2026, khi thảo luận dự thảo)",
+          "text": "Đề nghị coi sự đồng thuận của người dân là căn cứ thẩm định chứ không chỉ là thủ tục, và cho chủ dự án kế thừa kết quả tham vấn khi báo cáo không được chấp nhận.",
+          "src": {
+            "t": "Từ kinh nghiệm điều tra sai phạm, đại biểu hiến kế đánh giá tác động môi trường (06/11/2026) – Báo Công an nhân dân",
+            "u": "https://cand.vn/tu-kinh-nghiem-dieu-tra-sai-pham-dai-bieu-hien-ke-danh-gia-tac-dong-moi-truong-post826990.html"
+          }
+        }
+      ],
+      "todo": [
+        "Với dự án mới trong khu công nghiệp: yêu cầu chủ đầu tư hạ tầng cung cấp bằng chứng hạ tầng đáp ứng Điều 51, 52 và đã hoàn thành thủ tục môi trường trước khi dựa vào miễn trừ.",
+        "Cập nhật lịch trình dự án (critical path) cho nhà đầu tư nước ngoài: tách rõ dự án còn phải đánh giá tác động môi trường và dự án chỉ cần giấy phép hoặc đăng ký môi trường."
+      ],
+      "sources": [
+        {
+          "t": "Luật Bảo vệ môi trường số 72/2020/QH14 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+          "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Bao-ve-moi-truong-2020-431147.aspx"
+        },
+        {
+          "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+          "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+        },
+        {
+          "t": "Điểm mới Luật Bảo vệ môi trường sửa đổi 2026 (đối chiếu từng khoản Điều 1, Điều 3, Điều 4) – LuatVietnam",
+          "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-bao-ve-moi-truong-sua-doi-2026-883-117305-article.html"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "topic": "Thay đổi dự án sau khi phê duyệt đánh giá tác động môi trường: bỏ tầng “báo cáo cơ quan xem xét”, chủ dự án tự đánh giá và cập nhật dữ liệu; thêm nghĩa vụ thông báo khởi công",
+      "article": "Điều 37 Luật Bảo vệ môi trường (sửa theo khoản 15 Điều 1 Luật số 46/2026/QH16)",
+      "kind": "Sửa đổi",
+      "effective": "01/3/2027",
+      "verdict": "Lưu ý",
+      "old": "Khi dự án thay đổi trong giai đoạn chuẩn bị, thực hiện trước khi vận hành (khoản 4 Điều 37) có 3 tầng xử lý: (a) thay đổi tăng quy mô, công suất, công nghệ làm tăng tác động xấu phải đánh giá tác động môi trường lại; (b) thay đổi công nghệ sản xuất, công nghệ xử lý chất thải, vị trí xả nước thải sau xử lý, bổ sung ngành nghề trong khu tập trung thì phải báo cáo cơ quan có thẩm quyền để xem xét khi cấp giấy phép môi trường; (c) thay đổi khác do chủ dự án tự đánh giá, tự quyết định, chịu trách nhiệm và tích hợp vào hồ sơ đề xuất cấp giấy phép môi trường.",
+      "new": "Chỉ còn 2 tầng: (a) thay đổi làm tăng tác động xấu (tăng quy mô, công suất, thay đổi công nghệ sản xuất, công nghệ hoặc biện pháp thi công và các trường hợp khác theo quy định) phải đánh giá tác động môi trường lại; (b) mọi thay đổi khác do chủ dự án tự đánh giá, tự quyết định, chịu trách nhiệm trước pháp luật, cập nhật vào hệ thống thông tin môi trường và cơ sở dữ liệu môi trường quốc gia, và đưa vào báo cáo đề xuất cấp giấy phép môi trường nếu thuộc diện. Bổ sung nghĩa vụ gửi văn bản thông báo thời điểm khởi công cho cơ quan đã phê duyệt trước khi khởi công (khoản 6) và thông báo hoàn thành công trình bảo vệ môi trường trước khi vận hành đối với dự án không thuộc diện giấy phép (khoản 7). Chính phủ quy định chi tiết khoản 3, 6, 7.",
+      "reason": {
+        "text": "Chính phủ đề xuất chuyển từ tiền kiểm sang hậu kiểm dựa trên giám sát dữ liệu, phân tầng giám sát theo rủi ro, để cắt thủ tục mà không tạo khoảng trống quản lý.",
+        "src": [
+          {
+            "t": "Sửa Luật Bảo vệ môi trường: Xóa bỏ cơ chế “xin – cho”, chuyển mạnh sang hậu kiểm (06/11/2026) – VOV",
+            "u": "https://vov.vn/xa-hoi/sua-luat-bao-ve-moi-truong-xoa-bo-co-che-xin-cho-chuyen-manh-sang-hau-kiem-post1347856.vov"
+          },
+          {
+            "t": "Cắt, giảm đối tượng phải thực hiện đánh giá tác động môi trường (24/10/2026, Tờ trình và Báo cáo thẩm tra) – Báo Đầu tư Chứng khoán",
+            "u": "https://www.tinnhanhchungkhoan.vn/cat-giam-doi-tuong-phai-danh-gia-tac-dong-moi-truong-post400137.html"
+          }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Khen",
+          "who": "Nhận xét của bản tin",
+          "text": "Bỏ tầng (b) nghĩa là thay đổi công nghệ xử lý chất thải hay vị trí xả thải không còn phải chờ cơ quan xem xét nếu không làm tăng tác động xấu, giúp dự án điều chỉnh thiết kế nhanh hơn trong giai đoạn xây dựng.",
+          "src": {
+            "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+            "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Đổi lại, chủ dự án gánh toàn bộ trách nhiệm pháp lý về kết luận tự đánh giá và dữ liệu cập nhật lên cơ sở dữ liệu quốc gia trở thành căn cứ hậu kiểm; trong M&A, bên mua cần xem hồ sơ tự đánh giá như một rủi ro tiềm ẩn vì một kết luận sai có thể dẫn đến yêu cầu đánh giá lại hoặc xử phạt sau giao dịch.",
+          "src": {
+            "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+            "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Ông Lê Trọng Yên, Thứ trưởng Bộ Nông nghiệp và Môi trường (06/11/2026, khi thảo luận dự thảo)",
+          "text": "Hậu kiểm dựa trên dữ liệu và thông tin môi trường, kết hợp kiểm tra hiện trường; đối tượng phải quan trắc tự động, liên tục được quy định cụ thể hơn.",
+          "src": {
+            "t": "Sửa Luật Bảo vệ môi trường: Xóa bỏ cơ chế “xin – cho”, chuyển mạnh sang hậu kiểm (06/11/2026) – VOV",
+            "u": "https://vov.vn/xa-hoi/sua-luat-bao-ve-moi-truong-xoa-bo-co-che-xin-cho-chuyen-manh-sang-hau-kiem-post1347856.vov"
+          }
+        }
+      ],
+      "todo": [
+        "Lập quy trình nội bộ ghi nhận, lưu hồ sơ tự đánh giá cho mọi thay đổi thiết kế sau phê duyệt và cập nhật lên hệ thống thông tin môi trường.",
+        "Bổ sung vào danh mục thẩm định M&A: thông báo khởi công, thông báo hoàn thành công trình và các bản tự đánh giá thay đổi; đưa cam đoan về tính chính xác của dữ liệu môi trường vào hợp đồng mua bán."
+      ],
+      "sources": [
+        {
+          "t": "Luật Bảo vệ môi trường số 72/2020/QH14 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+          "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Bao-ve-moi-truong-2020-431147.aspx"
+        },
+        {
+          "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+          "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+        },
+        {
+          "t": "Điểm mới Luật Bảo vệ môi trường sửa đổi 2026 (đối chiếu từng khoản Điều 1, Điều 3, Điều 4) – LuatVietnam",
+          "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-bao-ve-moi-truong-sua-doi-2026-883-117305-article.html"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "topic": "Thời điểm cấp giấy phép môi trường và bỏ “vận hành thử nghiệm” công trình xử lý chất thải; thay bằng quan trắc khi bắt đầu vận hành",
+      "article": "Điểm a, b khoản 2 Điều 42 (sửa theo điểm c khoản 19 Điều 1); Điều 46 (sửa theo khoản 22 Điều 1 Luật số 46/2026/QH16)",
+      "kind": "Sửa đổi",
+      "effective": "01/3/2027",
+      "verdict": "Khen",
+      "old": "Dự án thuộc diện đánh giá tác động môi trường phải có giấy phép môi trường trước khi vận hành thử nghiệm công trình xử lý chất thải; dự án không thuộc diện đánh giá phải có giấy phép trước khi cơ quan có thẩm quyền ban hành văn bản phê duyệt tương ứng hoặc cấp, điều chỉnh giấy phép xây dựng (khoản 2 Điều 42). Điều 46 quy định công trình bảo vệ môi trường và vận hành thử nghiệm công trình xử lý chất thải sau khi được cấp giấy phép môi trường, tức có một giai đoạn vận hành thử nghiệm riêng trước khi vận hành chính thức.",
+      "new": "Dự án đã có quyết định phê duyệt đánh giá tác động môi trường được cấp giấy phép môi trường sau khi hoàn thành công trình bảo vệ môi trường và trước khi vận hành; dự án không thuộc diện đánh giá được cấp giấy phép trước khi thi công, và nếu có dịch vụ xử lý chất thải nguy hại hoặc nhập khẩu phế liệu thì phải thông báo hoàn thành công trình để cơ quan cấp phép kiểm tra (khoản 2 Điều 42). Điều 46 đổi tên thành công trình bảo vệ môi trường và vận hành công trình xử lý chất thải: chủ dự án vận hành công trình xử lý chất thải đồng thời với toàn bộ dự án hoặc theo phân kỳ, hạng mục độc lập; chủ dự án thuộc diện giấy phép phải quan trắc chất thải khi công trình bắt đầu vận hành để chứng minh đạt quy chuẩn, lưu giữ và cung cấp kết quả khi được yêu cầu (khoản 2a mới); khoản 4 bị bãi bỏ.",
+      "reason": {
+        "text": "Chính phủ đề xuất cắt bỏ, đơn giản hóa thủ tục (7 thủ tục hành chính bị bãi bỏ, 3 thủ tục trọng tâm được đơn giản hóa), chuyển sang hậu kiểm dựa trên dữ liệu quan trắc.",
+        "src": [
+          {
+            "t": "Khẩn trương đưa Luật Bảo vệ môi trường sửa đổi vào cuộc sống (28/12/2026) – Cục Môi trường, Bộ Nông nghiệp và Môi trường",
+            "u": "https://vea.mae.gov.vn/tin-tuc-su-kien/13449/khan-truong-dua-luat-bao-ve-moi-truong-sua-doi-vao-cuoc-song"
+          },
+          {
+            "t": "Sửa Luật Bảo vệ môi trường: Xóa bỏ cơ chế “xin – cho”, chuyển mạnh sang hậu kiểm (06/11/2026) – VOV",
+            "u": "https://vov.vn/xa-hoi/sua-luat-bao-ve-moi-truong-xoa-bo-co-che-xin-cho-chuyen-manh-sang-hau-kiem-post1347856.vov"
+          }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Khen",
+          "who": "Nhận xét của bản tin",
+          "text": "Bỏ giai đoạn vận hành thử nghiệm riêng loại bỏ một nút thắt kéo dài nhiều tháng giữa hoàn thành nhà máy và vận hành thương mại; với dự án sản xuất có vốn đầu tư nước ngoài, mốc vận hành thương mại (COD) trong hợp đồng EPC, hợp đồng mua bán sản phẩm có thể đặt sát hơn.",
+          "src": {
+            "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+            "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Bà Huỳnh Thị Anh Thảo, Đoàn đại biểu Quốc hội tỉnh Gia Lai (06/11/2026, khi thảo luận dự thảo)",
+          "text": "Khi bỏ vận hành thử nghiệm cần quy định rõ trách nhiệm kiểm chứng hiệu quả xử lý chất thải, nhất là nguồn thải nguy cơ cao, có dữ liệu quan trắc giai đoạn đầu và cơ chế ngăn xả thải khi công trình chưa đạt yêu cầu.",
+          "src": {
+            "t": "Sửa Luật Bảo vệ môi trường: Kiểm soát rủi ro, hỗ trợ đầu tư (thảo luận hội trường 06/11/2026) – Báo Gia Lai",
+            "u": "https://baogialai.com.vn/kiem-soat-chat-rui-ro-ve-moi-truong-tao-thuan-loi-cho-hoat-dong-dau-tu-post604182.html"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Ông Nguyễn Thanh Hải, Chủ nhiệm Ủy ban Khoa học, Công nghệ và Môi trường (Báo cáo thẩm tra 24/10/2026, khi thảo luận dự thảo)",
+          "text": "Ủy ban ghi nhận thực tế đã có hành vi can thiệp phần mềm làm sai lệch số liệu quan trắc, đề nghị quản lý toàn chuỗi dữ liệu có mã định danh, dấu thời gian, nhật ký lưu vết.",
+          "src": {
+            "t": "Sửa Luật Bảo vệ môi trường: Giảm thủ tục, không buông lỏng kiểm soát rủi ro (24/10/2026) – Báo Nông nghiệp và Môi trường",
+            "u": "https://nongnghiepmoitruong.vn/sua-luat-bao-ve-moi-truong-giam-thu-tuc-khong-buong-long-kiem-soat-rui-ro-d838018.html"
+          }
+        }
+      ],
+      "todo": [
+        "Rà lại lịch trình dự án và hợp đồng EPC: điều kiện nghiệm thu, vận hành thương mại nên gắn với kết quả quan trắc đạt quy chuẩn theo khoản 2a Điều 46.",
+        "Thiết lập lưu trữ kết quả quan trắc ban đầu đủ để xuất trình khi thanh tra."
+      ],
+      "sources": [
+        {
+          "t": "Luật Bảo vệ môi trường số 72/2020/QH14 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+          "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Bao-ve-moi-truong-2020-431147.aspx"
+        },
+        {
+          "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+          "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "topic": "Thời hạn giấy phép môi trường: 7 năm chỉ áp dụng cho xử lý chất thải nguy hại và nhập khẩu phế liệu; “gia hạn” thay “cấp lại”; giấy phép cũ dưới 10 năm được kéo dài",
+      "article": "Khoản 4 Điều 40 (sửa theo khoản 17 Điều 1); khoản 2, 3, 5a Điều 44 (sửa theo khoản 21 Điều 1); Điều 3, 4 Luật số 46/2026/QH16 (chuyển tiếp)",
+      "kind": "Sửa đổi",
+      "effective": "01/3/2027",
+      "verdict": "Khen",
+      "old": "Giấy phép môi trường có thời hạn 07 năm với dự án nhóm I và cơ sở đang hoạt động có tiêu chí như nhóm I; 10 năm với các đối tượng còn lại; có thể ngắn hơn theo đề nghị (khoản 4 Điều 40). Khi giấy phép hết hạn, hoặc khi dự án tăng quy mô, công suất, công nghệ làm tăng tác động xấu mà không thuộc diện đánh giá lại, chủ dự án phải làm thủ tục cấp lại giấy phép (khoản 3 Điều 44), tức nộp hồ sơ, thẩm định gần như từ đầu.",
+      "new": "Thời hạn 07 năm chỉ còn áp dụng cho dự án, cơ sở xử lý chất thải nguy hại và nhập khẩu phế liệu từ nước ngoài; 10 năm cho các đối tượng còn lại; ngắn hơn nếu chủ dự án đề nghị (khoản 4 Điều 40). Bãi bỏ cấp lại (khoản 3 Điều 44); giấy phép được gia hạn trước khi hết hạn nếu đồng thời: không thay đổi nội dung hoặc thay đổi không thuộc khoản 3a Điều 42, không áp dụng quy chuẩn nước thải, khí thải nghiêm ngặt hơn, tuân thủ tốt pháp luật bảo vệ môi trường, không có dịch vụ xử lý chất thải nguy hại hoặc nhập khẩu phế liệu. Điều chỉnh giấy phép thực hiện trên môi trường điện tử (khoản 5a). Chuyển tiếp: giấy phép cấp trước 01/3/2027 có thời hạn dưới 10 năm được kéo dài đủ 10 năm, trừ trường hợp thời hạn 07 năm; giấy phép của đối tượng không còn phải có giấy phép được dùng đến hết hạn hoặc chuyển sang đăng ký môi trường.",
+      "reason": {
+        "text": "Mục tiêu cắt giảm thủ tục, chi phí tuân thủ (giảm 52,5% thời gian, 52,3% chi phí theo Cục Môi trường) và chuyển sang hậu kiểm; giữ kiểm soát chặt với hoạt động xử lý chất thải nguy hại, nhập khẩu phế liệu.",
+        "src": [
+          {
+            "t": "Khẩn trương đưa Luật Bảo vệ môi trường sửa đổi vào cuộc sống (28/12/2026) – Cục Môi trường, Bộ Nông nghiệp và Môi trường",
+            "u": "https://vea.mae.gov.vn/tin-tuc-su-kien/13449/khan-truong-dua-luat-bao-ve-moi-truong-sua-doi-vao-cuoc-song"
+          },
+          {
+            "t": "Cắt giảm nhiều đối tượng phải thực hiện đánh giá tác động môi trường, tăng hậu kiểm (21/11/2026) – Báo Xây dựng",
+            "u": "https://baoxaydung.vn/cat-giam-nhieu-doi-tuong-phai-thuc-hien-danh-gia-tac-dong-moi-truong-tang-hau-kiem-192261121111249053.htm"
+          }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Khen",
+          "who": "Nhận xét của bản tin",
+          "text": "Với dự án nhóm I không xử lý chất thải nguy hại, không nhập khẩu phế liệu (ví dụ nhà máy lớn trong khu công nghiệp), thời hạn giấy phép tăng từ 7 lên 10 năm và giấy phép hiện có được kéo dài theo chuyển tiếp: giảm rủi ro giấy phép hết hạn trong thời hạn khoản vay dự án hoặc trong giai đoạn sau giao dịch M&A.",
+          "src": {
+            "t": "Điểm mới Luật Bảo vệ môi trường sửa đổi 2026 (đối chiếu từng khoản Điều 1, Điều 3, Điều 4) – LuatVietnam",
+            "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-bao-ve-moi-truong-sua-doi-2026-883-117305-article.html"
+          }
+        },
+        {
+          "tag": "Khen",
+          "who": "Nhận xét của bản tin",
+          "text": "Gia hạn thay cấp lại cho phép doanh nghiệp tuân thủ tốt giữ nguyên giấy phép mà không qua thẩm định lại; ngược lại, cơ sở có tiền sử vi phạm sẽ không đủ điều kiện gia hạn, nên lịch sử tuân thủ trở thành yếu tố định giá khi mua lại nhà máy.",
+          "src": {
+            "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+            "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Việc đổi tên dự án hoặc đổi chủ đã không còn phải cấp đổi giấy phép từ 01/01/2026 theo Luật 146/2025/QH15 (khoản 5 Điều 42, khoản 1 Điều 44 đã bãi bỏ); tuy vậy khi bán tài sản hoặc chuyển nhượng dự án, bên mua vẫn phải tích hợp thay đổi vào báo cáo định kỳ.",
+          "src": {
+            "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+            "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+          }
+        }
+      ],
+      "todo": [
+        "Lập danh mục giấy phép môi trường của doanh nghiệp, xác định giấy phép nào được kéo dài lên 10 năm theo Điều 4 và mốc phải nộp hồ sơ gia hạn.",
+        "Khi thẩm định M&A: kiểm tra lịch sử xử phạt môi trường của công ty mục tiêu vì đây là điều kiện để được gia hạn; đưa vào điều kiện tiên quyết nếu giấy phép sắp hết hạn."
+      ],
+      "sources": [
+        {
+          "t": "Luật Bảo vệ môi trường số 72/2020/QH14 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+          "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Bao-ve-moi-truong-2020-431147.aspx"
+        },
+        {
+          "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+          "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+        },
+        {
+          "t": "Điểm mới Luật Bảo vệ môi trường sửa đổi 2026 (đối chiếu từng khoản Điều 1, Điều 3, Điều 4) – LuatVietnam",
+          "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-bao-ve-moi-truong-sua-doi-2026-883-117305-article.html"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "topic": "Tham vấn khi lập hồ sơ giấy phép cho dự án nhóm I, lấy ý kiến tỉnh tiếp giáp với dự án xả thải lớn ra sông, hồ liên tỉnh; yêu cầu năng lực tổ chức tư vấn môi trường",
+      "article": "Khoản 1, 1a, 1b Điều 43 (sửa, bổ sung theo khoản 20 Điều 1); khoản 1 Điều 31 (sửa theo khoản 12 Điều 1) Luật số 46/2026/QH16",
+      "kind": "Bổ sung",
+      "effective": "01/3/2027; yêu cầu năng lực tư vấn từ 01/01/2028",
+      "verdict": "Lưu ý",
+      "old": "Việc cấp giấy phép môi trường dựa trên thẩm định báo cáo đề xuất cấp giấy phép do chủ dự án tự lập hoặc thuê tổ chức tư vấn lập; không có yêu cầu tham vấn cộng đồng ở bước lập báo cáo đề xuất cấp giấy phép và không có cơ chế lấy ý kiến tỉnh tiếp giáp khi dự án xả thải ra sông, hồ liên tỉnh. Luật chưa đặt yêu cầu năng lực ở tầm luật đối với tổ chức tư vấn lập hồ sơ (chưa đối chiếu được toàn văn khoản 1 Điều 31 bản gốc trên cổng chính thống).",
+      "new": "Chủ dự án và tổ chức tư vấn cùng chịu trách nhiệm về tính trung thực của thông tin (khoản 1 Điều 43). Chủ dự án nhóm I phải tham vấn trong quá trình lập báo cáo đề xuất cấp giấy phép (khoản 1a). Dự án xả nước thải lưu lượng lớn ra sông, hồ liên tỉnh: cơ quan cấp phép phải lấy ý kiến Ủy ban nhân dân cấp tỉnh tiếp giáp có cùng sông, hồ (khoản 1b). Chính phủ quy định chi tiết khoản 1a, 1b và ngưỡng lưu lượng lớn. Yêu cầu về năng lực của tổ chức cung cấp dịch vụ tư vấn môi trường (khoản 1 Điều 31, khoản 1 Điều 43) có hiệu lực từ 01/01/2028.",
+      "reason": {
+        "text": "Bổ sung địa bàn hoạt động vào tiêu chí môi trường để phân định trách nhiệm trung ương và phối hợp địa phương trong ô nhiễm liên tỉnh; Phó Thủ tướng Hồ Quốc Dũng giải trình dự thảo đã bổ sung cơ chế phối hợp giữa các địa phương trong thẩm định và cấp phép.",
+        "src": [
+          {
+            "t": "Quốc hội “chốt” sửa Luật Bảo vệ môi trường (21/11/2026) – Báo Công luận",
+            "u": "https://congluan.vn/quoc-hoi-chot-sua-luat-bao-ve-moi-truong-cat-giam-nhieu-thu-tuc-tang-trach-nhiem-kiem-soat-o-nhiem-post368347.html"
+          },
+          {
+            "t": "Sửa Luật Bảo vệ môi trường: Kiểm soát rủi ro, hỗ trợ đầu tư (thảo luận hội trường 06/11/2026) – Báo Gia Lai",
+            "u": "https://baogialai.com.vn/kiem-soat-chat-rui-ro-ve-moi-truong-tao-thuan-loi-cho-hoat-dong-dau-tu-post604182.html"
+          }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Ngưỡng “lưu lượng lớn” và cách tham vấn chưa có trong luật mà giao Chính phủ; trước khi có nghị định, nhà đầu tư dự án nhóm I (thép, hóa chất, giấy, dệt nhuộm) nên tính thêm thời gian cho tham vấn và lấy ý kiến tỉnh lân cận.",
+          "src": {
+            "t": "Điểm mới Luật Bảo vệ môi trường sửa đổi 2026 (đối chiếu từng khoản Điều 1, Điều 3, Điều 4) – LuatVietnam",
+            "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-bao-ve-moi-truong-sua-doi-2026-883-117305-article.html"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Ông Trịnh Việt Hùng, Bộ trưởng Bộ Nông nghiệp và Môi trường (giải trình 21/11/2026)",
+          "text": "Nhấn mạnh phân quyền triệt để cho địa phương trong thẩm định và cấp giấy phép môi trường, gắn với cá thể hóa trách nhiệm người đứng đầu Ủy ban nhân dân các cấp.",
+          "src": {
+            "t": "Quốc hội “chốt” sửa Luật Bảo vệ môi trường (21/11/2026) – Báo Công luận",
+            "u": "https://congluan.vn/quoc-hoi-chot-sua-luat-bao-ve-moi-truong-cat-giam-nhieu-thu-tuc-tang-trach-nhiem-kiem-soat-o-nhiem-post368347.html"
+          }
+        },
+        {
+          "tag": "Khen",
+          "who": "Nhận xét của bản tin",
+          "text": "Ràng buộc trách nhiệm của cả tổ chức tư vấn và chuẩn năng lực từ 2028 giúp nâng chất lượng hồ sơ; doanh nghiệp có vốn đầu tư nước ngoài thường thuê tư vấn nên cần điều khoản bồi hoàn trong hợp đồng tư vấn.",
+          "src": {
+            "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+            "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+          }
+        }
+      ],
+      "todo": [
+        "Đưa vào hợp đồng với tư vấn môi trường điều khoản cam đoan năng lực (theo chuẩn áp dụng từ 01/01/2028) và trách nhiệm bồi thường khi thông tin sai.",
+        "Với dự án nhóm I xả thải ra sông liên tỉnh: dự trù thời gian tham vấn và ý kiến tỉnh tiếp giáp trong kế hoạch cấp phép."
+      ],
+      "sources": [
+        {
+          "t": "Luật Bảo vệ môi trường số 72/2020/QH14 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+          "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Bao-ve-moi-truong-2020-431147.aspx"
+        },
+        {
+          "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+          "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+        },
+        {
+          "t": "Điểm mới Luật Bảo vệ môi trường sửa đổi 2026 (đối chiếu từng khoản Điều 1, Điều 3, Điều 4) – LuatVietnam",
+          "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-bao-ve-moi-truong-sua-doi-2026-883-117305-article.html"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "topic": "Trách nhiệm tái chế của nhà sản xuất, nhập khẩu (EPR): bỏ hình thức đóng góp tài chính vào Quỹ Bảo vệ môi trường Việt Nam, bổ sung tổ chức trung gian và cơ chế chuyển nghĩa vụ sang năm sau",
+      "article": "Điều 54 Luật Bảo vệ môi trường (sửa theo khoản 25 Điều 1 Luật số 46/2026/QH16); Điều 55 (khoản 26 Điều 1); Điều 4 (chuyển tiếp)",
+      "kind": "Sửa đổi",
+      "effective": "01/3/2027",
+      "verdict": "Lưu ý",
+      "old": "Tổ chức, cá nhân sản xuất, nhập khẩu sản phẩm, bao bì có giá trị tái chế phải tái chế theo tỷ lệ và quy cách bắt buộc, trừ hàng xuất khẩu, tạm nhập tái xuất, nghiên cứu, thử nghiệm. Được chọn một trong hai hình thức: tự tổ chức tái chế, hoặc đóng góp tài chính vào Quỹ Bảo vệ môi trường Việt Nam; bên chọn đóng góp tài chính không phải đăng ký kế hoạch và báo cáo kết quả (Điều 54). Nghị định 110/2026/NĐ-CP tính mức đóng góp theo công thức F = R × V × Fs, miễn cho bên có doanh thu từ nhóm sản phẩm dưới 30 tỷ đồng/năm, hạn kê khai trước 01/4 và nộp tiền trước 20/4 hằng năm.",
+      "new": "Nghĩa vụ thu hồi để tái chế theo tỷ lệ, quy cách bắt buộc giữ nguyên nhưng chỉ còn các hình thức: (a) tự thu hồi tái chế hoặc chuyển giao cho tổ chức có chức năng phù hợp; (b) thuê tổ chức có chức năng thu hồi, tái chế; (c) ủy quyền cho tổ chức trung gian; (d) hình thức khác do Chính phủ quy định (khoản 2 Điều 54). Phải kê khai khối lượng đưa ra thị trường và báo cáo kết quả hằng năm; chưa đạt tỷ lệ thì được chuyển trách nhiệm sang các năm kế tiếp theo quy định của Chính phủ (khoản 3). Tổ chức trung gian chịu trách nhiệm trước bên ủy quyền và pháp luật, phải báo cáo cho bên ủy quyền và cơ quan nhà nước (khoản 4). Đóng góp tài chính chỉ còn ở Điều 55 cho sản phẩm, bao bì chứa chất độc hại, khó tái chế, khó thu gom. Khoản đóng góp tái chế của năm 2026 trở về trước quản lý theo quy định cũ.",
+      "reason": {
+        "text": "Tờ trình nêu bỏ hình thức đóng góp tài chính vào Quỹ Bảo vệ môi trường Việt Nam để buộc nhà sản xuất, nhập khẩu trực tiếp chịu trách nhiệm thu hồi, tái chế; Cục Môi trường cho biết từ 2033 tổ chức trung gian phải đăng ký nhóm sản phẩm và bị kiểm toán báo cáo.",
+        "src": [
+          {
+            "t": "Cắt, giảm đối tượng phải thực hiện đánh giá tác động môi trường (24/10/2026, Tờ trình và Báo cáo thẩm tra) – Báo Đầu tư Chứng khoán",
+            "u": "https://www.tinnhanhchungkhoan.vn/cat-giam-doi-tuong-phai-danh-gia-tac-dong-moi-truong-post400137.html"
+          },
+          {
+            "t": "Stronger EPR framework sought to accelerate green transition (19/11/2026) – Việt Nam News",
+            "u": "https://vietnamnews.vn/economy/1804641/stronger-epr-framework-sought-to-accelerate-green-transition.html"
+          }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Khen",
+          "who": "Ông Hoàng Thành Vĩnh, cán bộ quản lý Chương trình Kinh tế tuần hoàn và Biển, UNDP Việt Nam (22/12/2026)",
+          "text": "Bỏ đóng góp tài chính là cần thiết, vì nếu đóng tiền vào Quỹ rẻ hơn thì doanh nghiệp sẽ chọn cách đó và Nhà nước luôn phải gánh phần “gai góc” nhất; nhưng cần lộ trình rõ với sản phẩm khó thu gom, chưa có công nghệ tái chế.",
+          "src": {
+            "t": "Luật Bảo vệ môi trường sửa đổi: Mở đường cho doanh nghiệp đầu tư vào tái chế (22/12/2026) – Tạp chí Diễn đàn Doanh nghiệp (VCCI)",
+            "u": "https://diendandoanhnghiep.vn/luat-bao-ve-moi-truong-sua-doi-mo-duong-cho-doanh-nghiep-dau-tu-vao-tai-che-10189322.html"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Bà Trịnh Thị Tú Anh, Đoàn đại biểu Quốc hội tỉnh Lâm Đồng (06/11/2026, khi thảo luận dự thảo)",
+          "text": "Đồng tình bỏ đóng góp tài chính nhưng đề nghị làm rõ tiêu chí tổ chức trung gian, trách nhiệm pháp lý khi không hoàn thành nghĩa vụ, bảo đảm ủy quyền không làm giảm trách nhiệm của nhà sản xuất, nhập khẩu.",
+          "src": {
+            "t": "Sửa Luật Bảo vệ môi trường: Hoàn thiện mô hình EPR và phân bổ nguồn lực xử lý (06/11/2026) – VOV",
+            "u": "https://vov.vn/xa-hoi/sua-luat-bao-ve-moi-truong-hoan-thien-mo-hinh-epr-va-phan-bo-nguon-luc-xu-ly-post1347930.vov"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Ông Nguyễn Thanh Hải, Chủ nhiệm Ủy ban Khoa học, Công nghệ và Môi trường (Báo cáo thẩm tra 24/10/2026, khi thảo luận dự thảo)",
+          "text": "Đề nghị có lộ trình hoặc cho bù trừ nghĩa vụ giữa các sản phẩm cùng nhóm, tránh khó khăn khi hạ tầng tái chế trong nước chưa đáp ứng.",
+          "src": {
+            "t": "Cắt, giảm đối tượng phải thực hiện đánh giá tác động môi trường (24/10/2026, Tờ trình và Báo cáo thẩm tra) – Báo Đầu tư Chứng khoán",
+            "u": "https://www.tinnhanhchungkhoan.vn/cat-giam-doi-tuong-phai-danh-gia-tac-dong-moi-truong-post400137.html"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Với doanh nghiệp có vốn đầu tư nước ngoài nhập khẩu hàng tiêu dùng, bao bì và người bán nhập khẩu hàng bán trên sàn thương mại điện tử, lựa chọn “đóng tiền cho xong” không còn; chi phí EPR chuyển thành hợp đồng dài hạn với đơn vị tái chế hoặc tổ chức trung gian. Nghị định 110/2026/NĐ-CP không quy định vai trò của sàn thương mại điện tử, nên nghĩa vụ vẫn thuộc nhà nhập khẩu, người đưa hàng ra thị trường.",
+          "src": {
+            "t": "Nghị định 110/2026/NĐ-CP quy định trách nhiệm tái chế, xử lý chất thải của nhà sản xuất, nhập khẩu – Công báo Chính phủ",
+            "u": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/20/469301-1776647243_v1_1776647876_signed.pdf"
+          }
+        }
+      ],
+      "todo": [
+        "Lập lại phương án EPR cho năm có trách nhiệm 2027 trở đi: chọn tự tái chế, thuê đơn vị tái chế hay ủy quyền tổ chức trung gian; rà soát hợp đồng ủy quyền về trách nhiệm khi không đạt tỷ lệ.",
+        "Trong M&A công ty hàng tiêu dùng, nhập khẩu: kiểm tra việc kê khai, nộp đóng góp tài chính các năm đến 2026 và nghĩa vụ tái chế chuyển sang năm sau như một khoản nợ tiềm tàng.",
+        "Với sàn thương mại điện tử: rà điều khoản với người bán về nghĩa vụ EPR của hàng nhập khẩu bán trên sàn."
+      ],
+      "sources": [
+        {
+          "t": "Luật Bảo vệ môi trường số 72/2020/QH14 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+          "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Bao-ve-moi-truong-2020-431147.aspx"
+        },
+        {
+          "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+          "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+        },
+        {
+          "t": "Nghị định 110/2026/NĐ-CP quy định trách nhiệm tái chế, xử lý chất thải của nhà sản xuất, nhập khẩu – Công báo Chính phủ",
+          "u": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/20/469301-1776647243_v1_1776647876_signed.pdf"
+        },
+        {
+          "t": "Điểm mới Luật Bảo vệ môi trường sửa đổi 2026 (đối chiếu từng khoản Điều 1, Điều 3, Điều 4) – LuatVietnam",
+          "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-bao-ve-moi-truong-sua-doi-2026-883-117305-article.html"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "topic": "Dữ liệu điện tử về chất thải bắt buộc và quy chế pháp lý cho vật liệu tái chế",
+      "article": "Điều 72 (sửa theo khoản 36 Điều 1); Điều 72a mới (khoản 37 Điều 1) Luật số 46/2026/QH16",
+      "kind": "Bổ sung",
+      "effective": "01/3/2027; lộ trình cập nhật dữ liệu do Chính phủ quy định",
+      "verdict": "Khen",
+      "old": "Chủ nguồn thải chất thải nguy hại, chất thải công nghiệp thông thường phải tái sử dụng, tái chế, xử lý hoặc chuyển giao cho cơ sở có chức năng, giấy phép phù hợp; chưa có nghĩa vụ ở tầm luật cập nhật dữ liệu điện tử về từng lần chuyển giao, tiếp nhận chất thải. Luật chưa có điều riêng về vật liệu tái chế, nên vật liệu thu được từ tái chế dễ bị coi là chất thải, phế liệu khi lưu thông.",
+      "new": "Tổ chức, cá nhân phát sinh chất thải phải cung cấp, cập nhật dữ liệu khi chuyển giao chất thải nguy hại, chất thải rắn công nghiệp thông thường; cơ sở thu gom, vận chuyển, tái chế, xử lý cập nhật dữ liệu tiếp nhận, xử lý; chủ dự án, cơ sở nhập khẩu phế liệu cập nhật dữ liệu nhập khẩu vào hệ thống thông tin môi trường và cơ sở dữ liệu quốc gia theo lộ trình của Chính phủ (Điều 72). Điều 72a định nghĩa vật liệu tái chế, chia nhóm 1 (đạt tiêu chuẩn, quy chuẩn sản phẩm, được quản lý như hàng hóa) và nhóm 2; Nhà nước ưu tiên sử dụng trong dự án dùng ngân sách, có ưu đãi; Chính phủ quy định lộ trình tỷ lệ vật liệu tái chế trong sản phẩm, hàng hóa.",
+      "reason": {
+        "text": "Chính sách coi chất thải là tài nguyên, hoàn thiện thiết kế sinh thái và tạo thị trường vật liệu tái chế; xác lập giá trị pháp lý của dữ liệu trên hệ thống thông tin môi trường.",
+        "src": [
+          {
+            "t": "Khẩn trương đưa Luật Bảo vệ môi trường sửa đổi vào cuộc sống (28/12/2026) – Cục Môi trường, Bộ Nông nghiệp và Môi trường",
+            "u": "https://vea.mae.gov.vn/tin-tuc-su-kien/13449/khan-truong-dua-luat-bao-ve-moi-truong-sua-doi-vao-cuoc-song"
+          },
+          {
+            "t": "Cắt giảm nhiều đối tượng phải thực hiện đánh giá tác động môi trường, tăng hậu kiểm (21/11/2026) – Báo Xây dựng",
+            "u": "https://baoxaydung.vn/cat-giam-nhieu-doi-tuong-phai-thuc-hien-danh-gia-tac-dong-moi-truong-tang-hau-kiem-192261121111249053.htm"
+          }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Khen",
+          "who": "Nhận xét của bản tin",
+          "text": "Cho vật liệu tái chế đạt chuẩn được quản lý như hàng hóa tháo gỡ rào cản lớn cho nhà đầu tư vào ngành tái chế (nhựa, giấy, kim loại): sản phẩm đầu ra không còn bị xử lý như chất thải khi bán, vận chuyển.",
+          "src": {
+            "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+            "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Lộ trình tỷ lệ vật liệu tái chế bắt buộc trong sản phẩm sẽ do Chính phủ quy định; nhà sản xuất hàng tiêu dùng, bao bì nên theo dõi vì đây có thể là chi phí đầu vào mới.",
+          "src": {
+            "t": "Điểm mới Luật Bảo vệ môi trường sửa đổi 2026 (đối chiếu từng khoản Điều 1, Điều 3, Điều 4) – LuatVietnam",
+            "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-bao-ve-moi-truong-sua-doi-2026-883-117305-article.html"
+          }
+        },
+        {
+          "tag": "Khen",
+          "who": "Ông Hoàng Thành Vĩnh, UNDP Việt Nam (22/12/2026)",
+          "text": "Khi có lộ trình hợp lý, doanh nghiệp tái chế có cơ sở để tính toán đầu tư, mở rộng năng lực và phát triển công nghệ.",
+          "src": {
+            "t": "Luật Bảo vệ môi trường sửa đổi: Mở đường cho doanh nghiệp đầu tư vào tái chế (22/12/2026) – Tạp chí Diễn đàn Doanh nghiệp (VCCI)",
+            "u": "https://diendandoanhnghiep.vn/luat-bao-ve-moi-truong-sua-doi-mo-duong-cho-doanh-nghiep-dau-tu-vao-tai-che-10189322.html"
+          }
+        }
+      ],
+      "todo": [
+        "Chuẩn hóa sổ theo dõi chuyển giao chất thải để sẵn sàng kết nối hệ thống thông tin môi trường khi có lộ trình.",
+        "Với thương vụ mua doanh nghiệp tái chế: xác định sản phẩm đầu ra thuộc nhóm 1 hay nhóm 2 Điều 72a."
+      ],
+      "sources": [
+        {
+          "t": "Luật Bảo vệ môi trường số 72/2020/QH14 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+          "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Bao-ve-moi-truong-2020-431147.aspx"
+        },
+        {
+          "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+          "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+        },
+        {
+          "t": "Điểm mới Luật Bảo vệ môi trường sửa đổi 2026 (đối chiếu từng khoản Điều 1, Điều 3, Điều 4) – LuatVietnam",
+          "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-bao-ve-moi-truong-sua-doi-2026-883-117305-article.html"
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "topic": "Trao đổi quốc tế kết quả giảm phát thải và tín chỉ carbon: điều luật riêng, chấp thuận trước với giao dịch có điều chỉnh tương ứng",
+      "article": "Điều 139 (sửa theo khoản 58 Điều 1); Điều 139a mới (khoản 58 Điều 1); Điều 91 (khoản 45 Điều 1) Luật số 46/2026/QH16",
+      "kind": "Bổ sung",
+      "effective": "01/3/2027",
+      "verdict": "Lưu ý",
+      "old": "Điều 139 chỉ quy định khung thị trường carbon trong nước: hàng hóa là hạn ngạch phát thải và tín chỉ carbon từ cơ chế trao đổi, bù trừ trong nước và quốc tế; cơ sở phải kiểm kê khí nhà kính được phân bổ hạn ngạch; Bộ Tài nguyên và Môi trường tham gia thị trường carbon thế giới; Chính phủ quy định lộ trình. Luật không có quy định riêng về điều kiện, giới hạn chuyển giao kết quả giảm phát thải ra nước ngoài.",
+      "new": "Điều 139 xác định hàng hóa gồm hạn ngạch, tín chỉ theo điều ước quốc tế và tín chỉ theo tiêu chuẩn trong nước hoặc tiêu chuẩn độc lập; phải ghi nhận trên Hệ thống đăng ký quốc gia và giao dịch qua sàn trong nước; có dự phòng hạn ngạch, tín chỉ để điều tiết. Điều 139a mới: tỷ lệ tối đa kết quả giảm phát thải được chuyển giao ra nước ngoài do Chính phủ quy định; chỉ chuyển giao kết quả thuộc danh mục biện pháp được phép và có đóng góp bổ sung cho cam kết giảm phát thải không điều kiện; chuyển giao có điều chỉnh tương ứng phải được cơ quan có thẩm quyền chấp thuận trước; chia sẻ lợi ích theo thỏa thuận, công khai khi có cộng đồng tham gia. Điều 91 chuyển từ giảm nhẹ sang quản lý phát thải: kiểm kê cấp quốc gia, ngành, cơ sở, lộ trình phân bổ hạn ngạch.",
+      "reason": {
+        "text": "Tờ trình đề xuất chuyển từ giảm nhẹ sang quản lý phát thải khí nhà kính, bổ sung quy định thị trường carbon; giải trình ngày 21/11/2026 nêu hoàn thiện trách nhiệm các chủ thể tham gia thị trường carbon theo thông lệ quốc tế, bảo vệ lợi ích quốc gia và giữ kỳ kiểm kê cấp cơ sở 2 năm/lần.",
+        "src": [
+          {
+            "t": "Cắt, giảm đối tượng phải thực hiện đánh giá tác động môi trường (24/10/2026, Tờ trình và Báo cáo thẩm tra) – Báo Đầu tư Chứng khoán",
+            "u": "https://www.tinnhanhchungkhoan.vn/cat-giam-doi-tuong-phai-danh-gia-tac-dong-moi-truong-post400137.html"
+          },
+          {
+            "t": "Cắt giảm nhiều đối tượng phải thực hiện đánh giá tác động môi trường, tăng hậu kiểm (21/11/2026) – Báo Xây dựng",
+            "u": "https://baoxaydung.vn/cat-giam-nhieu-doi-tuong-phai-thuc-hien-danh-gia-tac-dong-moi-truong-tang-hau-kiem-192261121111249053.htm"
+          },
+          {
+            "t": "Quốc hội “chốt” sửa Luật Bảo vệ môi trường (21/11/2026) – Báo Công luận",
+            "u": "https://congluan.vn/quoc-hoi-chot-sua-luat-bao-ve-moi-truong-cat-giam-nhieu-thu-tuc-tang-trach-nhiem-kiem-soat-o-nhiem-post368347.html"
+          }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Đây là điểm quan trọng với nhà đầu tư nước ngoài vào điện tái tạo, lâm nghiệp, xử lý chất thải muốn bán tín chỉ ra quốc tế: dòng doanh thu tín chỉ phụ thuộc vào tỷ lệ trần và chấp thuận trước, nên mô hình tài chính và định giá trong M&A cần coi doanh thu tín chỉ xuất khẩu là doanh thu có điều kiện.",
+          "src": {
+            "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+            "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+          }
+        },
+        {
+          "tag": "Khen",
+          "who": "Nhận xét của bản tin",
+          "text": "Việc luật hóa yêu cầu điều chỉnh tương ứng, ghi nhận trên hệ thống đăng ký quốc gia, tránh tính trùng lặp giúp tín chỉ Việt Nam có cơ sở pháp lý rõ hơn với bên mua quốc tế.",
+          "src": {
+            "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+            "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Phó Thủ tướng Hồ Quốc Dũng (giải trình tại hội trường 06/11/2026, khi thảo luận dự thảo)",
+          "text": "Giải trình các nội dung về dữ liệu quan trắc, kiểm kê khí nhà kính và trao đổi tín chỉ carbon quốc tế trong dự thảo.",
+          "src": {
+            "t": "Sửa Luật Bảo vệ môi trường: Kiểm soát rủi ro, hỗ trợ đầu tư (thảo luận hội trường 06/11/2026) – Báo Gia Lai",
+            "u": "https://baogialai.com.vn/kiem-soat-chat-rui-ro-ve-moi-truong-tao-thuan-loi-cho-hoat-dong-dau-tu-post604182.html"
+          }
+        }
+      ],
+      "todo": [
+        "Rà các hợp đồng mua bán tín chỉ (ERPA) đã ký hoặc đang đàm phán: thêm điều kiện tiên quyết về chấp thuận của cơ quan Việt Nam và cơ chế xử lý khi vượt tỷ lệ trần.",
+        "Trong thẩm định M&A dự án có tín chỉ carbon: xác minh đăng ký trên Hệ thống đăng ký quốc gia và quyền sở hữu tín chỉ."
+      ],
+      "sources": [
+        {
+          "t": "Luật Bảo vệ môi trường số 72/2020/QH14 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+          "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Bao-ve-moi-truong-2020-431147.aspx"
+        },
+        {
+          "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+          "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+        },
+        {
+          "t": "Điểm mới Luật Bảo vệ môi trường sửa đổi 2026 (đối chiếu từng khoản Điều 1, Điều 3, Điều 4) – LuatVietnam",
+          "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-bao-ve-moi-truong-sua-doi-2026-883-117305-article.html"
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "topic": "Cơ chế thử nghiệm có kiểm soát (sandbox) cho công nghệ, sản phẩm, dịch vụ bảo vệ môi trường",
+      "article": "Điều 152a mới (khoản 66 Điều 1 Luật số 46/2026/QH16)",
+      "kind": "Bổ sung",
+      "effective": "01/3/2027",
+      "verdict": "Khen",
+      "old": "Luật Bảo vệ môi trường 2020 không có cơ chế thử nghiệm có kiểm soát; công nghệ, mô hình mới phải đáp ứng đầy đủ yêu cầu bảo vệ môi trường hiện hành ngay từ đầu.",
+      "new": "Nhà nước cho phép thử nghiệm có kiểm soát đối với công nghệ, sản phẩm, dịch vụ có tiềm năng mang lại lợi ích bảo vệ môi trường, với yêu cầu bảo đảm sức khỏe con người, phòng ngừa, ứng phó, khắc phục sự cố và phục hồi môi trường. Trong thời gian thử nghiệm được miễn, giảm hoặc tạm thời chưa áp dụng một số yêu cầu bảo vệ môi trường, trừ các hành vi bị cấm tại Điều 6. Chính phủ quy định chi tiết.",
+      "reason": {
+        "text": "Ủy ban Khoa học, Công nghệ và Môi trường đề nghị thể chế hóa đầy đủ Kết luận 75-KL/TW, gồm cơ chế thử nghiệm có kiểm soát với mô hình kinh doanh xanh, tuần hoàn; Tờ trình bổ sung cơ chế sandbox cho công nghệ môi trường.",
+        "src": [
+          {
+            "t": "Cắt, giảm đối tượng phải thực hiện đánh giá tác động môi trường (24/10/2026, Tờ trình và Báo cáo thẩm tra) – Báo Đầu tư Chứng khoán",
+            "u": "https://www.tinnhanhchungkhoan.vn/cat-giam-doi-tuong-phai-danh-gia-tac-dong-moi-truong-post400137.html"
+          },
+          {
+            "t": "Sửa Luật Bảo vệ môi trường: Giảm thủ tục, không buông lỏng kiểm soát rủi ro (24/10/2026) – Báo Nông nghiệp và Môi trường",
+            "u": "https://nongnghiepmoitruong.vn/sua-luat-bao-ve-moi-truong-giam-thu-tuc-khong-buong-long-kiem-soat-rui-ro-d838018.html"
+          }
+        ]
+      },
+      "points": [
+        {
+          "tag": "Khen",
+          "who": "Ông Tạ Đình Thi, Phó Chủ nhiệm Ủy ban Khoa học, Công nghệ và Môi trường (hội nghị phổ biến luật, 28/12/2026)",
+          "text": "Luật quy định khung cho Quốc hội và trao quyền chủ động cho Chính phủ, bộ, ngành, địa phương với nội dung kỹ thuật.",
+          "src": {
+            "t": "Khẩn trương đưa Luật Bảo vệ môi trường sửa đổi vào cuộc sống (28/12/2026) – Cục Môi trường, Bộ Nông nghiệp và Môi trường",
+            "u": "https://vea.mae.gov.vn/tin-tuc-su-kien/13449/khan-truong-dua-luat-bao-ve-moi-truong-sua-doi-vao-cuoc-song"
+          }
+        },
+        {
+          "tag": "Lưu ý",
+          "who": "Nhận xét của bản tin",
+          "text": "Phạm vi miễn, giảm và điều kiện tham gia hoàn toàn do Chính phủ quy định; nhà đầu tư công nghệ xử lý chất thải, tái chế mới chưa thể dựa vào sandbox cho đến khi có nghị định.",
+          "src": {
+            "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+            "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+          }
+        }
+      ],
+      "todo": [
+        "Với doanh nghiệp công nghệ môi trường hoặc nhà đầu tư mạo hiểm: theo dõi dự thảo nghị định hướng dẫn Điều 152a để chuẩn bị hồ sơ tham gia."
+      ],
+      "sources": [
+        {
+          "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16) – Văn phòng Quốc hội, datafiles.chinhphu.vn",
+          "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+        },
+        {
+          "t": "Điểm mới Luật Bảo vệ môi trường sửa đổi 2026 (đối chiếu từng khoản Điều 1, Điều 3, Điều 4) – LuatVietnam",
+          "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-bao-ve-moi-truong-sua-doi-2026-883-117305-article.html"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "t": "Văn bản hợp nhất Luật Bảo vệ môi trường (hợp nhất Luật số 46/2026/QH16)",
+      "o": "Văn phòng Quốc hội – datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/181-vbhn-vpqh.signed.pdf"
+    },
+    {
+      "t": "Luật số 46/2026/QH16 – toàn văn",
+      "o": "LuatVietnam",
+      "u": "https://luatvietnam.vn/tai-nguyen/luat-bao-ve-moi-truong-sua-doi-2026-so-46-2026-qh16-459228-d1.html"
+    },
+    {
+      "t": "Điểm mới Luật Bảo vệ môi trường sửa đổi 2026",
+      "o": "LuatVietnam",
+      "u": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-luat-bao-ve-moi-truong-sua-doi-2026-883-117305-article.html"
+    },
+    {
+      "t": "Luật Bảo vệ môi trường số 72/2020/QH14 – toàn văn bản gốc",
+      "o": "Thư viện Pháp luật",
+      "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Bao-ve-moi-truong-2020-431147.aspx"
+    },
+    {
+      "t": "Nội dung chính của Luật Bảo vệ môi trường 2020",
+      "o": "Bộ Tài nguyên và Môi trường (Cổng Bộ Nội vụ)",
+      "u": "https://moha.gov.vn/KND/TT/Lists/TinTuc/Attachments/43397/noi-dung-chinh-cua-luat-bao-ve-moi-truong-15022022100535SA.pdf"
+    },
+    {
+      "t": "Nghị định 110/2026/NĐ-CP về EPR",
+      "o": "Công báo Chính phủ",
+      "u": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/20/469301-1776647243_v1_1776647876_signed.pdf"
+    },
+    {
+      "t": "Khẩn trương đưa Luật Bảo vệ môi trường sửa đổi vào cuộc sống (28/12/2026)",
+      "o": "Cục Môi trường, Bộ Nông nghiệp và Môi trường",
+      "u": "https://vea.mae.gov.vn/tin-tuc-su-kien/13449/khan-truong-dua-luat-bao-ve-moi-truong-sua-doi-vao-cuoc-song"
+    },
+    {
+      "t": "Tờ trình và Báo cáo thẩm tra (24/10/2026)",
+      "o": "Báo Đầu tư Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/cat-giam-doi-tuong-phai-danh-gia-tac-dong-moi-truong-post400137.html"
+    },
+    {
+      "t": "Giảm thủ tục, không buông lỏng kiểm soát rủi ro (24/10/2026)",
+      "o": "Báo Nông nghiệp và Môi trường",
+      "u": "https://nongnghiepmoitruong.vn/sua-luat-bao-ve-moi-truong-giam-thu-tuc-khong-buong-long-kiem-soat-rui-ro-d838018.html"
+    },
+    {
+      "t": "Xóa bỏ cơ chế “xin – cho”, chuyển mạnh sang hậu kiểm (06/11/2026)",
+      "o": "VOV",
+      "u": "https://vov.vn/xa-hoi/sua-luat-bao-ve-moi-truong-xoa-bo-co-che-xin-cho-chuyen-manh-sang-hau-kiem-post1347856.vov"
+    },
+    {
+      "t": "Hoàn thiện mô hình EPR (06/11/2026)",
+      "o": "VOV",
+      "u": "https://vov.vn/xa-hoi/sua-luat-bao-ve-moi-truong-hoan-thien-mo-hinh-epr-va-phan-bo-nguon-luc-xu-ly-post1347930.vov"
+    },
+    {
+      "t": "Kiểm soát rủi ro, hỗ trợ đầu tư (07/11/2026)",
+      "o": "Báo Gia Lai",
+      "u": "https://baogialai.com.vn/kiem-soat-chat-rui-ro-ve-moi-truong-tao-thuan-loi-cho-hoat-dong-dau-tu-post604182.html"
+    },
+    {
+      "t": "Đại biểu hiến kế đánh giá tác động môi trường (06/11/2026)",
+      "o": "Báo Công an nhân dân",
+      "u": "https://cand.vn/tu-kinh-nghiem-dieu-tra-sai-pham-dai-bieu-hien-ke-danh-gia-tac-dong-moi-truong-post826990.html"
+    },
+    {
+      "t": "Cắt giảm nhiều đối tượng phải đánh giá tác động môi trường (21/11/2026)",
+      "o": "Báo Xây dựng",
+      "u": "https://baoxaydung.vn/cat-giam-nhieu-doi-tuong-phai-thuc-hien-danh-gia-tac-dong-moi-truong-tang-hau-kiem-192261121111249053.htm"
+    },
+    {
+      "t": "Quốc hội “chốt” sửa Luật Bảo vệ môi trường (21/11/2026)",
+      "o": "Báo Công luận",
+      "u": "https://congluan.vn/quoc-hoi-chot-sua-luat-bao-ve-moi-truong-cat-giam-nhieu-thu-tuc-tang-trach-nhiem-kiem-soat-o-nhiem-post368347.html"
+    },
+    {
+      "t": "Mở đường cho doanh nghiệp đầu tư vào tái chế (22/12/2026)",
+      "o": "Tạp chí Diễn đàn Doanh nghiệp",
+      "u": "https://diendandoanhnghiep.vn/luat-bao-ve-moi-truong-sua-doi-mo-duong-cho-doanh-nghiep-dau-tu-vao-tai-che-10189322.html"
+    },
+    {
+      "t": "Stronger EPR framework sought to accelerate green transition (19/11/2026)",
+      "o": "Việt Nam News",
+      "u": "https://vietnamnews.vn/economy/1804641/stronger-epr-framework-sought-to-accelerate-green-transition.html"
+    },
+    {
+      "t": "Danh sách 38 luật thông qua tại Kỳ họp thứ 2, Quốc hội khóa XVI",
+      "o": "LuatVietnam",
+      "u": "https://luatvietnam.vn/tin-van-ban-moi/danh-sach-cac-luat-duoc-thong-qua-tai-ky-hop-thu-2-quoc-hoi-xvi-186-115980-article.html"
+    }
+  ]
+}
