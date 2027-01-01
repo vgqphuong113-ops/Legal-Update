@@ -1,0 +1,884 @@
+{
+ "date": "2027-01-01",
+ "headline": "Luật số 44/2026/QH16 sửa Luật Điện lực (hiệu lực 01/6/2027) miễn chủ trương đầu tư cho dự án điện thuộc chương trình thực hiện quy hoạch, buộc ký hợp đồng mua bán điện đúng giá và thời hạn trúng thầu, bãi bỏ Điều 28, 29 về điện gió ngoài khơi (chọn đơn vị khảo sát trước nhà đầu tư), mở mua bán điện trực tiếp cho đơn vị bán lẻ, lần đầu luật hóa chứng chỉ năng lượng tái tạo và cơ chế giá dịch vụ phát điện sau khi hết giá hỗ trợ",
+ "summary": "Quốc hội thông qua ngày 21/11/2026 (488/489 đại biểu tán thành), luật gồm 3 điều sửa đổi, bổ sung Luật Điện lực 2024 và bãi bỏ một số quy định của Nghị quyết 253/2025/QH15. Với nhà đầu tư nước ngoài và M&A năng lượng, trọng tâm là lộ trình cấp phép ngắn hơn, rủi ro đàm phán lại giá thấp hơn, nhưng nhiều nội dung then chốt (ngưỡng miễn giấy phép, cơ chế mua bán điện trực tiếp, chọn nhà đầu tư điện gió ngoài khơi, giá sau hỗ trợ) phụ thuộc nghị định sắp ban hành, và quy định chuyển tiếp chia theo từng mốc hồ sơ.",
+ "labels": [
+  "Quy định hiện hành (Luật Điện lực số 61/2024/QH15)",
+  "Luật số 44/2026/QH16"
+ ],
+ "law": {
+  "name": "Luật sửa đổi, bổ sung một số điều của Luật Điện lực",
+  "number": "44/2026/QH16",
+  "amends": "Luật Điện lực số 61/2024/QH15 (đã được sửa đổi, bổ sung bởi Luật Năng lượng nguyên tử số 94/2025/QH15, Luật An ninh mạng số 116/2025/QH15, Luật Xây dựng số 135/2025/QH15); bãi bỏ một số điều, khoản của Nghị quyết 253/2025/QH15",
+  "passed": "21/11/2026 – Kỳ họp thứ 2, Quốc hội khóa XVI (488/489 đại biểu tán thành, 97,80% tổng số đại biểu)",
+  "effective": "01/6/2027; riêng khoản 13 (khảo sát điện gió ngoài khơi) và điểm b khoản 35 Điều 1 từ 01/7/2027",
+  "status": "Đã thông qua, đã công bố; đã có văn bản hợp nhất của Văn phòng Quốc hội (bản ký số trên datafiles.chinhphu.vn) và Kế hoạch triển khai tại Quyết định 2588/QĐ-TTg ngày 26/12/2026; chưa có hiệu lực; chờ 3 nghị định hướng dẫn (giấy phép, mua bán điện; quy hoạch, đầu tư, năng lượng tái tạo, chứng chỉ, mua bán điện trực tiếp, giá; bảo vệ công trình, an toàn điện)",
+  "text_note": "Nội dung mới đối chiếu với văn bản hợp nhất Luật Điện lực của Văn phòng Quốc hội (hợp nhất Luật số 44/2026/QH16) trên datafiles.chinhphu.vn và toàn văn Luật số 44/2026/QH16 trên Thư viện Pháp luật (chưa tìm được bản gốc ký số riêng trên cổng chính thống). Quy định hiện hành đối chiếu theo bản gốc Luật số 61/2024/QH15 trên Thư viện Pháp luật. Chưa đối chiếu được từng điểm của Điều 31 và Điều 50 bản gốc (mô tả ở mức nội dung chính), nội dung điểm b khoản 35 Điều 1, khoản 4, 12 Điều 3 và phần Luật Giá được sửa (dịch vụ hạ tầng khí hóa lỏng). Cách đọc điểm d khoản 1 Điều 18 mới (điện gió ngoài khơi và nhiệt điện không đấu thầu vì lý do quốc phòng, an ninh) cần chờ nghị định hướng dẫn. Ý kiến ghi “khi thảo luận dự thảo” là về dự thảo; số điều có thể khác bản cuối."
+ },
+ "context": {
+  "text": "Đây là lần sửa đầu tiên mang tính nội dung của Luật Điện lực 2024 (có hiệu lực từ 01/02/2025), sau các sửa đổi kỹ thuật bởi Luật Năng lượng nguyên tử, Luật An ninh mạng, Luật Xây dựng năm 2025. Bộ Công Thương chủ trì soạn thảo; Bộ trưởng Lê Mạnh Hùng thừa ủy quyền Thủ tướng trình Tờ trình ngày 20/10/2026, Ủy ban Khoa học, Công nghệ và Môi trường (Chủ nhiệm Nguyễn Thanh Hải) thẩm tra. Luật thể chế hóa Nghị quyết 70-NQ/TW ngày 20/8/2025 về bảo đảm an ninh năng lượng quốc gia, tháo gỡ vướng mắc hơn hai năm thi hành (đặc biệt điện gió ngoài khơi chưa có dự án khởi công) và đồng bộ với mô hình chính quyền địa phương hai cấp.",
+  "src": [
+   {
+    "t": "Tờ trình và Báo cáo thẩm tra nội dung sửa đổi Luật Điện lực (20/10/2026) – Tạp chí Năng lượng Việt Nam",
+    "u": "https://nangluongvietnam.vn/to-trinh-va-bao-cao-tham-tra-noi-dung-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-nam-2026-36795.html"
+   },
+   {
+    "t": "Phổ biến, hướng dẫn thi hành quy định mới về điện lực – Báo Công Thương",
+    "u": "https://congthuong.vn/pho-bien-huong-dan-thi-hanh-quy-dinh-moi-ve-dien-luc-484215.html"
+   },
+   {
+    "t": "Sửa Luật Điện lực: Đề nghị làm rõ cơ chế giá điện, DPPA và điện gió ngoài khơi (20/10/2026, Báo cáo thẩm tra) – Petrotimes",
+    "u": "https://petrotimes.vn/sua-luat-dien-luc-de-nghi-lam-ro-co-che-gia-dien-dppa-va-dien-gio-ngoai-khoi-746932.html"
+   },
+   {
+    "t": "Quốc hội thông qua Luật sửa đổi Luật Điện lực, báo cáo giải trình, tiếp thu (21/11/2026) – Tạp chí Công Thương",
+    "u": "https://tapchicongthuong.vn/quoc-hoi-thong-qua-luat-sua-doi--bo-sung-mot-so-dieu-cua-luat-dien-luc-voi-dai-da-so-dai-bieu-tan-thanh-568000.htm"
+   },
+   {
+    "t": "Danh sách 38 luật được thông qua tại Kỳ họp thứ 2, Quốc hội khóa XVI – LuatVietnam",
+    "u": "https://luatvietnam.vn/tin-van-ban-moi/danh-sach-cac-luat-duoc-thong-qua-tai-ky-hop-thu-2-quoc-hoi-xvi-186-115980-article.html"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "488/489",
+   "l": "đại biểu tán thành khi thông qua ngày 21/11/2026 (97,80% tổng số đại biểu)"
+  },
+  {
+   "v": "01 MWh",
+   "l": "thuộc tính năng lượng tái tạo tương ứng với một chứng chỉ năng lượng tái tạo, mỗi chứng chỉ chỉ dùng một lần"
+  },
+  {
+   "v": "0",
+   "l": "dự án điện gió ngoài khơi khởi công kể từ khi Luật Điện lực 2024 có hiệu lực đến khi thẩm tra (Báo cáo thẩm tra)"
+  },
+  {
+   "v": "31/12/2030",
+   "l": "hạn chót nộp hồ sơ chấp thuận nhà đầu tư dự án lưới điện để còn được áp dụng Nghị quyết 253/2025/QH15"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "01/02/2025",
+   "l": "Luật Điện lực số 61/2024/QH15 có hiệu lực"
+  },
+  {
+   "d": "20/10/2026",
+   "l": "Chính phủ trình Tờ trình; Ủy ban Khoa học, Công nghệ và Môi trường trình Báo cáo thẩm tra; thảo luận tổ"
+  },
+  {
+   "d": "03/11/2026",
+   "l": "Quốc hội thảo luận tại hội trường"
+  },
+  {
+   "d": "21/11/2026",
+   "l": "Quốc hội thông qua Luật số 44/2026/QH16"
+  },
+  {
+   "d": "26/12/2026",
+   "l": "Quyết định 2588/QĐ-TTg ban hành Kế hoạch triển khai thi hành"
+  },
+  {
+   "d": "01/6/2027",
+   "l": "Hiệu lực chung của Luật số 44/2026/QH16"
+  },
+  {
+   "d": "01/7/2027",
+   "l": "Hiệu lực khoản 13 (khảo sát điện gió ngoài khơi) và điểm b khoản 35 Điều 1"
+  },
+  {
+   "d": "31/12/2030",
+   "l": "Mốc cuối áp dụng Nghị quyết 253/2025/QH15 cho hồ sơ chấp thuận nhà đầu tư dự án lưới điện"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Dự án điện thuộc chương trình, dự án thực hiện quy hoạch được miễn thủ tục chấp thuận chủ trương đầu tư",
+   "article": "Điều 13 Luật Điện lực (sửa theo khoản 7 Điều 1 Luật số 44/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/6/2027",
+   "verdict": "Khen",
+   "old": "Trừ dự án khẩn cấp và một số loại lưới điện, việc quyết định hoặc chấp thuận chủ trương đầu tư dự án điện thực hiện theo Luật Đầu tư công, Luật Đầu tư theo phương thức đối tác công tư và Luật Đầu tư (khoản 1 Điều 13). Riêng lưới điện từ 220 kV trở xuống đi qua từ hai tỉnh trở lên do Ủy ban nhân dân tỉnh nơi có điểm đầu tuyến chấp thuận, có lấy ý kiến tỉnh còn lại; lưới điện trung áp, hạ áp được Ủy ban nhân dân tỉnh phê duyệt danh mục thay cho chấp thuận từng dự án (khoản 2, 3). Như vậy, nhà máy điện thương mại (kể cả đã có trong Quy hoạch điện VIII) vẫn phải qua bước chấp thuận chủ trương đầu tư theo Luật Đầu tư.",
+   "new": "Dự án thuộc chương trình, dự án thực hiện quy hoạch đã được phê duyệt không phải chấp thuận chủ trương đầu tư khi nhà đầu tư đề nghị Nhà nước giao, cho thuê, xác nhận đăng ký khu vực biển, giao đất, cho thuê đất, chuyển mục đích sử dụng đất. Ngoại lệ vẫn phải xin chủ trương: điện hạt nhân; dự án thuộc thẩm quyền Quốc hội theo Luật Đầu tư; dự án thuộc diện quyết định chủ trương theo Luật Ngân sách nhà nước hoặc Luật Đầu tư theo phương thức đối tác công tư; dự án ở khu vực ảnh hưởng quốc phòng, an ninh có đề nghị giao, cho thuê đất hoặc khu vực biển. Nếu dự án được miễn và đồng thời thuộc diện chọn nhà đầu tư không qua đấu giá, đấu thầu (khoản 1 Điều 18), văn bản chấp thuận nhà đầu tư thay thế chủ trương đầu tư nhưng không thay thế thủ tục chuyên ngành khác. Chính phủ quy định chi tiết việc chấp thuận nhà đầu tư.",
+   "reason": {
+    "text": "Tờ trình của Chính phủ (Bộ trưởng Bộ Công Thương Lê Mạnh Hùng trình ngày 20/10/2026) nêu việc triển khai Quy hoạch điện VIII điều chỉnh bộc lộ vướng mắc về thủ tục đầu tư; quy hoạch đã thẩm định sự cần thiết của dự án nên miễn chủ trương giúp giảm thẩm định trùng lặp, rút ngắn thời gian chuẩn bị đầu tư. Cơ chế này mở rộng mô hình đã áp dụng cho một số dự án lưới điện theo Nghị quyết 253/2025/QH15.",
+    "src": [
+     {
+      "t": "Tờ trình và Báo cáo thẩm tra nội dung sửa đổi Luật Điện lực (20/10/2026) – Tạp chí Năng lượng Việt Nam",
+      "u": "https://nangluongvietnam.vn/to-trinh-va-bao-cao-tham-tra-noi-dung-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-nam-2026-36795.html"
+     },
+     {
+      "t": "Mở rộng cơ chế đầu tư dự án điện, giao Bộ Công Thương xóa bù chéo giá điện (21/11/2026) – Báo Đầu tư Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/mo-rong-co-che-dau-tu-du-an-dien-giao-bo-cong-thuong-xoa-bu-cheo-gia-dien-post401834.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Trần Vũ Khiêm, đại biểu Quốc hội Đoàn Quảng Trị (khi thảo luận dự thảo, 20/10/2026)",
+     "text": "Ủng hộ mở rộng miễn thủ tục chấp thuận chủ trương đầu tư cho dự án điện thuộc quy hoạch để giảm thủ tục trùng lặp.",
+     "src": {
+      "t": "Báo Tin tức – Thông tấn xã Việt Nam, 20/10/2026",
+      "u": "https://baotintuc.vn/ky-hop-thu-hai-quoc-hoi-khoa-xvi-lam-ro-co-che-gia-dien-tranh-khoang-trong-phap-ly-post1395938.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Khoa học, Công nghệ và Môi trường (Báo cáo thẩm tra, 20/10/2026)",
+     "text": "Tán thành miễn thủ tục với dự án theo quy hoạch, nhưng đề nghị quy định rõ phạm vi, điều kiện và sự liên thông với thủ tục đất đai, lâm nghiệp, khu vực biển.",
+     "src": {
+      "t": "Tạp chí Năng lượng Việt Nam – Tờ trình và Báo cáo thẩm tra",
+      "u": "https://nangluongvietnam.vn/to-trinh-va-bao-cao-tham-tra-noi-dung-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-nam-2026-36795.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đào Chí Nghĩa, đại biểu Quốc hội Đoàn thành phố Cần Thơ (khi thảo luận dự thảo tại hội trường, 03/11/2026)",
+     "text": "Không phải xin chủ trương không đồng nghĩa miễn thủ tục chuyên ngành; đề nghị bổ sung tiêu chí lựa chọn nhà đầu tư (tài chính, công nghệ, đấu nối, an toàn hệ thống) và cơ chế hậu kiểm.",
+     "src": {
+      "t": "Báo Công Thương, 03/11/2026",
+      "u": "https://congthuong.vn/dai-bieu-quoc-hoi-gop-y-hoan-thien-co-che-dau-tu-phat-trien-dien-luc-479679.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với M&A dự án điện, bước thẩm định quy hoạch chuyển sang câu hỏi dự án có nằm trong “chương trình, dự án thực hiện quy hoạch” hay không; bên mua cần kiểm tra danh mục này thay cho quyết định chủ trương, vì văn bản chấp thuận nhà đầu tư không thay thế thủ tục đất đai, biển, rừng, môi trường.",
+     "src": {
+      "t": "Điều 13 trong văn bản hợp nhất Luật Điện lực",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Nhà đầu tư nước ngoài thường mất nhiều thời gian nhất ở bước chủ trương đầu tư trước khi được cấp Giấy chứng nhận đăng ký đầu tư; việc miễn bước này cho dự án đã có trong quy hoạch giúp rút ngắn lộ trình cấp phép dự án nguồn điện có vốn nước ngoài.",
+     "src": {
+      "t": "khoản 7 Điều 1 Luật số 44/2026/QH16",
+      "u": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Dien-luc-sua-doi-2026-so-44-2026-QH16-726537.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát danh mục chương trình, dự án thực hiện quy hoạch (Quy hoạch điện VIII điều chỉnh, quy hoạch tỉnh) để xác định dự án mục tiêu có thuộc diện miễn chủ trương hay không.",
+    "Khi thẩm định M&A, lập bảng tình trạng các thủ tục chuyên ngành còn lại (đất, rừng, khu vực biển, môi trường, quốc phòng, an ninh) vì miễn chủ trương không thay thế các thủ tục này.",
+    "Theo dõi nghị định của Chính phủ về chấp thuận nhà đầu tư (dự kiến thuộc nghị định về quy hoạch, đầu tư điện lực theo Quyết định 2588/QĐ-TTg)."
+   ],
+   "sources": [
+    {
+     "t": "Luật Điện lực số 61/2024/QH15 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Dien-luc-613892.aspx"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Điện lực (hợp nhất Luật số 44/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+    },
+    {
+     "t": "Luật số 44/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Dien-luc-sua-doi-2026-so-44-2026-QH16-726537.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Các trường hợp lựa chọn nhà đầu tư không qua đấu giá, đấu thầu: bỏ trường hợp doanh nghiệp 100% vốn nhà nước đề xuất, thêm dự án cấp bách, lưới điện và dự án làm chủ công nghệ",
+   "article": "Điều 18 Luật Điện lực (sửa theo khoản 9 Điều 1 Luật số 44/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/6/2027",
+   "verdict": "Lưu ý",
+   "old": "Khoản 1 Điều 18 cho phép chấp thuận nhà đầu tư không qua đấu giá quyền sử dụng đất, đấu thầu đối với: dự án độc quyền nhà nước; thủy điện mở rộng và cải tạo, nâng cấp lưới điện của chủ sở hữu hiện hữu; dự án do cơ quan có thẩm quyền chấp thuận theo đề xuất của doanh nghiệp nhà nước nắm 100% vốn (Thủ tướng hoặc Ủy ban nhân dân tỉnh phê duyệt danh mục); dự án khẩn cấp; dự án điện gió ngoài khơi theo khoản 2 Điều 29; trường hợp khác theo pháp luật đầu tư, đất đai. Các trường hợp còn lại qua đấu giá quyền sử dụng đất hoặc đấu thầu theo Điều 19.",
+   "new": "Các trường hợp không qua đấu giá quyền sử dụng đất, khu vực biển hoặc đấu thầu gồm: (a) dự án độc quyền nhà nước và dự án cấp bách; (b) thủy điện mở rộng do chủ dự án hiện hữu đề xuất; (c) dự án lưới điện, trừ lưới đấu nối đồng bộ trong dự án nguồn điện thuộc diện đấu thầu; (d) điện gió ngoài khơi và nhiệt điện không đấu thầu vì lý do quốc phòng, an ninh; (đ) dự án nhằm làm chủ công nghệ, phát triển năng lực thiết kế, chế tạo trong nước, tích hợp hệ thống, hình thành nhà thầu tổng thầu thiết kế, cung cấp thiết bị và xây lắp (EPC); (e) trường hợp khác theo luật. Trường hợp còn lại qua đấu giá đất, khu vực biển. Chính phủ quy định chi tiết điểm d, đ, gồm tiêu chí, hậu kiểm và chế tài khi nhà đầu tư không thực hiện cam kết làm chủ công nghệ, nội địa hóa.",
+   "reason": {
+    "text": "Cơ quan soạn thảo giải trình cần có trường hợp cụ thể, tiêu chí công khai và cơ chế hậu kiểm cho việc không đấu giá, đấu thầu; nhà đầu tư phải chịu trách nhiệm về cam kết công nghệ, nội địa hóa, năng lực (Báo cáo giải trình, tiếp thu ngày 21/11/2026). Dự án cấp bách được bổ sung vào danh sách để bảo đảm cung ứng điện 2027–2030.",
+    "src": [
+     {
+      "t": "Quốc hội thông qua Luật sửa đổi Luật Điện lực, báo cáo giải trình, tiếp thu (21/11/2026) – Tạp chí Công Thương",
+      "u": "https://tapchicongthuong.vn/quoc-hoi-thong-qua-luat-sua-doi--bo-sung-mot-so-dieu-cua-luat-dien-luc-voi-dai-da-so-dai-bieu-tan-thanh-568000.htm"
+     },
+     {
+      "t": "Mở rộng cơ chế đầu tư dự án điện, giao Bộ Công Thương xóa bù chéo giá điện (21/11/2026) – Báo Đầu tư Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/mo-rong-co-che-dau-tu-du-an-dien-giao-bo-cong-thuong-xoa-bu-cheo-gia-dien-post401834.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Bộ trưởng Bộ Công Thương Lê Mạnh Hùng (Báo cáo giải trình, tiếp thu, 21/11/2026)",
+     "text": "Các trường hợp không đấu giá, đấu thầu được gắn tiêu chí công khai và hậu kiểm; nhà đầu tư chịu trách nhiệm về cam kết công nghệ, nội địa hóa.",
+     "src": {
+      "t": "Tạp chí Công Thương, 21/11/2026",
+      "u": "https://tapchicongthuong.vn/quoc-hoi-thong-qua-luat-sua-doi--bo-sung-mot-so-dieu-cua-luat-dien-luc-voi-dai-da-so-dai-bieu-tan-thanh-568000.htm"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nguyễn Văn An, đại biểu Quốc hội Đoàn Hưng Yên (khi thảo luận dự thảo tại Tổ 6, 20/10/2026)",
+     "text": "Đơn giản hóa thủ tục phải đi kèm quy định chặt hơn về chấp thuận nhà đầu tư, nhất là tiêu chí đất đai, rừng, môi trường, quốc phòng, an ninh.",
+     "src": {
+      "t": "Báo Đại biểu Nhân dân, 20/10/2026",
+      "u": "https://daibieunhandan.vn/bao-dam-nguon-luc-thuc-day-phat-trien-nang-luong-10434909.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nhận xét của bản tin",
+     "text": "Điểm đ (dự án làm chủ công nghệ, hình thành nhà thầu EPC trong nước) có tiêu chí hoàn toàn do Chính phủ quy định; đây là cửa chấp thuận trực tiếp rộng, dễ tạo lợi thế cho doanh nghiệp trong nước và khó dự đoán với nhà đầu tư nước ngoài cho tới khi có nghị định.",
+     "src": {
+      "t": "khoản 9 Điều 1 Luật số 44/2026/QH16",
+      "u": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Dien-luc-sua-doi-2026-so-44-2026-QH16-726537.aspx"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Bỏ trường hợp “theo đề xuất của doanh nghiệp nhà nước nắm 100% vốn” làm thay đổi con đường tham gia của doanh nghiệp nhà nước; đối tác nước ngoài liên doanh với doanh nghiệp nhà nước cần kiểm tra lại dự án đó sẽ đi theo điểm nào của khoản 1 mới hay phải đấu giá đất, khu vực biển.",
+     "src": {
+      "t": "Điều 18 bản gốc Luật số 61/2024/QH15",
+      "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Dien-luc-613892.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Với dự án đang đàm phán góp vốn, xác định căn cứ lựa chọn nhà đầu tư mới (điểm a–e khoản 1 Điều 18 hay đấu giá) và chuyển tiếp theo Điều 3 Luật số 44/2026/QH16.",
+    "Nếu dự án được chấp thuận theo cam kết làm chủ công nghệ, nội địa hóa, đưa cam kết này vào danh mục nghĩa vụ tiềm ẩn trong hợp đồng mua bán cổ phần (chế tài, hậu kiểm)."
+   ],
+   "sources": [
+    {
+     "t": "Luật Điện lực số 61/2024/QH15 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Dien-luc-613892.aspx"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Điện lực (hợp nhất Luật số 44/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+    },
+    {
+     "t": "Luật số 44/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Dien-luc-sua-doi-2026-so-44-2026-QH16-726537.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Đấu thầu dự án điện: hợp đồng mua bán điện phải ký đúng giá và thời hạn trúng thầu, không đàm phán lại",
+   "article": "Điều 19 Luật Điện lực (sửa theo khoản 10 Điều 1 Luật số 44/2026/QH16); khoản 1 Điều 3 (chuyển tiếp)",
+   "kind": "Sửa đổi",
+   "effective": "01/6/2027",
+   "verdict": "Khen",
+   "old": "Đấu thầu được tổ chức khi có từ 02 nhà đầu tư quan tâm trở lên, tiêu chí đánh giá chính là giá điện (khoản 1 Điều 19). Giá điện trúng thầu chỉ là mức giá trần: bên mua điện đàm phán, ký hợp đồng mua bán điện với nhà đầu tư trúng thầu không vượt mức này (khoản 2). Chính phủ quy định trường hợp phải đấu thầu, yêu cầu đặc thù và việc đàm phán, ký kết hợp đồng dự án, hợp đồng mua bán điện (khoản 3).",
+   "new": "Đấu thầu thực hiện theo pháp luật về đấu thầu và Điều 19. Trường hợp tiêu chí đánh giá gồm giá điện và thời hạn hợp đồng mua bán điện, bên mua điện phải ký hợp đồng với nhà đầu tư trúng thầu đúng giá và thời hạn trong hồ sơ dự thầu; không được đàm phán lại làm thay đổi kết quả lựa chọn nhà đầu tư. Chính phủ quy định trường hợp phải đấu thầu, hồ sơ mời thầu, tiêu chuẩn đánh giá, ưu tiên nhà đầu tư đã khảo sát, cơ quan tổ chức đấu thầu và việc xác định bên mua điện. Chuyển tiếp: dự án đã phát hành hồ sơ mời thầu trước 01/6/2027 giữ cơ sở giá dịch vụ phát điện theo quy định tại thời điểm phát hành.",
+   "reason": {
+    "text": "Ủy ban Khoa học, Công nghệ và Môi trường nêu cần gắn giá trúng thầu và thời hạn hợp đồng với kết quả đấu thầu để chấm dứt tình trạng bỏ giá thấp để trúng thầu rồi xin tăng giá, tạo cơ chế xin – cho; Chính phủ đề xuất giá trúng thầu là cơ sở ký hợp đồng để hạn chế đàm phán lại.",
+    "src": [
+     {
+      "t": "Sửa Luật Điện lực: Đề xuất chặn tình trạng trúng thầu giá điện thấp rồi xin tăng giá (20/10/2026) – VietTimes",
+      "u": "https://viettimes.vn/sua-luat-dien-luc-de-xuat-chan-tinh-trang-trung-thau-gia-dien-thap-roi-xin-tang-gia-post207249.html"
+     },
+     {
+      "t": "Tờ trình và Báo cáo thẩm tra nội dung sửa đổi Luật Điện lực (20/10/2026) – Tạp chí Năng lượng Việt Nam",
+      "u": "https://nangluongvietnam.vn/to-trinh-va-bao-cao-tham-tra-noi-dung-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-nam-2026-36795.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Ủy ban Khoa học, Công nghệ và Môi trường (Báo cáo thẩm tra, 20/10/2026)",
+     "text": "Giá trúng thầu và thời hạn hợp đồng phải gắn với kết quả đấu thầu, không đàm phán lại nội dung cơ bản, tránh bỏ giá thấp rồi xin tăng.",
+     "src": {
+      "t": "VietTimes, 20/10/2026",
+      "u": "https://viettimes.vn/sua-luat-dien-luc-de-xuat-chan-tinh-trang-trung-thau-gia-dien-thap-roi-xin-tang-gia-post207249.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nguyễn Thị Thanh Bình, đại biểu Quốc hội Đoàn Hưng Yên (khi thảo luận dự thảo tại Tổ 6, 20/10/2026)",
+     "text": "Đề nghị quy định thời hạn đàm phán, giao kết hợp đồng mua bán điện, trách nhiệm các bên và cơ chế giải quyết bất đồng.",
+     "src": {
+      "t": "Báo Đại biểu Nhân dân, 20/10/2026",
+      "u": "https://daibieunhandan.vn/bao-dam-nguon-luc-thuc-day-phat-trien-nang-luong-10434909.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "AusCham Vietnam (12/2026)",
+     "text": "Khi hợp đồng phải phản ánh đúng đề xuất trúng thầu, nhà phát triển dự án cần đặt trọng tâm vào chuẩn bị dự án và giả định giá dự thầu.",
+     "src": {
+      "t": "AusCham Vietnam",
+      "u": "https://www.auschamvn.org/news/vietnam-advances-implementation-amended-electricity-law-key-changes-businesses"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Giảm rủi ro đàm phán lại với bên mua điện sau trúng thầu giúp mô hình tài chính ổn định hơn, tăng khả năng vay vốn quốc tế; ngược lại, bên mua dự án trong M&A phải coi giá dự thầu là cố định, không còn dư địa “xin điều chỉnh” sau này.",
+     "src": {
+      "t": "Điều 19 trong văn bản hợp nhất Luật Điện lực",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Oliver Massmann, luật sư Duane Morris (12/2026)",
+     "text": "Dự án đấu thầu đã phát hành hồ sơ trước 01/6/2027 được giữ cơ sở giá; cần đối chiếu giả định của bên dự thầu và bên cho vay với dự thảo hợp đồng mua bán điện và mô hình tài chính.",
+     "src": {
+      "t": "Legal 500",
+      "u": "https://www.legal500.com/intelligence/vietnam/energy-and-natural-resources/vietnams-new-electricity-law-will-affect-power-projects-already-in-development-what-will-change-on-1-june-2027"
+     }
+    }
+   ],
+   "todo": [
+    "Trong thẩm định M&A, đối chiếu giá và thời hạn trong hợp đồng mua bán điện với hồ sơ dự thầu; ghi nhận mốc phát hành hồ sơ mời thầu để xác định chế độ chuyển tiếp.",
+    "Kiểm tra lại giả định chi phí (vốn, thiết bị, tỷ giá) trước khi nộp dự thầu vì không còn đàm phán lại sau trúng thầu."
+   ],
+   "sources": [
+    {
+     "t": "Luật Điện lực số 61/2024/QH15 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Dien-luc-613892.aspx"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Điện lực (hợp nhất Luật số 44/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+    },
+    {
+     "t": "Luật số 44/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Dien-luc-sua-doi-2026-so-44-2026-QH16-726537.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Điện gió ngoài khơi: bãi bỏ Điều 28, 29, chọn đơn vị khảo sát trước nhà đầu tư, đưa vào diện không đấu thầu và bổ sung sản lượng được huy động",
+   "article": "Điều 27, điểm a khoản 3 Điều 26, điểm d khoản 1 Điều 18; bãi bỏ Điều 28, 29 Luật Điện lực (khoản 12, 13, 9 và điểm a khoản 35 Điều 1 Luật số 44/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/6/2027; riêng khoản 2, 3 Điều 27 từ 01/7/2027",
+   "verdict": "Lưu ý",
+   "old": "Thủ tướng giao doanh nghiệp nhà nước 100% vốn khảo sát, hoặc Chính phủ quy định cách chọn đơn vị khảo sát khác; nhà đầu tư trúng chọn hoàn trả chi phí khảo sát (Điều 27). Điều 28 quy định hồ sơ chủ trương đầu tư riêng (tọa độ, diện tích, thời hạn sử dụng khu vực biển) với ý kiến Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao và các bộ, tỉnh ven biển. Điều 29: Thủ tướng chấp thuận nhà đầu tư không đấu thầu vì lý do quốc phòng, an ninh hoặc dự án do doanh nghiệp nhà nước lập hồ sơ; dự án bán điện lên lưới khác phải đấu thầu, giá trần không vượt khung giá phát điện, giá trúng thầu là mức tối đa để đàm phán. Ưu đãi gồm sản lượng điện hợp đồng tối thiểu dài hạn và miễn, giảm tiền sử dụng khu vực biển, tiền đất (khoản 3 Điều 26).",
+   "new": "Điều 28, 29 bị bãi bỏ; điện gió ngoài khơi được đưa vào điểm d khoản 1 Điều 18 (không qua đấu giá, đấu thầu, Chính phủ quy định chi tiết) và đi theo cơ chế chủ trương chung của Điều 13. Đơn vị khảo sát được lựa chọn trước khi lựa chọn nhà đầu tư; văn bản chấp thuận đơn vị khảo sát của cơ quan quản lý điện lực là cơ sở xem xét giao khu vực biển nhưng không thay thế văn bản giao khu vực biển. Doanh nghiệp 100% vốn nhà nước tự thu xếp chi phí khảo sát, được góp vốn vào dự án; nếu không góp vốn, nhà đầu tư trúng chọn hoàn trả chi phí khảo sát. Ưu đãi sản lượng được mở rộng: “sản lượng điện hợp đồng tối thiểu dài hạn hoặc sản lượng điện được huy động”. Dự án đã có chủ trương theo Nghị quyết 253/2025/QH15 tiếp tục theo văn bản đã cấp.",
+   "reason": {
+    "text": "Báo cáo thẩm tra nêu từ khi Luật Điện lực 2024 có hiệu lực chưa có dự án điện gió ngoài khơi nào khởi công do vướng mắc pháp lý; đề nghị xử lý thẩm định quốc phòng, an ninh, kiểm soát chuyển nhượng dự án, cổ phần và phương án chi phí khảo sát. Chính phủ giải trình đã làm rõ phân định quản lý điện lực và quản lý biển, dữ liệu chuyển nhượng và huy động sản lượng.",
+    "src": [
+     {
+      "t": "Sửa Luật Điện lực: Đề nghị làm rõ cơ chế giá điện, DPPA và điện gió ngoài khơi (20/10/2026, Báo cáo thẩm tra) – Petrotimes",
+      "u": "https://petrotimes.vn/sua-luat-dien-luc-de-nghi-lam-ro-co-che-gia-dien-dppa-va-dien-gio-ngoai-khoi-746932.html"
+     },
+     {
+      "t": "Quốc hội thông qua Luật sửa đổi Luật Điện lực, báo cáo giải trình, tiếp thu (21/11/2026) – Tạp chí Công Thương",
+      "u": "https://tapchicongthuong.vn/quoc-hoi-thong-qua-luat-sua-doi--bo-sung-mot-so-dieu-cua-luat-dien-luc-voi-dai-da-so-dai-bieu-tan-thanh-568000.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Lương Đình Hưng, đại biểu Quốc hội Đoàn Nghệ An (khi thảo luận dự thảo, 20/10/2026)",
+     "text": "Đánh giá cao việc gắn phát triển điện gió ngoài khơi với quốc phòng, an ninh, chủ quyền biển đảo và bổ sung quy định lựa chọn nhà đầu tư, chia sẻ hạ tầng, dữ liệu.",
+     "src": {
+      "t": "Mekong ASEAN, 20/10/2026",
+      "u": "https://mekongasean.vn/dai-bieu-quoc-hoi-nganh-dien-phai-tinh-gia-song-phang-60883.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Trần Thanh Mẫn, Chủ tịch Quốc hội (thảo luận tại Tổ Thành phố Hồ Chí Minh, 20/10/2026)",
+     "text": "Cần làm rõ tiêu chí năng lực nhà đầu tư; không chuyển toàn bộ rủi ro đầu tư, kinh doanh sang Nhà nước, EVN hay người sử dụng điện.",
+     "src": {
+      "t": "Petrotimes, 21/10/2026",
+      "u": "https://petrotimes.vn/sua-luat-dien-luc-hoan-thien-co-che-phat-trien-dien-gio-ngoai-khoi-746950.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Trần Vũ Khiêm, đại biểu Quốc hội Đoàn Quảng Trị (khi thảo luận dự thảo, 20/10/2026)",
+     "text": "Đề nghị kiểm soát chuyển nhượng cổ phần để hạn chế thâu tóm hạ tầng năng lượng; quy định rõ ký quỹ và kinh phí tháo dỡ.",
+     "src": {
+      "t": "Báo Tin tức, 20/10/2026",
+      "u": "https://baotintuc.vn/ky-hop-thu-hai-quoc-hoi-khoa-xvi-lam-ro-co-che-gia-dien-tranh-khoang-trong-phap-ly-post1395938.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Lê Đào An Xuân, đại biểu Quốc hội Đoàn Đắk Lắk (khi thảo luận dự thảo tại hội trường, 03/11/2026)",
+     "text": "Đề nghị làm rõ hiệu lực của các văn bản cho phép khảo sát đã ban hành, nêu ví dụ dự án 500 MW tại vùng biển Sông Cầu.",
+     "src": {
+      "t": "Báo Công Thương, 03/11/2026",
+      "u": "https://congthuong.vn/dai-bieu-quoc-hoi-gop-y-hoan-thien-co-che-dau-tu-phat-trien-dien-luc-479679.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nhận xét của bản tin",
+     "text": "Bỏ cơ chế đấu thầu với giá trần của Điều 29 cũ và giao gần như toàn bộ cách chọn nhà đầu tư cho nghị định khiến nhà đầu tư nước ngoài chưa biết điều kiện tham gia, tỷ lệ góp vốn với doanh nghiệp nhà nước đã khảo sát và mức huy động sản lượng có đủ bảo đảm để vay vốn hay không.",
+     "src": {
+      "t": "Văn bản hợp nhất (Điều 18, 26, 27; Điều 28, 29 “được bãi bỏ”)",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Nhà đầu tư nước ngoài quan tâm điện gió ngoài khơi: lập hồ sơ theo ba mốc chuyển tiếp riêng (chủ trương – khoản 3, chọn đơn vị khảo sát – khoản 10, giao khu vực biển để khảo sát – khoản 11 Điều 3) và lưu bằng chứng ngày tiếp nhận.",
+    "Khi góp vốn với doanh nghiệp nhà nước đã khảo sát, đàm phán điều khoản hoàn trả chi phí khảo sát và quyền chuyển nhượng cổ phần, chờ nghị định về kiểm soát chuyển nhượng."
+   ],
+   "sources": [
+    {
+     "t": "Luật Điện lực số 61/2024/QH15 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Dien-luc-613892.aspx"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Điện lực (hợp nhất Luật số 44/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+    },
+    {
+     "t": "Luật số 44/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Dien-luc-sua-doi-2026-so-44-2026-QH16-726537.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Giấy phép hoạt động điện lực: điều kiện tách theo lĩnh vực, bán buôn, bán lẻ chỉ cần đội ngũ kinh doanh; mở rộng miễn giấy phép; sửa đổi giấy phép thay cấp mới",
+   "article": "Điều 31, điểm a khoản 2 Điều 32, điểm b, e khoản 1 Điều 33 Luật Điện lực (khoản 14, 15, 16 Điều 1 Luật số 44/2026/QH16); khoản 5, 6 Điều 3",
+   "kind": "Sửa đổi",
+   "effective": "01/6/2027",
+   "verdict": "Khen",
+   "old": "Điều kiện cấp giấy phép gồm yêu cầu chung về tổ chức được thành lập hợp pháp, đội ngũ quản lý kỹ thuật, vận hành, quản lý; với phát điện, truyền tải, phân phối còn phải phù hợp quy hoạch, thiết kế đã duyệt; thủy điện phải có tài liệu an toàn đập (Điều 31). Điểm b khoản 1 Điều 33 miễn giấy phép cho phát điện có công suất dưới mức Chính phủ quy định; dự án khẩn cấp được miễn trong 06 tháng kể từ ngày đưa vào vận hành (điểm e).",
+   "new": "Điều kiện được tách theo từng lĩnh vực: phát điện (gồm cả hệ thống lưu trữ điện) cần công trình xây theo thiết kế đã duyệt, đủ điều kiện vận hành, phù hợp quy hoạch và pháp luật biển, đất đai, môi trường, có đội vận hành đủ số lượng, trình độ (thủy điện thêm tài liệu an toàn đập); truyền tải, phân phối cần công trình đạt yêu cầu và đội vận hành; bán buôn, bán lẻ chỉ cần đội ngũ kinh doanh đủ số lượng, chuyên môn. Giấy phép được sửa đổi, bổ sung khi có thay đổi nội dung ghi trong giấy phép thay cho cấp mới. Tổ chức phát điện dưới ngưỡng công suất do Chính phủ quy định được miễn cả giấy phép phát điện, phân phối, bán buôn, bán lẻ từ cơ sở đó; dự án cấp bách (thay cho “khẩn cấp”) được miễn trong 06 tháng. Giấy phép đã cấp tiếp tục đến hết thời hạn; hồ sơ hợp lệ nộp trước 01/6/2027 được giải quyết theo Luật số 61/2024/QH15.",
+   "reason": {
+    "text": "Tờ trình nêu mục tiêu tiết giảm điều kiện cấp giấy phép, bổ sung trường hợp miễn trừ, chuyển từ tiền kiểm sang hậu kiểm, phù hợp mô hình chính quyền địa phương hai cấp và yêu cầu cắt giảm thủ tục hành chính.",
+    "src": [
+     {
+      "t": "Tờ trình và Báo cáo thẩm tra nội dung sửa đổi Luật Điện lực (20/10/2026) – Tạp chí Năng lượng Việt Nam",
+      "u": "https://nangluongvietnam.vn/to-trinh-va-bao-cao-tham-tra-noi-dung-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-nam-2026-36795.html"
+     },
+     {
+      "t": "Công bố Lệnh của Chủ tịch nước về Luật Điện lực (sửa đổi) – Báo Công Thương",
+      "u": "https://congthuong.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-luat-dien-luc-sua-doi-484793.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Thứ trưởng Bộ Công Thương Trương Thanh Hoài (họp báo công bố Lệnh của Chủ tịch nước)",
+     "text": "Luật cắt giảm điều kiện, mở rộng đối tượng miễn giấy phép, chuyển từ tiền kiểm sang hậu kiểm và thay cấp mới bằng sửa đổi, bổ sung giấy phép.",
+     "src": {
+      "t": "Báo Công Thương – công bố Lệnh",
+      "u": "https://congthuong.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-luat-dien-luc-sua-doi-484793.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Oliver Massmann, luật sư Duane Morris (12/2026)",
+     "text": "Hồ sơ giấy phép đang xử lý được áp dụng theo khoản 6 Điều 3; cần dựng lại lịch sử nộp hồ sơ, lưu biên nhận, yêu cầu bổ sung để xác định quy định áp dụng.",
+     "src": {
+      "t": "Legal 500",
+      "u": "https://www.legal500.com/intelligence/vietnam/energy-and-natural-resources/vietnams-new-electricity-law-will-affect-power-projects-already-in-development-what-will-change-on-1-june-2027"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Điều kiện bán lẻ chỉ còn đội ngũ kinh doanh, cùng việc mở mua bán điện trực tiếp cho đơn vị bán lẻ (Điều 47), tạo cơ hội cho doanh nghiệp có vốn nước ngoài tham gia bán lẻ điện trong khu công nghiệp, nhưng vẫn phải đối chiếu điều kiện tiếp cận thị trường theo pháp luật đầu tư.",
+     "src": {
+      "t": "Điều 31 trong văn bản hợp nhất Luật Điện lực",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Ngưỡng công suất miễn giấy phép vẫn do Chính phủ quy định; trước khi có nghị định mới, không nên giả định nhà máy điện nhỏ của mục tiêu M&A đã được miễn.",
+     "src": {
+      "t": "khoản 16 Điều 1 Luật số 44/2026/QH16",
+      "u": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Dien-luc-sua-doi-2026-so-44-2026-QH16-726537.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Lập danh mục giấy phép hoạt động điện lực của doanh nghiệp mục tiêu (thời hạn, phạm vi, thông số) và xác định nội dung nào cần sửa đổi giấy phép sau giao dịch.",
+    "Với hồ sơ đang chờ cấp phép, nộp đầy đủ, hợp lệ trước 01/6/2027 nếu muốn áp dụng quy định cũ."
+   ],
+   "sources": [
+    {
+     "t": "Luật Điện lực số 61/2024/QH15 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Dien-luc-613892.aspx"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Điện lực (hợp nhất Luật số 44/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+    },
+    {
+     "t": "Luật số 44/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Dien-luc-sua-doi-2026-so-44-2026-QH16-726537.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Mua bán điện trực tiếp (DPPA): mở rộng sang đơn vị bán lẻ điện, luật hóa các khoản chi phí phải trả",
+   "article": "Điều 47 Luật Điện lực (khoản 21 Điều 1 Luật số 44/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/6/2027",
+   "verdict": "Khen",
+   "old": "Điều 47 chỉ quy định mua bán điện trực tiếp giữa khách hàng sử dụng điện lớn và đơn vị phát điện, qua lưới điện kết nối riêng hoặc qua lưới điện quốc gia; phải tuân thủ quy hoạch, đầu tư, giấy phép và cấp độ thị trường điện cạnh tranh. Khoản 3 giao Chính phủ quy định cơ chế, hồ sơ, trình tự, thủ tục và trách nhiệm các bên, không nêu các khoản chi phí bắt buộc.",
+   "new": "Chủ thể được mua bán trực tiếp gồm khách hàng sử dụng điện lớn, đơn vị bán lẻ điện và đơn vị phát điện, qua lưới điện kết nối riêng hoặc lưới điện quốc gia. Chính phủ quy định cơ chế, quy mô, điều kiện của đơn vị bán lẻ tham gia, hồ sơ, thủ tục và các khoản chi phí phải trả: tiền điện năng, dịch vụ hệ thống điện (truyền tải, phân phối, điều độ, dịch vụ phụ trợ) và thanh toán bù trừ chênh lệch. Chi phí phải được tính đầy đủ, chính xác, minh bạch, không chuyển cho khách hàng không tham gia.",
+   "reason": {
+    "text": "Chính phủ đề xuất mở rộng mua bán điện trực tiếp, hoàn thiện các cấp độ thị trường điện cạnh tranh; Ủy ban Khoa học, Công nghệ và Môi trường đề nghị quy định rõ phí sử dụng lưới, điều độ dự phòng, dịch vụ hệ thống và không chuyển chi phí của nhóm tham gia sang nhóm khác; Ủy ban Thường vụ Quốc hội yêu cầu rà soát nguyên tắc chi phí và Chính phủ đã tiếp thu.",
+    "src": [
+     {
+      "t": "Sửa Luật Điện lực: Đề nghị làm rõ cơ chế giá điện, DPPA và điện gió ngoài khơi (20/10/2026, Báo cáo thẩm tra) – Petrotimes",
+      "u": "https://petrotimes.vn/sua-luat-dien-luc-de-nghi-lam-ro-co-che-gia-dien-dppa-va-dien-gio-ngoai-khoi-746932.html"
+     },
+     {
+      "t": "Mở rộng cơ chế đầu tư dự án điện, giao Bộ Công Thương xóa bù chéo giá điện (21/11/2026) – Báo Đầu tư Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/mo-rong-co-che-dau-tu-du-an-dien-giao-bo-cong-thuong-xoa-bu-cheo-gia-dien-post401834.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "AusCham Vietnam (12/2026)",
+     "text": "Mở rộng mua bán điện trực tiếp sang đơn vị bán lẻ; luật yêu cầu các khoản phí được tính đầy đủ, chính xác, minh bạch.",
+     "src": {
+      "t": "AusCham Vietnam",
+      "u": "https://www.auschamvn.org/news/vietnam-advances-implementation-amended-electricity-law-key-changes-businesses"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Nguyễn Bình Tân, đại biểu Quốc hội Đoàn Cà Mau (khi thảo luận dự thảo tại hội trường, 03/11/2026)",
+     "text": "Luật nên quy định nguyên tắc cốt lõi (điều kiện tham gia, thanh toán, trách nhiệm) và quyền tự do thỏa thuận giá, sản lượng, thời hạn thay vì giao Chính phủ quy định chi tiết.",
+     "src": {
+      "t": "Báo Công Thương, 03/11/2026",
+      "u": "https://congthuong.vn/dai-bieu-quoc-hoi-gop-y-hoan-thien-co-che-dau-tu-phat-trien-dien-luc-479679.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Khoa học, Công nghệ và Môi trường (Báo cáo thẩm tra, 20/10/2026)",
+     "text": "Chi phí của nhóm tham gia mua bán điện trực tiếp không được chuyển sang nhóm khách hàng còn lại.",
+     "src": {
+      "t": "Petrotimes, 20/10/2026",
+      "u": "https://petrotimes.vn/sua-luat-dien-luc-de-nghi-lam-ro-co-che-gia-dien-dppa-va-dien-gio-ngoai-khoi-746932.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Nhà máy có vốn nước ngoài có cam kết điện xanh (RE100) được thêm kênh mua qua đơn vị bán lẻ (ví dụ chủ đầu tư hạ tầng khu công nghiệp), không bắt buộc tự là “khách hàng sử dụng điện lớn”; nhưng toàn bộ điều kiện, phí lưới và cơ chế bù trừ chênh lệch vẫn phụ thuộc nghị định.",
+     "src": {
+      "t": "Điều 47 trong văn bản hợp nhất Luật Điện lực",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát hợp đồng mua bán điện trực tiếp đang đàm phán để phân bổ rõ từng khoản chi phí (điện năng, dịch vụ hệ thống, bù trừ chênh lệch) và cơ chế điều chỉnh khi nghị định mới ban hành.",
+    "Với chủ đầu tư hạ tầng khu công nghiệp, đánh giá khả năng trở thành đơn vị bán lẻ tham gia mua bán trực tiếp và điều kiện giấy phép bán lẻ."
+   ],
+   "sources": [
+    {
+     "t": "Luật Điện lực số 61/2024/QH15 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Dien-luc-613892.aspx"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Điện lực (hợp nhất Luật số 44/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+    },
+    {
+     "t": "Luật số 44/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Dien-luc-sua-doi-2026-so-44-2026-QH16-726537.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Chứng chỉ năng lượng tái tạo (REC): lần đầu có định nghĩa luật định và nguyên tắc thị trường",
+   "article": "Khoản 52 Điều 4, khoản 7a, 8 Điều 20 Luật Điện lực (khoản 2, 11 Điều 1 Luật số 44/2026/QH16)",
+   "kind": "Bổ sung",
+   "effective": "01/6/2027",
+   "verdict": "Khen",
+   "old": "Luật số 61/2024/QH15 chưa định nghĩa và chưa có nguyên tắc về thị trường chứng chỉ năng lượng tái tạo; khoản 3 Điều 20 chỉ đề cập điện gió, điện mặt trời kết hợp lưu trữ với yêu cầu tổng công suất phát không vượt công suất trong quy hoạch.",
+   "new": "Chứng chỉ năng lượng tái tạo là chứng nhận điện tử xác nhận thuộc tính năng lượng tái tạo của 01 MWh điện. Chứng chỉ có thể giao dịch, chuyển nhượng độc lập với mua bán điện; mỗi chứng chỉ chỉ được sử dụng một lần; giá do thị trường quyết định; được công nhận, liên thông quốc tế theo điều ước hoặc quy định của Chính phủ. Nhà nước khuyến khích điện gió, điện mặt trời kết hợp lưu trữ hoặc sản xuất hydrogen xanh, amoniac xanh. Chính phủ quy định lộ trình, quản lý, giám sát thị trường chứng chỉ.",
+   "reason": {
+    "text": "Tờ trình đặt mục tiêu hoàn thiện quy định về thị trường chứng chỉ năng lượng tái tạo; Ủy ban thẩm tra đề nghị làm rõ bản chất pháp lý, quyền sở hữu, cơ chế chuyển nhượng và quy trình đăng ký.",
+    "src": [
+     {
+      "t": "Tờ trình và Báo cáo thẩm tra nội dung sửa đổi Luật Điện lực (20/10/2026) – Tạp chí Năng lượng Việt Nam",
+      "u": "https://nangluongvietnam.vn/to-trinh-va-bao-cao-tham-tra-noi-dung-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-nam-2026-36795.html"
+     },
+     {
+      "t": "Sửa Luật Điện lực: Đề nghị làm rõ cơ chế giá điện, DPPA và điện gió ngoài khơi (20/10/2026, Báo cáo thẩm tra) – Petrotimes",
+      "u": "https://petrotimes.vn/sua-luat-dien-luc-de-nghi-lam-ro-co-che-gia-dien-dppa-va-dien-gio-ngoai-khoi-746932.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Khoa học, Công nghệ và Môi trường (Báo cáo thẩm tra, 20/10/2026)",
+     "text": "Cần làm rõ bản chất pháp lý, quyền sở hữu, cơ chế chuyển nhượng và quy trình đăng ký chứng chỉ.",
+     "src": {
+      "t": "Petrotimes, 20/10/2026",
+      "u": "https://petrotimes.vn/sua-luat-dien-luc-de-nghi-lam-ro-co-che-gia-dien-dppa-va-dien-gio-ngoai-khoi-746932.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nguyễn Bình Tân, đại biểu Quốc hội Đoàn Cà Mau (khi thảo luận dự thảo, 03/11/2026)",
+     "text": "Đề nghị bổ sung cơ chế xác nhận nguồn gốc điện tái tạo gắn với giao dịch mua bán trực tiếp; luật đã bổ sung nguyên tắc chứng chỉ.",
+     "src": {
+      "t": "Báo Công Thương, 03/11/2026",
+      "u": "https://congthuong.vn/dai-bieu-quoc-hoi-gop-y-hoan-thien-co-che-dau-tu-phat-trien-dien-luc-479679.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "AusCham Vietnam (12/2026)",
+     "text": "Doanh nghiệp nên xem xét cách thuộc tính môi trường được chuyển giao và xác nhận trong hợp đồng.",
+     "src": {
+      "t": "AusCham Vietnam",
+      "u": "https://www.auschamvn.org/news/vietnam-advances-implementation-amended-electricity-law-key-changes-businesses"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Trong M&A dự án tái tạo, chứng chỉ trở thành tài sản có thể tách khỏi điện năng; cần xác định ai sở hữu chứng chỉ đã phát hành, đã bán trước (hợp đồng kỳ hạn) để tránh bán trùng và định giá đúng dòng tiền.",
+     "src": {
+      "t": "khoản 7a Điều 20 trong văn bản hợp nhất",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Bổ sung điều khoản về quyền sở hữu, chuyển giao chứng chỉ năng lượng tái tạo trong hợp đồng mua bán điện và hợp đồng mua bán cổ phần dự án.",
+    "Kiểm tra các chứng chỉ quốc tế (I-REC) đã đăng ký cho dự án để tránh tính trùng khi thị trường trong nước vận hành."
+   ],
+   "sources": [
+    {
+     "t": "Luật Điện lực số 61/2024/QH15 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Dien-luc-613892.aspx"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Điện lực (hợp nhất Luật số 44/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+    },
+    {
+     "t": "Luật số 44/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Dien-luc-sua-doi-2026-so-44-2026-QH16-726537.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Giá điện: giá theo giờ, giá công suất, giá dịch vụ phát điện sau khi hết cơ chế hỗ trợ, cơ chế bù chi phí khi giá chưa kịp điều chỉnh",
+   "article": "Điều 50, 51 (khoản 2a, 8), 52 (khoản 2a, 4) Luật Điện lực (khoản 24, 25, 26 Điều 1 Luật số 44/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/6/2027",
+   "verdict": "Lưu ý",
+   "old": "Giá dịch vụ phát điện gồm giá cố định, giá vận hành và bảo dưỡng, giá biến đổi; giá hợp đồng do các bên thỏa thuận, khi thỏa thuận lại phải bảo đảm thu hồi chi phí và lợi nhuận hợp lý (áp dụng cho nhà máy hết hạn giá hợp đồng, hết thời hạn BOT, năng lượng tái tạo nhỏ hết hạn biểu giá chi phí tránh được) (khoản 1, 2 Điều 51). Luật chưa quy định giá công suất, chưa có cơ chế bù chi phí khi giá bán lẻ chưa kịp điều chỉnh và chưa có giá theo giờ cho hộ sinh hoạt.",
+   "new": "Giá bán lẻ bổ sung giá theo giờ (cao điểm, thấp điểm, bình thường) cho khách hàng đủ điều kiện; hộ sinh hoạt chưa đủ điều kiện vẫn áp dụng bậc thang; biểu giá tối thiểu hai thành phần khi điều kiện kỹ thuật cho phép; Bộ Công Thương ban hành khung giá bán buôn, biểu giá bán lẻ và giám sát lộ trình xóa bù chéo. Giá hợp đồng có thêm thành phần khác; nhà máy theo phương thức đối tác công tư có giá công suất và giá điện năng; Chính phủ quy định giá hỗ trợ cho tái tạo, lưu trữ, nguồn hỗn hợp. Nhà máy hết cơ chế hỗ trợ hoặc thủy điện nhỏ hết hạn hợp đồng áp dụng giá dịch vụ do Bộ trưởng quy định (khoản 2a Điều 51). Giá bán lẻ phải điều chỉnh kịp thời; chi phí chưa được bù phải do kiểm toán độc lập xác nhận (khoản 2a Điều 52). Giá trong hợp đồng đã ký được điều chỉnh khi pháp luật thay đổi bất lợi, đầu tư ngoài phạm vi hợp đồng, đổi công nghệ, nhiên liệu.",
+   "reason": {
+    "text": "Tờ trình nêu lộ trình giảm tiến tới xóa bù chéo giữa các nhóm khách hàng, làm rõ giá hợp đồng một số loại hình và cơ chế giá khuyến khích tái tạo, lưu trữ; Ủy ban thẩm tra đề nghị giá chỉ hình thành trên chi phí hợp lý, hợp lệ, không chuyển rủi ro nhà đầu tư sang Nhà nước, bên mua điện, người dùng.",
+    "src": [
+     {
+      "t": "Tờ trình và Báo cáo thẩm tra nội dung sửa đổi Luật Điện lực (20/10/2026) – Tạp chí Năng lượng Việt Nam",
+      "u": "https://nangluongvietnam.vn/to-trinh-va-bao-cao-tham-tra-noi-dung-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-nam-2026-36795.html"
+     },
+     {
+      "t": "Mở rộng cơ chế đầu tư dự án điện, giao Bộ Công Thương xóa bù chéo giá điện (21/11/2026) – Báo Đầu tư Chứng khoán",
+      "u": "https://www.tinnhanhchungkhoan.vn/mo-rong-co-che-dau-tu-du-an-dien-giao-bo-cong-thuong-xoa-bu-cheo-gia-dien-post401834.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Trần Vũ Khiêm, đại biểu Quốc hội Đoàn Quảng Trị (khi thảo luận dự thảo, 20/10/2026)",
+     "text": "Nếu giá bán chưa kịp điều chỉnh, cơ chế bù chi phí phải được kiểm toán và công khai; hỗ trợ tiền điện cho hộ nghèo nên dùng ngân sách.",
+     "src": {
+      "t": "Báo Tin tức, 20/10/2026",
+      "u": "https://baotintuc.vn/ky-hop-thu-hai-quoc-hoi-khoa-xvi-lam-ro-co-che-gia-dien-tranh-khoang-trong-phap-ly-post1395938.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Tạ Thị Yên, đại biểu Quốc hội Đoàn Điện Biên (khi thảo luận dự thảo, 20/10/2026)",
+     "text": "Chi phí do đầu tư kém hiệu quả, quản trị yếu của doanh nghiệp không nên tự động chuyển sang người mua điện; không nên áp giá theo giờ đại trà cho hộ gia đình ngay.",
+     "src": {
+      "t": "Báo Tin tức, 20/10/2026",
+      "u": "https://baotintuc.vn/ky-hop-thu-hai-quoc-hoi-khoa-xvi-lam-ro-co-che-gia-dien-tranh-khoang-trong-phap-ly-post1395938.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Phạm Văn Hoà, đại biểu Quốc hội Đoàn Đồng Tháp (khi thảo luận dự thảo, 20/10/2026)",
+     "text": "Đồng tình xóa bù chéo nhưng đề nghị ấn định thời hạn cụ thể; cần kiểm toán độc lập, không cộng chi phí, lỗ bất hợp lý vào giá.",
+     "src": {
+      "t": "Mekong ASEAN, 20/10/2026",
+      "u": "https://mekongasean.vn/dai-bieu-quoc-hoi-nganh-dien-phai-tinh-gia-song-phang-60883.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "AusCham Vietnam (12/2026)",
+     "text": "Lộ trình giá bán lẻ nhiều thành phần không có nghĩa khách hàng phải trả khoản phí mới ngay lập tức.",
+     "src": {
+      "t": "AusCham Vietnam",
+      "u": "https://www.auschamvn.org/news/vietnam-advances-implementation-amended-electricity-law-key-changes-businesses"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với M&A thủy điện nhỏ, điện tái tạo sắp hết hạn giá hỗ trợ (FIT, biểu giá chi phí tránh được), dòng tiền sau hạn chuyển sang giá dịch vụ do Bộ trưởng quy định, chưa biết mức; cần định giá theo kịch bản thận trọng. Căn cứ điều chỉnh giá khi pháp luật thay đổi bất lợi (khoản 4 Điều 52) là điểm có lợi cho nhà đầu tư nước ngoài.",
+     "src": {
+      "t": "Điều 51, 52 trong văn bản hợp nhất Luật Điện lực",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Lập lịch hết hạn giá hỗ trợ, hợp đồng mua bán điện của từng nhà máy mục tiêu và mô hình hóa giá dịch vụ sau hạn khi định giá.",
+    "Doanh nghiệp sản xuất: đánh giá tác động giá theo giờ, giá hai thành phần tới chi phí vận hành, lịch ca sản xuất."
+   ],
+   "sources": [
+    {
+     "t": "Luật Điện lực số 61/2024/QH15 (bản gốc) – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Dien-luc-613892.aspx"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Điện lực (hợp nhất Luật số 44/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+    },
+    {
+     "t": "Luật số 44/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Dien-luc-sua-doi-2026-so-44-2026-QH16-726537.aspx"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "topic": "Quy định chuyển tiếp theo mốc hồ sơ và bãi bỏ một số quy định của Nghị quyết 253/2025/QH15",
+   "article": "Điều 2, Điều 3 Luật số 44/2026/QH16",
+   "kind": "Bổ sung",
+   "effective": "01/6/2027",
+   "verdict": "Lưu ý",
+   "old": "Các dự án điện đang áp dụng đồng thời Luật Điện lực số 61/2024/QH15 và các cơ chế đặc thù của Nghị quyết 253/2025/QH15 (giai đoạn 2026–2030), trong đó có cơ chế chấp thuận chủ trương đầu tư dự án điện gió ngoài khơi và một số dự án lưới điện.",
+   "new": "Luật có hiệu lực từ 01/6/2027 (khoản 13 và điểm b khoản 35 Điều 1 từ 01/7/2027) và bãi bỏ một số điều, khoản của Nghị quyết 253/2025/QH15. Chuyển tiếp theo mốc: dự án đấu thầu đã phát hành hồ sơ mời thầu giữ cơ sở giá (khoản 1 Điều 3); dự án lưới điện có hồ sơ chấp thuận nhà đầu tư hợp lệ đến hết 31/12/2030 áp dụng Nghị quyết 253/2025/QH15 (khoản 2); điện gió ngoài khơi đã có chủ trương tiếp tục theo văn bản đã cấp (khoản 3); dự án có hồ sơ hợp lệ đã tiếp nhận (khoản 4); giấy phép đã cấp, hồ sơ đang xử lý (khoản 5, 6); hồ sơ chọn đơn vị khảo sát, giao khu vực biển để khảo sát đã tiếp nhận xử lý theo pháp luật tại thời điểm tiếp nhận (khoản 10, 11); điều chỉnh dự án sau đó theo luật mới.",
+   "reason": {
+    "text": "Cơ quan soạn thảo giải trình cần bảo đảm liên tục pháp lý khi các nghị quyết của Quốc hội hết hiệu lực hoặc được thay thế, xử lý hồ sơ khảo sát điện gió ngoài khơi hiện có và nhà máy thủy điện nhỏ hết hạn.",
+    "src": [
+     {
+      "t": "Quốc hội thông qua Luật sửa đổi Luật Điện lực, báo cáo giải trình, tiếp thu (21/11/2026) – Tạp chí Công Thương",
+      "u": "https://tapchicongthuong.vn/quoc-hoi-thong-qua-luat-sua-doi--bo-sung-mot-so-dieu-cua-luat-dien-luc-voi-dai-da-so-dai-bieu-tan-thanh-568000.htm"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Oliver Massmann, luật sư Duane Morris (12/2026)",
+     "text": "Một dự án có thể có nhiều mốc chuyển tiếp, mỗi mốc có hệ quả pháp lý riêng; không nên giả định mốc 01/7/2027 kéo dài mốc 01/6/2027.",
+     "src": {
+      "t": "Legal 500",
+      "u": "https://www.legal500.com/intelligence/vietnam/energy-and-natural-resources/vietnams-new-electricity-law-will-affect-power-projects-already-in-development-what-will-change-on-1-june-2027"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Lê Đào An Xuân, đại biểu Quốc hội Đoàn Đắk Lắk (khi thảo luận dự thảo, 03/11/2026)",
+     "text": "Đề nghị bổ sung chuyển tiếp khi chuyển từ kế hoạch thực hiện quy hoạch sang chương trình, dự án để tránh phát sinh thủ tục, chậm tiến độ.",
+     "src": {
+      "t": "Báo Công Thương, 03/11/2026",
+      "u": "https://congthuong.vn/dai-bieu-quoc-hoi-gop-y-hoan-thien-co-che-dau-tu-phat-trien-dien-luc-479679.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Đây là điểm thẩm định bắt buộc trong M&A dự án điện giai đoạn 2027: cùng một dự án có thể chịu Luật số 61/2024/QH15, Nghị quyết 253/2025/QH15 hoặc luật mới tùy ngày tiếp nhận từng hồ sơ; điều chỉnh dự án sau giao dịch có thể kéo dự án sang chế độ mới.",
+     "src": {
+      "t": "Điều 3 Luật số 44/2026/QH16",
+      "u": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Dien-luc-sua-doi-2026-so-44-2026-QH16-726537.aspx"
+     }
+    }
+   ],
+   "todo": [
+    "Yêu cầu bên bán cung cấp biên nhận, xác nhận hồ sơ hợp lệ của từng thủ tục (chủ trương, chấp thuận nhà đầu tư, khảo sát, giao biển, giấy phép) và đưa cam đoan về tình trạng hồ sơ vào hợp đồng.",
+    "Xem xét trước các thay đổi thiết kế, phân kỳ dự án dự kiến sau giao dịch vì có thể phải điều chỉnh dự án theo luật mới."
+   ],
+   "sources": [
+    {
+     "t": "Văn bản hợp nhất Luật Điện lực (hợp nhất Luật số 44/2026/QH16) – Văn phòng Quốc hội, bản ký số trên datafiles.chinhphu.vn",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+    },
+    {
+     "t": "Luật số 44/2026/QH16 – toàn văn trên Thư viện Pháp luật",
+     "u": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Dien-luc-sua-doi-2026-so-44-2026-QH16-726537.aspx"
+    },
+    {
+     "t": "Oliver Massmann (Duane Morris): Vietnam’s New Electricity Law Will Affect Power Projects Already in Development (12/2026) – Legal 500",
+     "u": "https://www.legal500.com/intelligence/vietnam/energy-and-natural-resources/vietnams-new-electricity-law-will-affect-power-projects-already-in-development-what-will-change-on-1-june-2027"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Văn bản hợp nhất Luật Điện lực (hợp nhất Luật số 44/2026/QH16)",
+   "o": "Văn phòng Quốc hội – datafiles.chinhphu.vn",
+   "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/210-vbhn-vpqh.signed.pdf"
+  },
+  {
+   "t": "Luật số 44/2026/QH16 – toàn văn",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Dien-luc-sua-doi-2026-so-44-2026-QH16-726537.aspx"
+  },
+  {
+   "t": "Luật Điện lực số 61/2024/QH15 – bản gốc",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Luat-Dien-luc-613892.aspx"
+  },
+  {
+   "t": "Quyết định 2588/QĐ-TTg – Kế hoạch triển khai thi hành",
+   "o": "Báo Chính phủ",
+   "u": "https://baochinhphu.vn/ke-hoach-trien-khai-thi-hanh-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-102261226153116179.htm"
+  },
+  {
+   "t": "Tờ trình và Báo cáo thẩm tra",
+   "o": "Tạp chí Năng lượng Việt Nam",
+   "u": "https://nangluongvietnam.vn/to-trinh-va-bao-cao-tham-tra-noi-dung-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-nam-2026-36795.html"
+  },
+  {
+   "t": "Báo cáo giải trình, tiếp thu và kết quả biểu quyết",
+   "o": "Tạp chí Công Thương",
+   "u": "https://tapchicongthuong.vn/quoc-hoi-thong-qua-luat-sua-doi--bo-sung-mot-so-dieu-cua-luat-dien-luc-voi-dai-da-so-dai-bieu-tan-thanh-568000.htm"
+  },
+  {
+   "t": "Ý kiến đại biểu tại hội trường 03/11/2026",
+   "o": "Báo Công Thương",
+   "u": "https://congthuong.vn/dai-bieu-quoc-hoi-gop-y-hoan-thien-co-che-dau-tu-phat-trien-dien-luc-479679.html"
+  },
+  {
+   "t": "Ý kiến đại biểu tại Tổ 6, 20/10/2026",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/bao-dam-nguon-luc-thuc-day-phat-trien-nang-luong-10434909.html"
+  },
+  {
+   "t": "Bản tin về quy định chuyển tiếp",
+   "o": "Duane Morris – Legal 500",
+   "u": "https://www.legal500.com/intelligence/vietnam/energy-and-natural-resources/vietnams-new-electricity-law-will-affect-power-projects-already-in-development-what-will-change-on-1-june-2027"
+  },
+  {
+   "t": "Bản tin về thay đổi cho doanh nghiệp",
+   "o": "AusCham Vietnam",
+   "u": "https://www.auschamvn.org/news/vietnam-advances-implementation-amended-electricity-law-key-changes-businesses"
+  }
+ ]
+}
