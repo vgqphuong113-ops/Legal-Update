@@ -1,0 +1,804 @@
+{
+ "date": "2027-01-02",
+ "headline": "Luật số 11/2026/QH16 sửa Luật Hải quan (hiệu lực 01/3/2027) lần đầu đưa hàng hóa qua nền tảng thương mại điện tử vào luật: chủ quản nền tảng (kể cả sàn nước ngoài) trở thành người khai hải quan, phải kết nối dữ liệu, người mua bán xuyên biên giới phải định danh điện tử; đồng thời luật hóa quản lý tuân thủ, bỏ kho bảo thuế và thủ tục gia hạn lưu kho ngoại quan, cho hải quan chủ động tạm dừng hàng giả kể cả hàng quá cảnh và kéo dài kiểm tra sau thông quan lên 20 ngày",
+ "summary": "Quốc hội thông qua ngày 23/8/2026 (471/474 đại biểu có mặt tán thành), Luật gồm 4 điều, sửa đổi khoảng 30 điều của Luật Hải quan 2014, bổ sung Điều 16a, 17a và bãi bỏ các Điều 47, 75, 76, 101, 102. Với sàn thương mại điện tử, doanh nghiệp có vốn đầu tư nước ngoài sản xuất xuất khẩu và M&A, trọng tâm là nghĩa vụ dữ liệu mới của sàn, hồ sơ tuân thủ đi theo pháp nhân và rủi ro kiểm tra sau thông quan 5 năm; nhiều chi tiết (ngưỡng định danh, tiêu chí tuân thủ, trình tự hậu kiểm) chờ nghị định.",
+ "labels": [
+  "Quy định hiện hành (Luật Hải quan số 54/2014/QH13)",
+  "Luật số 11/2026/QH16"
+ ],
+ "law": {
+  "name": "Luật sửa đổi, bổ sung một số điều của Luật Hải quan",
+  "number": "11/2026/QH16",
+  "amends": "Luật Hải quan số 54/2014/QH13 (đã được sửa đổi, bổ sung bởi các Luật số 71/2014/QH13, 35/2018/QH14, 07/2022/QH15, 90/2025/QH15, 133/2025/QH15); sửa đổi một số quy định của Luật Sở hữu trí tuệ, Luật Tổ chức cơ quan điều tra hình sự, Bộ luật Tố tụng hình sự, Luật Bảo vệ bí mật nhà nước, Luật Xử lý vi phạm hành chính",
+  "passed": "23/8/2026 – Kỳ họp thứ Nhất (không thường lệ), Quốc hội khóa XVI (471/474 đại biểu có mặt tán thành); Chủ tịch Quốc hội Trần Thanh Mẫn ký; Công báo số 518 ngày 21/9/2026",
+  "effective": "01/3/2027",
+  "status": "Đã thông qua, đã công bố, đã có văn bản hợp nhất của Văn phòng Quốc hội (bản ký số trên datafiles.chinhphu.vn); chưa có hiệu lực; chờ nghị định, thông tư hướng dẫn (dự kiến thay Thông tư 38/2015/TT-BTC và 39/2018/TT-BTC)",
+  "text_note": "Nội dung mới đối chiếu với văn bản hợp nhất Luật Hải quan của Văn phòng Quốc hội (hợp nhất Luật số 11/2026/QH16) trên datafiles.chinhphu.vn; thông tin ban hành đối chiếu Công báo. Quy định hiện hành đối chiếu theo toàn văn Luật Hải quan số 54/2014/QH13 trên Thư viện Pháp luật (không mở được bản gốc trên cổng Bộ Tư pháp). Điều 62 cũ và Điều 24 cũ mô tả ở mức nội dung chính. Các nội dung về đại lý làm thủ tục hải quan, trị giá hải quan xuất khẩu, quá cảnh, trung chuyển không đưa vào bảng. Bản tin EY nêu Luật bổ sung Điều 16b, nhưng văn bản hợp nhất không có Điều 16b (khái niệm kiểm định hải quan đã bị bỏ khi thông qua), bảng này theo văn bản hợp nhất. Ý kiến ghi “khi thảo luận dự thảo” là về dự thảo; số điều có thể khác bản cuối."
+ },
+ "context": {
+  "text": "Đây là lần sửa đổi lớn nhất của Luật Hải quan 2014 (sau các sửa đổi lẻ năm 2014, 2018, 2022, 2025), do Bộ Tài chính chủ trì soạn thảo; Bộ trưởng Ngô Văn Tuấn trình Tờ trình ngày 03/8/2026, Ủy ban Pháp luật và Tư pháp (Chủ nhiệm Phan Chí Hiếu) thẩm tra, xem xét theo trình tự rút gọn tại kỳ họp không thường lệ. Luật tập trung bốn nhóm chính sách: cải cách thủ tục và chuyển đổi số hướng tới hải quan số; phân cấp, phân quyền; bổ sung quy định về quản lý tuân thủ, hàng thương mại điện tử, kho ngoại quan, hàng miễn thuế, khu thương mại tự do, trung tâm logistics; bảo đảm thống nhất pháp luật. Chính phủ tiếp thu 113 ý kiến đại biểu và Kết luận 177 ngày 17/8/2026 của Ủy ban Thường vụ Quốc hội trước khi thông qua.",
+  "src": [
+   {
+    "t": "Tờ trình của Chính phủ và Báo cáo thẩm tra của Ủy ban Pháp luật và Tư pháp (03/8/2026) – Báo Đại biểu Nhân dân",
+    "u": "https://daibieunhandan.vn/hien-dai-hoa-cong-tac-quan-ly-hai-quan-tao-moi-truong-thuan-loi-cho-doanh-nghiep-10425856.html"
+   },
+   {
+    "t": "Thông qua Luật sửa đổi Luật Hải quan: mở rộng quản lý hàng hóa thương mại điện tử (23/8/2026) – Tạp chí Thuế Hải quan, Bộ Tài chính",
+    "u": "https://thuehaiquan.tapchikinhtetaichinh.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-mo-rong-quan-ly-hang-hoa-thuong-mai-dien-tu-165200.html"
+   },
+   {
+    "t": "Báo cáo giải trình, tiếp thu khi thông qua Luật (23/8/2026) – Thời báo Tài chính Việt Nam",
+    "u": "https://thoibaotaichinhvietnam.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-202764.html"
+   },
+   {
+    "t": "Luật số 11/2026/QH16 – Công báo Chính phủ",
+    "u": "https://congbao.chinhphu.vn/van-ban/luat-so-11-2026-qh16-470446.htm"
+   }
+  ]
+ },
+ "figures": [
+  {
+   "v": "471/474",
+   "l": "đại biểu có mặt tán thành khi thông qua ngày 23/8/2026"
+  },
+  {
+   "v": "24 tháng",
+   "l": "thời hạn lưu tối đa tại kho ngoại quan (thay 12 tháng + gia hạn 12 tháng), không còn thủ tục gia hạn"
+  },
+  {
+   "v": "1",
+   "l": "kho bảo thuế duy nhất trên cả nước (Thành phố Hồ Chí Minh) theo Bộ trưởng Bộ Tài chính, lý do bãi bỏ chế định"
+  },
+  {
+   "v": "20 ngày",
+   "l": "thời hạn kiểm tra sau thông quan, gia hạn một lần không quá 20 ngày (cũ: 10 ngày làm việc + 10)"
+  }
+ ],
+ "timeline": [
+  {
+   "d": "25/02/2026",
+   "l": "Công bố dự thảo Luật sửa đổi Luật Hải quan lấy ý kiến"
+  },
+  {
+   "d": "03/8/2026",
+   "l": "Chính phủ trình Tờ trình, Ủy ban Pháp luật và Tư pháp trình Báo cáo thẩm tra; thảo luận tổ"
+  },
+  {
+   "d": "05/8/2026",
+   "l": "Quốc hội thảo luận tại hội trường"
+  },
+  {
+   "d": "23/8/2026",
+   "l": "Quốc hội thông qua Luật số 11/2026/QH16"
+  },
+  {
+   "d": "21/9/2026",
+   "l": "Đăng Công báo số 518"
+  },
+  {
+   "d": "01/3/2027",
+   "l": "Hiệu lực chung của Luật số 11/2026/QH16"
+  },
+  {
+   "d": "31/8/2027",
+   "l": "Hết 6 tháng chuyển tiếp cho nguyên liệu, vật tư còn tồn trong kho bảo thuế (tính từ 01/3/2027)"
+  }
+ ],
+ "changes": [
+  {
+   "id": "c1",
+   "topic": "Hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử: định danh người mua bán, chủ quản nền tảng phải kết nối dữ liệu và trở thành người khai hải quan",
+   "article": "Điều 16a (mới), khoản 14 Điều 4, Điều 18 Luật Hải quan (khoản 4, khoản 7 Điều 1 Luật số 11/2026/QH16)",
+   "kind": "Bổ sung",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Luật Hải quan 2014 không có điều riêng cho hàng hóa giao dịch qua nền tảng thương mại điện tử; hàng này làm thủ tục theo quy định chung về hàng xuất khẩu, nhập khẩu và hàng gửi chuyển phát nhanh. Người khai hải quan (khoản 14 Điều 4) chỉ gồm chủ hàng, chủ hoặc người điều khiển phương tiện, đại lý làm thủ tục hải quan, doanh nghiệp bưu chính, chuyển phát nhanh quốc tế và người được ủy quyền; chủ quản nền tảng thương mại điện tử không phải người khai và không có nghĩa vụ luật định cung cấp dữ liệu cho hải quan.",
+   "new": "Hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử phải làm thủ tục hải quan và chịu kiểm tra, giám sát hải quan. Tổ chức, cá nhân tại Việt Nam mua, bán hàng hóa với nước ngoài qua nền tảng phải định danh, xác thực điện tử; chủ quản nền tảng phải kết nối với hệ thống dữ liệu thương mại điện tử của cơ quan hải quan. Chủ quản nền tảng, doanh nghiệp kinh doanh kho ngoại quan, doanh nghiệp vận chuyển và các bên liên quan có nghĩa vụ cung cấp thông tin hàng hóa. Chủ quản nền tảng được bổ sung vào nhóm người khai hải quan và thực hiện nghĩa vụ của người khai; theo báo cáo tiếp thu, chủ quản nền tảng nước ngoài không có trụ sở tại Việt Nam cũng phải kết nối dữ liệu. Ngưỡng giá trị, quy trình và lộ trình xác thực định danh do Chính phủ quy định.",
+   "reason": {
+    "text": "Cơ quan soạn thảo (Bộ Tài chính) nêu thương mại điện tử xuyên biên giới bùng nổ với số lượng lớn đơn hàng giá trị nhỏ, cần công cụ chống thất thu thuế, gian lận xuất xứ, buôn lậu và bảo vệ sản xuất trong nước; Luật chỉ đặt nguyên tắc, giao Chính phủ quy định ngưỡng và lộ trình để linh hoạt theo thực tiễn.",
+    "src": [
+     {
+      "t": "Quy định chặt chẽ hơn thủ tục hải quan với hàng hóa qua nền tảng thương mại điện tử (03/8/2026) – Báo Đầu tư",
+      "u": "https://baodautu.vn/quy-dinh-chat-che-hon-thu-tuc-hai-quan-voi-hang-hoa-qua-nen-tang-thuong-mai-dien-tu-d662189.html"
+     },
+     {
+      "t": "Báo cáo giải trình, tiếp thu khi thông qua Luật (23/8/2026) – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-202764.html"
+     },
+     {
+      "t": "Tờ trình của Chính phủ và Báo cáo thẩm tra của Ủy ban Pháp luật và Tư pháp (03/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hien-dai-hoa-cong-tac-quan-ly-hai-quan-tao-moi-truong-thuan-loi-cho-doanh-nghiep-10425856.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Pháp luật và Tư pháp (Báo cáo thẩm tra do Chủ nhiệm Phan Chí Hiếu trình, khi thảo luận dự thảo, 03/8/2026)",
+     "text": "Đề nghị chỉ xác thực định danh một lần cho mỗi tài khoản rồi dùng thống nhất cho các giao dịch, đồng thời rà soát để tránh chồng chéo với trách nhiệm đã có trong Luật Thương mại điện tử.",
+     "src": {
+      "t": "Tờ trình của Chính phủ và Báo cáo thẩm tra của Ủy ban Pháp luật và Tư pháp (03/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hien-dai-hoa-cong-tac-quan-ly-hai-quan-tao-moi-truong-thuan-loi-cho-doanh-nghiep-10425856.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Trần Thị Hiền (Đoàn Ninh Bình), khi thảo luận dự thảo, 03/8/2026",
+     "text": "Lo ngại ùn tắc cửa khẩu nếu áp thủ tục truyền thống cho khối lượng lớn đơn hàng giá trị thấp; đề nghị thủ tục hải quan điện tử rút gọn, chế tài rõ cho nền tảng nước ngoài không hiện diện tại Việt Nam từ chối cung cấp dữ liệu, và nghĩa vụ bảo mật dữ liệu cá nhân người tiêu dùng.",
+     "src": {
+      "t": "Quy định chặt chẽ hơn thủ tục hải quan với hàng hóa qua nền tảng thương mại điện tử (03/8/2026) – Báo Đầu tư",
+      "u": "https://baodautu.vn/quy-dinh-chat-che-hon-thu-tuc-hai-quan-voi-hang-hoa-qua-nen-tang-thuong-mai-dien-tu-d662189.html"
+     }
+    },
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Hoàng Minh Hiếu (Đoàn Nghệ An), khi thảo luận dự thảo, 03/8/2026",
+     "text": "Cho rằng dự thảo chưa rõ việc định danh thực hiện qua hệ thống hải quan hay qua chính nền tảng; nghĩa vụ của nền tảng phải được luật quy định rõ và cần thời gian để nền tảng điều chỉnh thuật toán.",
+     "src": {
+      "t": "Quy định chặt chẽ hơn thủ tục hải quan với hàng hóa qua nền tảng thương mại điện tử (03/8/2026) – Báo Đầu tư",
+      "u": "https://baodautu.vn/quy-dinh-chat-che-hon-thu-tuc-hai-quan-voi-hang-hoa-qua-nen-tang-thuong-mai-dien-tu-d662189.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "EY Việt Nam",
+     "text": "Xếp nhóm quy định thương mại điện tử vào trụ cột hải quan số và quản lý dữ liệu tập trung; khuyến nghị doanh nghiệp thương mại điện tử xuyên biên giới rà soát vai trò, nghĩa vụ từng bên, yêu cầu định danh, cung cấp thông tin và kết nối dữ liệu.",
+     "src": {
+      "t": "EY Việt Nam – Bản tin Luật sửa đổi, bổ sung một số điều của Luật Hải quan (tháng 9/2026)",
+      "u": "https://www.ey.com/content/dam/ey-unified-site/ey-com/vi-vn/technical/tax/documents/ey-vn-law-amending-several-articles-of-the-customs-law.pdf"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với sàn thương mại điện tử (kể cả sàn nước ngoài) và người bán trên sàn, đây là nghĩa vụ tuân thủ hải quan trực tiếp, không còn chỉ là nghĩa vụ của hãng chuyển phát. Trong M&A sàn hoặc doanh nghiệp logistics thương mại điện tử, nghĩa vụ kết nối dữ liệu và rủi ro khai sai trở thành hạng mục thẩm định và cam đoan bảo đảm; mức độ nặng nhẹ phụ thuộc nghị định về ngưỡng giá trị.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 4 khoản 14, Điều 16a, Điều 18",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Sàn thương mại điện tử và người bán xuyên biên giới: lập kế hoạch kết nối hệ thống dữ liệu với cơ quan hải quan và quy trình định danh người mua, bán trước 01/3/2027; theo dõi dự thảo nghị định về ngưỡng giá trị.",
+    "Thẩm định M&A sàn, doanh nghiệp logistics, chuyển phát: yêu cầu bên bán cung cấp quy trình khai hải quan hàng thương mại điện tử, tình trạng kết nối dữ liệu; đưa cam đoan tuân thủ Điều 16a và điều khoản bồi hoàn truy thu thuế vào hợp đồng.",
+    "Rà soát hợp đồng giữa sàn, người bán và đơn vị vận chuyển để phân định ai là người khai, ai chịu nghĩa vụ cung cấp thông tin và chi phí tuân thủ."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hải quan số 54/2014/QH13 – khoản 14 Điều 4, Điều 18 (toàn văn trên Thư viện Pháp luật)",
+     "u": "https://thuvienphapluat.vn/documents/law.aspx?id=M%3DpNNE5qTTTW"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 4 khoản 14, Điều 16a, Điều 18",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+    },
+    {
+     "t": "Từ 01/3/2027, hàng hóa xuất nhập khẩu qua nền tảng thương mại điện tử phải định danh, xác thực điện tử – LuatVietnam",
+     "u": "https://luatvietnam.vn/tin-van-ban-moi/tu-01-3-2027-hang-hoa-xuat-nhap-khau-qua-nen-tang-thuong-mai-dien-tu-phai-dinh-danh-xac-thuc-dien-tu-186-111943-article.html"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "topic": "Luật hóa quản lý tuân thủ: hồ sơ tuân thủ của từng doanh nghiệp quyết định mức độ kiểm tra, giám sát, kiểm tra sau thông quan",
+   "article": "Điều 17a (mới), khoản 27 Điều 4 Luật Hải quan (khoản 6 Điều 1 Luật số 11/2026/QH16)",
+   "kind": "Bổ sung",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Luật Hải quan 2014 quy định quản lý rủi ro (Điều 17) và chế độ doanh nghiệp ưu tiên với điều kiện riêng (Điều 42, 43), nhưng chưa có chế định chung về quản lý tuân thủ. Đánh giá tuân thủ chủ yếu là một yếu tố trong quản lý rủi ro; ưu đãi giảm kiểm tra chỉ dành cho số ít doanh nghiệp đạt điều kiện doanh nghiệp ưu tiên.",
+   "new": "Cơ quan hải quan thu thập thông tin, xây dựng hồ sơ tuân thủ, giám sát, đánh giá mức độ tuân thủ, hỗ trợ tuân thủ tự nguyện và áp dụng biện pháp quản lý tương ứng; được ứng dụng dữ liệu lớn và trí tuệ nhân tạo. Người khai hải quan tuân thủ tốt được xem xét ưu tiên thủ tục, miễn hoặc giảm mức độ kiểm tra, giám sát và kiểm tra sau thông quan. Quản lý tuân thủ được tách khỏi quản lý rủi ro thành nội dung riêng theo báo cáo tiếp thu. Chính phủ quy định chi tiết.",
+   "reason": {
+    "text": "Tờ trình đặt quản lý tuân thủ trong nhóm chính sách cải cách thủ tục, chuyển đổi số, hướng tới hải quan số; mục tiêu chuyển từ kiểm tra dựa trên hồ sơ sang đánh giá dựa trên dữ liệu và lịch sử tuân thủ của doanh nghiệp.",
+    "src": [
+     {
+      "t": "Tờ trình của Chính phủ và Báo cáo thẩm tra của Ủy ban Pháp luật và Tư pháp (03/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hien-dai-hoa-cong-tac-quan-ly-hai-quan-tao-moi-truong-thuan-loi-cho-doanh-nghiep-10425856.html"
+     },
+     {
+      "t": "Luật số 11/2026/QH16: tạo thuận lợi thương mại, thúc đẩy doanh nghiệp tận dụng ưu đãi FTA – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/luat-so-11-2026-qh16-tao-thuan-loi-thuong-mai-thuc-day-doanh-nghiep-tan-dung-uu-dai-fta-208031-208031.html"
+     },
+     {
+      "t": "Thông qua Luật sửa đổi Luật Hải quan: mở rộng quản lý hàng hóa thương mại điện tử (23/8/2026) – Tạp chí Thuế Hải quan, Bộ Tài chính",
+      "u": "https://thuehaiquan.tapchikinhtetaichinh.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-mo-rong-quan-ly-hang-hoa-thuong-mai-dien-tu-165200.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Ủy ban Pháp luật và Tư pháp (Báo cáo thẩm tra, khi thảo luận dự thảo, 03/8/2026)",
+     "text": "Đề nghị làm rõ ranh giới giữa quản lý tuân thủ và quản lý rủi ro, bổ sung cơ chế để người khai giải trình, khiếu nại khi cho rằng kết quả đánh giá chưa chính xác.",
+     "src": {
+      "t": "Tờ trình của Chính phủ và Báo cáo thẩm tra của Ủy ban Pháp luật và Tư pháp (03/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hien-dai-hoa-cong-tac-quan-ly-hai-quan-tao-moi-truong-thuan-loi-cho-doanh-nghiep-10425856.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Bà Dương Thị Khuyên, đại diện Ban Pháp chế, Cục Hải quan",
+     "text": "Cho biết quản lý sẽ chuyển từ kiểm tra dựa trên hồ sơ sang đánh giá dựa trên dữ liệu và lịch sử tuân thủ của doanh nghiệp.",
+     "src": {
+      "t": "Luật số 11/2026/QH16: tạo thuận lợi thương mại, thúc đẩy doanh nghiệp tận dụng ưu đãi FTA – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/luat-so-11-2026-qh16-tao-thuan-loi-thuong-mai-thuc-day-doanh-nghiep-tan-dung-uu-dai-fta-208031-208031.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Nguyễn Khánh Vũ (Đoàn Quảng Trị), khi thảo luận dự thảo, 05/8/2026",
+     "text": "Hiệu quả phụ thuộc năng lực khai thác dữ liệu hải quan, thuế, ngân hàng, định danh; đề nghị Chính phủ báo cáo tiến độ hạ tầng dữ liệu và có đánh giá độc lập, định kỳ.",
+     "src": {
+      "t": "Thảo luận dự án Luật sửa đổi Luật Hải quan (05/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-phai-tao-thuan-loi-thuc-chat-cho-hoat-dong-xuat-khau-nhap-khau-10426251.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Hồ sơ tuân thủ hải quan trở thành một dạng tài sản vô hình của doanh nghiệp xuất nhập khẩu, nhất là doanh nghiệp có vốn đầu tư nước ngoài làm gia công, chế xuất. Khi M&A theo hình thức mua cổ phần, lịch sử tuân thủ đi theo pháp nhân; khi mua tài sản hoặc tái cấu trúc sang pháp nhân mới, lợi thế tuân thủ có thể không chuyển theo, cần chờ nghị định.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 17a",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát lịch sử vi phạm, truy thu, kết quả kiểm tra sau thông quan 5 năm gần nhất của doanh nghiệp (hoặc bên mục tiêu M&A) để ước lượng mức tuân thủ.",
+    "Xây dựng quy trình kiểm soát nội bộ hải quan và hồ sơ khắc phục sai sót; theo dõi nghị định về tiêu chí đánh giá tuân thủ và cơ chế khiếu nại."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hải quan số 54/2014/QH13 – Điều 17, 42, 43 (toàn văn trên Thư viện Pháp luật)",
+     "u": "https://thuvienphapluat.vn/documents/law.aspx?id=M%3DpNNE5qTTTW"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 4 khoản 27, Điều 17a",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "topic": "Hồ sơ hải quan dạng thông điệp dữ liệu; không nộp lại chứng từ chuyên ngành đã cấp qua Cơ chế một cửa quốc gia",
+   "article": "Khoản 3 Điều 4, Điều 24 Luật Hải quan (khoản 10 Điều 1 Luật số 11/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Hồ sơ hải quan gồm tờ khai hoặc chứng từ thay thế và chứng từ liên quan; chứng từ có thể là giấy hoặc điện tử và được nộp, xuất trình tại cơ quan hải quan. Trường hợp áp dụng Cơ chế một cửa quốc gia, cơ quan chuyên ngành gửi giấy phép, kết quả kiểm tra dưới dạng điện tử qua hệ thống tích hợp, nhưng luật chưa khẳng định rõ người khai được miễn nộp lại các chứng từ này.",
+   "new": "Tờ khai và chứng từ có thể là thông điệp dữ liệu hoặc chứng từ giấy; thông điệp dữ liệu phải bảo đảm tính toàn vẹn và khuôn dạng theo pháp luật giao dịch điện tử. Hồ sơ nộp qua hệ thống xử lý dữ liệu điện tử hải quan hoặc tại trụ sở cơ quan hải quan. Thành phần hồ sơ do cơ quan quản lý chuyên ngành cấp qua Cơ chế một cửa quốc gia thì người khai không phải nộp cho cơ quan hải quan. Tờ khai có giá trị làm thủ tục trong 15 ngày kể từ ngày đăng ký; Bộ trưởng Bộ Tài chính quy định mẫu tờ khai và trường hợp phải nộp chứng từ.",
+   "reason": {
+    "text": "Thực hiện nhóm chính sách cải cách thủ tục hành chính, chuyển đổi số; báo cáo tiếp thu nêu Chính phủ tiếp thu ý kiến không yêu cầu nộp lại hồ sơ, bản giấy đã có qua Cơ chế một cửa quốc gia và làm rõ việc chia sẻ dữ liệu.",
+    "src": [
+     {
+      "t": "Tờ trình của Chính phủ và Báo cáo thẩm tra của Ủy ban Pháp luật và Tư pháp (03/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hien-dai-hoa-cong-tac-quan-ly-hai-quan-tao-moi-truong-thuan-loi-cho-doanh-nghiep-10425856.html"
+     },
+     {
+      "t": "Thông qua Luật sửa đổi Luật Hải quan: mở rộng quản lý hàng hóa thương mại điện tử (23/8/2026) – Tạp chí Thuế Hải quan, Bộ Tài chính",
+      "u": "https://thuehaiquan.tapchikinhtetaichinh.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-mo-rong-quan-ly-hang-hoa-thuong-mai-dien-tu-165200.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Đại biểu Nguyễn Hoàng Giang (Đoàn Đắk Lắk), khi thảo luận dự thảo, 05/8/2026",
+     "text": "Đề nghị áp dụng nguyên tắc khai một lần, xác thực một lần, không yêu cầu cung cấp lại thông tin đã có trên Cơ chế một cửa quốc gia; nội dung này đã được đưa vào luật.",
+     "src": {
+      "t": "Thảo luận dự án Luật sửa đổi Luật Hải quan (05/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-phai-tao-thuan-loi-thuc-chat-cho-hoat-dong-xuat-khau-nhap-khau-10426251.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Đại biểu Tráng A Dương (Đoàn Lào Cai), khi thảo luận dự thảo, 05/8/2026",
+     "text": "Hệ thống hải quan số phải bảo đảm tiếp cận bình đẳng giữa các vùng, có hỗ trợ khu vực miền núi, biên giới, hải đảo.",
+     "src": {
+      "t": "Thảo luận dự án Luật sửa đổi Luật Hải quan (05/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-phai-tao-thuan-loi-thuc-chat-cho-hoat-dong-xuat-khau-nhap-khau-10426251.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Giảm chi phí giấy tờ cho doanh nghiệp nhập khẩu hàng phải kiểm tra chuyên ngành (thực phẩm, thiết bị y tế, hóa chất); hiệu quả thực tế phụ thuộc mức độ kết nối của từng bộ, ngành lên Cơ chế một cửa quốc gia.",
+     "src": {
+      "t": "Quy định hồ sơ hải quan, thời hạn nộp hồ sơ hải quan (10/9/2026) – Cổng xây dựng chính sách, Chính phủ",
+      "u": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ho-so-hai-quan-thoi-han-nop-ho-so-hai-quan-119260910105050409.htm"
+     }
+    }
+   ],
+   "todo": [
+    "Chuẩn hóa lưu trữ chứng từ điện tử (toàn vẹn, khuôn dạng) theo pháp luật giao dịch điện tử; đối chiếu dữ liệu hải quan, kế toán, kho."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hải quan số 54/2014/QH13 – Điều 24 (toàn văn trên Thư viện Pháp luật)",
+     "u": "https://thuvienphapluat.vn/documents/law.aspx?id=M%3DpNNE5qTTTW"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 24",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+    },
+    {
+     "t": "Quy định hồ sơ hải quan, thời hạn nộp hồ sơ hải quan (10/9/2026) – Cổng xây dựng chính sách, Chính phủ",
+     "u": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ho-so-hai-quan-thoi-han-nop-ho-so-hai-quan-119260910105050409.htm"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "topic": "Khai bổ sung: mốc chặn với hàng đang làm thủ tục sớm hơn; hàng đã thông quan bị chặn thêm bởi quyết định dừng đưa hàng qua khu vực giám sát",
+   "article": "Khoản 4 Điều 29 Luật Hải quan (điểm a khoản 12 Điều 1 Luật số 11/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Hàng đang làm thủ tục được khai bổ sung trước thời điểm cơ quan hải quan thông báo kiểm tra trực tiếp hồ sơ hải quan. Hàng đã thông quan được khai bổ sung trong 60 ngày kể từ ngày thông quan nhưng trước khi cơ quan hải quan quyết định kiểm tra sau thông quan, thanh tra; không áp dụng với nội dung liên quan giấy phép, kiểm tra chuyên ngành.",
+   "new": "Hàng đang làm thủ tục chỉ được khai bổ sung trước khi cơ quan hải quan thông báo kiểm tra hải quan (không còn giới hạn ở kiểm tra trực tiếp hồ sơ). Hàng đã thông quan vẫn được khai bổ sung trong 60 ngày kể từ ngày thông quan, nhưng phải trước khi có quyết định dừng đưa hàng qua khu vực giám sát, quyết định kiểm tra sau thông quan, thanh tra hoặc kiểm tra; ngoại lệ về giấy phép, kiểm tra chuyên ngành giữ nguyên. Khai bổ sung quá hạn hoặc theo yêu cầu của cơ quan hải quan xử lý theo pháp luật về thuế và xử lý vi phạm hành chính.",
+   "reason": {
+    "text": "Đồng bộ với mô hình kiểm tra qua hệ thống dữ liệu điện tử (kiểm tra hồ sơ không còn chỉ là kiểm tra trực tiếp) và làm rõ hậu quả pháp lý của khai bổ sung quá hạn để thống nhất với pháp luật thuế.",
+    "src": [
+     {
+      "t": "Tờ trình của Chính phủ và Báo cáo thẩm tra của Ủy ban Pháp luật và Tư pháp (03/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hien-dai-hoa-cong-tac-quan-ly-hai-quan-tao-moi-truong-thuan-loi-cho-doanh-nghiep-10425856.html"
+     },
+     {
+      "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 29 khoản 4, Điều 32",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Cửa sổ tự sửa sai đối với hàng đang làm thủ tục có thể đóng sớm hơn, vì hệ thống có thể thông báo kiểm tra ngay khi phân luồng; doanh nghiệp cần kiểm tra khai báo (mã HS, trị giá, xuất xứ) trước khi truyền tờ khai.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 29 khoản 4",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Lê Khánh Hưng, Giám đốc Thương mại toàn cầu EY Việt Nam",
+     "text": "Hậu kiểm tập trung vào mã HS, trị giá, xuất xứ và miễn thuế; doanh nghiệp phải chứng minh được quá trình hình thành xuất xứ chứ không chỉ có C/O.",
+     "src": {
+      "t": "Luật số 11/2026/QH16: tạo thuận lợi thương mại, thúc đẩy doanh nghiệp tận dụng ưu đãi FTA – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/luat-so-11-2026-qh16-tao-thuan-loi-thuong-mai-thuc-day-doanh-nghiep-tan-dung-uu-dai-fta-208031-208031.html"
+     }
+    }
+   ],
+   "todo": [
+    "Thiết lập bước rà soát trước khi truyền tờ khai và rà soát định kỳ trong 60 ngày sau thông quan để tận dụng quyền khai bổ sung trước khi có quyết định kiểm tra."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hải quan số 54/2014/QH13 – Điều 29 khoản 4 (toàn văn trên Thư viện Pháp luật)",
+     "u": "https://thuvienphapluat.vn/documents/law.aspx?id=M%3DpNNE5qTTTW"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 29 khoản 4",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "topic": "Thời hạn lưu kho ngoại quan, địa điểm thu gom hàng lẻ, hàng miễn thuế: cố định 24 tháng và 180 ngày, bỏ thủ tục gia hạn",
+   "article": "Điều 61 Luật Hải quan; bãi bỏ Điều 47 (khoản 18 Điều 1 Luật số 11/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Hàng gửi kho ngoại quan được lưu không quá 12 tháng, gia hạn một lần không quá 12 tháng khi có lý do chính đáng, do Cục trưởng Cục Hải quan quyết định. Hàng tại địa điểm thu gom hàng lẻ lưu không quá 90 ngày, Chi cục trưởng gia hạn một lần không quá 90 ngày. Hàng bán tại cửa hàng miễn thuế (Điều 47) lưu không quá 12 tháng kể từ khi hoàn thành thủ tục, được gia hạn một lần không quá 12 tháng.",
+   "new": "Hàng gửi kho ngoại quan được lưu không quá 24 tháng kể từ ngày gửi vào kho; hàng đưa vào địa điểm thu gom hàng lẻ lưu không quá 180 ngày; hàng bán tại địa điểm kinh doanh hàng miễn thuế lưu tại cửa hàng hoặc kho không quá 24 tháng kể từ ngày hoàn thành thủ tục. Thủ tục xin gia hạn bị bỏ, Điều 47 bị bãi bỏ và nội dung hàng miễn thuế chuyển về Điều 61. Chuyển tiếp: hàng đã gửi trước 01/3/2027 mà chưa nộp hồ sơ gia hạn áp dụng thời hạn mới, tính từ ngày gửi vào kho, địa điểm hoặc ngày thông quan.",
+   "reason": {
+    "text": "Bãi bỏ thủ tục hành chính xin gia hạn nhưng giữ nguyên tổng thời gian lưu tối đa như trước (12+12 tháng; 90+90 ngày), giảm chi phí tuân thủ cho doanh nghiệp logistics; thực hiện nhóm chính sách về kho ngoại quan, hàng miễn thuế trong Tờ trình.",
+    "src": [
+     {
+      "t": "Tờ trình của Chính phủ và Báo cáo thẩm tra của Ủy ban Pháp luật và Tư pháp (03/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hien-dai-hoa-cong-tac-quan-ly-hai-quan-tao-moi-truong-thuan-loi-cho-doanh-nghiep-10425856.html"
+     },
+     {
+      "t": "Luật số 11/2026/QH16: tạo thuận lợi thương mại, thúc đẩy doanh nghiệp tận dụng ưu đãi FTA – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/luat-so-11-2026-qh16-tao-thuan-loi-thuong-mai-thuc-day-doanh-nghiep-tan-dung-uu-dai-fta-208031-208031.html"
+     },
+     {
+      "t": "KPMG Việt Nam – Bản tin Luật sửa đổi Luật Hải quan có hiệu lực từ 01/3/2027 (tháng 9/2026)",
+      "u": "https://assets.kpmg.com/content/dam/kpmgsites/vn/pdf/2026/09/new-law-amends-law-on-customs-vi.pdf.coredownload.inline.pdf"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "KPMG Việt Nam",
+     "text": "Liệt kê việc bãi bỏ quy định gia hạn lưu kho ngoại quan, kho CFS cùng thời hạn tối đa mới là một trong năm thay đổi chính doanh nghiệp xuất nhập khẩu cần rà soát.",
+     "src": {
+      "t": "KPMG Việt Nam – Bản tin Luật sửa đổi Luật Hải quan có hiệu lực từ 01/3/2027 (tháng 9/2026)",
+      "u": "https://assets.kpmg.com/content/dam/kpmgsites/vn/pdf/2026/09/new-law-amends-law-on-customs-vi.pdf.coredownload.inline.pdf"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Thời báo Tài chính Việt Nam (Bộ Tài chính)",
+     "text": "Nêu việc bỏ thủ tục xin gia hạn lưu giữ hàng trong nhóm nội dung tạo thuận lợi thương mại của Luật.",
+     "src": {
+      "t": "Luật số 11/2026/QH16: tạo thuận lợi thương mại, thúc đẩy doanh nghiệp tận dụng ưu đãi FTA – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/luat-so-11-2026-qh16-tao-thuan-loi-thuong-mai-thuc-day-doanh-nghiep-tan-dung-uu-dai-fta-208031-208031.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Tổng thời gian tối đa không tăng, chỉ thay gia hạn xin-cho bằng thời hạn cố định; hết 24 tháng hoặc 180 ngày không còn đường gia hạn, nên doanh nghiệp phân phối, thương mại điện tử dùng kho ngoại quan làm kho trung chuyển khu vực phải quản lý tuổi tồn kho chặt hơn.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 61",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Rà soát hàng đang gửi kho ngoại quan, CFS: tính lại hạn theo ngày gửi vào kho; lô sắp quá hạn phải lên kế hoạch xuất, nhập hoặc xử lý trước hạn.",
+    "Cập nhật hợp đồng thuê kho ngoại quan về thời hạn lưu và trách nhiệm khi quá hạn."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hải quan số 54/2014/QH13 – Điều 47, Điều 61 (toàn văn trên Thư viện Pháp luật)",
+     "u": "https://thuvienphapluat.vn/documents/law.aspx?id=M%3DpNNE5qTTTW"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 61, khoản 2 Điều 4 Luật số 11/2026/QH16 (chuyển tiếp)",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "topic": "Bãi bỏ chế định kho bảo thuế",
+   "article": "Khoản 9 Điều 4, khoản 2 Điều 61 và các quy định liên quan Luật Hải quan; khoản 1 Điều 4 Luật số 11/2026/QH16 (chuyển tiếp)",
+   "kind": "Bãi bỏ",
+   "effective": "01/3/2027",
+   "verdict": "Lưu ý",
+   "old": "Kho bảo thuế là kho chứa nguyên liệu, vật tư nhập khẩu đã thông quan nhưng chưa nộp thuế để sản xuất hàng xuất khẩu của chủ kho. Nguyên liệu trong kho bảo thuế được lưu không quá 12 tháng, Chi cục trưởng có thể gia hạn phù hợp chu kỳ sản xuất. Kho bảo thuế là một trong các địa bàn hoạt động hải quan.",
+   "new": "Khái niệm và toàn bộ quy định về kho bảo thuế bị bãi bỏ; Mục 5 Chương III chỉ còn kho ngoại quan, địa điểm thu gom hàng lẻ, địa điểm kinh doanh hàng miễn thuế và địa điểm tập kết, kiểm tra, giám sát. Chuyển tiếp: nguyên liệu, vật tư còn tồn trong kho bảo thuế sau ngày 01/3/2027 tiếp tục thực hiện theo Mục 5 Chương III Luật số 54/2014/QH13 trong 6 tháng kể từ ngày Luật có hiệu lực.",
+   "reason": {
+    "text": "Theo báo cáo giải trình của Bộ trưởng Bộ Tài chính Ngô Văn Tuấn, cả nước chỉ có một kho bảo thuế (tại Thành phố Hồ Chí Minh) nên việc bãi bỏ ít tác động; doanh nghiệp sản xuất xuất khẩu đã có các cơ chế khác như doanh nghiệp chế xuất, loại hình sản xuất xuất khẩu.",
+    "src": [
+     {
+      "t": "Báo cáo giải trình, tiếp thu khi thông qua Luật (23/8/2026) – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-202764.html"
+     },
+     {
+      "t": "Thông qua Luật sửa đổi Luật Hải quan: mở rộng quản lý hàng hóa thương mại điện tử (23/8/2026) – Tạp chí Thuế Hải quan, Bộ Tài chính",
+      "u": "https://thuehaiquan.tapchikinhtetaichinh.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-mo-rong-quan-ly-hang-hoa-thuong-mai-dien-tu-165200.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Lưu ý",
+     "who": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn (báo cáo giải trình, tiếp thu, 23/8/2026)",
+     "text": "Cho biết cả nước chỉ có một kho bảo thuế nên việc bỏ chế định này ảnh hưởng không đáng kể.",
+     "src": {
+      "t": "Báo cáo giải trình, tiếp thu khi thông qua Luật (23/8/2026) – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-202764.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin (đối chiếu dự thảo)",
+     "text": "Dự thảo tháng 02/2026 cho kho bảo thuế đã thành lập hoạt động thêm tối đa 01 năm; bản thông qua rút xuống 6 tháng cho nguyên liệu tồn, nên doanh nghiệp đang dùng kho bảo thuế có ít thời gian chuyển đổi hơn dự kiến.",
+     "src": {
+      "t": "Dự thảo Luật sửa đổi, bổ sung một số điều của Luật Hải quan (25/02/2026) – datafiles.chinhphu.vn",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/duthaovbpl/2026/Thang3/dt-luat-hq.pdf"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Với doanh nghiệp có vốn đầu tư nước ngoài sản xuất xuất khẩu, khi thẩm định M&A cần kiểm tra bên mục tiêu có còn dùng kho bảo thuế hay không và phương án chuyển sang loại hình sản xuất xuất khẩu hoặc chế xuất (kèm chi phí thuế nhập khẩu tạm nộp, dòng tiền).",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – khoản 1 Điều 4 Luật số 11/2026/QH16",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Doanh nghiệp đang có kho bảo thuế: kiểm kê nguyên liệu tồn, lập kế hoạch đưa vào sản xuất hoặc chuyển loại hình trước khi hết 6 tháng kể từ 01/3/2027."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hải quan số 54/2014/QH13 – khoản 9 Điều 4, Điều 61 (toàn văn trên Thư viện Pháp luật)",
+     "u": "https://thuvienphapluat.vn/documents/law.aspx?id=M%3DpNNE5qTTTW"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – khoản 9 Điều 4 (bãi bỏ), chuyển tiếp",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "topic": "Mở rộng nơi được lập kho ngoại quan, địa điểm thu gom hàng lẻ: khu thương mại tự do, trung tâm logistics, cụm công nghiệp",
+   "article": "Điều 62 Luật Hải quan (khoản 18 Điều 1 Luật số 11/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Kho ngoại quan, địa điểm thu gom hàng lẻ được thành lập tại khu vực cửa khẩu, cảng biển, cảng hàng không, ga đường sắt liên vận quốc tế, cảng cạn, khu công nghiệp, khu kinh tế, khu phi thuế quan và một số khu vực khác theo quy định; cửa hàng miễn thuế đặt ở khu cách ly cửa khẩu và nội địa.",
+   "new": "Kho ngoại quan, địa điểm thu gom hàng lẻ, địa điểm kinh doanh hàng miễn thuế được thành lập tại cảng biển, cảng hàng không quốc tế, cửa khẩu, ga liên vận, cảng thủy nội địa, cảng cạn, khu công nghiệp, khu phi thuế quan, trung tâm logistics và các khu vực khác theo luật; theo cơ quan soạn thảo, danh sách bổ sung khu thương mại tự do, trung tâm logistics, khu công nghệ số tập trung và cụm công nghiệp. Địa điểm kinh doanh hàng miễn thuế đặt trong khu cách ly của cửa khẩu, cảng, khu cách ly và khu hạn chế của cảng hàng không quốc tế hoặc khu vực khác theo luật; theo báo cáo tiếp thu, cửa hàng miễn thuế nội địa bị bỏ. Chính phủ quy định tiêu chuẩn, thủ tục thành lập.",
+   "reason": {
+    "text": "Tờ trình đưa khu thương mại tự do, trung tâm logistics vào nhóm chính sách mới để hỗ trợ phát triển dịch vụ logistics, trung chuyển hàng hóa; đồng bộ với các nghị quyết của Quốc hội về khu thương mại tự do.",
+    "src": [
+     {
+      "t": "Tờ trình của Chính phủ và Báo cáo thẩm tra của Ủy ban Pháp luật và Tư pháp (03/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hien-dai-hoa-cong-tac-quan-ly-hai-quan-tao-moi-truong-thuan-loi-cho-doanh-nghiep-10425856.html"
+     },
+     {
+      "t": "Luật số 11/2026/QH16: tạo thuận lợi thương mại, thúc đẩy doanh nghiệp tận dụng ưu đãi FTA – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/luat-so-11-2026-qh16-tao-thuan-loi-thuong-mai-thuc-day-doanh-nghiep-tan-dung-uu-dai-fta-208031-208031.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "Thời báo Tài chính Việt Nam (Bộ Tài chính)",
+     "text": "Nêu việc bổ sung khu thương mại tự do, trung tâm logistics, khu công nghệ số tập trung và cụm công nghiệp là nội dung tạo thuận lợi cho chuỗi cung ứng.",
+     "src": {
+      "t": "Luật số 11/2026/QH16: tạo thuận lợi thương mại, thúc đẩy doanh nghiệp tận dụng ưu đãi FTA – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/luat-so-11-2026-qh16-tao-thuan-loi-thuong-mai-thuc-day-doanh-nghiep-tan-dung-uu-dai-fta-208031-208031.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn (báo cáo giải trình, tiếp thu, 23/8/2026)",
+     "text": "Dự luật bỏ loại hình cửa hàng miễn thuế nội địa, cùng lúc với việc bỏ kho bảo thuế.",
+     "src": {
+      "t": "Báo cáo giải trình, tiếp thu khi thông qua Luật (23/8/2026) – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-202764.html"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "Nhận xét của bản tin",
+     "text": "Mở cơ hội đầu tư, M&A cho nhà đầu tư nước ngoài vào tài sản logistics (trung tâm logistics, kho ngoại quan trong cụm công nghiệp); cần kết hợp kiểm tra điều kiện tiếp cận thị trường dịch vụ logistics theo cam kết quốc tế.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 62",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Nhà đầu tư logistics: đánh giá lại quỹ đất trong cụm công nghiệp, trung tâm logistics có thể lập kho ngoại quan; theo dõi nghị định tiêu chuẩn kho."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hải quan số 54/2014/QH13 – Điều 62 (toàn văn trên Thư viện Pháp luật)",
+     "u": "https://thuvienphapluat.vn/documents/law.aspx?id=M%3DpNNE5qTTTW"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 62",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "topic": "Sở hữu trí tuệ tại biên giới: hải quan được chủ động tạm dừng làm thủ tục, mở rộng sang hàng quá cảnh",
+   "article": "Điều 73, 74 Luật Hải quan; bãi bỏ Điều 75, 76 (Luật số 11/2026/QH16); sửa Luật Sở hữu trí tuệ (Điều 2)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Khen",
+   "old": "Cơ quan hải quan tạm dừng làm thủ tục chủ yếu trên cơ sở đơn yêu cầu của chủ thể quyền (kèm chứng cứ và khoản bảo đảm 20% trị giá lô hàng, hoặc tối thiểu 20 triệu đồng nếu chưa rõ trị giá). Khi tự phát hiện lô hàng có dấu hiệu xâm phạm, hải quan thông báo cho chủ thể quyền; nếu chủ thể quyền không nộp đơn tạm dừng và bảo đảm trong 3 ngày làm việc, hàng được tiếp tục thông quan. Thời hạn tạm dừng 10 ngày làm việc, gia hạn tổng không quá 20 ngày làm việc. Phạm vi chủ yếu là hàng xuất khẩu, nhập khẩu.",
+   "new": "Phạm vi mở rộng sang hàng quá cảnh. Hải quan tự tạm dừng làm thủ tục khi trong quá trình kiểm tra, giám sát, kiểm soát có căn cứ rõ ràng nghi ngờ hàng giả mạo về sở hữu trí tuệ, rồi thông báo cho người khai và chủ thể quyền để xác minh, xử lý theo pháp luật sở hữu trí tuệ. Đơn đề nghị kiểm tra, giám sát nộp tại chi cục hải quan khu vực tùy chọn; trả lời trong 10 ngày làm việc; thời hạn 2 năm, gia hạn 2 năm nhưng không vượt thời hạn bảo hộ. Quyết định tạm dừng theo đơn phải ban hành trong 2 giờ làm việc. Điều 75, 76 bị bãi bỏ; thời hạn và trình tự tạm dừng dẫn chiếu pháp luật sở hữu trí tuệ. Vụ việc đang xử lý trước 01/3/2027 tiếp tục theo luật cũ.",
+   "reason": {
+    "text": "Tờ trình nêu yêu cầu bảo đảm thống nhất với Luật Sở hữu trí tuệ và cam kết quốc tế về thực thi quyền sở hữu trí tuệ tại biên giới; báo cáo tiếp thu bổ sung cụm từ quá cảnh vào khoản 3 Điều 73 và điều chỉnh các quy định liên quan.",
+    "src": [
+     {
+      "t": "Tờ trình của Chính phủ và Báo cáo thẩm tra của Ủy ban Pháp luật và Tư pháp (03/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hien-dai-hoa-cong-tac-quan-ly-hai-quan-tao-moi-truong-thuan-loi-cho-doanh-nghiep-10425856.html"
+     },
+     {
+      "t": "Báo cáo giải trình, tiếp thu khi thông qua Luật (23/8/2026) – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-202764.html"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Khen",
+     "who": "KPMG Việt Nam",
+     "text": "Nhấn mạnh thay đổi từ cơ chế chỉ xử lý khi chủ thể quyền đề nghị sang cơ chế cơ quan hải quan chủ động tạm dừng khi phát hiện lô hàng có dấu hiệu xâm phạm.",
+     "src": {
+      "t": "KPMG Việt Nam – Bản tin Luật sửa đổi Luật Hải quan có hiệu lực từ 01/3/2027 (tháng 9/2026)",
+      "u": "https://assets.kpmg.com/content/dam/kpmgsites/vn/pdf/2026/09/new-law-amends-law-on-customs-vi.pdf.coredownload.inline.pdf"
+     }
+    },
+    {
+     "tag": "Khen",
+     "who": "EY Việt Nam",
+     "text": "Ghi nhận hải quan có thể chủ động tạm dừng nếu có căn cứ rõ ràng nghi ngờ hàng giả mạo sở hữu trí tuệ.",
+     "src": {
+      "t": "EY Việt Nam – Bản tin Luật sửa đổi, bổ sung một số điều của Luật Hải quan (tháng 9/2026)",
+      "u": "https://www.ey.com/content/dam/ey-unified-site/ey-com/vi-vn/technical/tax/documents/ey-vn-law-amending-several-articles-of-the-customs-law.pdf"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Quyền chủ động chỉ áp dụng với căn cứ rõ ràng về hàng giả mạo (nhãn hiệu, chỉ dẫn địa lý), không phải mọi loại xâm phạm; chủ thể quyền vẫn nên nộp đơn kiểm tra, giám sát để được thông báo. Với sàn thương mại điện tử, dữ liệu kết nối theo Điều 16a làm tăng khả năng hải quan phát hiện hàng giả trong bưu kiện nhỏ.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 73, 74",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Chủ nhãn hiệu (kể cả bên được chuyển giao sau M&A): nộp hoặc gia hạn đơn đề nghị kiểm tra, giám sát hải quan; cập nhật danh mục văn bằng sau giao dịch.",
+    "Nhà nhập khẩu, sàn thương mại điện tử: rà soát chuỗi cung ứng hàng mang nhãn hiệu, giữ chứng từ nguồn gốc chính hãng để xử lý khi bị tạm dừng."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hải quan số 54/2014/QH13 – Điều 73–76 (toàn văn trên Thư viện Pháp luật)",
+     "u": "https://thuvienphapluat.vn/documents/law.aspx?id=M%3DpNNE5qTTTW"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 73, 74, khoản 3 Điều 4 Luật số 11/2026/QH16",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "topic": "Kiểm tra sau thông quan: thời hạn tại trụ sở người khai tăng từ 10 lên 20 ngày, theo nguyên tắc quản lý rủi ro, tuân thủ, công nghệ số",
+   "article": "Điều 77–80, 82 Luật Hải quan (Luật số 11/2026/QH16)",
+   "kind": "Sửa đổi",
+   "effective": "01/3/2027",
+   "verdict": "Chê",
+   "old": "Kiểm tra sau thông quan trong thời hạn 5 năm kể từ ngày đăng ký tờ khai. Kiểm tra tại trụ sở cơ quan hải quan tối đa 5 ngày làm việc. Kiểm tra tại trụ sở người khai hải quan tối đa 10 ngày làm việc, gia hạn một lần không quá 10 ngày làm việc nếu phạm vi lớn, nội dung phức tạp; quyết định gửi trước ít nhất 5 ngày làm việc; kết luận trong 15 ngày kể từ khi kết thúc kiểm tra.",
+   "new": "Thời hạn 5 năm được làm rõ là tính từ ngày đăng ký tờ khai đến ngày ban hành quyết định kiểm tra; kiểm tra thực hiện trên cơ sở quản lý rủi ro, quản lý tuân thủ và ứng dụng công nghệ số. Thời hạn kiểm tra không quá 20 ngày kể từ ngày công bố quyết định; phạm vi lớn, nội dung phức tạp được gia hạn một lần không quá 20 ngày. Thẩm quyền: Cục trưởng Cục Hải quan, Chi cục trưởng Chi cục Kiểm tra sau thông quan (toàn quốc), Chi cục trưởng hải quan khu vực (trong địa bàn). Trình tự gồm chuẩn bị, tiến hành, xử lý kết quả, do Chính phủ quy định. Cuộc kiểm tra theo quyết định ban hành trước 01/3/2027 tiếp tục theo luật cũ.",
+   "reason": {
+    "text": "Cơ quan soạn thảo hướng tới kiểm tra sau thông quan dựa trên dữ liệu và tập trung vào doanh nghiệp rủi ro cao; thời hạn dài hơn nhằm đủ thời gian đối chiếu hồ sơ với phạm vi lớn, nội dung phức tạp, đồng thời chuyển trình tự chi tiết xuống văn bản dưới luật.",
+    "src": [
+     {
+      "t": "Tờ trình của Chính phủ và Báo cáo thẩm tra của Ủy ban Pháp luật và Tư pháp (03/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/hien-dai-hoa-cong-tac-quan-ly-hai-quan-tao-moi-truong-thuan-loi-cho-doanh-nghiep-10425856.html"
+     },
+     {
+      "t": "EY Việt Nam – Bản tin Luật sửa đổi, bổ sung một số điều của Luật Hải quan (tháng 9/2026)",
+      "u": "https://www.ey.com/content/dam/ey-unified-site/ey-com/vi-vn/technical/tax/documents/ey-vn-law-amending-several-articles-of-the-customs-law.pdf"
+     }
+    ]
+   },
+   "points": [
+    {
+     "tag": "Chê",
+     "who": "Đại biểu Nguyễn Khánh Vũ (Đoàn Quảng Trị), khi thảo luận dự thảo, 05/8/2026",
+     "text": "Chỉ ra dự thảo nâng thời hạn từ 10 ngày làm việc lên tối đa 20 ngày (gia hạn thêm 20 ngày); hiệu quả phụ thuộc năng lực khai thác dữ liệu, cần báo cáo tiến độ hạ tầng dữ liệu và đánh giá độc lập.",
+     "src": {
+      "t": "Thảo luận dự án Luật sửa đổi Luật Hải quan (05/8/2026) – Báo Đại biểu Nhân dân",
+      "u": "https://daibieunhandan.vn/du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-phai-tao-thuan-loi-thuc-chat-cho-hoat-dong-xuat-khau-nhap-khau-10426251.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Ông Lê Khánh Hưng, Giám đốc Thương mại toàn cầu EY Việt Nam",
+     "text": "Hậu kiểm sẽ tập trung vào mã HS, trị giá, xuất xứ và miễn thuế.",
+     "src": {
+      "t": "Luật số 11/2026/QH16: tạo thuận lợi thương mại, thúc đẩy doanh nghiệp tận dụng ưu đãi FTA – Thời báo Tài chính Việt Nam",
+      "u": "https://thoibaotaichinhvietnam.vn/luat-so-11-2026-qh16-tao-thuan-loi-thuong-mai-thuc-day-doanh-nghiep-tan-dung-uu-dai-fta-208031-208031.html"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Luật ghi 20 ngày (không ghi ngày làm việc), nên tổng thời gian tối đa 40 ngày có thể không dài hơn nhiều so với 20 ngày làm việc cũ, nhưng trình tự, thời hạn kết luận nay chuyển xuống nghị định nên mức bảo vệ doanh nghiệp tùy văn bản hướng dẫn. Chưa đối chiếu được việc luật mới còn phân biệt kiểm tra tại trụ sở cơ quan hải quan hay không.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 77–80",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+     }
+    },
+    {
+     "tag": "Lưu ý",
+     "who": "Nhận xét của bản tin",
+     "text": "Trong thẩm định M&A doanh nghiệp xuất nhập khẩu, khoảng lùi 5 năm của kiểm tra sau thông quan là căn cứ để đặt thời hạn cam đoan bảo đảm về thuế, hải quan và khoản giữ lại (escrow) tương ứng.",
+     "src": {
+      "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 77",
+      "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+     }
+    }
+   ],
+   "todo": [
+    "Duy trì hồ sơ giải trình về mã HS, trị giá, xuất xứ, miễn thuế cho 5 năm gần nhất; chuẩn bị quy trình nội bộ khi nhận quyết định kiểm tra.",
+    "Trong hợp đồng M&A: thời hạn cam đoan về thuế, hải quan tối thiểu bao trùm 5 năm kể từ ngày đăng ký tờ khai cuối cùng trước ngày hoàn tất."
+   ],
+   "sources": [
+    {
+     "t": "Luật Hải quan số 54/2014/QH13 – Điều 77–80 (toàn văn trên Thư viện Pháp luật)",
+     "u": "https://thuvienphapluat.vn/documents/law.aspx?id=M%3DpNNE5qTTTW"
+    },
+    {
+     "t": "Văn bản hợp nhất Luật Hải quan (Văn phòng Quốc hội, hợp nhất Luật số 11/2026/QH16) – Điều 77–82, khoản 4 Điều 4 Luật số 11/2026/QH16",
+     "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "t": "Luật số 11/2026/QH16 sửa đổi, bổ sung một số điều của Luật Hải quan",
+   "o": "Công báo Chính phủ",
+   "u": "https://congbao.chinhphu.vn/van-ban/luat-so-11-2026-qh16-470446.htm"
+  },
+  {
+   "t": "Luật số 11/2026/QH16 – Hệ thống văn bản Chính phủ",
+   "o": "vanban.chinhphu.vn",
+   "u": "https://vanban.chinhphu.vn/?classid=1&docid=219299&orggroupid=1&pageid=27160"
+  },
+  {
+   "t": "Văn bản hợp nhất Luật Hải quan (hợp nhất Luật số 11/2026/QH16)",
+   "o": "Văn phòng Quốc hội – datafiles.chinhphu.vn",
+   "u": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/156-vbhn-vpqh.signed.pdf"
+  },
+  {
+   "t": "Luật Hải quan số 54/2014/QH13 – toàn văn",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/documents/law.aspx?id=M%3DpNNE5qTTTW"
+  },
+  {
+   "t": "Luật số 11/2026/QH16 – toàn văn",
+   "o": "Thư viện Pháp luật",
+   "u": "https://thuvienphapluat.vn/van-ban/Xuat-nhap-khau/Luat-Hai-quan-sua-doi-2026-so-11-2026-QH16-719315.aspx"
+  },
+  {
+   "t": "Dự thảo Luật sửa đổi Luật Hải quan (25/02/2026)",
+   "o": "datafiles.chinhphu.vn",
+   "u": "https://datafiles.chinhphu.vn/cpp/files/duthaovbpl/2026/Thang3/dt-luat-hq.pdf"
+  },
+  {
+   "t": "Tờ trình và Báo cáo thẩm tra (03/8/2026)",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/hien-dai-hoa-cong-tac-quan-ly-hai-quan-tao-moi-truong-thuan-loi-cho-doanh-nghiep-10425856.html"
+  },
+  {
+   "t": "Thảo luận hội trường (05/8/2026)",
+   "o": "Báo Đại biểu Nhân dân",
+   "u": "https://daibieunhandan.vn/du-an-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-phai-tao-thuan-loi-thuc-chat-cho-hoat-dong-xuat-khau-nhap-khau-10426251.html"
+  },
+  {
+   "t": "Thảo luận tổ về hàng thương mại điện tử, doanh nghiệp chế xuất (03/8/2026)",
+   "o": "Báo Đầu tư",
+   "u": "https://baodautu.vn/quy-dinh-chat-che-hon-thu-tuc-hai-quan-voi-hang-hoa-qua-nen-tang-thuong-mai-dien-tu-d662189.html"
+  },
+  {
+   "t": "Quốc hội thông qua Luật sửa đổi Luật Hải quan (23/8/2026)",
+   "o": "Thời báo Tài chính Việt Nam",
+   "u": "https://thoibaotaichinhvietnam.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-202764.html"
+  },
+  {
+   "t": "Thông qua Luật sửa đổi Luật Hải quan (23/8/2026)",
+   "o": "Tạp chí Thuế Hải quan",
+   "u": "https://thuehaiquan.tapchikinhtetaichinh.vn/thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-hai-quan-mo-rong-quan-ly-hang-hoa-thuong-mai-dien-tu-165200.html"
+  },
+  {
+   "t": "Luật số 11/2026/QH16: tạo thuận lợi thương mại, tận dụng ưu đãi FTA",
+   "o": "Thời báo Tài chính Việt Nam",
+   "u": "https://thoibaotaichinhvietnam.vn/luat-so-11-2026-qh16-tao-thuan-loi-thuong-mai-thuc-day-doanh-nghiep-tan-dung-uu-dai-fta-208031-208031.html"
+  },
+  {
+   "t": "Quy định hồ sơ hải quan, thời hạn nộp hồ sơ (10/9/2026)",
+   "o": "Cổng xây dựng chính sách – Chính phủ",
+   "u": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ho-so-hai-quan-thoi-han-nop-ho-so-hai-quan-119260910105050409.htm"
+  },
+  {
+   "t": "Bản tin Luật sửa đổi Luật Hải quan (09/2026)",
+   "o": "EY Việt Nam",
+   "u": "https://www.ey.com/content/dam/ey-unified-site/ey-com/vi-vn/technical/tax/documents/ey-vn-law-amending-several-articles-of-the-customs-law.pdf"
+  },
+  {
+   "t": "Bản tin Luật sửa đổi Luật Hải quan (09/2026)",
+   "o": "KPMG Việt Nam",
+   "u": "https://assets.kpmg.com/content/dam/kpmgsites/vn/pdf/2026/09/new-law-amends-law-on-customs-vi.pdf.coredownload.inline.pdf"
+  }
+ ]
+}
